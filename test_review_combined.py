@@ -136,5 +136,46 @@ class TilingFallbackTest(unittest.TestCase):
         self.assertTrue(eligible)
 
 
+class PresenceGuardTest(unittest.TestCase):
+    """存在性护栏：只报整幅框时降级为 uncertain（见报告 §12.16）。"""
+
+    @staticmethod
+    def _quality(boxes):
+        from region_response_validation import box_quality
+        return box_quality(boxes)
+
+    def test_frame_filling_box_downgrades_presence(self):
+        presence, guard = rc.presence_guard('present', self._quality([[0, 0, 1000, 1000]]), 'vlm')
+        self.assertEqual(presence, 'uncertain_frame_filling')
+        self.assertTrue(guard['applied'])
+        self.assertEqual(guard['reason'], 'only_frame_filling_boxes')
+        self.assertGreaterEqual(guard['max_area'], 0.6)
+
+    def test_usable_box_keeps_presence(self):
+        presence, guard = rc.presence_guard('present', self._quality([[100, 100, 500, 500]]), 'vlm')
+        self.assertEqual(presence, 'present')
+        self.assertFalse(guard['applied'])
+
+    def test_one_usable_box_among_filling_boxes_keeps_presence(self):
+        quality = self._quality([[0, 0, 1000, 1000], [100, 100, 400, 400]])
+        presence, guard = rc.presence_guard('present', quality, 'yolo')
+        self.assertEqual(presence, 'present')
+        self.assertFalse(guard['applied'])
+
+    def test_absent_is_untouched(self):
+        presence, guard = rc.presence_guard('absent', self._quality([]), 'none')
+        self.assertEqual(presence, 'absent')
+        self.assertFalse(guard['applied'])
+
+    def test_human_box_is_trusted(self):
+        presence, guard = rc.presence_guard('present_human_box', self._quality([[0, 0, 1000, 1000]]), 'human')
+        self.assertEqual(presence, 'present_human_box')
+        self.assertFalse(guard['applied'])
+
+    def test_detector_only_present_also_guarded(self):
+        presence, _ = rc.presence_guard('detector_only_present', self._quality([[0, 0, 1000, 1000]]), 'yolo')
+        self.assertEqual(presence, 'uncertain_frame_filling')
+
+
 if __name__ == '__main__':
     unittest.main()

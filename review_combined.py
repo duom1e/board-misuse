@@ -157,6 +157,34 @@ def position_evidence(boxes_px, width, height, source, presence):
     return quality, eligible if usable else [], usable
 
 
+PRESENT_STATES = {'present', 'present_tiling_fallback', 'present_vlm_box_coarse_using_yolo',
+                  'present_position_coarse', 'detector_only_present', 'present_human_box'}
+
+
+def presence_guard(presence, quality, source):
+    """存在性护栏：唯一证据是"整幅框"时，降级为 uncertain，而不是报 present。
+
+    依据（2026-12-06，见 experiments/occlusion_exit_20261206/报告.md §12.15–12.16）：
+      · 盆/盘满幅特写上会触发"整幅=板"的捷径（fish 序列 10/14，面积 0.918–0.986）；
+      · 遮挡盲测集 120 帧里 2 次误报**全部**是整幅框（0.992 / 0.984）；
+      · 把"只报整幅框"降级后：误报 2→0、盆特写假存在 10→0，代价是 23/86（27%）命中降级，
+        但它们都是板占满画面的特写，本来就无法用面积验证，记 uncertain 更诚实。
+
+    不降级的情形：人工框（source=human）、本来就不是 present、或至少有一个面积 <0.6 的框。
+    """
+    guard = {'applied': False, 'reason': None, 'max_area': None}
+    if presence not in PRESENT_STATES or source == 'human':
+        return presence, guard
+    boxes = quality.get('boxes') or 0
+    degenerate = quality.get('degenerate_boxes') or []
+    if boxes and len(degenerate) == boxes:
+        guard['applied'] = True
+        guard['reason'] = 'only_frame_filling_boxes'
+        guard['max_area'] = max(entry['area_fraction'] for entry in degenerate)
+        return 'uncertain_frame_filling', guard
+    return presence, guard
+
+
 def validate_human_box(box):
     if not isinstance(box, (list, tuple)):
         raise ValueError('人工框必须是四个数值')
@@ -251,6 +279,8 @@ def analyze(image_path, detectors, vlm=None, no_vlm=False, food_confidence=0.25,
             tiling=tiling_used if (tiling_used and tiling_used['boxes_px']) else None)
     chosen_quality, geometry_boxes, board_position_usable = position_evidence(
         chosen_boxes, width, height, chosen_source, board_presence)
+    presence_before_guard = board_presence
+    board_presence, presence_guard_info = presence_guard(board_presence, chosen_quality, chosen_source)
 
     food_regions = [{'category': item['category'], 'confidence': item['confidence'], 'box': item['box'],
                      **locate(item['box'], geometry_boxes or chosen_boxes, [], board_position_usable=board_position_usable)}
@@ -271,6 +301,8 @@ def analyze(image_path, detectors, vlm=None, no_vlm=False, food_confidence=0.25,
         'image': str(Path(image_path).resolve()),
         'sha256': hashlib.sha256(Path(image_path).read_bytes()).hexdigest(),
         'board_presence': board_presence,
+        'board_presence_raw': presence_before_guard,
+        'presence_guard': presence_guard_info,
         'board_absence_verified': False,
         'board_observation': ('not_detected' if board_presence in ('absent', 'detector_only_absent')
                               else 'candidate_or_uncertain'),
@@ -313,6 +345,9 @@ def analyze(image_path, detectors, vlm=None, no_vlm=False, food_confidence=0.25,
 def report_text(result):
     lines = ['# 合体复核（检测器线 + VLM 线）', '',
              f"板存在性：**{result['board_presence']}**（来源：{result['board_source']}）",
+             *([f"存在性护栏：只检测到整幅框（最大面积 {result['presence_guard']['max_area']:.3f}），"
+                f"已从 `{result['board_presence_raw']}` 降级为 `uncertain`，不作存在性结论。"]
+               if result.get('presence_guard', {}).get('applied') else []),
              f"位置可用：{result['position_usable']}（{result['position_reason'] or 'ok'}）",
              '', '状态：needs_review，未判定合规。',
              '未检出案板不等于确认没有案板；两条线可能同时漏检。', '',
