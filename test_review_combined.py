@@ -137,44 +137,52 @@ class TilingFallbackTest(unittest.TestCase):
 
 
 class PresenceGuardTest(unittest.TestCase):
-    """存在性护栏：只报整幅框时降级为 uncertain（见报告 §12.16）。"""
+    """存在性护栏：只报整幅框时降级为 uncertain（短边比例口径）。"""
 
-    @staticmethod
-    def _quality(boxes):
+    W, H = 640, 360
+
+    def _guard(self, presence, boxes, source='vlm'):
         from region_response_validation import box_quality
-        return box_quality(boxes)
+        normalized = [[b[0] * 1000 / self.W, b[1] * 1000 / self.H,
+                       b[2] * 1000 / self.W, b[3] * 1000 / self.H] for b in boxes]
+        return rc.presence_guard(presence, box_quality(normalized), source,
+                                 boxes_px=boxes, width=self.W, height=self.H)
 
     def test_frame_filling_box_downgrades_presence(self):
-        presence, guard = rc.presence_guard('present', self._quality([[0, 0, 1000, 1000]]), 'vlm')
+        presence, guard = self._guard('present', [[5, 5, 635, 355]])
         self.assertEqual(presence, 'uncertain_frame_filling')
         self.assertTrue(guard['applied'])
         self.assertEqual(guard['reason'], 'only_frame_filling_boxes')
-        self.assertGreaterEqual(guard['max_area'], 0.6)
+        self.assertGreaterEqual(guard['max_short_side_ratio'], 0.85)
 
-    def test_usable_box_keeps_presence(self):
-        presence, guard = rc.presence_guard('present', self._quality([[100, 100, 500, 500]]), 'vlm')
+    def test_midshot_box_keeps_presence(self):
+        presence, guard = self._guard('present', [[100, 60, 400, 300]])
         self.assertEqual(presence, 'present')
         self.assertFalse(guard['applied'])
 
-    def test_one_usable_box_among_filling_boxes_keeps_presence(self):
-        quality = self._quality([[0, 0, 1000, 1000], [100, 100, 400, 400]])
-        presence, guard = rc.presence_guard('present', quality, 'yolo')
+    def test_one_small_box_among_filling_boxes_keeps_presence(self):
+        presence, guard = self._guard('present', [[5, 5, 635, 355], [100, 60, 220, 180]])
         self.assertEqual(presence, 'present')
         self.assertFalse(guard['applied'])
 
     def test_absent_is_untouched(self):
-        presence, guard = rc.presence_guard('absent', self._quality([]), 'none')
+        presence, guard = self._guard('absent', [])
         self.assertEqual(presence, 'absent')
         self.assertFalse(guard['applied'])
 
     def test_human_box_is_trusted(self):
-        presence, guard = rc.presence_guard('present_human_box', self._quality([[0, 0, 1000, 1000]]), 'human')
+        presence, guard = self._guard('present_human_box', [[5, 5, 635, 355]], source='human')
         self.assertEqual(presence, 'present_human_box')
         self.assertFalse(guard['applied'])
 
     def test_detector_only_present_also_guarded(self):
-        presence, _ = rc.presence_guard('detector_only_present', self._quality([[0, 0, 1000, 1000]]), 'yolo')
+        presence, _ = self._guard('detector_only_present', [[5, 5, 635, 355]], source='yolo')
         self.assertEqual(presence, 'uncertain_frame_filling')
+
+    def test_no_boxes_does_not_crash(self):
+        presence, guard = self._guard('present', [])
+        self.assertEqual(presence, 'present')
+        self.assertFalse(guard['applied'])
 
 
 if __name__ == '__main__':

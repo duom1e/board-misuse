@@ -160,27 +160,45 @@ def position_evidence(boxes_px, width, height, source, presence):
 PRESENT_STATES = {'present', 'present_tiling_fallback', 'present_vlm_box_coarse_using_yolo',
                   'present_position_coarse', 'detector_only_present', 'present_human_box'}
 
+# 判"整幅框"用**短边占图像短边的比例**，而不是面积占比。
+# 2026-12-06 实测：同一批 16 帧在 (640/960/1280)×(rect/pad) 六种预处理下，
+# 面积占比会让 8/16 帧跨过 0.6 这条线（最大跨度 0.473→0.986），
+# 因为"面积占比"同时受内容与 resize 影响；短边比例对缩放更稳（见 verify_guard_shortside.py）。
+FRAME_FILLING_SHORT_SIDE = 0.85
 
-def presence_guard(presence, quality, source):
-    """存在性护栏：唯一证据是"整幅框"时，降级为 uncertain，而不是报 present。
 
-    依据（2026-12-06，见 experiments/occlusion_exit_20261206/报告.md §12.15–12.16）：
-      · 盆/盘满幅特写上会触发"整幅=板"的捷径（fish 序列 10/14，面积 0.918–0.986）；
-      · 遮挡盲测集 120 帧里 2 次误报**全部**是整幅框（0.992 / 0.984）；
-      · 把"只报整幅框"降级后：误报 2→0、盆特写假存在 10→0，代价是 23/86（27%）命中降级，
-        但它们都是板占满画面的特写，本来就无法用面积验证，记 uncertain 更诚实。
+def short_side_ratios(boxes_px, width, height):
+    """每个框的"短边 / 图像短边"，无量纲、与推理尺寸无关。"""
+    basis = float(min(width, height)) or 1.0
+    ratios = []
+    for box in boxes_px or []:
+        w = max(0.0, box[2] - box[0])
+        h = max(0.0, box[3] - box[1])
+        ratios.append(min(w, h) / basis)
+    return ratios
 
-    不降级的情形：人工框（source=human）、本来就不是 present、或至少有一个面积 <0.6 的框。
+
+def presence_guard(presence, quality, source, boxes_px=None, width=None, height=None):
+    """存在性护栏：证据只剩"整幅框"时降级为 uncertain，而不是报 present。
+
+    判据用**短边比例 ≥ 0.85**（`short_side_ratios`），不再用面积占比：
+      · 盆/盘满幅特写会触发"整幅=板"的捷径（fish 序列 10/14）；
+      · 遮挡盲测集 120 帧里 2 次误报全部是整幅框；
+      · 面积阈值随推理尺寸漂移（8/16 帧翻转），短边比例不漂。
+
+    不降级：人工框（source=human）、本来就不是 present、或至少有一个短边比例 <0.85 的框。
     """
-    guard = {'applied': False, 'reason': None, 'max_area': None}
+    guard = {'applied': False, 'reason': None, 'max_short_side_ratio': None,
+             'metric': 'short_side_ratio', 'threshold': FRAME_FILLING_SHORT_SIDE}
     if presence not in PRESENT_STATES or source == 'human':
         return presence, guard
-    boxes = quality.get('boxes') or 0
-    degenerate = quality.get('degenerate_boxes') or []
-    if boxes and len(degenerate) == boxes:
+    if not boxes_px or not width or not height:
+        return presence, guard
+    ratios = short_side_ratios(boxes_px, width, height)
+    if ratios and all(ratio >= FRAME_FILLING_SHORT_SIDE for ratio in ratios):
         guard['applied'] = True
         guard['reason'] = 'only_frame_filling_boxes'
-        guard['max_area'] = max(entry['area_fraction'] for entry in degenerate)
+        guard['max_short_side_ratio'] = round(max(ratios), 3)
         return 'uncertain_frame_filling', guard
     return presence, guard
 
@@ -280,7 +298,8 @@ def analyze(image_path, detectors, vlm=None, no_vlm=False, food_confidence=0.25,
     chosen_quality, geometry_boxes, board_position_usable = position_evidence(
         chosen_boxes, width, height, chosen_source, board_presence)
     presence_before_guard = board_presence
-    board_presence, presence_guard_info = presence_guard(board_presence, chosen_quality, chosen_source)
+    board_presence, presence_guard_info = presence_guard(
+        board_presence, chosen_quality, chosen_source, boxes_px=chosen_boxes, width=width, height=height)
 
     food_regions = [{'category': item['category'], 'confidence': item['confidence'], 'box': item['box'],
                      **locate(item['box'], geometry_boxes or chosen_boxes, [], board_position_usable=board_position_usable)}
