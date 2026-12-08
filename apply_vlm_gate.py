@@ -22,6 +22,20 @@ PROMPT = ("Ignore subtitles. Locate visible cutting boards and visible food (inc
           "Do not include hands, knives, paper, clipboards, documents or screens as boards or food.")
 
 
+def decide(boards, food, allow_empty_board=False):
+    """闸门裁决：默认要求"板 + 食材"；allow_empty_board=True 时只要板。
+
+    业务口径未定时，两种模式都保留：
+      · 严格（默认）：板在但空着 → 降级 uncertain（宁可不下结论）
+      · 宽松：只要看到板就保留 present（把"空板"当正常状态）
+    解析失败时 boards/food 会是空列表，两种模式都会降级——这是有意为之（宁可丢板）。
+    """
+    if not boards:
+        return False
+    if allow_empty_board:
+        return True
+    return bool(food)
+
 def runs_of(rows, key='status'):
     runs, start = [], 0
     for index in range(1, len(rows) + 1):
@@ -33,8 +47,10 @@ def runs_of(rows, key='status'):
 
 
 def main():
-    video = Path(sys.argv[1])
-    out = Path(sys.argv[2])
+    args = [a for a in sys.argv[1:] if not a.startswith('--')]
+    allow_empty = '--allow-empty-board' in sys.argv
+    video = Path(args[0])
+    out = Path(args[1])
     timeline = json.loads((out / 'timeline.json').read_text(encoding='utf-8'))
 
     import torch
@@ -78,7 +94,7 @@ def main():
             food = payload.get('food') or []
         except Exception:
             boards, food = [], []
-        keep = bool(boards) and bool(food)
+        keep = decide(boards, food, allow_empty_board=allow_empty)
         row['vlm_boards'] = len(boards)
         row['vlm_food'] = len(food)
         row['status_gated'] = row['status'] if keep else 'uncertain_vlm_no_food'
@@ -92,6 +108,7 @@ def main():
                'present_after': sum(1 for r in timeline if r['status_gated'] == 'present'),
                'downgraded': downgraded, 'vlm_calls': calls,
                'segments_before': len(runs_of(timeline)), 'segments_after': len(runs),
+               'allow_empty_board': allow_empty,
                'note': '只对 present 采样点调用 VLM；其余沿用原状态'}
     (out / 'timeline_gated.json').write_text(json.dumps(timeline, ensure_ascii=False, indent=1), encoding='utf-8')
     (out / 'segments_gated.json').write_text(json.dumps(runs, ensure_ascii=False, indent=1), encoding='utf-8')

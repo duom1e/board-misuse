@@ -220,5 +220,29 @@ class PresenceGuardTest(unittest.TestCase):
         self.assertFalse(guard['applied'])
 
 
+class VlmGateDecideTest(unittest.TestCase):
+    """VLM 食材闸门的裁决逻辑（apply_vlm_gate.decide）。"""
+
+    def setUp(self):
+        from apply_vlm_gate import decide
+        self.decide = staticmethod(decide).__func__
+
+    def test_board_with_food_is_kept(self):
+        self.assertTrue(self.decide([1], [1]))
+
+    def test_empty_board_dropped_in_strict_mode(self):
+        self.assertFalse(self.decide([1], []))
+
+    def test_empty_board_kept_in_lenient_mode(self):
+        self.assertTrue(self.decide([1], [], allow_empty_board=True))
+
+    def test_paper_without_board_dropped_in_both_modes(self):
+        self.assertFalse(self.decide([], []))
+        self.assertFalse(self.decide([], [], allow_empty_board=True))
+
+    def test_parse_failure_never_keeps(self):
+        self.assertFalse(self.decide([], [], allow_empty_board=True))
+
+
 if __name__ == '__main__':
     unittest.main()
