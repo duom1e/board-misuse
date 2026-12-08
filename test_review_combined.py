@@ -179,6 +179,41 @@ class PresenceGuardTest(unittest.TestCase):
         presence, _ = self._guard('detector_only_present', [[5, 5, 635, 355]], source='yolo')
         self.assertEqual(presence, 'uncertain_frame_filling')
 
+    def test_report_text_works_when_guard_applied(self):
+        """回归：护栏触发时 report_text 曾读已删除的 max_area 而 KeyError（2026-12-07 发现）。"""
+        result = {
+            'board_presence': 'uncertain_frame_filling',
+            'board_presence_raw': 'detector_only_present',
+            'board_source': 'yolo',
+            'position_usable': False,
+            'position_reason': 'all_boxes_cover_most_of_frame',
+            'presence_guard': {'applied': True, 'reason': 'only_frame_filling_boxes',
+                               'max_short_side_ratio': 1.0, 'metric': 'short_side_ratio',
+                               'threshold': 0.85},
+            'lines': {'detector': {'board_boxes': [[0, 0, 640, 360]], 'board_conf_threshold': 0.25,
+                                   'food_boxes': 0, 'food_confidence': 0.25},
+                      'vlm': {'board_state': None, 'performed': False}},
+            'food_regions': [],
+        }
+        text = rc.report_text(result)
+        self.assertIn('存在性护栏', text)
+        self.assertIn('短边比例 1.000', text)
+        self.assertIn('uncertain', text)
+
+    def test_frame_filling_never_reports_usable_position(self):
+        """不变式：护栏降级为 uncertain_frame_filling 时，不得同时给出 position_usable=True。"""
+        from region_response_validation import box_quality
+        boxes = [[2, 2, 638, 358]]
+        normalized = [[b[0] * 1000 / self.W, b[1] * 1000 / self.H,
+                       b[2] * 1000 / self.W, b[3] * 1000 / self.H] for b in boxes]
+        quality, eligible, usable = rc.position_evidence(boxes, self.W, self.H, 'yolo', 'detector_only_present')
+        presence, guard = rc.presence_guard('detector_only_present', quality, 'yolo',
+                                            boxes_px=boxes, width=self.W, height=self.H)
+        self.assertTrue(guard['applied'])
+        self.assertEqual(presence, 'uncertain_frame_filling')
+        self.assertFalse(usable)
+        self.assertEqual(eligible, [])
+
     def test_no_boxes_does_not_crash(self):
         presence, guard = self._guard('present', [])
         self.assertEqual(presence, 'present')

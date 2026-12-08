@@ -364,8 +364,10 @@ def analyze(image_path, detectors, vlm=None, no_vlm=False, food_confidence=0.25,
 def report_text(result):
     lines = ['# 合体复核（检测器线 + VLM 线）', '',
              f"板存在性：**{result['board_presence']}**（来源：{result['board_source']}）",
-             *([f"存在性护栏：只检测到整幅框（最大面积 {result['presence_guard']['max_area']:.3f}），"
-                f"已从 `{result['board_presence_raw']}` 降级为 `uncertain`，不作存在性结论。"]
+             *([f"存在性护栏：只检测到整幅框（短边比例 "
+                 f"{result['presence_guard'].get('max_short_side_ratio', float('nan')):.3f}"
+                 f" ≥ {result['presence_guard'].get('threshold', FRAME_FILLING_SHORT_SIDE):.2f}），"
+                 f"已从 `{result['board_presence_raw']}` 降级为 `uncertain`，不作存在性结论。"]
                if result.get('presence_guard', {}).get('applied') else []),
              f"位置可用：{result['position_usable']}（{result['position_reason'] or 'ok'}）",
              '', '状态：needs_review，未判定合规。',
