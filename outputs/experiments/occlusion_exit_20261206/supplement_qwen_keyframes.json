@@ -1,0 +1,67 @@
+{
+  "status": "Event landmarks from manual video review only. Qualitative supplement; no threshold selection.",
+  "sets": {
+    "fish_return_review": {
+      "keyframes": [
+        {
+          "frame": 2280,
+          "image": "frames/fish_return_review/f2280.jpg",
+          "image_sha256": "30c636f7b0827b61a514488f92d81c1fabf998a037e05cef8b76cadeeefbea17"
+        },
+        {
+          "frame": 2298,
+          "image": "frames/fish_return_review/f2298.jpg",
+          "image_sha256": "861718b6d71b8c6c0bb33527856549d3336fae66d7c12366c6349da09039f81b"
+        },
+        {
+          "frame": 2322,
+          "image": "frames/fish_return_review/f2322.jpg",
+          "image_sha256": "784c6f986c20c7713b856250378b1e6419be165887d902e36f91db1f65c3c43c"
+        },
+        {
+          "frame": 2400,
+          "image": "frames/fish_return_review/f2400.jpg",
+          "image_sha256": "7c277ab206ed9937e421f5decc4bb0fae59a71a0a4d09c49a86cf5eb4f4e119f"
+        },
+        {
+          "frame": 2412,
+          "image": "frames/fish_return_review/f2412.jpg",
+          "image_sha256": "e5f02b1f1074a94a05abbe06060ee59ea14637d3158dafa946620654a25416d6"
+        },
+        {
+          "frame": 2418,
+          "image": "frames/fish_return_review/f2418.jpg",
+          "image_sha256": "c7eeefb296573a12cf7bdc0de06ccc0e8f66dcff72b18d1e95be00f461dde1d8"
+        }
+      ],
+      "source_sha256": "6097c02ad31d97bd72c1b689d354a361672d280be8ba826f8aa024c37a234940",
+      "video_id": "BV1wS4y1T78o"
+    },
+    "real_steel_occluder_review": {
+      "keyframes": [
+        {
+          "frame": 10140,
+          "image": "frames/real_steel_occluder_review/f10140.jpg",
+          "image_sha256": "c117c9fe91d1b0e15119372094b84efe3b9cb02f432c570d13a6cad07319f863"
+        },
+        {
+          "frame": 10176,
+          "image": "frames/real_steel_occluder_review/f10176.jpg",
+          "image_sha256": "8262f783dab30cb29195098fad0831aa1029fe9b384edce6327cf19b10aff528"
+        },
+        {
+          "frame": 10380,
+          "image": "frames/real_steel_occluder_review/f10380.jpg",
+          "image_sha256": "bf1d0e6a00d0bf9aeb3504fb9025e1132839de012e6566569724179a8b14fcf6"
+        },
+        {
+          "frame": 10464,
+          "image": "frames/real_steel_occluder_review/f10464.jpg",
+          "image_sha256": "023fc3e125285a46a82c49d3fde1b15aca2832bab7d97ced8f0383d7834bbbce"
+        }
+      ],
+      "source_sha256": "2263e28571940440a10c8d74e9d879514ac28db60caf9a8d9842e78bdbec1120",
+      "video_id": "BV1hK411u73L"
+    }
+  }
+}

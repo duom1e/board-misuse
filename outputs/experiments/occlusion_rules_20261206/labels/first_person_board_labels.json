@@ -1,0 +1,426 @@
+{
+  "schema": "board-misuse/manually-reviewed-visible-board-v1",
+  "source_video_id": "BV1UALG6XEPE",
+  "relative_source_video": "待导入视频/日常第一视角厨房 [BV1UALG6XEPE].mp4",
+  "source_sha256": "7441ceef49b2b058771c2316aba15ebf4f318bd1ef650e9df36e13bbd0345298",
+  "fps": 30.0,
+  "width": 852,
+  "height": 480,
+  "sample_hz": 5,
+  "annotation_basis": "Manual rough xyxy enclosure of visible board body, in original image pixels. Existing detector outputs were not used for box selection.",
+  "uncertainty": "Occluders, glancing view and motion blur may make exact extrema ambiguous. Does not annotate hidden outline or estimate object occlusion percentage.",
+  "window_note": "F4140 is a hard cut to a stove. It is excluded from the positive location denominator and unsuitable for physical-removal scoring.",
+  "labels": [
+    {
+      "frame": 3954,
+      "time_s": 131.8,
+      "state": "present",
+      "visible_bounding_box_xyxy": [
+        222,
+        48,
+        608,
+        380
+      ],
+      "edge_truncation": null,
+      "review_quality": "approximate"
+    },
+    {
+      "frame": 3960,
+      "time_s": 132.0,
+      "state": "present",
+      "visible_bounding_box_xyxy": [
+        228,
+        48,
+        610,
+        379
+      ],
+      "edge_truncation": null,
+      "review_quality": "approximate"
+    },
+    {
+      "frame": 3966,
+      "time_s": 132.2,
+      "state": "present",
+      "visible_bounding_box_xyxy": [
+        232,
+        50,
+        612,
+        376
+      ],
+      "edge_truncation": null,
+      "review_quality": "approximate"
+    },
+    {
+      "frame": 3972,
+      "time_s": 132.4,
+      "state": "present",
+      "visible_bounding_box_xyxy": [
+        226,
+        51,
+        613,
+        380
+      ],
+      "edge_truncation": null,
+      "review_quality": "approximate"
+    },
+    {
+      "frame": 3978,
+      "time_s": 132.6,
+      "state": "present",
+      "visible_bounding_box_xyxy": [
+        235,
+        47,
+        616,
+        378
+      ],
+      "edge_truncation": null,
+      "review_quality": "approximate"
+    },
+    {
+      "frame": 3984,
+      "time_s": 132.8,
+      "state": "present",
+      "visible_bounding_box_xyxy": [
+        238,
+        48,
+        626,
+        381
+      ],
+      "edge_truncation": null,
+      "review_quality": "approximate"
+    },
+    {
+      "frame": 3990,
+      "time_s": 133.0,
+      "state": "present",
+      "visible_bounding_box_xyxy": [
+        235,
+        50,
+        618,
+        380
+      ],
+      "edge_truncation": null,
+      "review_quality": "approximate"
+    },
+    {
+      "frame": 3996,
+      "time_s": 133.2,
+      "state": "present",
+      "visible_bounding_box_xyxy": [
+        238,
+        50,
+        628,
+        381
+      ],
+      "edge_truncation": null,
+      "review_quality": "approximate"
+    },
+    {
+      "frame": 4002,
+      "time_s": 133.4,
+      "state": "present",
+      "visible_bounding_box_xyxy": [
+        247,
+        47,
+        629,
+        368
+      ],
+      "edge_truncation": null,
+      "review_quality": "approximate"
+    },
+    {
+      "frame": 4008,
+      "time_s": 133.6,
+      "state": "present",
+      "visible_bounding_box_xyxy": [
+        232,
+        44,
+        624,
+        374
+      ],
+      "edge_truncation": null,
+      "review_quality": "approximate"
+    },
+    {
+      "frame": 4014,
+      "time_s": 133.8,
+      "state": "present",
+      "visible_bounding_box_xyxy": [
+        218,
+        46,
+        601,
+        378
+      ],
+      "edge_truncation": null,
+      "review_quality": "approximate"
+    },
+    {
+      "frame": 4020,
+      "time_s": 134.0,
+      "state": "present",
+      "visible_bounding_box_xyxy": [
+        196,
+        41,
+        592,
+        390
+      ],
+      "edge_truncation": null,
+      "review_quality": "approximate"
+    },
+    {
+      "frame": 4026,
+      "time_s": 134.2,
+      "state": "present",
+      "visible_bounding_box_xyxy": [
+        188,
+        39,
+        583,
+        371
+      ],
+      "edge_truncation": null,
+      "review_quality": "approximate"
+    },
+    {
+      "frame": 4032,
+      "time_s": 134.4,
+      "state": "present",
+      "visible_bounding_box_xyxy": [
+        183,
+        34,
+        582,
+        371
+      ],
+      "edge_truncation": null,
+      "review_quality": "approximate"
+    },
+    {
+      "frame": 4038,
+      "time_s": 134.6,
+      "state": "present",
+      "visible_bounding_box_xyxy": [
+        145,
+        31,
+        558,
+        382
+      ],
+      "edge_truncation": null,
+      "review_quality": "approximate"
+    },
+    {
+      "frame": 4044,
+      "time_s": 134.8,
+      "state": "present",
+      "visible_bounding_box_xyxy": [
+        53,
+        46,
+        458,
+        410
+      ],
+      "edge_truncation": null,
+      "review_quality": "approximate_occluded_edge"
+    },
+    {
+      "frame": 4050,
+      "time_s": 135.0,
+      "state": "present",
+      "visible_bounding_box_xyxy": [
+        0,
+        79,
+        383,
+        423
+      ],
+      "edge_truncation": "left",
+      "review_quality": "approximate_occluded_edge"
+    },
+    {
+      "frame": 4056,
+      "time_s": 135.2,
+      "state": "present",
+      "visible_bounding_box_xyxy": [
+        12,
+        91,
+        406,
+        425
+      ],
+      "edge_truncation": null,
+      "review_quality": "approximate_occluded_edge"
+    },
+    {
+      "frame": 4062,
+      "time_s": 135.4,
+      "state": "present",
+      "visible_bounding_box_xyxy": [
+        85,
+        89,
+        475,
+        450
+      ],
+      "edge_truncation": null,
+      "review_quality": "approximate_occluded_edge"
+    },
+    {
+      "frame": 4068,
+      "time_s": 135.6,
+      "state": "present",
+      "visible_bounding_box_xyxy": [
+        173,
+        89,
+        571,
+        437
+      ],
+      "edge_truncation": null,
+      "review_quality": "approximate"
+    },
+    {
+      "frame": 4074,
+      "time_s": 135.8,
+      "state": "present",
+      "visible_bounding_box_xyxy": [
+        219,
+        75,
+        628,
+        441
+      ],
+      "edge_truncation": null,
+      "review_quality": "approximate"
+    },
+    {
+      "frame": 4080,
+      "time_s": 136.0,
+      "state": "present",
+      "visible_bounding_box_xyxy": [
+        231,
+        65,
+        641,
+        441
+      ],
+      "edge_truncation": null,
+      "review_quality": "approximate"
+    },
+    {
+      "frame": 4086,
+      "time_s": 136.2,
+      "state": "present",
+      "visible_bounding_box_xyxy": [
+        203,
+        69,
+        617,
+        457
+      ],
+      "edge_truncation": null,
+      "review_quality": "approximate"
+    },
+    {
+      "frame": 4092,
+      "time_s": 136.4,
+      "state": "present",
+      "visible_bounding_box_xyxy": [
+        91,
+        78,
+        498,
+        445
+      ],
+      "edge_truncation": null,
+      "review_quality": "approximate_occluded_edge"
+    },
+    {
+      "frame": 4098,
+      "time_s": 136.6,
+      "state": "present",
+      "visible_bounding_box_xyxy": [
+        0,
+        103,
+        369,
+        410
+      ],
+      "edge_truncation": "left",
+      "review_quality": "approximate_occluded_edge"
+    },
+    {
+      "frame": 4104,
+      "time_s": 136.8,
+      "state": "present",
+      "visible_bounding_box_xyxy": [
+        0,
+        145,
+        301,
+        424
+      ],
+      "edge_truncation": "left",
+      "review_quality": "approximate_occluded_edge"
+    },
+    {
+      "frame": 4110,
+      "time_s": 137.0,
+      "state": "present",
+      "visible_bounding_box_xyxy": [
+        0,
+        169,
+        285,
+        445
+      ],
+      "edge_truncation": "left",
+      "review_quality": "approximate_occluded_edge"
+    },
+    {
+      "frame": 4116,
+      "time_s": 137.2,
+      "state": "present",
+      "visible_bounding_box_xyxy": [
+        0,
+        151,
+        307,
+        437
+      ],
+      "edge_truncation": "left",
+      "review_quality": "approximate_occluded_edge"
+    },
+    {
+      "frame": 4122,
+      "time_s": 137.4,
+      "state": "present",
+      "visible_bounding_box_xyxy": [
+        40,
+        115,
+        382,
+        450
+      ],
+      "edge_truncation": null,
+      "review_quality": "approximate_occluded_edge"
+    },
+    {
+      "frame": 4128,
+      "time_s": 137.6,
+      "state": "present",
+      "visible_bounding_box_xyxy": [
+        129,
+        84,
+        514,
+        412
+      ],
+      "edge_truncation": null,
+      "review_quality": "approximate"
+    },
+    {
+      "frame": 4134,
+      "time_s": 137.8,
+      "state": "present",
+      "visible_bounding_box_xyxy": [
+        295,
+        86,
+        677,
+        432
+      ],
+      "edge_truncation": null,
+      "review_quality": "approximate"
+    },
+    {
+      "frame": 4140,
+      "time_s": 138.0,
+      "state": "other_shot_outside_visibility_window",
+      "visible_bounding_box_xyxy": null,
+      "edge_truncation": null,
+      "review_quality": null
+    }
+  ]
+}

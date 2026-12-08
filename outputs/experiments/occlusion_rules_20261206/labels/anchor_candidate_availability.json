@@ -1,0 +1,228 @@
+{
+  "status": "Post-hoc cache probe, two tiny development clips. Do not derive an operating point from these results.",
+  "cache_sha256": "4b79648d4fa0d027125b729e07c03e0204e8e3e491b7da55e9991c34aac1f344",
+  "labels_sha256": "d20ce61ddd9978c381aaeae206b73bcf93ec2030bfcfaf29437b223f758b15c5",
+  "positive_clip": "BV1UALG6XEPE partial occlusion and reveal",
+  "negative_clip": "BV1nm4y1Z7qs pan out",
+  "guard_note": "Every accepted candidate covers <60% of the image. The current-frame proposal is never replaced with a history box. Two or three confirmations mean linking through consecutive 5-Hz samples at pairwise IoU>=0.5 and are scored only after the qualifying count is reached.",
+  "levels": {
+    "0.01": {
+      "positives": 31,
+      "negatives": 5,
+      "pos_reports_without_area_guard": 29,
+      "neg_reports_without_area_guard": [
+        2658,
+        2664,
+        2670
+      ],
+      "confirmations": {
+        "1": {
+          "pos_located_frames": [
+            3954,
+            3996,
+            4002,
+            4014,
+            4032,
+            4044,
+            4050,
+            4062,
+            4068,
+            4074,
+            4080,
+            4128,
+            4134
+          ],
+          "pos_reports": 19,
+          "neg_frames": [
+            2670
+          ]
+        },
+        "2": {
+          "pos_located_frames": [
+            4002,
+            4050,
+            4068,
+            4074,
+            4080
+          ],
+          "pos_reports": 5,
+          "neg_frames": []
+        },
+        "3": {
+          "pos_located_frames": [
+            4074,
+            4080
+          ],
+          "pos_reports": 2,
+          "neg_frames": []
+        }
+      }
+    },
+    "0.025": {
+      "positives": 31,
+      "negatives": 5,
+      "pos_reports_without_area_guard": 26,
+      "neg_reports_without_area_guard": [
+        2658,
+        2664,
+        2670
+      ],
+      "confirmations": {
+        "1": {
+          "pos_located_frames": [
+            3954,
+            4014,
+            4032,
+            4050,
+            4062,
+            4074,
+            4134
+          ],
+          "pos_reports": 8,
+          "neg_frames": [
+            2670
+          ]
+        },
+        "2": {
+          "pos_located_frames": [],
+          "pos_reports": 0,
+          "neg_frames": []
+        },
+        "3": {
+          "pos_located_frames": [],
+          "pos_reports": 0,
+          "neg_frames": []
+        }
+      }
+    },
+    "0.05": {
+      "positives": 31,
+      "negatives": 5,
+      "pos_reports_without_area_guard": 23,
+      "neg_reports_without_area_guard": [
+        2658
+      ],
+      "confirmations": {
+        "1": {
+          "pos_located_frames": [
+            4032,
+            4050,
+            4074,
+            4134
+          ],
+          "pos_reports": 4,
+          "neg_frames": []
+        },
+        "2": {
+          "pos_located_frames": [],
+          "pos_reports": 0,
+          "neg_frames": []
+        },
+        "3": {
+          "pos_located_frames": [],
+          "pos_reports": 0,
+          "neg_frames": []
+        }
+      }
+    },
+    "0.1": {
+      "positives": 31,
+      "negatives": 5,
+      "pos_reports_without_area_guard": 16,
+      "neg_reports_without_area_guard": [],
+      "confirmations": {
+        "1": {
+          "pos_located_frames": [
+            4032,
+            4074
+          ],
+          "pos_reports": 2,
+          "neg_frames": []
+        },
+        "2": {
+          "pos_located_frames": [],
+          "pos_reports": 0,
+          "neg_frames": []
+        },
+        "3": {
+          "pos_located_frames": [],
+          "pos_reports": 0,
+          "neg_frames": []
+        }
+      }
+    },
+    "0.15": {
+      "positives": 31,
+      "negatives": 5,
+      "pos_reports_without_area_guard": 8,
+      "neg_reports_without_area_guard": [],
+      "confirmations": {
+        "1": {
+          "pos_located_frames": [
+            4074
+          ],
+          "pos_reports": 1,
+          "neg_frames": []
+        },
+        "2": {
+          "pos_located_frames": [],
+          "pos_reports": 0,
+          "neg_frames": []
+        },
+        "3": {
+          "pos_located_frames": [],
+          "pos_reports": 0,
+          "neg_frames": []
+        }
+      }
+    },
+    "0.2": {
+      "positives": 31,
+      "negatives": 5,
+      "pos_reports_without_area_guard": 7,
+      "neg_reports_without_area_guard": [],
+      "confirmations": {
+        "1": {
+          "pos_located_frames": [
+            4074
+          ],
+          "pos_reports": 1,
+          "neg_frames": []
+        },
+        "2": {
+          "pos_located_frames": [],
+          "pos_reports": 0,
+          "neg_frames": []
+        },
+        "3": {
+          "pos_located_frames": [],
+          "pos_reports": 0,
+          "neg_frames": []
+        }
+      }
+    },
+    "0.25": {
+      "positives": 31,
+      "negatives": 5,
+      "pos_reports_without_area_guard": 3,
+      "neg_reports_without_area_guard": [],
+      "confirmations": {
+        "1": {
+          "pos_located_frames": [],
+          "pos_reports": 0,
+          "neg_frames": []
+        },
+        "2": {
+          "pos_located_frames": [],
+          "pos_reports": 0,
+          "neg_frames": []
+        },
+        "3": {
+          "pos_located_frames": [],
+          "pos_reports": 0,
+          "neg_frames": []
+        }
+      }
+    }
+  }
+}

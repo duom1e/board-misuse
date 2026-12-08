@@ -1,0 +1,618 @@
+{
+  "format": "board-misuse/metal-occluder-presence-review-v1",
+  "source_video_id": "BV1hK411u73L",
+  "project_relative_source": "待导入视频/kitchennew_BV1hK411u73L.mp4",
+  "source_sha256": "2263e28571940440a10c8d74e9d879514ac28db60caf9a8d9842e78bdbec1120",
+  "width": 1278,
+  "height": 720,
+  "fps": 60.0,
+  "frame_numbering": "Zero-based decoded frame numbers, samples spaced 12 frames at 60 fps",
+  "review_scope": "Known project footage. Diagnostic for persistence only, no detector/LLM outputs were viewed. The work surface is cropped too tightly to calibrate an empty-steel reference or provide a usable visible board box. No paired same-shot recovery, severe object-area threshold or negative labels.",
+  "motion_class": "nearly_fixed_work_surface",
+  "transition_landmarks": {
+    "preceding_hard_cut": [
+      10096,
+      10097
+    ],
+    "last_clean_and_first_bowl_pixel": [
+      10144,
+      10145
+    ],
+    "first_sampled_bowl": 10152,
+    "first_centrally_placed_sample": 10176,
+    "last_sampled_before_second_hard_cut": 10464,
+    "following_hard_cut": [
+      10474,
+      10475
+    ]
+  },
+  "occluder_polygon_note": "Hand-drawn outer rim encloses steel vessel plus contents. Values describe a fraction of the image, not a fraction of the full cutting board. Hand occlusion beyond the rim is excluded; no polygon is used as frame-level supervision.",
+  "occluder_polygon_examples": [
+    {
+      "frame": 10176,
+      "bowl_outer_rim_polygon_xy": [
+        [
+          460,
+          0
+        ],
+        [
+          872,
+          0
+        ],
+        [
+          934,
+          39
+        ],
+        [
+          995,
+          109
+        ],
+        [
+          1042,
+          188
+        ],
+        [
+          1065,
+          265
+        ],
+        [
+          1061,
+          362
+        ],
+        [
+          1035,
+          439
+        ],
+        [
+          968,
+          505
+        ],
+        [
+          884,
+          552
+        ],
+        [
+          790,
+          575
+        ],
+        [
+          662,
+          578
+        ],
+        [
+          541,
+          560
+        ],
+        [
+          432,
+          518
+        ],
+        [
+          360,
+          473
+        ],
+        [
+          310,
+          415
+        ],
+        [
+          278,
+          351
+        ],
+        [
+          268,
+          276
+        ],
+        [
+          275,
+          203
+        ],
+        [
+          302,
+          128
+        ],
+        [
+          347,
+          69
+        ],
+        [
+          403,
+          24
+        ]
+      ],
+      "fraction_of_image_estimate": 0.4168
+    },
+    {
+      "frame": 10380,
+      "bowl_outer_rim_polygon_xy": [
+        [
+          342,
+          0
+        ],
+        [
+          817,
+          0
+        ],
+        [
+          918,
+          58
+        ],
+        [
+          994,
+          130
+        ],
+        [
+          1038,
+          216
+        ],
+        [
+          1045,
+          304
+        ],
+        [
+          1031,
+          389
+        ],
+        [
+          989,
+          461
+        ],
+        [
+          923,
+          523
+        ],
+        [
+          835,
+          577
+        ],
+        [
+          734,
+          618
+        ],
+        [
+          617,
+          632
+        ],
+        [
+          490,
+          622
+        ],
+        [
+          390,
+          586
+        ],
+        [
+          314,
+          537
+        ],
+        [
+          251,
+          475
+        ],
+        [
+          212,
+          411
+        ],
+        [
+          199,
+          338
+        ],
+        [
+          203,
+          258
+        ],
+        [
+          224,
+          183
+        ],
+        [
+          265,
+          112
+        ],
+        [
+          302,
+          63
+        ]
+      ],
+      "fraction_of_image_estimate": 0.4759
+    },
+    {
+      "frame": 10464,
+      "bowl_outer_rim_polygon_xy": [
+        [
+          293,
+          0
+        ],
+        [
+          828,
+          0
+        ],
+        [
+          926,
+          64
+        ],
+        [
+          987,
+          154
+        ],
+        [
+          1018,
+          250
+        ],
+        [
+          1023,
+          354
+        ],
+        [
+          1002,
+          457
+        ],
+        [
+          955,
+          545
+        ],
+        [
+          885,
+          614
+        ],
+        [
+          788,
+          675
+        ],
+        [
+          689,
+          715
+        ],
+        [
+          492,
+          718
+        ],
+        [
+          385,
+          668
+        ],
+        [
+          294,
+          602
+        ],
+        [
+          225,
+          523
+        ],
+        [
+          188,
+          433
+        ],
+        [
+          174,
+          340
+        ],
+        [
+          179,
+          237
+        ],
+        [
+          207,
+          152
+        ],
+        [
+          247,
+          78
+        ]
+      ],
+      "fraction_of_image_estimate": 0.5522
+    }
+  ],
+  "labels": [
+    {
+      "frame": 10104,
+      "time_s": 168.4,
+      "state": "present",
+      "condition": "unobstructed_in_frame_board",
+      "board_location": "cutting_board_at_fixed_workspace",
+      "image_truncation": true,
+      "visible_bounding_box_xyxy": null,
+      "decoded_bgr_sha256": "4329ff7061032a3b79eebcc7ddf4924f8adfeb5ac5750be8b794377c00e299dc"
+    },
+    {
+      "frame": 10116,
+      "time_s": 168.6,
+      "state": "present",
+      "condition": "unobstructed_in_frame_board",
+      "board_location": "cutting_board_at_fixed_workspace",
+      "image_truncation": true,
+      "visible_bounding_box_xyxy": null,
+      "decoded_bgr_sha256": "527233382162f33f738cbf46402906d6010af925173d65d94678d537395f522d"
+    },
+    {
+      "frame": 10128,
+      "time_s": 168.8,
+      "state": "present",
+      "condition": "unobstructed_in_frame_board",
+      "board_location": "cutting_board_at_fixed_workspace",
+      "image_truncation": true,
+      "visible_bounding_box_xyxy": null,
+      "decoded_bgr_sha256": "2d50a7df3710c91f2b034107f1a7b6544114e668763dbb09d0272c11b8d5fc94"
+    },
+    {
+      "frame": 10140,
+      "time_s": 169.0,
+      "state": "present",
+      "condition": "unobstructed_in_frame_board",
+      "board_location": "cutting_board_at_fixed_workspace",
+      "image_truncation": true,
+      "visible_bounding_box_xyxy": null,
+      "decoded_bgr_sha256": "17c3e8a5c041749cd268c75d866db89344ee9546e017ae13dcc1cf149f590978"
+    },
+    {
+      "frame": 10152,
+      "time_s": 169.2,
+      "state": "present",
+      "condition": "bowl_entering",
+      "board_location": "cutting_board_at_fixed_workspace",
+      "image_truncation": true,
+      "visible_bounding_box_xyxy": null,
+      "decoded_bgr_sha256": "fd5eedf44f68dc82bc9193f8f4177c16f1eccca4910177da6eb59d23f2c327b7"
+    },
+    {
+      "frame": 10164,
+      "time_s": 169.4,
+      "state": "present",
+      "condition": "bowl_entering",
+      "board_location": "cutting_board_at_fixed_workspace",
+      "image_truncation": true,
+      "visible_bounding_box_xyxy": null,
+      "decoded_bgr_sha256": "9619a82819d543bf4246a3d1615d505e9e550161a75842c85723abbb3aef03f4"
+    },
+    {
+      "frame": 10176,
+      "time_s": 169.6,
+      "state": "present",
+      "condition": "bowl_over_board",
+      "board_location": "cutting_board_at_fixed_workspace",
+      "image_truncation": true,
+      "visible_bounding_box_xyxy": null,
+      "decoded_bgr_sha256": "52d0632977e5e9f6e841fb7ac8b319fbca6769f046ea7a23ed9f18eb92aadf04"
+    },
+    {
+      "frame": 10188,
+      "time_s": 169.8,
+      "state": "present",
+      "condition": "bowl_over_board",
+      "board_location": "cutting_board_at_fixed_workspace",
+      "image_truncation": true,
+      "visible_bounding_box_xyxy": null,
+      "decoded_bgr_sha256": "593ce1aec19cc1d841670e750eada309ca8e00eff8b9fd3d4ba33322d8200151"
+    },
+    {
+      "frame": 10200,
+      "time_s": 170.0,
+      "state": "present",
+      "condition": "bowl_over_board",
+      "board_location": "cutting_board_at_fixed_workspace",
+      "image_truncation": true,
+      "visible_bounding_box_xyxy": null,
+      "decoded_bgr_sha256": "1aa3dc494ba4de2a865b8c4cfdccfae06e98092b3c09c7fc9da8e2f1e8f9ea00"
+    },
+    {
+      "frame": 10212,
+      "time_s": 170.2,
+      "state": "present",
+      "condition": "bowl_over_board",
+      "board_location": "cutting_board_at_fixed_workspace",
+      "image_truncation": true,
+      "visible_bounding_box_xyxy": null,
+      "decoded_bgr_sha256": "00ad7f8c172ad793e849e149300c2c8e509c302a543d861876841b45bc2be85e"
+    },
+    {
+      "frame": 10224,
+      "time_s": 170.4,
+      "state": "present",
+      "condition": "bowl_over_board",
+      "board_location": "cutting_board_at_fixed_workspace",
+      "image_truncation": true,
+      "visible_bounding_box_xyxy": null,
+      "decoded_bgr_sha256": "97b111ba1b4c24ae9d49a026fc8ff13ab7513adc56de0a41eb19e8e6a1cdfd1a"
+    },
+    {
+      "frame": 10236,
+      "time_s": 170.6,
+      "state": "present",
+      "condition": "bowl_over_board",
+      "board_location": "cutting_board_at_fixed_workspace",
+      "image_truncation": true,
+      "visible_bounding_box_xyxy": null,
+      "decoded_bgr_sha256": "9c1008fb3784586c29e6c4ac35ce4de102f20756f987e6f1df9e0274e56c2402"
+    },
+    {
+      "frame": 10248,
+      "time_s": 170.8,
+      "state": "present",
+      "condition": "bowl_over_board",
+      "board_location": "cutting_board_at_fixed_workspace",
+      "image_truncation": true,
+      "visible_bounding_box_xyxy": null,
+      "decoded_bgr_sha256": "d0e135bf38da0a1eb4fa2d305f9ec9a02810866f6f7420d6e6c0f20af502238d"
+    },
+    {
+      "frame": 10260,
+      "time_s": 171.0,
+      "state": "present",
+      "condition": "bowl_over_board",
+      "board_location": "cutting_board_at_fixed_workspace",
+      "image_truncation": true,
+      "visible_bounding_box_xyxy": null,
+      "decoded_bgr_sha256": "6627f81fb3465c56d8aff6e7bb41c65035d4b7346ba5ab26807a33486435b6a7"
+    },
+    {
+      "frame": 10272,
+      "time_s": 171.2,
+      "state": "present",
+      "condition": "bowl_over_board",
+      "board_location": "cutting_board_at_fixed_workspace",
+      "image_truncation": true,
+      "visible_bounding_box_xyxy": null,
+      "decoded_bgr_sha256": "5d001b3787adaee42f0965ff645b78e68def680593d3fbefb61af328af5728bc"
+    },
+    {
+      "frame": 10284,
+      "time_s": 171.4,
+      "state": "present",
+      "condition": "bowl_over_board",
+      "board_location": "cutting_board_at_fixed_workspace",
+      "image_truncation": true,
+      "visible_bounding_box_xyxy": null,
+      "decoded_bgr_sha256": "92849b32ca91641359311c1760a07486cbf89bb29a8e822e6b8bc58283656855"
+    },
+    {
+      "frame": 10296,
+      "time_s": 171.6,
+      "state": "present",
+      "condition": "bowl_over_board",
+      "board_location": "cutting_board_at_fixed_workspace",
+      "image_truncation": true,
+      "visible_bounding_box_xyxy": null,
+      "decoded_bgr_sha256": "64ef44779dee15be01f5a3a5c4f060d87df51fbb5b59bc775f642bb70fdfa455"
+    },
+    {
+      "frame": 10308,
+      "time_s": 171.8,
+      "state": "present",
+      "condition": "bowl_over_board",
+      "board_location": "cutting_board_at_fixed_workspace",
+      "image_truncation": true,
+      "visible_bounding_box_xyxy": null,
+      "decoded_bgr_sha256": "3d2bcca52901f896b1ad0a9332149553f3e5effc05f4a35314e50dca827c7994"
+    },
+    {
+      "frame": 10320,
+      "time_s": 172.0,
+      "state": "present",
+      "condition": "bowl_over_board",
+      "board_location": "cutting_board_at_fixed_workspace",
+      "image_truncation": true,
+      "visible_bounding_box_xyxy": null,
+      "decoded_bgr_sha256": "ec2a9a0b3fa87b0780732729d8627be8eb9ba7f6f7531d2a1f9fbdd6c64bf3c3"
+    },
+    {
+      "frame": 10332,
+      "time_s": 172.2,
+      "state": "present",
+      "condition": "bowl_over_board",
+      "board_location": "cutting_board_at_fixed_workspace",
+      "image_truncation": true,
+      "visible_bounding_box_xyxy": null,
+      "decoded_bgr_sha256": "a07e9d0d5cbfdad677a44d86824459001a7e4f206feb24ac2d162498dfb9a59a"
+    },
+    {
+      "frame": 10344,
+      "time_s": 172.4,
+      "state": "present",
+      "condition": "bowl_over_board",
+      "board_location": "cutting_board_at_fixed_workspace",
+      "image_truncation": true,
+      "visible_bounding_box_xyxy": null,
+      "decoded_bgr_sha256": "65ed0983556c14030cb9d6595cf99bb068d8356c51a873507fed9167747cb33f"
+    },
+    {
+      "frame": 10356,
+      "time_s": 172.6,
+      "state": "present",
+      "condition": "bowl_over_board",
+      "board_location": "cutting_board_at_fixed_workspace",
+      "image_truncation": true,
+      "visible_bounding_box_xyxy": null,
+      "decoded_bgr_sha256": "130e177c303d16088ecd5b5e846e9649e79344336e16050697e87545b20e5472"
+    },
+    {
+      "frame": 10368,
+      "time_s": 172.8,
+      "state": "present",
+      "condition": "bowl_over_board",
+      "board_location": "cutting_board_at_fixed_workspace",
+      "image_truncation": true,
+      "visible_bounding_box_xyxy": null,
+      "decoded_bgr_sha256": "0572bf1602187658b4e21157b1eff030ad910180fe60586a29d369aa438c05e3"
+    },
+    {
+      "frame": 10380,
+      "time_s": 173.0,
+      "state": "present",
+      "condition": "bowl_over_board",
+      "board_location": "cutting_board_at_fixed_workspace",
+      "image_truncation": true,
+      "visible_bounding_box_xyxy": null,
+      "decoded_bgr_sha256": "638bf4cf74600d78583b4bf25524bc4ae0e606cd8c65204dd6bc86ffd5fdd168"
+    },
+    {
+      "frame": 10392,
+      "time_s": 173.2,
+      "state": "present",
+      "condition": "bowl_over_board",
+      "board_location": "cutting_board_at_fixed_workspace",
+      "image_truncation": true,
+      "visible_bounding_box_xyxy": null,
+      "decoded_bgr_sha256": "7adf3821dc4ac2d1953ae1b4ebe3074d344d139971a6b9ef415ab26a8be8e927"
+    },
+    {
+      "frame": 10404,
+      "time_s": 173.4,
+      "state": "present",
+      "condition": "bowl_over_board",
+      "board_location": "cutting_board_at_fixed_workspace",
+      "image_truncation": true,
+      "visible_bounding_box_xyxy": null,
+      "decoded_bgr_sha256": "ace144795284500058a80ca598a9e7a584761aa377a8ee765a0fa9a6172f5ab1"
+    },
+    {
+      "frame": 10416,
+      "time_s": 173.6,
+      "state": "present",
+      "condition": "bowl_over_board",
+      "board_location": "cutting_board_at_fixed_workspace",
+      "image_truncation": true,
+      "visible_bounding_box_xyxy": null,
+      "decoded_bgr_sha256": "069fb837b06ad6ab81774506f408b4a12d21c4b6bb0a472afbfe3eba40bec228"
+    },
+    {
+      "frame": 10428,
+      "time_s": 173.8,
+      "state": "present",
+      "condition": "bowl_over_board",
+      "board_location": "cutting_board_at_fixed_workspace",
+      "image_truncation": true,
+      "visible_bounding_box_xyxy": null,
+      "decoded_bgr_sha256": "234c53d51662a1a7afeb60376dd794dacb3d226a6ce37faf8c0b60cae50fca77"
+    },
+    {
+      "frame": 10440,
+      "time_s": 174.0,
+      "state": "present",
+      "condition": "bowl_over_board",
+      "board_location": "cutting_board_at_fixed_workspace",
+      "image_truncation": true,
+      "visible_bounding_box_xyxy": null,
+      "decoded_bgr_sha256": "fa96e1a32e2737578889a51d38fb38beb6e6c8dc90b5c3b9d4a114165053a998"
+    },
+    {
+      "frame": 10452,
+      "time_s": 174.2,
+      "state": "present",
+      "condition": "bowl_over_board",
+      "board_location": "cutting_board_at_fixed_workspace",
+      "image_truncation": true,
+      "visible_bounding_box_xyxy": null,
+      "decoded_bgr_sha256": "def5306e8d5532511ebb4156197857ff56e53ce4ed3cf547fee01120ca8e58fc"
+    },
+    {
+      "frame": 10464,
+      "time_s": 174.4,
+      "state": "present",
+      "condition": "bowl_over_board",
+      "board_location": "cutting_board_at_fixed_workspace",
+      "image_truncation": true,
+      "visible_bounding_box_xyxy": null,
+      "decoded_bgr_sha256": "b7775e6770857738387fe52655b2f42b34a61eb17d07093b4fb4aa0cc0a00bcc"
+    }
+  ]
+}

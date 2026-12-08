@@ -1,0 +1,535 @@
+{
+  "policy": "Serial worker. Start only if idle at a selected original-frame time; discard if parse fails, age >1 s, crossing a native-cut candidate or after clip ends. Computation offline uses measured inference times and ignores model load, video decode and scheduling cost.",
+  "input_sha256": {
+    "qwen_2b_comparison.json": "76716e8e1bab2fd5ae3cb44b0364fc9bcb067060f95b34e021f4cf3943a11d11",
+    "qwen_exit_predictions.json": "c1797fa45aa823f89f4569a982bc8653a585d34159f9077cf48db2c611ca627d",
+    "frame_manifest.json": "b54f99baf742c34c8bc7af44d6e8d514b26015caef3e27c8c8a97febccfe024e",
+    "qwen_exit_keyframes.json": "01f4995e0836a780ac416bf1d09a8e95f7f56a4018aa3de6d2ded6d7807b6309",
+    "native_cut_evidence.json": "a0e45d304c4f60d0afffc7ffe89896f50aa8bfe67facb9eb5682139a938f8215",
+    "compact_protocol.json": "e03ca3269e38b9ba9001ba32b421137c0801c3266ac39dcd65d771a5711a327d",
+    "qwen_4b_comparison.json": "deb5a03b5403f9473160065ccfba23cf8a0bd562fc88034eb68f95b9d05bfb6b"
+  },
+  "cases": {
+    "green_pan": {
+      "4b_archived_full": {
+        "common_sample": {
+          "considered": 6,
+          "started": 1,
+          "skipped_busy_count": 5,
+          "arrived_in_clip": 0,
+          "deadline_and_cut_eligible": 0,
+          "board_answer_on_time": 0,
+          "abstained_cut_or_deadline_count": 0,
+          "inflight": [
+            {
+              "frame": 2562,
+              "start_relative_s": 0.4000000000000057,
+              "finish_relative_s": 6.650000000000006,
+              "in_clip": false,
+              "late": true,
+              "cut_before_arrival": true,
+              "parse_ok": true,
+              "has_board": true,
+              "not_after_deadline_or_cut": false
+            }
+          ],
+          "skipped_frames": [
+            2586,
+            2604,
+            2622,
+            2652,
+            2670
+          ]
+        },
+        "one_second_a": {
+          "considered": 6,
+          "started": 1,
+          "skipped_busy_count": 5,
+          "arrived_in_clip": 0,
+          "deadline_and_cut_eligible": 0,
+          "board_answer_on_time": 0,
+          "abstained_cut_or_deadline_count": 0,
+          "inflight": [
+            {
+              "frame": 2550,
+              "start_relative_s": 0.0,
+              "finish_relative_s": 9.037999999999997,
+              "in_clip": false,
+              "late": true,
+              "cut_before_arrival": true,
+              "parse_ok": true,
+              "has_board": true,
+              "not_after_deadline_or_cut": false
+            }
+          ],
+          "skipped_frames": [
+            2580,
+            2610,
+            2640,
+            2670,
+            2700
+          ]
+        },
+        "one_second_b": {
+          "considered": 6,
+          "started": 1,
+          "skipped_busy_count": 5,
+          "arrived_in_clip": 0,
+          "deadline_and_cut_eligible": 0,
+          "board_answer_on_time": 0,
+          "abstained_cut_or_deadline_count": 0,
+          "inflight": [
+            {
+              "frame": 2562,
+              "start_relative_s": 0.4000000000000057,
+              "finish_relative_s": 6.650000000000006,
+              "in_clip": false,
+              "late": true,
+              "cut_before_arrival": true,
+              "parse_ok": true,
+              "has_board": true,
+              "not_after_deadline_or_cut": false
+            }
+          ],
+          "skipped_frames": [
+            2592,
+            2622,
+            2652,
+            2682,
+            2712
+          ]
+        },
+        "fast_0p6": {
+          "considered": 10,
+          "started": 1,
+          "skipped_busy_count": 9,
+          "arrived_in_clip": 0,
+          "deadline_and_cut_eligible": 0,
+          "board_answer_on_time": 0,
+          "abstained_cut_or_deadline_count": 0,
+          "inflight": [
+            {
+              "frame": 2550,
+              "start_relative_s": 0.0,
+              "finish_relative_s": 9.037999999999997,
+              "in_clip": false,
+              "late": true,
+              "cut_before_arrival": true,
+              "parse_ok": true,
+              "has_board": true,
+              "not_after_deadline_or_cut": false
+            }
+          ],
+          "skipped_frames": [
+            2568,
+            2586,
+            2604,
+            2622,
+            2640,
+            2658,
+            2676,
+            2694,
+            2712
+          ]
+        }
+      },
+      "2b_full": {
+        "common_sample": {
+          "considered": 6,
+          "started": 1,
+          "skipped_busy_count": 5,
+          "arrived_in_clip": 0,
+          "deadline_and_cut_eligible": 0,
+          "board_answer_on_time": 0,
+          "abstained_cut_or_deadline_count": 0,
+          "inflight": [
+            {
+              "frame": 2562,
+              "start_relative_s": 0.4000000000000057,
+              "finish_relative_s": 12.760400000000004,
+              "in_clip": false,
+              "late": true,
+              "cut_before_arrival": true,
+              "parse_ok": false,
+              "has_board": false,
+              "not_after_deadline_or_cut": false
+            }
+          ],
+          "skipped_frames": [
+            2586,
+            2604,
+            2622,
+            2652,
+            2670
+          ]
+        }
+      },
+      "2b_compact": {
+        "common_sample": {
+          "considered": 6,
+          "started": 4,
+          "skipped_busy_count": 2,
+          "arrived_in_clip": 4,
+          "deadline_and_cut_eligible": 1,
+          "board_answer_on_time": 0,
+          "abstained_cut_or_deadline_count": 3,
+          "inflight": [
+            {
+              "frame": 2562,
+              "start_relative_s": 0.4000000000000057,
+              "finish_relative_s": 1.5089000000000112,
+              "in_clip": true,
+              "late": true,
+              "cut_before_arrival": false,
+              "parse_ok": true,
+              "has_board": true,
+              "not_after_deadline_or_cut": false
+            },
+            {
+              "frame": 2604,
+              "start_relative_s": 1.7999999999999972,
+              "finish_relative_s": 3.34729999999999,
+              "in_clip": true,
+              "late": true,
+              "cut_before_arrival": false,
+              "parse_ok": true,
+              "has_board": true,
+              "not_after_deadline_or_cut": false
+            },
+            {
+              "frame": 2652,
+              "start_relative_s": 3.4000000000000057,
+              "finish_relative_s": 3.7967000000000013,
+              "in_clip": true,
+              "late": false,
+              "cut_before_arrival": false,
+              "parse_ok": true,
+              "has_board": false,
+              "not_after_deadline_or_cut": true
+            },
+            {
+              "frame": 2670,
+              "start_relative_s": 4.0,
+              "finish_relative_s": 4.374700000000004,
+              "in_clip": true,
+              "late": false,
+              "cut_before_arrival": true,
+              "parse_ok": true,
+              "has_board": false,
+              "not_after_deadline_or_cut": false
+            }
+          ],
+          "skipped_frames": [
+            2586,
+            2622
+          ]
+        }
+      },
+      "4b_compact": {
+        "common_sample": {
+          "considered": 6,
+          "started": 2,
+          "skipped_busy_count": 4,
+          "arrived_in_clip": 2,
+          "deadline_and_cut_eligible": 1,
+          "board_answer_on_time": 0,
+          "abstained_cut_or_deadline_count": 1,
+          "inflight": [
+            {
+              "frame": 2562,
+              "start_relative_s": 0.4000000000000057,
+              "finish_relative_s": 3.5881000000000114,
+              "in_clip": true,
+              "late": true,
+              "cut_before_arrival": false,
+              "parse_ok": true,
+              "has_board": true,
+              "not_after_deadline_or_cut": false
+            },
+            {
+              "frame": 2670,
+              "start_relative_s": 4.0,
+              "finish_relative_s": 4.316400000000002,
+              "in_clip": true,
+              "late": false,
+              "cut_before_arrival": false,
+              "parse_ok": true,
+              "has_board": false,
+              "not_after_deadline_or_cut": true
+            }
+          ],
+          "skipped_frames": [
+            2586,
+            2604,
+            2622,
+            2652
+          ]
+        }
+      }
+    },
+    "wood_hold_cut": {
+      "4b_archived_full": {
+        "common_sample": {
+          "considered": 6,
+          "started": 1,
+          "skipped_busy_count": 5,
+          "arrived_in_clip": 0,
+          "deadline_and_cut_eligible": 0,
+          "board_answer_on_time": 0,
+          "abstained_cut_or_deadline_count": 0,
+          "inflight": [
+            {
+              "frame": 4086,
+              "start_relative_s": 4.399999999999977,
+              "finish_relative_s": 20.833999999999975,
+              "in_clip": false,
+              "late": true,
+              "cut_before_arrival": true,
+              "parse_ok": true,
+              "has_board": true,
+              "not_after_deadline_or_cut": false
+            }
+          ],
+          "skipped_frames": [
+            4098,
+            4116,
+            4134,
+            4146,
+            4170
+          ]
+        },
+        "one_second_a": {
+          "considered": 8,
+          "started": 1,
+          "skipped_busy_count": 7,
+          "arrived_in_clip": 0,
+          "deadline_and_cut_eligible": 0,
+          "board_answer_on_time": 0,
+          "abstained_cut_or_deadline_count": 0,
+          "inflight": [
+            {
+              "frame": 3954,
+              "start_relative_s": 0.0,
+              "finish_relative_s": 9.711999999999989,
+              "in_clip": false,
+              "late": true,
+              "cut_before_arrival": true,
+              "parse_ok": true,
+              "has_board": true,
+              "not_after_deadline_or_cut": false
+            }
+          ],
+          "skipped_frames": [
+            3984,
+            4014,
+            4044,
+            4074,
+            4104,
+            4134,
+            4164
+          ]
+        },
+        "one_second_b": {
+          "considered": 8,
+          "started": 1,
+          "skipped_busy_count": 7,
+          "arrived_in_clip": 0,
+          "deadline_and_cut_eligible": 0,
+          "board_answer_on_time": 0,
+          "abstained_cut_or_deadline_count": 0,
+          "inflight": [
+            {
+              "frame": 3966,
+              "start_relative_s": 0.39999999999997726,
+              "finish_relative_s": 11.552999999999969,
+              "in_clip": false,
+              "late": true,
+              "cut_before_arrival": true,
+              "parse_ok": true,
+              "has_board": true,
+              "not_after_deadline_or_cut": false
+            }
+          ],
+          "skipped_frames": [
+            3996,
+            4026,
+            4056,
+            4086,
+            4116,
+            4146,
+            4176
+          ]
+        },
+        "fast_0p6": {
+          "considered": 13,
+          "started": 1,
+          "skipped_busy_count": 12,
+          "arrived_in_clip": 0,
+          "deadline_and_cut_eligible": 0,
+          "board_answer_on_time": 0,
+          "abstained_cut_or_deadline_count": 0,
+          "inflight": [
+            {
+              "frame": 3954,
+              "start_relative_s": 0.0,
+              "finish_relative_s": 9.711999999999989,
+              "in_clip": false,
+              "late": true,
+              "cut_before_arrival": true,
+              "parse_ok": true,
+              "has_board": true,
+              "not_after_deadline_or_cut": false
+            }
+          ],
+          "skipped_frames": [
+            3972,
+            3990,
+            4008,
+            4026,
+            4044,
+            4062,
+            4080,
+            4098,
+            4116,
+            4134,
+            4152,
+            4170
+          ]
+        }
+      },
+      "2b_full": {
+        "common_sample": {
+          "considered": 6,
+          "started": 1,
+          "skipped_busy_count": 5,
+          "arrived_in_clip": 0,
+          "deadline_and_cut_eligible": 0,
+          "board_answer_on_time": 0,
+          "abstained_cut_or_deadline_count": 0,
+          "inflight": [
+            {
+              "frame": 4086,
+              "start_relative_s": 4.399999999999977,
+              "finish_relative_s": 19.11749999999998,
+              "in_clip": false,
+              "late": true,
+              "cut_before_arrival": true,
+              "parse_ok": false,
+              "has_board": false,
+              "not_after_deadline_or_cut": false
+            }
+          ],
+          "skipped_frames": [
+            4098,
+            4116,
+            4134,
+            4146,
+            4170
+          ]
+        }
+      },
+      "2b_compact": {
+        "common_sample": {
+          "considered": 6,
+          "started": 2,
+          "skipped_busy_count": 4,
+          "arrived_in_clip": 2,
+          "deadline_and_cut_eligible": 0,
+          "board_answer_on_time": 0,
+          "abstained_cut_or_deadline_count": 2,
+          "inflight": [
+            {
+              "frame": 4086,
+              "start_relative_s": 4.399999999999977,
+              "finish_relative_s": 5.441999999999979,
+              "in_clip": true,
+              "late": true,
+              "cut_before_arrival": false,
+              "parse_ok": true,
+              "has_board": true,
+              "not_after_deadline_or_cut": false
+            },
+            {
+              "frame": 4134,
+              "start_relative_s": 6.0,
+              "finish_relative_s": 7.25,
+              "in_clip": true,
+              "late": true,
+              "cut_before_arrival": true,
+              "parse_ok": true,
+              "has_board": true,
+              "not_after_deadline_or_cut": false
+            }
+          ],
+          "skipped_frames": [
+            4098,
+            4116,
+            4146,
+            4170
+          ]
+        }
+      },
+      "4b_compact": {
+        "common_sample": {
+          "considered": 6,
+          "started": 4,
+          "skipped_busy_count": 2,
+          "arrived_in_clip": 4,
+          "deadline_and_cut_eligible": 2,
+          "board_answer_on_time": 0,
+          "abstained_cut_or_deadline_count": 2,
+          "inflight": [
+            {
+              "frame": 4086,
+              "start_relative_s": 4.399999999999977,
+              "finish_relative_s": 5.905399999999986,
+              "in_clip": true,
+              "late": true,
+              "cut_before_arrival": false,
+              "parse_ok": true,
+              "has_board": true,
+              "not_after_deadline_or_cut": false
+            },
+            {
+              "frame": 4134,
+              "start_relative_s": 6.0,
+              "finish_relative_s": 6.309100000000001,
+              "in_clip": true,
+              "late": false,
+              "cut_before_arrival": true,
+              "parse_ok": true,
+              "has_board": false,
+              "not_after_deadline_or_cut": false
+            },
+            {
+              "frame": 4146,
+              "start_relative_s": 6.399999999999977,
+              "finish_relative_s": 6.816499999999991,
+              "in_clip": true,
+              "late": false,
+              "cut_before_arrival": false,
+              "parse_ok": true,
+              "has_board": false,
+              "not_after_deadline_or_cut": true
+            },
+            {
+              "frame": 4170,
+              "start_relative_s": 7.199999999999989,
+              "finish_relative_s": 7.511299999999977,
+              "in_clip": true,
+              "late": false,
+              "cut_before_arrival": false,
+              "parse_ok": true,
+              "has_board": false,
+              "not_after_deadline_or_cut": true
+            }
+          ],
+          "skipped_frames": [
+            4098,
+            4116
+          ]
+        }
+      }
+    }
+  }
+}

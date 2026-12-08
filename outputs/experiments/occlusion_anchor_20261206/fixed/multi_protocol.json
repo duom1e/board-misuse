@@ -1,0 +1,22 @@
+{
+  "purpose": "Development ablation of a pre-calibrated fixed-camera background test.",
+  "coordinate_basis": "Hand-picked, non-overlapping image-space checks in the old board area based on visual inspection of the source images. Reference patches, baseline thresholds and timing come from the previous experiment.",
+  "additional_probes_xyxy": {
+    "fixed_shift": [[620, 280, 665, 326], [681, 368, 820, 406]],
+    "fixed_partial": [[434, 478, 512, 517], [797, 361, 843, 419]]
+  },
+  "required_votes": {"one_region": 1, "two_of_three": 2, "three_of_three": 3},
+  "synthetic": {
+    "case": "fixed_shift",
+    "altered_frames": [745, 750],
+    "mask_predictions_after_frame": 740,
+    "calibration_frame": 710,
+    "tile_counts": [1, 2, 3],
+    "contiguous_overlay_xyxy": [610, 154, 840, 410],
+    "definition": "In-place resize of same-frame steel pixels from the legacy reference patch; preserve real board labels. Keep pixel stress separate from results on real images."
+  },
+  "sensitivity": {
+    "chroma_radius_lab8": [8.0, 10.0, 12.0],
+    "confirm_consecutive_samples": [1, 2, 3]
+  }
+}

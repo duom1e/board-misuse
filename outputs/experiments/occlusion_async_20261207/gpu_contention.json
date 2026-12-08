@@ -1,0 +1,348 @@
+{
+  "device": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "weights_sha256": "7ed915eba3e87862b879af80889048bc3dbe37cb37921a35d52d073c1323520b",
+  "qwen_fixed_image_sha256": "57853dd8ec991263bd884cf6a5728d8dfd8a0466197c5b0f063a5eaea62691ef",
+  "sample_period_seconds": 0.2,
+  "qwen_requests_in_burst": 3,
+  "limitations": "Single short warm run. GPU shared by two Python worker threads; Qwen uses its own stream. Repeated one archived image three times as throughput pressure, not a quality test. Video decode and image disk reads excluded.",
+  "results": {
+    "standalone": {
+      "n": 20,
+      "elapsed_ms_median": 11.885649990290403,
+      "elapsed_ms_max": 20.860999822616577,
+      "finished_by_200_ms": 20,
+      "qwen_total_s": null,
+      "rows": [
+        {
+          "frame": 3954,
+          "dispatch_delay_ms": 0.002800021320581436,
+          "duration_ms": 8.767900057137012,
+          "deadline_elapsed_ms": 8.770700078457594,
+          "boxes": 2,
+          "during_qwen_window": false
+        },
+        {
+          "frame": 3960,
+          "dispatch_delay_ms": 0.06969994865357876,
+          "duration_ms": 9.043600177392364,
+          "deadline_elapsed_ms": 9.113300126045942,
+          "boxes": 1,
+          "during_qwen_window": false
+        },
+        {
+          "frame": 3966,
+          "dispatch_delay_ms": 0.08340016938745975,
+          "duration_ms": 9.334599832072854,
+          "deadline_elapsed_ms": 9.418000001460314,
+          "boxes": 2,
+          "during_qwen_window": false
+        },
+        {
+          "frame": 3972,
+          "dispatch_delay_ms": 0.18319976516067982,
+          "duration_ms": 19.150900188833475,
+          "deadline_elapsed_ms": 19.334099953994155,
+          "boxes": 1,
+          "during_qwen_window": false
+        },
+        {
+          "frame": 3978,
+          "dispatch_delay_ms": 0.5397999193519354,
+          "duration_ms": 13.236199971288443,
+          "deadline_elapsed_ms": 13.775999890640378,
+          "boxes": 3,
+          "during_qwen_window": false
+        },
+        {
+          "frame": 3984,
+          "dispatch_delay_ms": 0.3955999854952097,
+          "duration_ms": 19.94380005635321,
+          "deadline_elapsed_ms": 20.33940004184842,
+          "boxes": 1,
+          "during_qwen_window": false
+        },
+        {
+          "frame": 3990,
+          "dispatch_delay_ms": 0.26030000299215317,
+          "duration_ms": 20.100600086152554,
+          "deadline_elapsed_ms": 20.360900089144707,
+          "boxes": 2,
+          "during_qwen_window": false
+        },
+        {
+          "frame": 3996,
+          "dispatch_delay_ms": 0.4237999673932791,
+          "duration_ms": 19.952500006183982,
+          "deadline_elapsed_ms": 20.37629997357726,
+          "boxes": 2,
+          "during_qwen_window": false
+        },
+        {
+          "frame": 4002,
+          "dispatch_delay_ms": 0.45449985191226006,
+          "duration_ms": 9.163999930024147,
+          "deadline_elapsed_ms": 9.618499781936407,
+          "boxes": 1,
+          "during_qwen_window": false
+        },
+        {
+          "frame": 4008,
+          "dispatch_delay_ms": 0.030399998649954796,
+          "duration_ms": 10.278699919581413,
+          "deadline_elapsed_ms": 10.309099918231368,
+          "boxes": 2,
+          "during_qwen_window": false
+        },
+        {
+          "frame": 4014,
+          "dispatch_delay_ms": 0.43049990199506283,
+          "duration_ms": 10.43390017002821,
+          "deadline_elapsed_ms": 10.864400072023273,
+          "boxes": 1,
+          "during_qwen_window": false
+        },
+        {
+          "frame": 4020,
+          "dispatch_delay_ms": 0.5145000759512186,
+          "duration_ms": 10.340800043195486,
+          "deadline_elapsed_ms": 10.855300119146705,
+          "boxes": 1,
+          "during_qwen_window": false
+        },
+        {
+          "frame": 4026,
+          "dispatch_delay_ms": 0.13669999316334724,
+          "duration_ms": 13.006200082600117,
+          "deadline_elapsed_ms": 13.142900075763464,
+          "boxes": 1,
+          "during_qwen_window": false
+        },
+        {
+          "frame": 4032,
+          "dispatch_delay_ms": 0.4271997604519129,
+          "duration_ms": 13.85600003413856,
+          "deadline_elapsed_ms": 14.283199794590473,
+          "boxes": 2,
+          "during_qwen_window": false
+        },
+        {
+          "frame": 4038,
+          "dispatch_delay_ms": 0.3473998513072729,
+          "duration_ms": 20.513599971309304,
+          "deadline_elapsed_ms": 20.860999822616577,
+          "boxes": 1,
+          "during_qwen_window": false
+        },
+        {
+          "frame": 4044,
+          "dispatch_delay_ms": 0.5143000744283199,
+          "duration_ms": 19.2181000020355,
+          "deadline_elapsed_ms": 19.73240007646382,
+          "boxes": 2,
+          "during_qwen_window": false
+        },
+        {
+          "frame": 4050,
+          "dispatch_delay_ms": 0.03220001235604286,
+          "duration_ms": 10.426700115203857,
+          "deadline_elapsed_ms": 10.4589001275599,
+          "boxes": 2,
+          "during_qwen_window": false
+        },
+        {
+          "frame": 4056,
+          "dispatch_delay_ms": 0.0295999925583601,
+          "duration_ms": 11.128100100904703,
+          "deadline_elapsed_ms": 11.157700093463063,
+          "boxes": 1,
+          "during_qwen_window": false
+        },
+        {
+          "frame": 4062,
+          "dispatch_delay_ms": 0.5496998783200979,
+          "duration_ms": 10.555899934843183,
+          "deadline_elapsed_ms": 11.10559981316328,
+          "boxes": 2,
+          "during_qwen_window": false
+        },
+        {
+          "frame": 4068,
+          "dispatch_delay_ms": 0.5274999421089888,
+          "duration_ms": 12.086099945008755,
+          "deadline_elapsed_ms": 12.613599887117743,
+          "boxes": 2,
+          "during_qwen_window": false
+        }
+      ]
+    },
+    "shared_gpu": {
+      "n": 20,
+      "elapsed_ms_median": 17.200049944221973,
+      "elapsed_ms_max": 52.35260003246367,
+      "finished_by_200_ms": 20,
+      "qwen_total_s": 3.671600100118667,
+      "rows": [
+        {
+          "frame": 3954,
+          "dispatch_delay_ms": 0.00200001522898674,
+          "duration_ms": 52.35060001723468,
+          "deadline_elapsed_ms": 52.35260003246367,
+          "boxes": 2,
+          "during_qwen_window": true
+        },
+        {
+          "frame": 3960,
+          "dispatch_delay_ms": 0.6735001225024462,
+          "duration_ms": 20.43409994803369,
+          "deadline_elapsed_ms": 21.107600070536137,
+          "boxes": 1,
+          "during_qwen_window": true
+        },
+        {
+          "frame": 3966,
+          "dispatch_delay_ms": 0.04800013266503811,
+          "duration_ms": 20.15740005299449,
+          "deadline_elapsed_ms": 20.205400185659528,
+          "boxes": 2,
+          "during_qwen_window": true
+        },
+        {
+          "frame": 3972,
+          "dispatch_delay_ms": 0.5685000214725733,
+          "duration_ms": 16.612499952316284,
+          "deadline_elapsed_ms": 17.180999973788857,
+          "boxes": 1,
+          "during_qwen_window": true
+        },
+        {
+          "frame": 3978,
+          "dispatch_delay_ms": 0.5002999678254128,
+          "duration_ms": 17.866099951788783,
+          "deadline_elapsed_ms": 18.366399919614196,
+          "boxes": 3,
+          "during_qwen_window": true
+        },
+        {
+          "frame": 3984,
+          "dispatch_delay_ms": 0.1805999781936407,
+          "duration_ms": 17.03849993646145,
+          "deadline_elapsed_ms": 17.21909991465509,
+          "boxes": 1,
+          "during_qwen_window": true
+        },
+        {
+          "frame": 3990,
+          "dispatch_delay_ms": 0.1447000540792942,
+          "duration_ms": 13.169100042432547,
+          "deadline_elapsed_ms": 13.31380009651184,
+          "boxes": 2,
+          "during_qwen_window": true
+        },
+        {
+          "frame": 3996,
+          "dispatch_delay_ms": 0.19330019131302834,
+          "duration_ms": 16.384199960157275,
+          "deadline_elapsed_ms": 16.577500151470304,
+          "boxes": 2,
+          "during_qwen_window": true
+        },
+        {
+          "frame": 4002,
+          "dispatch_delay_ms": 0.4020999185740948,
+          "duration_ms": 15.54220006801188,
+          "deadline_elapsed_ms": 15.944299986585975,
+          "boxes": 1,
+          "during_qwen_window": true
+        },
+        {
+          "frame": 4008,
+          "dispatch_delay_ms": 0.28469995595514774,
+          "duration_ms": 14.671999961137772,
+          "deadline_elapsed_ms": 14.95669991709292,
+          "boxes": 2,
+          "during_qwen_window": true
+        },
+        {
+          "frame": 4014,
+          "dispatch_delay_ms": 0.0841999426484108,
+          "duration_ms": 18.18959997035563,
+          "deadline_elapsed_ms": 18.27379991300404,
+          "boxes": 1,
+          "during_qwen_window": true
+        },
+        {
+          "frame": 4020,
+          "dispatch_delay_ms": 0.13890000991523266,
+          "duration_ms": 16.86510001309216,
+          "deadline_elapsed_ms": 17.004000023007393,
+          "boxes": 1,
+          "during_qwen_window": true
+        },
+        {
+          "frame": 4026,
+          "dispatch_delay_ms": 0.3573000431060791,
+          "duration_ms": 17.993299989029765,
+          "deadline_elapsed_ms": 18.350600032135844,
+          "boxes": 1,
+          "during_qwen_window": true
+        },
+        {
+          "frame": 4032,
+          "dispatch_delay_ms": 0.42569986544549465,
+          "duration_ms": 19.896599929779768,
+          "deadline_elapsed_ms": 20.322299795225263,
+          "boxes": 2,
+          "during_qwen_window": true
+        },
+        {
+          "frame": 4038,
+          "dispatch_delay_ms": 0.2266999799758196,
+          "duration_ms": 16.53770008124411,
+          "deadline_elapsed_ms": 16.76440006121993,
+          "boxes": 1,
+          "during_qwen_window": true
+        },
+        {
+          "frame": 4044,
+          "dispatch_delay_ms": 0.04300009459257126,
+          "duration_ms": 17.29569979943335,
+          "deadline_elapsed_ms": 17.338699894025922,
+          "boxes": 2,
+          "during_qwen_window": true
+        },
+        {
+          "frame": 4050,
+          "dispatch_delay_ms": 0.4507999401539564,
+          "duration_ms": 15.98510006442666,
+          "deadline_elapsed_ms": 16.435900004580617,
+          "boxes": 2,
+          "during_qwen_window": true
+        },
+        {
+          "frame": 4056,
+          "dispatch_delay_ms": 0.32190000638365746,
+          "duration_ms": 16.647200100123882,
+          "deadline_elapsed_ms": 16.96910010650754,
+          "boxes": 1,
+          "during_qwen_window": true
+        },
+        {
+          "frame": 4062,
+          "dispatch_delay_ms": 0.051999930292367935,
+          "duration_ms": 15.432700049132109,
+          "deadline_elapsed_ms": 15.484699979424477,
+          "boxes": 2,
+          "during_qwen_window": true
+        },
+        {
+          "frame": 4068,
+          "dispatch_delay_ms": 0.2313998993486166,
+          "duration_ms": 19.294400000944734,
+          "deadline_elapsed_ms": 19.52579990029335,
+          "boxes": 2,
+          "during_qwen_window": false
+        }
+      ]
+    }
+  }
+}

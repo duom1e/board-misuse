@@ -1,0 +1,4 @@
+{
+  "status": "Post-hoc sensitivity of the geometric search corridor. All settings except the pixel search tolerance remain unchanged. No deployment threshold is selected.",
+  "edge_search_tolerances_px": [2, 4, 6, 8]
+}

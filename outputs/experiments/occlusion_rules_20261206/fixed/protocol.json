@@ -1,0 +1,31 @@
+{
+  "purpose": "Development feasibility of a predesignated counter-evidence probe. Thresholds are fixed before scoring transition/output frames.",
+  "feature_space": "OpenCV integer Lab after 5x5 Gaussian smoothing for reflectance, and absolute Laplacian of smoothed L for texture",
+  "thresholds": {
+    "chroma_radius_lab8": 10.0,
+    "luma_max_below_reference_lab8": 25.0,
+    "min_compatible_fraction": 0.85,
+    "max_laplacian_q85_floor": 2.0,
+    "max_laplacian_q85_reference_multiplier": 4.0,
+    "confirm_consecutive_samples": 2,
+    "min_probe_covered_by_history_box": 0.50,
+    "hold_seconds": 1.0
+  },
+  "fixed_shift": {
+    "source": "BV1T5411K76L",
+    "calibration_frames": [710, 744, 760],
+    "reference_patch_xyxy": [26, 172, 137, 381],
+    "probe_patch_xyxy": [680, 164, 830, 364],
+    "score_ranges": {"old_board_present": [710, 760], "old_roi_exposed": [775, 840]},
+    "drop_after_last_detection": 760
+  },
+  "fixed_partial": {
+    "source": "BV14W4y1T7LC",
+    "calibration_frames": [1530, 1554, 1614],
+    "reference_patch_xyxy": [400, 574, 715, 620],
+    "probe_patch_xyxy": [515, 350, 788, 495],
+    "score_ranges": {"board_retained_with_basket": [1680, 1734], "board_reexposed": [1770, 1782]},
+    "manual_seed_history_box_xyxy": [390, 275, 884, 555],
+    "manual_seed_frame_for_dropout": 1680
+  }
+}

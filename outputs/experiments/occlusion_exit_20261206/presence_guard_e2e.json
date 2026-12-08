@@ -1,0 +1,62 @@
+[
+ {
+  "case": "bowl_full_frame",
+  "image": "experiments\\occlusion_exit_20261206\\fish_outofview_review\\f2334.jpg",
+  "board_presence": "uncertain_frame_filling",
+  "board_presence_raw": "detector_only_present",
+  "presence_guard": {
+   "applied": true,
+   "reason": "only_frame_filling_boxes",
+   "max_area": 0.636
+  },
+  "position_usable": false,
+  "boxes": [
+   [
+    4.3,
+    16.3,
+    432.1,
+    358.8
+   ]
+  ]
+ },
+ {
+  "case": "board__0045.9s",
+  "image": "experiments\\occlusion_phase0\\frames\\BV1684y1r7HX_0045.9s.jpg",
+  "board_presence": "detector_only_present",
+  "board_presence_raw": "detector_only_present",
+  "presence_guard": {
+   "applied": false,
+   "reason": null,
+   "max_area": null
+  },
+  "position_usable": true,
+  "boxes": [
+   [
+    0.0,
+    209.3,
+    480.0,
+    593.1
+   ]
+  ]
+ },
+ {
+  "case": "board__0089.4s",
+  "image": "experiments\\occlusion_phase0\\frames\\BV1684y1r7HX_0089.4s.jpg",
+  "board_presence": "detector_only_present",
+  "board_presence_raw": "detector_only_present",
+  "presence_guard": {
+   "applied": false,
+   "reason": null,
+   "max_area": null
+  },
+  "position_usable": true,
+  "boxes": [
+   [
+    0.0,
+    213.5,
+    479.7,
+    597.4
+   ]
+  ]
+ }
+]

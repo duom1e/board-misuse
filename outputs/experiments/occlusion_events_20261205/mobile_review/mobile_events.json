@@ -1,0 +1,218 @@
+{
+  "schema": "board-misuse/mobile-event-review-v1",
+  "purpose": "development_cases_for_manual_review",
+  "frame_convention": "Zero-based original frames decoded with OpenCV. Time is frame divided by source FPS. Inclusive bounds.",
+  "source_history": {
+    "BV1nm4y1Z7qs": [
+      "outputs/experiments/occlusion_phase0/blind_v2_manifest.json",
+      "outputs/experiments/occlusion_phase1_readonly/mobile_labels.json"
+    ],
+    "BV1UALG6XEPE": [
+      "outputs/experiments/occlusion_phase0/screened_out_log.json"
+    ],
+    "BV1dHckzwEBA": [
+      "outputs/experiments/board_tony_mix_v1/manifest.json",
+      "outputs/experiments/board_tony_train10_v1/before.json",
+      "outputs/experiments/board_tony_train10_v1/after.json"
+    ]
+  },
+  "event_count": 3,
+  "independent_blind_test_event_count": 0,
+  "verified_severe_mobile_event_count": 0,
+  "events": [
+    {
+      "event_id": "mobile_pan_board_out_of_view",
+      "source": "BV1nm4y1Z7qs",
+      "source_path": "D:\\CodexProjects\\board-misuse\\待导入视频\\厨房江湖绝技，看大厨秀刀工，切土豆丝。从削皮的到切丝一气呵成 [BV1nm4y1Z7qs].mp4",
+      "source_sha256": "88157b0758390eef4ef224274ff01d03ed9b6c8a5b3347dfb5b2b530e9a3e1b1",
+      "fps": 30.0,
+      "resolution": [
+        640,
+        360
+      ],
+      "window": [
+        2574,
+        2708
+      ],
+      "camera": "mobile",
+      "camera_cue": "The countertop seam, potato, floor and blue-handled tray move coherently as the camera pans toward the tray, without a visible edit at the exit boundary.",
+      "target": "Green round chopping block on a stainless countertop",
+      "labels": [
+        {
+          "frames": [
+            2574,
+            2595
+          ],
+          "state": "present",
+          "certainty": "high",
+          "note": "The chosen anchor frames show the target mainly in view."
+        },
+        {
+          "frames": [
+            2646,
+            2647
+          ],
+          "state": "at_image_boundary",
+          "certainty": "high",
+          "note": "Residual green board edge is visible at the lower right while the metal seam shifts right."
+        },
+        {
+          "frames": [
+            2648,
+            2648
+          ],
+          "state": "transition",
+          "certainty": "medium",
+          "note": "No clear board pixels; omit from strict boundary scoring due to motion blur."
+        },
+        {
+          "frames": [
+            2649,
+            2708
+          ],
+          "state": "out_of_view",
+          "certainty": "high",
+          "note": "The blue-handled tray and surrounding area occupy the view. Camera does not return to the initial board position within the annotated window."
+        }
+      ],
+      "evidence_files": [
+        "mobile_exit_context.jpg",
+        "mobile_exit_boundary.jpg",
+        "mobile_exit_edge_native.jpg"
+      ],
+      "test_use": "Measure persistence of a stale board prediction after the target leaves the camera view. This event supplies no physical-removal evidence."
+    },
+    {
+      "event_id": "mobile_partial_occlusion_and_reveal",
+      "source": "BV1UALG6XEPE",
+      "source_path": "D:\\CodexProjects\\board-misuse\\待导入视频\\日常第一视角厨房 [BV1UALG6XEPE].mp4",
+      "source_sha256": "7441ceef49b2b058771c2316aba15ebf4f318bd1ef650e9df36e13bbd0345298",
+      "fps": 30.0,
+      "resolution": [
+        852,
+        480
+      ],
+      "window": [
+        3960,
+        4131
+      ],
+      "camera": "mobile_first_person",
+      "camera_cue": "The left basket, counter seam and right tray move together as the first-person camera changes viewpoint.",
+      "target": "Round brown wooden chopping block between the baskets",
+      "labels": [
+        {
+          "frames": [
+            3960,
+            3960
+          ],
+          "state": "partially_occluded",
+          "certainty": "high",
+          "note": "Hands, cleaver and food cover some of the board; much of its area remains visible."
+        },
+        {
+          "frames": [
+            4035,
+            4035
+          ],
+          "state": "partially_occluded",
+          "certainty": "high",
+          "note": "Hands and food cover the central area; the board contour remains identifiable."
+        },
+        {
+          "frames": [
+            4095,
+            4095
+          ],
+          "state": "mostly_visible",
+          "certainty": "high",
+          "note": "The hand carries food toward the tray; most of the board is visible."
+        },
+        {
+          "frames": [
+            4110,
+            4110
+          ],
+          "state": "at_image_boundary",
+          "certainty": "high",
+          "note": "The moving camera clips the board at the left edge. Do not count the crop as occlusion."
+        },
+        {
+          "frames": [
+            4125,
+            4125
+          ],
+          "state": "mostly_visible",
+          "certainty": "high",
+          "note": "The board on the same countertop is visible again when the frame returns."
+        }
+      ],
+      "evidence_files": [
+        "mobile_partial_context.jpg"
+      ],
+      "test_use": "Verify the same identity across an occluder moving away and modest camera motion. Skip severe-occlusion scoring without an amodal visibility annotation."
+    },
+    {
+      "event_id": "mobile_forearm_occlusion_and_reveal",
+      "source": "BV1dHckzwEBA",
+      "source_path": "D:\\CodexProjects\\board-misuse\\待导入视频\\kitchennew_BV1dHckzwEBA.mp4",
+      "source_sha256": "325b3279fac3c0280d5ffc04416ff11e70fff61b047adbc026f22182652a44cf",
+      "fps": 30.0,
+      "resolution": [
+        640,
+        360
+      ],
+      "window": [
+        3936,
+        4075
+      ],
+      "camera": "mobile_first_person",
+      "camera_cue": "Green container, bowl and steel counter seams move together as viewpoint changes.",
+      "target": "Round white chopping board to the left of the steel bowl",
+      "labels": [
+        {
+          "frames": [
+            3936,
+            3936
+          ],
+          "state": "partially_occluded",
+          "certainty": "high",
+          "note": "White board with cleaver is visible. Arm enters view from the left."
+        },
+        {
+          "frames": [
+            4022,
+            4022
+          ],
+          "state": "partially_occluded",
+          "certainty": "high",
+          "note": "Foreground left forearm, receipts and resting knife cover the upper and left board area. Lower and right rim are visible. Exact visibility fraction unverified."
+        },
+        {
+          "frames": [
+            4064,
+            4064
+          ],
+          "state": "mostly_visible",
+          "certainty": "high",
+          "note": "Foreground forearm and receipts move to the right; board and cleaver remain on the same countertop."
+        },
+        {
+          "frames": [
+            4075,
+            4075
+          ],
+          "state": "mostly_visible",
+          "certainty": "high",
+          "note": "The board remains on the countertop with the resting cleaver."
+        }
+      ],
+      "evidence_files": [
+        "tony_white_1.jpg",
+        "tony_full_4022.jpg",
+        "tony_full_4064.jpg"
+      ],
+      "test_use": "Known-project-source stress case for sustained partial occlusion. Preserve the existing case split and count neither this clip nor near-neighbor samples as new blind test evidence."
+    }
+  ]
+}
+

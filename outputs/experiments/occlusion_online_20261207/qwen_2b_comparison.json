@@ -1,0 +1,683 @@
+{
+  "stage": "complete",
+  "GPU": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "torch": "2.11.0+cu128",
+  "transformers": "4.57.6",
+  "model": "Qwen3-VL-2B-Instruct",
+  "config_sha256": "bec4b3d446efa05807365c9e1cec03ac590836879d02f3a6da879971154bdd3b",
+  "files": [
+    {
+      "name": "model.safetensors",
+      "bytes": 4255140312
+    }
+  ],
+  "protocol_sha256": "e03ca3269e38b9ba9001ba32b421137c0801c3266ac39dcd65d771a5711a327d",
+  "prompt_sha256": "3410ae9f2898a1a9ccd313d4b3134ffe180c74ad763178804ddd492c225cd960",
+  "manifest_sha256": {
+    "qwen_exit_keyframes.json": "01f4995e0836a780ac416bf1d09a8e95f7f56a4018aa3de6d2ded6d7807b6309",
+    "supplement_qwen_keyframes.json": "8739a44a55440d83e22dd90886abc83cb882508cc38f79597a6c45eef2774bda",
+    "white_return_keyframes.json": "5748edeb79cc98d28751e7184362c9b0d5528980c8b1809c4e368f47f71eabcf"
+  },
+  "rows": [
+    {
+      "case": "green_pan",
+      "frame": 2562,
+      "mode": "full",
+      "elapsed_s": 12.3604,
+      "generated_tokens": 300,
+      "answer": "```json\n{\n  \"boards\": [\n    [\n      356, 288, 900, 999\n    ]\n  ],\n  \"containers\": [\n    [\n      548, 188, 780, 358\n    ],\n    [\n      124, 64, 256, 178\n    ]\n  ],\n  \"food\": [\n    [\n      378, 378, 800, 700\n    ],\n    [\n      658, 318, 828, 488\n    ],\n    [\n      328, 258, 378, 378\n    ],\n    [\n      298, 258, 356, 378\n    ],\n    [\n      298, 258, 356, 378\n    ],\n    [\n      298, 258, 356, 378\n    ],\n    [\n      298, 258, 356, 378\n    ],\n    [\n      298, 258, 356, 378\n    ],\n    [\n     ",
+      "parse_error": "Expecting value: line 40 column 6 (char 476)"
+    },
+    {
+      "case": "green_pan",
+      "frame": 2562,
+      "mode": "compact",
+      "elapsed_s": 1.1089,
+      "generated_tokens": 29,
+      "answer": "```json\n{\"boards\": [[370, 288, 900, 999]]}\n```",
+      "boards": [
+        [
+          236.8,
+          103.68,
+          576.0,
+          359.64
+        ]
+      ]
+    },
+    {
+      "case": "green_pan",
+      "frame": 2586,
+      "mode": "full",
+      "elapsed_s": 9.6697,
+      "generated_tokens": 300,
+      "answer": "```json\n{\n  \"boards\": [\n    [\n      370, 300, 890, 991\n    ]\n  ],\n  \"containers\": [\n    [\n      540, 180, 770, 340\n    ],\n    [\n      120, 80, 250, 180\n    ],\n    [\n      150, 120, 280, 200\n    ]\n  ],\n  \"food\": [\n    [\n      480, 380, 880, 750\n    ],\n    [\n      640, 320, 750, 410\n    ],\n    [\n      300, 240, 380, 340\n    ],\n    [\n      300, 240, 380, 340\n    ],\n    [\n      300, 240, 380, 340\n    ],\n    [\n      300, 240, 380, 340\n    ],\n    [\n      300, 240, 380, 340\n    ],\n    [\n     ",
+      "parse_error": "Expecting value: line 40 column 6 (char 476)"
+    },
+    {
+      "case": "green_pan",
+      "frame": 2586,
+      "mode": "compact",
+      "elapsed_s": 1.0014,
+      "generated_tokens": 29,
+      "answer": "```json\n{\"boards\": [[410, 288, 888, 999]]}\n```",
+      "boards": [
+        [
+          262.4,
+          103.68,
+          568.32,
+          359.64
+        ]
+      ]
+    },
+    {
+      "case": "green_pan",
+      "frame": 2604,
+      "mode": "full",
+      "elapsed_s": 6.9767,
+      "generated_tokens": 168,
+      "answer": "```json\n{\n  \"boards\": [\n    [\n      220, 0, 950, 888\n    ]\n  ],\n  \"containers\": [\n    [\n      0, 0, 140, 350\n    ]\n  ],\n  \"food\": [\n    [\n      280, 120, 820, 650\n    ],\n    [\n      580, 100, 800, 250\n    ],\n    [\n      600, 0, 700, 100\n    ],\n    [\n      140, 0, 240, 120\n    ]\n  ]\n}\n```",
+      "boards": [
+        [
+          140.8,
+          0.0,
+          608.0,
+          319.68
+        ]
+      ]
+    },
+    {
+      "case": "green_pan",
+      "frame": 2604,
+      "mode": "compact",
+      "elapsed_s": 1.5473,
+      "generated_tokens": 27,
+      "answer": "```json\n{\"boards\": [[270, 0, 940, 888]]}\n```",
+      "boards": [
+        [
+          172.8,
+          0.0,
+          601.6,
+          319.68
+        ]
+      ]
+    },
+    {
+      "case": "green_pan",
+      "frame": 2622,
+      "mode": "full",
+      "elapsed_s": 2.9199,
+      "generated_tokens": 89,
+      "answer": "```json\n{\n  \"boards\": [\n    [120, 0, 1000, 1000]\n  ],\n  \"containers\": [\n    [120, 0, 1000, 1000]\n  ],\n  \"food\": [\n    [320, 0, 750, 850]\n  ]\n}\n```",
+      "boards": [
+        [
+          76.8,
+          0.0,
+          640.0,
+          360.0
+        ]
+      ]
+    },
+    {
+      "case": "green_pan",
+      "frame": 2622,
+      "mode": "compact",
+      "elapsed_s": 0.9823,
+      "generated_tokens": 29,
+      "answer": "```json\n{\"boards\": [[244, 0, 1000, 1000]]}\n```",
+      "boards": [
+        [
+          156.16,
+          0.0,
+          640.0,
+          360.0
+        ]
+      ]
+    },
+    {
+      "case": "green_pan",
+      "frame": 2652,
+      "mode": "full",
+      "elapsed_s": 5.0534,
+      "generated_tokens": 89,
+      "answer": "```json\n{\n  \"boards\": [\n    [170, 0, 250, 100]\n  ],\n  \"containers\": [\n    [220, 0, 1000, 1000]\n  ],\n  \"food\": [\n    [220, 0, 1000, 1000]\n  ]\n}\n```",
+      "boards": [
+        [
+          108.8,
+          0.0,
+          160.0,
+          36.0
+        ]
+      ]
+    },
+    {
+      "case": "green_pan",
+      "frame": 2652,
+      "mode": "compact",
+      "elapsed_s": 0.3967,
+      "generated_tokens": 10,
+      "answer": "```json\n{\"boards\":[]}\n```",
+      "boards": []
+    },
+    {
+      "case": "green_pan",
+      "frame": 2670,
+      "mode": "full",
+      "elapsed_s": 3.9795,
+      "generated_tokens": 74,
+      "answer": "```json\n{\n  \"boards\": [],\n  \"containers\": [\n    [\n      0, 0, 1000, 1000\n    ]\n  ],\n  \"food\": [\n    [\n      100, 0, 1000, 1000\n    ]\n  ]\n}\n```",
+      "boards": []
+    },
+    {
+      "case": "green_pan",
+      "frame": 2670,
+      "mode": "compact",
+      "elapsed_s": 0.3747,
+      "generated_tokens": 10,
+      "answer": "```json\n{\"boards\":[]}\n```",
+      "boards": []
+    },
+    {
+      "case": "wood_hold_cut",
+      "frame": 4086,
+      "mode": "full",
+      "elapsed_s": 14.7175,
+      "generated_tokens": 219,
+      "answer": "```json\n{\n    \"boards\": [\n        [244, 114, 998, 788]\n    ],\n    \"containers\": [\n        [650, 154, 1000, 654],\n        [0, 104, 288, 788],\n        [344, 114, 650, 288],\n        [1000, 104, 1000, 288]\n    ],\n    \"food\": [\n        [650, 154, 1000, 654],\n        [0, 104, 288, 788],\n        [344, 114, 650, 288],\n        [1000, 104, 1000, 288]\n    ]\n}\n```",
+      "parse_error": "Invalid ordering for containers: [1000, 104, 1000, 288]"
+    },
+    {
+      "case": "wood_hold_cut",
+      "frame": 4086,
+      "mode": "compact",
+      "elapsed_s": 1.042,
+      "generated_tokens": 29,
+      "answer": "```json\n{\"boards\": [[270, 110, 888, 788]]}\n```",
+      "boards": [
+        [
+          230.04,
+          52.8,
+          756.576,
+          378.24
+        ]
+      ]
+    },
+    {
+      "case": "wood_hold_cut",
+      "frame": 4098,
+      "mode": "full",
+      "elapsed_s": 6.1093,
+      "generated_tokens": 189,
+      "answer": "```json\n{\n    \"boards\": [\n        [0, 185, 448, 744]\n    ],\n    \"containers\": [\n        [314, 124, 750, 584],\n        [688, 10, 800, 154],\n        [800, 10, 900, 154],\n        [800, 10, 900, 154]\n    ],\n    \"food\": [\n        [314, 124, 750, 584],\n        [800, 10, 900, 154],\n        [800, 10, 900, 154]\n    ]\n}\n```",
+      "boards": [
+        [
+          0.0,
+          88.8,
+          381.696,
+          357.12
+        ]
+      ]
+    },
+    {
+      "case": "wood_hold_cut",
+      "frame": 4098,
+      "mode": "compact",
+      "elapsed_s": 0.986,
+      "generated_tokens": 27,
+      "answer": "```json\n{\"boards\": [[0, 200, 500, 700]]}\n```",
+      "boards": [
+        [
+          0.0,
+          96.0,
+          426.0,
+          336.0
+        ]
+      ]
+    },
+    {
+      "case": "wood_hold_cut",
+      "frame": 4116,
+      "mode": "full",
+      "elapsed_s": 9.9624,
+      "generated_tokens": 300,
+      "answer": "```json\n{\n    \"boards\": [\n        [\n            0, 301, 400, 700\n        ]\n    ],\n    \"containers\": [\n        [\n            200, 100, 700, 500\n        ],\n        [\n            600, 0, 800, 150\n        ],\n        [\n            800, 0, 1000, 150\n        ],\n        [\n            100, 150, 300, 300\n        ],\n        [\n            400, 100, 600, 200\n        ],\n        [\n            500, 100, 600, 200\n        ]\n    ],\n    \"food\": [\n        [\n            100, 100, 700, 500\n        ],\n        [\n            400, 100, 600, 200\n        ],\n        [\n            500, 100, 600, 200\n        ],\n        [\n            100, 100, 700, 500\n        ],\n        [\n            400",
+      "parse_error": "Expecting ',' delimiter: line 41 column 16 (char 656)"
+    },
+    {
+      "case": "wood_hold_cut",
+      "frame": 4116,
+      "mode": "compact",
+      "elapsed_s": 0.9852,
+      "generated_tokens": 27,
+      "answer": "```json\n{\"boards\": [[0, 300, 440, 780]]}\n```",
+      "boards": [
+        [
+          0.0,
+          144.0,
+          374.88,
+          374.4
+        ]
+      ]
+    },
+    {
+      "case": "wood_hold_cut",
+      "frame": 4134,
+      "mode": "full",
+      "elapsed_s": 7.1673,
+      "generated_tokens": 219,
+      "answer": "```json\n{\n    \"boards\": [\n        [351, 185, 998, 848]\n    ],\n    \"containers\": [\n        [48, 144, 351, 688],\n        [688, 185, 1000, 688],\n        [351, 185, 688, 688],\n        [351, 185, 688, 688]\n    ],\n    \"food\": [\n        [778, 200, 1000, 688],\n        [688, 185, 1000, 688],\n        [351, 185, 688, 688],\n        [351, 185, 688, 688]\n    ]\n}\n```",
+      "boards": [
+        [
+          299.052,
+          88.8,
+          850.296,
+          407.04
+        ]
+      ]
+    },
+    {
+      "case": "wood_hold_cut",
+      "frame": 4134,
+      "mode": "compact",
+      "elapsed_s": 1.25,
+      "generated_tokens": 29,
+      "answer": "```json\n{\"boards\": [[400, 180, 998, 888]]}\n```",
+      "boards": [
+        [
+          340.8,
+          86.4,
+          850.296,
+          426.24
+        ]
+      ]
+    },
+    {
+      "case": "wood_hold_cut",
+      "frame": 4146,
+      "mode": "full",
+      "elapsed_s": 11.9546,
+      "generated_tokens": 300,
+      "answer": "```json\n{\n  \"boards\": [],\n  \"containers\": [\n    [674, 724, 888, 999],\n    [674, 544, 888, 724],\n    [674, 354, 888, 544],\n    [674, 244, 888, 354],\n    [674, 144, 888, 244],\n    [674, 144, 888, 244],\n    [674, 144, 888, 244],\n    [674, 144, 888, 244],\n    [674, 144, 888, 244],\n    [674, 144, 888, 244],\n    [674, 144, 888, 244],\n    [674, 144, 888, 244],\n    [674, 144, 888, 244],\n    [674, 144, 8",
+      "parse_error": "Expecting ',' delimiter: line 17 column 17 (char 390)"
+    },
+    {
+      "case": "wood_hold_cut",
+      "frame": 4146,
+      "mode": "compact",
+      "elapsed_s": 0.5558,
+      "generated_tokens": 10,
+      "answer": "```json\n{\"boards\":[]}\n```",
+      "boards": []
+    },
+    {
+      "case": "wood_hold_cut",
+      "frame": 4170,
+      "mode": "full",
+      "elapsed_s": 7.4147,
+      "generated_tokens": 194,
+      "answer": "```json\n{\n    \"boards\": [],\n    \"containers\": [\n        [500, 150, 800, 400],\n        [300, 200, 500, 400],\n        [100, 200, 300, 400],\n        [100, 100, 300, 200]\n    ],\n    \"food\": [\n        [500, 150, 800, 400],\n        [300, 200, 500, 400],\n        [100, 200, 300, 400],\n        [100, 100, 300, 200]\n    ]\n}\n```",
+      "boards": []
+    },
+    {
+      "case": "wood_hold_cut",
+      "frame": 4170,
+      "mode": "compact",
+      "elapsed_s": 0.3765,
+      "generated_tokens": 10,
+      "answer": "```json\n{\"boards\": []}\n```",
+      "boards": []
+    },
+    {
+      "case": "white_return",
+      "frame": 4242,
+      "mode": "full",
+      "elapsed_s": 2.8883,
+      "generated_tokens": 86,
+      "answer": "```json\n{\n    \"boards\": [\n        [0, 0, 370, 288]\n    ],\n    \"containers\": [\n        [540, 10, 800, 288]\n    ],\n    \"food\": [\n        [500, 100, 800, 300]\n    ]\n}\n```",
+      "boards": [
+        [
+          0.0,
+          0.0,
+          236.8,
+          103.68
+        ]
+      ]
+    },
+    {
+      "case": "white_return",
+      "frame": 4242,
+      "mode": "compact",
+      "elapsed_s": 0.8665,
+      "generated_tokens": 25,
+      "answer": "```json\n{\"boards\": [[0, 0, 351, 300]]}\n```",
+      "boards": [
+        [
+          0.0,
+          0.0,
+          224.64,
+          108.0
+        ]
+      ]
+    },
+    {
+      "case": "white_return",
+      "frame": 4266,
+      "mode": "full",
+      "elapsed_s": 12.7469,
+      "generated_tokens": 300,
+      "answer": "```json\n{\n  \"boards\": [\n    [450, 0, 750, 100]\n  ],\n  \"containers\": [\n    [488, 0, 650, 100],\n    [500, 100, 650, 150],\n    [500, 150, 650, 200],\n    [500, 200, 650, 250],\n    [500, 250, 650, 300],\n    [500, 300, 650, 350],\n    [500, 350, 650, 400],\n    [500, 400, 650, 450],\n    [500, 450, 650, 500],\n    [500, 500, 650, 550],\n    [500, 550, 650, 600],\n    [500, 600, 650, 650],\n    [500, 650, 650",
+      "parse_error": "Expecting ',' delimiter: line 18 column 19 (char 390)"
+    },
+    {
+      "case": "white_return",
+      "frame": 4266,
+      "mode": "compact",
+      "elapsed_s": 1.0721,
+      "generated_tokens": 28,
+      "answer": "```json\n{\"boards\": [[484, 10, 600, 100]]}\n```",
+      "boards": [
+        [
+          309.76,
+          3.6,
+          384.0,
+          36.0
+        ]
+      ]
+    },
+    {
+      "case": "white_return",
+      "frame": 4284,
+      "mode": "full",
+      "elapsed_s": 2.8603,
+      "generated_tokens": 88,
+      "answer": "```json\n{\n  \"boards\": [\n    [688, 0, 1000, 343]\n  ],\n  \"containers\": [\n    [274, 0, 624, 554]\n  ],\n  \"food\": [\n    [404, 104, 584, 224]\n  ]\n}\n```",
+      "boards": [
+        [
+          440.32,
+          0.0,
+          640.0,
+          123.48
+        ]
+      ]
+    },
+    {
+      "case": "white_return",
+      "frame": 4284,
+      "mode": "compact",
+      "elapsed_s": 0.6268,
+      "generated_tokens": 10,
+      "answer": "```json\n{\"boards\":[]}\n```",
+      "boards": []
+    },
+    {
+      "case": "white_return",
+      "frame": 4296,
+      "mode": "full",
+      "elapsed_s": 2.763,
+      "generated_tokens": 68,
+      "answer": "```json\n{\n  \"boards\": [],\n  \"containers\": [\n    [100, 150, 600, 800]\n  ],\n  \"food\": [\n    [350, 350, 500, 500]\n  ]\n}\n```",
+      "boards": []
+    },
+    {
+      "case": "white_return",
+      "frame": 4296,
+      "mode": "compact",
+      "elapsed_s": 0.3722,
+      "generated_tokens": 10,
+      "answer": "```json\n{\"boards\":[]}\n```",
+      "boards": []
+    },
+    {
+      "case": "white_return",
+      "frame": 4314,
+      "mode": "full",
+      "elapsed_s": 6.285,
+      "generated_tokens": 125,
+      "answer": "```json\n{\n    \"boards\": [\n        [654, 104, 998, 444]\n    ],\n    \"containers\": [\n        [200, 0, 700, 484],\n        [200, 0, 700, 484]\n    ],\n    \"food\": [\n        [484, 0, 584, 144],\n        [484, 0, 584, 144]\n    ]\n}\n```",
+      "boards": [
+        [
+          418.56,
+          37.44,
+          638.72,
+          159.84
+        ]
+      ]
+    },
+    {
+      "case": "white_return",
+      "frame": 4314,
+      "mode": "compact",
+      "elapsed_s": 1.5818,
+      "generated_tokens": 29,
+      "answer": "```json\n{\"boards\": [[650, 104, 998, 484]]}\n```",
+      "boards": [
+        [
+          416.0,
+          37.44,
+          638.72,
+          174.24
+        ]
+      ]
+    },
+    {
+      "case": "white_return",
+      "frame": 4332,
+      "mode": "full",
+      "elapsed_s": 16.9091,
+      "generated_tokens": 300,
+      "answer": "```json\n{\n  \"boards\": [\n    [\n      0, 183, 484, 744\n    ]\n  ],\n  \"containers\": [\n    [\n      551, 324, 884, 584\n    ],\n    [\n      344, 154, 504, 324\n    ],\n    [\n      484, 154, 644, 324\n    ],\n    [\n      504, 154, 664, 324\n    ],\n    [\n      524, 154, 684, 324\n    ],\n    [\n      544, 154, 704, 324\n    ],\n    [\n      564, 154, 724, 324\n    ],\n    [\n      584, 154, 744, 324\n    ],\n    [\n      604, 154, 764, 324\n    ],\n    [\n      624, 154, 784, 324\n    ],\n    [\n      644, 15",
+      "parse_error": "Expecting ',' delimiter: line 39 column 14 (char 473)"
+    },
+    {
+      "case": "white_return",
+      "frame": 4332,
+      "mode": "compact",
+      "elapsed_s": 0.9479,
+      "generated_tokens": 27,
+      "answer": "```json\n{\"boards\": [[0, 156, 484, 744]]}\n```",
+      "boards": [
+        [
+          0.0,
+          56.16,
+          309.76,
+          267.84
+        ]
+      ]
+    },
+    {
+      "case": "fish_return_review",
+      "frame": 2280,
+      "mode": "full",
+      "elapsed_s": 6.5976,
+      "generated_tokens": 101,
+      "answer": "```json\n{\n  \"boards\": [\n    [\n      0, 0, 340, 1000\n    ]\n  ],\n  \"containers\": [\n    [\n      340, 100, 1000, 999\n    ]\n  ],\n  \"food\": [\n    [\n      400, 320, 850, 780\n    ]\n  ]\n}\n```",
+      "boards": [
+        [
+          0.0,
+          0.0,
+          217.6,
+          360.0
+        ]
+      ]
+    },
+    {
+      "case": "fish_return_review",
+      "frame": 2280,
+      "mode": "compact",
+      "elapsed_s": 1.5738,
+      "generated_tokens": 26,
+      "answer": "```json\n{\"boards\": [[0, 0, 340, 1000]]}\n```",
+      "boards": [
+        [
+          0.0,
+          0.0,
+          217.6,
+          360.0
+        ]
+      ]
+    },
+    {
+      "case": "fish_return_review",
+      "frame": 2322,
+      "mode": "full",
+      "elapsed_s": 2.8692,
+      "generated_tokens": 74,
+      "answer": "```json\n{\n  \"boards\": [],\n  \"containers\": [\n    [\n      0, 0,\n      1000, 1000\n    ]\n  ],\n  \"food\": [\n    [\n      120, 0,\n      900, 700\n    ]\n  ]\n}\n```",
+      "boards": []
+    },
+    {
+      "case": "fish_return_review",
+      "frame": 2322,
+      "mode": "compact",
+      "elapsed_s": 0.4304,
+      "generated_tokens": 10,
+      "answer": "```json\n{\"boards\":[]}\n```",
+      "boards": []
+    },
+    {
+      "case": "fish_return_review",
+      "frame": 2412,
+      "mode": "full",
+      "elapsed_s": 3.2477,
+      "generated_tokens": 86,
+      "answer": "```json\n{\n  \"boards\": [\n    [0, 0, 1000, 1000]\n  ],\n  \"containers\": [\n    [74, 0, 974, 999]\n  ],\n  \"food\": [\n    [156, 144, 734, 844]\n  ]\n}\n```",
+      "boards": [
+        [
+          0.0,
+          0.0,
+          640.0,
+          360.0
+        ]
+      ]
+    },
+    {
+      "case": "fish_return_review",
+      "frame": 2412,
+      "mode": "compact",
+      "elapsed_s": 1.829,
+      "generated_tokens": 26,
+      "answer": "```json\n{\"boards\": [[0, 0, 150, 1000]]}\n```",
+      "boards": [
+        [
+          0.0,
+          0.0,
+          96.0,
+          360.0
+        ]
+      ]
+    },
+    {
+      "case": "fish_return_review",
+      "frame": 2418,
+      "mode": "full",
+      "elapsed_s": 3.911,
+      "generated_tokens": 89,
+      "answer": "```json\n{\n  \"boards\": [\n    [104, 0, 998, 1000]\n  ],\n  \"containers\": [\n    [104, 0, 998, 1000]\n  ],\n  \"food\": [\n    [180, 180, 750, 750]\n  ]\n}\n```",
+      "boards": [
+        [
+          66.56,
+          0.0,
+          638.72,
+          360.0
+        ]
+      ]
+    },
+    {
+      "case": "fish_return_review",
+      "frame": 2418,
+      "mode": "compact",
+      "elapsed_s": 0.9194,
+      "generated_tokens": 26,
+      "answer": "```json\n{\"boards\": [[0, 0, 150, 1000]]}\n```",
+      "boards": [
+        [
+          0.0,
+          0.0,
+          96.0,
+          360.0
+        ]
+      ]
+    },
+    {
+      "case": "real_steel_occluder_review",
+      "frame": 10140,
+      "mode": "full",
+      "elapsed_s": 3.8814,
+      "generated_tokens": 110,
+      "answer": "```json\n{\n  \"boards\": [\n    [\n      0,\n      0,\n      1000,\n      1000\n    ]\n  ],\n  \"containers\": [\n    [\n      488,\n      488,\n      998,\n      998\n    ]\n  ],\n  \"food\": [\n    [\n      488,\n      488,\n      998,\n      998\n    ]\n  ]\n}\n```",
+      "boards": [
+        [
+          0.0,
+          0.0,
+          1278.0,
+          720.0
+        ]
+      ]
+    },
+    {
+      "case": "real_steel_occluder_review",
+      "frame": 10140,
+      "mode": "compact",
+      "elapsed_s": 0.96,
+      "generated_tokens": 27,
+      "answer": "```json\n{\"boards\": [[0, 0, 1000, 1000]}]\n```",
+      "parse_error": "Expecting ',' delimiter: line 1 column 31 (char 30)"
+    },
+    {
+      "case": "real_steel_occluder_review",
+      "frame": 10176,
+      "mode": "full",
+      "elapsed_s": 3.8777,
+      "generated_tokens": 100,
+      "answer": "```json\n{\n    \"boards\": [\n        [\n            0, 0,\n            1000, 1000\n        ]\n    ],\n    \"containers\": [\n        [\n            224, 0,\n            768, 768\n        ]\n    ],\n    \"food\": [\n        [\n            224, 0,\n            768, 768\n        ]\n    ]\n}\n```",
+      "boards": [
+        [
+          0.0,
+          0.0,
+          1278.0,
+          720.0
+        ]
+      ]
+    },
+    {
+      "case": "real_steel_occluder_review",
+      "frame": 10176,
+      "mode": "compact",
+      "elapsed_s": 1.2379,
+      "generated_tokens": 27,
+      "answer": "```json\n{\"boards\": [[0, 0, 1000, 1000]}}\n```",
+      "parse_error": "Expecting ',' delimiter: line 1 column 31 (char 30)"
+    },
+    {
+      "case": "real_steel_occluder_review",
+      "frame": 10464,
+      "mode": "full",
+      "elapsed_s": 5.9501,
+      "generated_tokens": 100,
+      "answer": "```json\n{\n  \"boards\": [\n    [\n      0, 0,\n      1000, 1000\n    ]\n  ],\n  \"containers\": [\n    [\n      200, 0,\n      800, 800\n    ]\n  ],\n  \"food\": [\n    [\n      200, 0,\n      800, 800\n    ]\n  ]\n}\n```",
+      "boards": [
+        [
+          0.0,
+          0.0,
+          1278.0,
+          720.0
+        ]
+      ]
+    },
+    {
+      "case": "real_steel_occluder_review",
+      "frame": 10464,
+      "mode": "compact",
+      "elapsed_s": 1.1171,
+      "generated_tokens": 27,
+      "answer": "```json\n{\"boards\": [[0, 0, 1000, 1000]]}\n```",
+      "boards": [
+        [
+          0.0,
+          0.0,
+          1278.0,
+          720.0
+        ]
+      ]
+    }
+  ]
+}

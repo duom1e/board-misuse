@@ -1,0 +1,291 @@
+{
+  "description": "Union of prespecified phase/cadence schedules. Same archived Qwen prompt, no output-based keyframe selection.",
+  "frame_manifest_sha256": "b54f99baf742c34c8bc7af44d6e8d514b26015caef3e27c8c8a97febccfe024e",
+  "sets": {
+    "green_pan": {
+      "schedules": {
+        "one_second_a": [
+          2550,
+          2580,
+          2610,
+          2640,
+          2670,
+          2700
+        ],
+        "one_second_b": [
+          2562,
+          2592,
+          2622,
+          2652,
+          2682,
+          2712
+        ],
+        "fast_0p6": [
+          2550,
+          2568,
+          2586,
+          2604,
+          2622,
+          2640,
+          2658,
+          2676,
+          2694,
+          2712
+        ]
+      },
+      "keyframes": [
+        {
+          "frame": 2550,
+          "image": "frames/green_pan/f002550.jpg",
+          "image_sha256": "ef26d29a4ff4795f38e12613e7629c30735d95fb0400737f00b4aa85dcc1b00c"
+        },
+        {
+          "frame": 2562,
+          "image": "frames/green_pan/f002562.jpg",
+          "image_sha256": "54200cea46e470543ffd5d95e8db74f5a4f50d23ebcc2005235f1cf79e7c67d7"
+        },
+        {
+          "frame": 2568,
+          "image": "frames/green_pan/f002568.jpg",
+          "image_sha256": "30ab64876cd419f071c0c50cfec1fb272ba5d43b8bb2d457af5aca25e7fa4655"
+        },
+        {
+          "frame": 2580,
+          "image": "frames/green_pan/f002580.jpg",
+          "image_sha256": "b898ac5a7e0ec20dbcbbffbbbd8f6284deea566419dd4dbd0417e540e4ca17ad"
+        },
+        {
+          "frame": 2586,
+          "image": "frames/green_pan/f002586.jpg",
+          "image_sha256": "3a7880564af7a208bf7f381d86992d32dbf3aefccb04da498c7c2163af7eaa1f"
+        },
+        {
+          "frame": 2592,
+          "image": "frames/green_pan/f002592.jpg",
+          "image_sha256": "bfdace3b4ef38bd25823c1d40a05649a938f3c4758226360b0db9931ed3a587e"
+        },
+        {
+          "frame": 2604,
+          "image": "frames/green_pan/f002604.jpg",
+          "image_sha256": "4ae219cee6ff35eb94c21bf53c87b37c41095f772a3bb3d83f314bb04412c866"
+        },
+        {
+          "frame": 2610,
+          "image": "frames/green_pan/f002610.jpg",
+          "image_sha256": "fd0a9d1748e52de19816a3a21acf850c0485c26203ba7c978779e46fbec599b5"
+        },
+        {
+          "frame": 2622,
+          "image": "frames/green_pan/f002622.jpg",
+          "image_sha256": "a6cf3467114541bae8c6e18e2c6e5f9223f6053878a32ed3cf00626eebb29641"
+        },
+        {
+          "frame": 2640,
+          "image": "frames/green_pan/f002640.jpg",
+          "image_sha256": "316ec6a58ba8e802e1be378945f0d8f40509d2df4a769fd1d04e140f366fbf8f"
+        },
+        {
+          "frame": 2652,
+          "image": "frames/green_pan/f002652.jpg",
+          "image_sha256": "7f17c9087d875928fb6c22b37ff966df9c9f9757bba96036351630af653dccde"
+        },
+        {
+          "frame": 2658,
+          "image": "frames/green_pan/f002658.jpg",
+          "image_sha256": "e313ee29828646385e614d1ef5975ece5a10ff0719d9a15874ed4bc3f60063f7"
+        },
+        {
+          "frame": 2670,
+          "image": "frames/green_pan/f002670.jpg",
+          "image_sha256": "971948875af8740a2d507a5c4993c9b88c2289dca43407aa2df54d12d039e152"
+        },
+        {
+          "frame": 2676,
+          "image": "frames/green_pan/f002676.jpg",
+          "image_sha256": "bd57b0c35a14eb0986afb7223238337df4745da89212485e991e94ff4ea3a15d"
+        },
+        {
+          "frame": 2682,
+          "image": "frames/green_pan/f002682.jpg",
+          "image_sha256": "21be92fe16ea54157e3c83d20ce62860ebd808f075a6afd6fb2fdc0f7bd25255"
+        },
+        {
+          "frame": 2694,
+          "image": "frames/green_pan/f002694.jpg",
+          "image_sha256": "b382fc4b038f1f2e3f644564ddbe9238cb2057851be8bca7b88b171a37688466"
+        },
+        {
+          "frame": 2700,
+          "image": "frames/green_pan/f002700.jpg",
+          "image_sha256": "a96eb4dff877d6affd33735033a42342ffdf2d0ab859a0e02d04c7158b4600fc"
+        },
+        {
+          "frame": 2712,
+          "image": "frames/green_pan/f002712.jpg",
+          "image_sha256": "f2e73d49e0b58d9a258d14da51507a47905f6c6f002c04322d9fbad040a91db2"
+        }
+      ]
+    },
+    "wood_hold_cut": {
+      "schedules": {
+        "one_second_a": [
+          3954,
+          3984,
+          4014,
+          4044,
+          4074,
+          4104,
+          4134,
+          4164
+        ],
+        "one_second_b": [
+          3966,
+          3996,
+          4026,
+          4056,
+          4086,
+          4116,
+          4146,
+          4176
+        ],
+        "fast_0p6": [
+          3954,
+          3972,
+          3990,
+          4008,
+          4026,
+          4044,
+          4062,
+          4080,
+          4098,
+          4116,
+          4134,
+          4152,
+          4170
+        ]
+      },
+      "keyframes": [
+        {
+          "frame": 3954,
+          "image": "frames/wood_hold_cut/f003954.jpg",
+          "image_sha256": "5f42393667fef234bdb50afbdd6b2397a2418f14f43b287ebf092fa3107670b3"
+        },
+        {
+          "frame": 3966,
+          "image": "frames/wood_hold_cut/f003966.jpg",
+          "image_sha256": "432de4400a4cae26fa3e058f25b90dd50f9216d16a879a460f8951618973b3f6"
+        },
+        {
+          "frame": 3972,
+          "image": "frames/wood_hold_cut/f003972.jpg",
+          "image_sha256": "edbf2095d0a6a467a1a120dd0798241db6337c41edf797290bdec44582bc343d"
+        },
+        {
+          "frame": 3984,
+          "image": "frames/wood_hold_cut/f003984.jpg",
+          "image_sha256": "e74df0d326878bedb684c1838ccb6088c694740e6d587a501a0451f8ee3b6d2b"
+        },
+        {
+          "frame": 3990,
+          "image": "frames/wood_hold_cut/f003990.jpg",
+          "image_sha256": "7c6d8bdfbb93b81590ff16267fc744b46f3881858ab6651d5f2f3be3f7e6db99"
+        },
+        {
+          "frame": 3996,
+          "image": "frames/wood_hold_cut/f003996.jpg",
+          "image_sha256": "1feea2bb9cf627fd924ce92cfaec985a6045d0afc41cdc27b208a6df644a1a32"
+        },
+        {
+          "frame": 4008,
+          "image": "frames/wood_hold_cut/f004008.jpg",
+          "image_sha256": "8969c50b35c427c22866a2280daa5b282fb9cd4b63e8e42aea4ee2abaf66be5e"
+        },
+        {
+          "frame": 4014,
+          "image": "frames/wood_hold_cut/f004014.jpg",
+          "image_sha256": "8a59ae3cb40abc58d57f563e7845b8f6407451694991871129658f94e58d2a56"
+        },
+        {
+          "frame": 4026,
+          "image": "frames/wood_hold_cut/f004026.jpg",
+          "image_sha256": "17672fd276762c0a4d8d23519231f716478c61a442240a0ce89e159177eed373"
+        },
+        {
+          "frame": 4044,
+          "image": "frames/wood_hold_cut/f004044.jpg",
+          "image_sha256": "a7ec05b8534f38db94166b928d9dcc69532c1ab2428d90644a21cbfd73aa8206"
+        },
+        {
+          "frame": 4056,
+          "image": "frames/wood_hold_cut/f004056.jpg",
+          "image_sha256": "d9cf1457b929cd2c3ddfeaadffff8005039f21cc27efb558842ce4121ee939da"
+        },
+        {
+          "frame": 4062,
+          "image": "frames/wood_hold_cut/f004062.jpg",
+          "image_sha256": "801e28dbdff4c79313315142a4a6b11cec3528b03336a0b682d20b6644fca13f"
+        },
+        {
+          "frame": 4074,
+          "image": "frames/wood_hold_cut/f004074.jpg",
+          "image_sha256": "9d3361db2c32a0869cc911f392aef63fdc4f4765a9028431d72dfa705941ae0c"
+        },
+        {
+          "frame": 4080,
+          "image": "frames/wood_hold_cut/f004080.jpg",
+          "image_sha256": "dd71a449a0065ccd831e58f30ed43875bc0a5ff2760d999816180a93e0ba2c08"
+        },
+        {
+          "frame": 4086,
+          "image": "frames/wood_hold_cut/f004086.jpg",
+          "image_sha256": "57853dd8ec991263bd884cf6a5728d8dfd8a0466197c5b0f063a5eaea62691ef"
+        },
+        {
+          "frame": 4098,
+          "image": "frames/wood_hold_cut/f004098.jpg",
+          "image_sha256": "0662123063eb6466d0f8db5ef785440f54e220abb605416bd60881c48402fa75"
+        },
+        {
+          "frame": 4104,
+          "image": "frames/wood_hold_cut/f004104.jpg",
+          "image_sha256": "96e86e1934734972b47aa3f5f2784f9e93a8fab9afca6e1c85ea6a687229e2f1"
+        },
+        {
+          "frame": 4116,
+          "image": "frames/wood_hold_cut/f004116.jpg",
+          "image_sha256": "0a4b47a2a11a484a46180fdae502f3d652c116652ceaecbfb6c3b44ca4b84367"
+        },
+        {
+          "frame": 4134,
+          "image": "frames/wood_hold_cut/f004134.jpg",
+          "image_sha256": "1382ee77c0be6491b29160893b21b75bb918d1d9a4f4c004e28cce555cb0c67a"
+        },
+        {
+          "frame": 4146,
+          "image": "frames/wood_hold_cut/f004146.jpg",
+          "image_sha256": "0256aac8720b78b4ce0d78311944791e600973816c5e0427610b2b461f63df3d"
+        },
+        {
+          "frame": 4152,
+          "image": "frames/wood_hold_cut/f004152.jpg",
+          "image_sha256": "d2985c01c2b6e30a744b4c3713b530a1dd3b4a4490ed306b18d77245602563af"
+        },
+        {
+          "frame": 4164,
+          "image": "frames/wood_hold_cut/f004164.jpg",
+          "image_sha256": "094add61e059ae01a226fcc728b468d89cd07ca6a4bd9ae6b4df290b5d1de310"
+        },
+        {
+          "frame": 4170,
+          "image": "frames/wood_hold_cut/f004170.jpg",
+          "image_sha256": "6dcc316402b2c3d584c5c6cd58674ec490c82848f6ad0bb1394651854fcd11a8"
+        },
+        {
+          "frame": 4176,
+          "image": "frames/wood_hold_cut/f004176.jpg",
+          "image_sha256": "5e0cd6b3f2a14681dad6e787f4473ac5abce6c7f6cbbcbdafc8f605765107b20"
+        }
+      ]
+    }
+  }
+}

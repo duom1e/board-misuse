@@ -1,0 +1,14 @@
+{
+  "schema": "board-misuse/low-confidence-mobile-association-v1",
+  "design": "Exploratory comparison on two development sources already reviewed. At the decision for frame t, only detections and video at or before t are visible. Neither ground truth nor post-exit status enters the rule. The emitted box must be a current-frame candidate.",
+  "candidate_score_thresholds": [0.01, 0.05, 0.25],
+  "max_box_image_fraction_exclusive": 0.60,
+  "main_association_iou": 0.50,
+  "sensitivity_association_iou": 0.35,
+  "evaluation_iou": 0.50,
+  "adjacent_required_observations": [2, 3],
+  "gap_diagnostic": "Two observations, up to two 5-Hz sample steps apart. This allows bridging a missed sample but does not emit a historical box.",
+  "registration": "Reuse existing SIFT reciprocal matching and RANSAC similarity fitting with unchanged scene-specific static-feature regions. Compare strict rejection to identity fallback when a transform fails. Manual regions were defined in the previous experiment. Do not use target annotations to find transforms.",
+  "diagnostic_grouping": "Separate all valid positive frames, edge-truncated positives, and confirmed out-of-view frames. No claim of validation or deployment readiness.",
+  "clips": ["mobile_partial", "mobile_pan"]
+}

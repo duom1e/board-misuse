@@ -1,0 +1,13 @@
+{
+  "status": "Exploratory replay of already-reviewed windows and archived model measurements.",
+  "qwen_newness_s": 1.0,
+  "naive_latest_response_retention_s": 1.0,
+  "yolo_conf": 0.25,
+  "min_box_iou_for_support": 0.5,
+  "localization_iou": 0.5,
+  "area_ratio_limit_exclusive": 0.6,
+  "short_side_ratio_limit_exclusive": 0.85,
+  "queue": "One worker, starts only if idle at an archived image's arrival time. Jobs already in flight finish. There is no retry or access to future frames.",
+  "model_inference_runtime": "Previously measured Qwen durations plus separate new serial YOLO measurements. Simulated on native frame timestamps; does not model shared-GPU contention.",
+  "production_scope": "Standalone sandboxed experiment, no project integration."
+}

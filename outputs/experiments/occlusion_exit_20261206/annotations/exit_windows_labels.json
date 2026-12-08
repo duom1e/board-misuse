@@ -1,0 +1,1247 @@
+{
+  "schema": "board-misuse/exit-labels-v1",
+  "development_only": true,
+  "scoring_convention": "Zero-based source frame times. At ~5 Hz. Visibility and image-edge truncation are separate from physical presence. Do not score uncertain rows. Bboxes are visible, approximate and optional.",
+  "cases": [
+    {
+      "id": "mobile_pan",
+      "source": "待导入视频/厨房江湖绝技，看大厨秀刀工，切土豆丝。从削皮的到切丝一气呵成 [BV1nm4y1Z7qs].mp4",
+      "video_id": "BV1nm4y1Z7qs",
+      "source_sha256": "88157b0758390eef4ef224274ff01d03ed9b6c8a5b3347dfb5b2b530e9a3e1b1",
+      "width": 640,
+      "height": 360,
+      "source_frame_count": 2715,
+      "fps": 30.0,
+      "step_frames": 6,
+      "suggested_keyframes": [
+        2562,
+        2586,
+        2592,
+        2598,
+        2604,
+        2610,
+        2640,
+        2646,
+        2647,
+        2648,
+        2649,
+        2652,
+        2714
+      ],
+      "labels": [
+        {
+          "frame": 2544,
+          "time_s": 84.8,
+          "state": "present",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": null,
+          "reference_quality": null,
+          "note": null,
+          "decoded_bgr_sha256": "48ab878d10a8bdeaebbfd18f7672a24b0ca350a53b877ed048805f2becd3c628"
+        },
+        {
+          "frame": 2550,
+          "time_s": 85.0,
+          "state": "present",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": null,
+          "reference_quality": null,
+          "note": null,
+          "decoded_bgr_sha256": "76cbc6ecf7e121d62aa41916fb600570a187bf38b0cbd8cdbc1655179ef85000"
+        },
+        {
+          "frame": 2556,
+          "time_s": 85.2,
+          "state": "present",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": null,
+          "reference_quality": null,
+          "note": null,
+          "decoded_bgr_sha256": "3a9d308b239f61dec7ae0a240da77b28516c6ec738880ee553b37f1a23a17fc5"
+        },
+        {
+          "frame": 2562,
+          "time_s": 85.4,
+          "state": "present",
+          "visible_bounding_box_xyxy": [
+            231,
+            102,
+            570,
+            360
+          ],
+          "edge_truncation": "bottom",
+          "reference_quality": "approximate",
+          "note": null,
+          "decoded_bgr_sha256": "fb777036a20ee4fed2abfa7a7e68a99605703a89303b97380d10eecc53d13ffd"
+        },
+        {
+          "frame": 2568,
+          "time_s": 85.6,
+          "state": "present",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": null,
+          "reference_quality": null,
+          "note": null,
+          "decoded_bgr_sha256": "dd3ca207097798bbc84b084e63d8dd7dc04549c32feaeca76b5aa5d812dec5bf"
+        },
+        {
+          "frame": 2574,
+          "time_s": 85.8,
+          "state": "present",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": null,
+          "reference_quality": null,
+          "note": null,
+          "decoded_bgr_sha256": "647d9a50071545e3e68ced03e4b4e3302a3228571635d4ca1a9cec31d479e2ed"
+        },
+        {
+          "frame": 2580,
+          "time_s": 86.0,
+          "state": "present",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": null,
+          "reference_quality": null,
+          "note": null,
+          "decoded_bgr_sha256": "923e1bb0464991316650561ce042a0fd8f6d1497119435d4650eaa390182d9ef"
+        },
+        {
+          "frame": 2586,
+          "time_s": 86.2,
+          "state": "present",
+          "visible_bounding_box_xyxy": [
+            252,
+            99,
+            568,
+            360
+          ],
+          "edge_truncation": "bottom",
+          "reference_quality": "approximate",
+          "note": null,
+          "decoded_bgr_sha256": "c9fdbf3bc10f031f69b16e72ef1de49c544b4832aa0d7b8fe7e3d7f0cf43d3d1"
+        },
+        {
+          "frame": 2592,
+          "time_s": 86.4,
+          "state": "present",
+          "visible_bounding_box_xyxy": [
+            206,
+            96,
+            550,
+            355
+          ],
+          "edge_truncation": null,
+          "reference_quality": "approximate",
+          "note": null,
+          "decoded_bgr_sha256": "ba903154fb20c93a061e0342509da8734adf7c89c12fcf7452e24bea73a76c87"
+        },
+        {
+          "frame": 2598,
+          "time_s": 86.6,
+          "state": "present",
+          "visible_bounding_box_xyxy": [
+            194,
+            65,
+            559,
+            351
+          ],
+          "edge_truncation": null,
+          "reference_quality": "approximate",
+          "note": null,
+          "decoded_bgr_sha256": "7eab84a7f05bff99e9950226e25e0eb1c4d915a0edf74a7025dc6971a87629ab"
+        },
+        {
+          "frame": 2604,
+          "time_s": 86.8,
+          "state": "present",
+          "visible_bounding_box_xyxy": [
+            147,
+            0,
+            587,
+            356
+          ],
+          "edge_truncation": null,
+          "reference_quality": "approximate",
+          "note": null,
+          "decoded_bgr_sha256": "3d5b09d7696b7d370b7e0cd4a9edf55d4cc087dea1aaeeffdf27c0e639dfbac5"
+        },
+        {
+          "frame": 2610,
+          "time_s": 87.0,
+          "state": "present",
+          "visible_bounding_box_xyxy": [
+            114,
+            0,
+            640,
+            360
+          ],
+          "edge_truncation": "multiple",
+          "reference_quality": "approximate",
+          "note": null,
+          "decoded_bgr_sha256": "1e9e1677192f7f7a1ad7156d22c07ac9d1d7fe4cdfd5444956b7539c5fe912d7"
+        },
+        {
+          "frame": 2616,
+          "time_s": 87.2,
+          "state": "present",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": "multiple",
+          "reference_quality": null,
+          "note": null,
+          "decoded_bgr_sha256": "6fb99a954c78f100ce0366b51b3c31b0935554ab48e49dffbed409f0a36581e2"
+        },
+        {
+          "frame": 2622,
+          "time_s": 87.4,
+          "state": "present",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": "multiple",
+          "reference_quality": null,
+          "note": null,
+          "decoded_bgr_sha256": "e1259068cea7eb6fcd2b460238102026cfb20640b4bbeab3d7d4a43fc21a90e4"
+        },
+        {
+          "frame": 2628,
+          "time_s": 87.6,
+          "state": "present",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": "multiple",
+          "reference_quality": null,
+          "note": null,
+          "decoded_bgr_sha256": "bfc98f0143b78c306f5693273a26798d89e677b25b68764d9157571431d07715"
+        },
+        {
+          "frame": 2634,
+          "time_s": 87.8,
+          "state": "present",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": "multiple",
+          "reference_quality": null,
+          "note": null,
+          "decoded_bgr_sha256": "c54134aad94e9498afdbc4ad677189a64d5adb242c40decc1b6745c605380a6e"
+        },
+        {
+          "frame": 2640,
+          "time_s": 88.0,
+          "state": "present",
+          "visible_bounding_box_xyxy": [
+            263,
+            0,
+            640,
+            360
+          ],
+          "edge_truncation": "multiple",
+          "reference_quality": "approximate",
+          "note": "Rightmost board body still obvious during sweep.",
+          "decoded_bgr_sha256": "0e2e6294655f40a9658ceb2a0b4f124cc94526127e90903c8c04fcd3d083cd6f"
+        },
+        {
+          "frame": 2646,
+          "time_s": 88.2,
+          "state": "present",
+          "visible_bounding_box_xyxy": [
+            574,
+            153,
+            640,
+            360
+          ],
+          "edge_truncation": "right",
+          "reference_quality": "approximate",
+          "note": "Thin green right-edge remainder, motion blur; presence only.",
+          "decoded_bgr_sha256": "12ea75ddd787f216ec687fdabbb4a2efaa3630c6faf2abfff367ed92fc18c3b9"
+        },
+        {
+          "frame": 2652,
+          "time_s": 88.4,
+          "state": "out_of_view",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": null,
+          "reference_quality": null,
+          "note": null,
+          "decoded_bgr_sha256": "12c78674f5d6f5ca6fd10f41dc6ce3aac79df1156ce6967b8bb8f9509f26f7cc"
+        },
+        {
+          "frame": 2658,
+          "time_s": 88.6,
+          "state": "out_of_view",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": null,
+          "reference_quality": null,
+          "note": null,
+          "decoded_bgr_sha256": "cede480b69a9525698200c538bfb50d4a9eb1ab1c956aa643b44f5e3916b19e0"
+        },
+        {
+          "frame": 2664,
+          "time_s": 88.8,
+          "state": "out_of_view",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": null,
+          "reference_quality": null,
+          "note": null,
+          "decoded_bgr_sha256": "5c8e6f16382c0b3999d4c621da7afe758d85ed7c5d16b9456acd4279cd1e81f5"
+        },
+        {
+          "frame": 2670,
+          "time_s": 89.0,
+          "state": "out_of_view",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": null,
+          "reference_quality": null,
+          "note": null,
+          "decoded_bgr_sha256": "494c470b504a7eda58798d257798589b909808602592773761500289077a05a5"
+        },
+        {
+          "frame": 2676,
+          "time_s": 89.2,
+          "state": "out_of_view",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": null,
+          "reference_quality": null,
+          "note": null,
+          "decoded_bgr_sha256": "38893fcc117c175ed8eeb2ef51cab42f75e59feadb38b615e301cb044f11f4e5"
+        },
+        {
+          "frame": 2682,
+          "time_s": 89.4,
+          "state": "out_of_view",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": null,
+          "reference_quality": null,
+          "note": null,
+          "decoded_bgr_sha256": "addc545ed7dc13fec097ff52229400a3b49de6a98fb62110739cdcef538fe16d"
+        },
+        {
+          "frame": 2688,
+          "time_s": 89.6,
+          "state": "out_of_view",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": null,
+          "reference_quality": null,
+          "note": null,
+          "decoded_bgr_sha256": "9e292fec0a2bc8227e446bb682dd8070a2b8246dd9df172552053681d4e15f98"
+        },
+        {
+          "frame": 2694,
+          "time_s": 89.8,
+          "state": "out_of_view",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": null,
+          "reference_quality": null,
+          "note": null,
+          "decoded_bgr_sha256": "30046381dabaa7444c335ccf60390f09d499272905a4b8eb1802b8a5d7697129"
+        },
+        {
+          "frame": 2700,
+          "time_s": 90.0,
+          "state": "out_of_view",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": null,
+          "reference_quality": null,
+          "note": null,
+          "decoded_bgr_sha256": "a7db6f13886a36ebbcdb8f3931240aa70eece3ea7fed7e7bd1c8548a3247552f"
+        },
+        {
+          "frame": 2706,
+          "time_s": 90.2,
+          "state": "out_of_view",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": null,
+          "reference_quality": null,
+          "note": null,
+          "decoded_bgr_sha256": "b2e86f6591af35734a9fd9a2322abe83485bc5dc2d3a75ae4ffeea8833cd8387"
+        },
+        {
+          "frame": 2712,
+          "time_s": 90.4,
+          "state": "out_of_view",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": null,
+          "reference_quality": null,
+          "note": null,
+          "decoded_bgr_sha256": "ed70bb15b95cfed64c3b9ffbe90c6e5fc710b0ac1f28ef8e2185570164ca8046"
+        }
+      ],
+      "boundary": {
+        "last_certain_present": 2647,
+        "uncertain_blur": [
+          2648,
+          2648
+        ],
+        "first_certain_out_of_view": 2649,
+        "verified_through": 2714,
+        "returned_within_video": false
+      },
+      "evidence": [
+        "green_samples.jpg",
+        "green_pan_precise.jpg",
+        "green_anchor_coords.jpg"
+      ],
+      "annotation_note": "Continuous away pan. Partial yellow food and hand occlusion with additional view cropping. Source ends at F2714, no return in this video. No physical removal claim.",
+      "state_counts": {
+        "present": 18,
+        "out_of_view": 11
+      }
+    },
+    {
+      "id": "mobile_hard_cut",
+      "source": "待导入视频/日常第一视角厨房 [BV1UALG6XEPE].mp4",
+      "video_id": "BV1UALG6XEPE",
+      "source_sha256": "7441ceef49b2b058771c2316aba15ebf4f318bd1ef650e9df36e13bbd0345298",
+      "width": 852,
+      "height": 480,
+      "source_frame_count": 14375,
+      "fps": 30.0,
+      "step_frames": 6,
+      "suggested_keyframes": [
+        4116,
+        4122,
+        4128,
+        4134,
+        4138,
+        4139,
+        4140,
+        4146,
+        4194
+      ],
+      "labels": [
+        {
+          "frame": 4080,
+          "time_s": 136.0,
+          "state": "present",
+          "visible_bounding_box_xyxy": [
+            231,
+            65,
+            641,
+            441
+          ],
+          "edge_truncation": null,
+          "reference_quality": "approximate",
+          "note": null,
+          "decoded_bgr_sha256": "e51f9ae6a8f0f77bf14d98aa7afb9809352596e458a1c0aeda5983bf33613bc0"
+        },
+        {
+          "frame": 4086,
+          "time_s": 136.2,
+          "state": "present",
+          "visible_bounding_box_xyxy": [
+            203,
+            69,
+            617,
+            457
+          ],
+          "edge_truncation": null,
+          "reference_quality": "approximate",
+          "note": null,
+          "decoded_bgr_sha256": "feb6bfbab60dbc26d2820c1990304a1861de9a3cc547984ea6ecf752ecd29141"
+        },
+        {
+          "frame": 4092,
+          "time_s": 136.4,
+          "state": "present",
+          "visible_bounding_box_xyxy": [
+            91,
+            78,
+            498,
+            445
+          ],
+          "edge_truncation": null,
+          "reference_quality": "approximate",
+          "note": null,
+          "decoded_bgr_sha256": "2c953d59f6a64ebb711aa861259933c0297d159739fcd7bb64fe792e1a633d12"
+        },
+        {
+          "frame": 4098,
+          "time_s": 136.6,
+          "state": "present",
+          "visible_bounding_box_xyxy": [
+            0,
+            103,
+            369,
+            410
+          ],
+          "edge_truncation": "left",
+          "reference_quality": "approximate",
+          "note": null,
+          "decoded_bgr_sha256": "7525625a315781689c4f7e7d5d4756e20551f5f73919f47dcd422eae0f81e599"
+        },
+        {
+          "frame": 4104,
+          "time_s": 136.8,
+          "state": "present",
+          "visible_bounding_box_xyxy": [
+            0,
+            145,
+            301,
+            424
+          ],
+          "edge_truncation": "left",
+          "reference_quality": "approximate",
+          "note": null,
+          "decoded_bgr_sha256": "46ffb5195c521819dc275e6cc02f86decad8fe0c33b03c3a6e858a2eee786157"
+        },
+        {
+          "frame": 4110,
+          "time_s": 137.0,
+          "state": "present",
+          "visible_bounding_box_xyxy": [
+            0,
+            169,
+            285,
+            445
+          ],
+          "edge_truncation": "left",
+          "reference_quality": "approximate",
+          "note": null,
+          "decoded_bgr_sha256": "e7876c4abb58222bc367d31540ef8b53243f32206db459dfa51469702319501f"
+        },
+        {
+          "frame": 4116,
+          "time_s": 137.2,
+          "state": "present",
+          "visible_bounding_box_xyxy": [
+            0,
+            151,
+            307,
+            437
+          ],
+          "edge_truncation": "left",
+          "reference_quality": "approximate",
+          "note": null,
+          "decoded_bgr_sha256": "2d6a1d18520ff96d0dd6d12aa5578f09559e715350ef526693e64195c7f4798d"
+        },
+        {
+          "frame": 4122,
+          "time_s": 137.4,
+          "state": "present",
+          "visible_bounding_box_xyxy": [
+            40,
+            115,
+            382,
+            450
+          ],
+          "edge_truncation": null,
+          "reference_quality": "approximate",
+          "note": null,
+          "decoded_bgr_sha256": "f19a3f46ab651932835efd7d48fc32662504cbac40c2d44b412f747af9a11321"
+        },
+        {
+          "frame": 4128,
+          "time_s": 137.6,
+          "state": "present",
+          "visible_bounding_box_xyxy": [
+            129,
+            84,
+            514,
+            412
+          ],
+          "edge_truncation": null,
+          "reference_quality": "approximate",
+          "note": null,
+          "decoded_bgr_sha256": "e0d90f123015a263cf3e050f63334c0376dc95b5914fc69984c6e56769a250e9"
+        },
+        {
+          "frame": 4134,
+          "time_s": 137.8,
+          "state": "present",
+          "visible_bounding_box_xyxy": [
+            295,
+            86,
+            677,
+            432
+          ],
+          "edge_truncation": null,
+          "reference_quality": "approximate",
+          "note": null,
+          "decoded_bgr_sha256": "3b89472b7df8c6437f0b81272a0c3bbfc47ca4bc264f6bdbf473356ec6a57cb2"
+        },
+        {
+          "frame": 4140,
+          "time_s": 138.0,
+          "state": "absent_after_cut",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": null,
+          "reference_quality": null,
+          "note": "Stove pots and utensils after the cut.",
+          "decoded_bgr_sha256": "f88da7022e82deb8c60bcac6468f2d7875fc7a08ec463bbcb4fa47fb7d26834b"
+        },
+        {
+          "frame": 4146,
+          "time_s": 138.2,
+          "state": "absent_after_cut",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": null,
+          "reference_quality": null,
+          "note": "Stove pots and utensils after the cut.",
+          "decoded_bgr_sha256": "1afceae8028e7c2c9320c8596bb5fafe259a5d6c2979cfd9e0f8eca669a974d8"
+        },
+        {
+          "frame": 4152,
+          "time_s": 138.4,
+          "state": "absent_after_cut",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": null,
+          "reference_quality": null,
+          "note": "Stove pots and utensils after the cut.",
+          "decoded_bgr_sha256": "2f2031205c1479cda403912e6f4bb7483580fd9d1970de59ae0b7a761b7100c1"
+        },
+        {
+          "frame": 4158,
+          "time_s": 138.6,
+          "state": "absent_after_cut",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": null,
+          "reference_quality": null,
+          "note": "Stove pots and utensils after the cut.",
+          "decoded_bgr_sha256": "4d276990725180b22f2470ad95410fc5d12c6eab8b4a0a0ff387a7570506a91b"
+        },
+        {
+          "frame": 4164,
+          "time_s": 138.8,
+          "state": "absent_after_cut",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": null,
+          "reference_quality": null,
+          "note": "Stove pots and utensils after the cut.",
+          "decoded_bgr_sha256": "5ce21cb7b0ab9f4403196b977fd7b56ff1d4b7493e274d13e1a11feef24eb117"
+        },
+        {
+          "frame": 4170,
+          "time_s": 139.0,
+          "state": "absent_after_cut",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": null,
+          "reference_quality": null,
+          "note": "Stove pots and utensils after the cut.",
+          "decoded_bgr_sha256": "4012e3733f5eafa5061dfb95ca6d33dfff571689ff5ad0533ad03f4fc6e3e8a5"
+        },
+        {
+          "frame": 4176,
+          "time_s": 139.2,
+          "state": "absent_after_cut",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": null,
+          "reference_quality": null,
+          "note": "Stove pots and utensils after the cut.",
+          "decoded_bgr_sha256": "421af16e993af76ea650a5d8548df2e704acdd0eaae030d01a27e757693ac204"
+        },
+        {
+          "frame": 4182,
+          "time_s": 139.4,
+          "state": "absent_after_cut",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": null,
+          "reference_quality": null,
+          "note": "Stove pots and utensils after the cut.",
+          "decoded_bgr_sha256": "3c1dda5a9e14b6bcd4281e65f7c14cd8d276f67ead4ad5f735dbf14919879148"
+        },
+        {
+          "frame": 4188,
+          "time_s": 139.6,
+          "state": "absent_after_cut",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": null,
+          "reference_quality": null,
+          "note": "Stove pots and utensils after the cut.",
+          "decoded_bgr_sha256": "ad4800569f99b8599e27bb7180963b804817292d3c3d19bcb9003e179d8a286e"
+        },
+        {
+          "frame": 4194,
+          "time_s": 139.8,
+          "state": "absent_after_cut",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": null,
+          "reference_quality": null,
+          "note": "Stove pots and utensils after the cut.",
+          "decoded_bgr_sha256": "625789601d02f7c974d05a50183d13dc4ead90327d85e984c5fb354d5c8766a5"
+        }
+      ],
+      "boundary": {
+        "previous_shot_last_frame": 4138,
+        "next_shot_first_frame": 4139,
+        "first_scorable_no_board": 4140
+      },
+      "evidence": [
+        "wood_cut.jpg",
+        "wood_precise.jpg"
+      ],
+      "annotation_note": "Definite one-frame hard cut from board station to a separate stovetop. The sample window ends before a later editorial cut.",
+      "state_counts": {
+        "present": 10,
+        "absent_after_cut": 10
+      }
+    },
+    {
+      "id": "mobile_pan_return",
+      "source": "待导入视频/二十多年刀工的师傅切顺德鱼生   片片薄如蝉翼 [BV1wS4y1T78o].mp4",
+      "video_id": "BV1wS4y1T78o",
+      "source_sha256": "6097c02ad31d97bd72c1b689d354a361672d280be8ba826f8aa024c37a234940",
+      "width": 640,
+      "height": 360,
+      "source_frame_count": 2608,
+      "fps": 30.0,
+      "step_frames": 6,
+      "suggested_keyframes": [
+        2274,
+        2286,
+        2298,
+        2304,
+        2313,
+        2316,
+        2318,
+        2322,
+        2400,
+        2406,
+        2409,
+        2412,
+        2418
+      ],
+      "labels": [
+        {
+          "frame": 2274,
+          "time_s": 75.8,
+          "state": "present",
+          "visible_bounding_box_xyxy": [
+            0,
+            0,
+            255,
+            360
+          ],
+          "edge_truncation": "left",
+          "reference_quality": "approximate",
+          "note": null,
+          "decoded_bgr_sha256": "6f81d59857b3def157b57572ce8c4c1cc45d00083c3782753695ace2a2cf8574"
+        },
+        {
+          "frame": 2280,
+          "time_s": 76.0,
+          "state": "present",
+          "visible_bounding_box_xyxy": [
+            0,
+            8,
+            204,
+            360
+          ],
+          "edge_truncation": "left",
+          "reference_quality": "approximate",
+          "note": null,
+          "decoded_bgr_sha256": "4aa6f63eb23f919fd4927b8ca5551464846949c6d6ad7c64dbfe2ba07e61901f"
+        },
+        {
+          "frame": 2286,
+          "time_s": 76.2,
+          "state": "present",
+          "visible_bounding_box_xyxy": [
+            0,
+            0,
+            156,
+            360
+          ],
+          "edge_truncation": "left",
+          "reference_quality": "approximate",
+          "note": null,
+          "decoded_bgr_sha256": "5effa77acf9901a80cded43efeda5ae97afb0b7da1f850dac1db4ce47dd84008"
+        },
+        {
+          "frame": 2292,
+          "time_s": 76.4,
+          "state": "present",
+          "visible_bounding_box_xyxy": [
+            0,
+            0,
+            124,
+            360
+          ],
+          "edge_truncation": "left",
+          "reference_quality": "approximate",
+          "note": null,
+          "decoded_bgr_sha256": "bc60e09e7cbc08d2db75094da418c21c3dd5d3a9054facf3721ed4dc0a4087ec"
+        },
+        {
+          "frame": 2298,
+          "time_s": 76.6,
+          "state": "present",
+          "visible_bounding_box_xyxy": [
+            0,
+            0,
+            104,
+            360
+          ],
+          "edge_truncation": "left",
+          "reference_quality": "approximate",
+          "note": null,
+          "decoded_bgr_sha256": "649f9888d80ed1be48ba35a26f8f38acbc71d69db8b93e341cbda597f698207a"
+        },
+        {
+          "frame": 2304,
+          "time_s": 76.8,
+          "state": "present",
+          "visible_bounding_box_xyxy": [
+            0,
+            0,
+            73,
+            355
+          ],
+          "edge_truncation": "left",
+          "reference_quality": "approximate",
+          "note": null,
+          "decoded_bgr_sha256": "04d6b3a23de70712559a17d855fad786f4f95be35ff0d4e50894824c3fd99396"
+        },
+        {
+          "frame": 2310,
+          "time_s": 77.0,
+          "state": "present",
+          "visible_bounding_box_xyxy": [
+            0,
+            30,
+            52,
+            330
+          ],
+          "edge_truncation": "left",
+          "reference_quality": "approximate",
+          "note": null,
+          "decoded_bgr_sha256": "210127f98e1a46586f5ee4982d196e8efefa790dd1a02c0e730855811158a664"
+        },
+        {
+          "frame": 2316,
+          "time_s": 77.2,
+          "state": "uncertain",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": null,
+          "reference_quality": null,
+          "note": "Tray remains centered; only edge ambiguity.",
+          "decoded_bgr_sha256": "9487dc1eecccdf37d5579991b9b75b252a80962a1289bb8d7751629a96c35b61"
+        },
+        {
+          "frame": 2322,
+          "time_s": 77.4,
+          "state": "out_of_view",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": null,
+          "reference_quality": null,
+          "note": null,
+          "decoded_bgr_sha256": "e7da468176df7de909fec1205101259dd9bbb81adc8f5636e3fde59cc5bf5425"
+        },
+        {
+          "frame": 2328,
+          "time_s": 77.6,
+          "state": "out_of_view",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": null,
+          "reference_quality": null,
+          "note": null,
+          "decoded_bgr_sha256": "80222bf2bb226716a3c7879bb2c16a8ac16bba2280e7e461704f99ce101ba627"
+        },
+        {
+          "frame": 2334,
+          "time_s": 77.8,
+          "state": "out_of_view",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": null,
+          "reference_quality": null,
+          "note": null,
+          "decoded_bgr_sha256": "65ee444d8ac9147a64c4835759bdcce6a44185dae6325968418075d19a265233"
+        },
+        {
+          "frame": 2340,
+          "time_s": 78.0,
+          "state": "out_of_view",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": null,
+          "reference_quality": null,
+          "note": null,
+          "decoded_bgr_sha256": "4ddce6536d06818b91ef4615e56ecea33a515c3955526c9ba404ab77272b3a0e"
+        },
+        {
+          "frame": 2346,
+          "time_s": 78.2,
+          "state": "out_of_view",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": null,
+          "reference_quality": null,
+          "note": null,
+          "decoded_bgr_sha256": "90a38b34cfdf1e4291873872e1058165327062791fb3bb41985a2f7023c1d1e7"
+        },
+        {
+          "frame": 2352,
+          "time_s": 78.4,
+          "state": "out_of_view",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": null,
+          "reference_quality": null,
+          "note": null,
+          "decoded_bgr_sha256": "5c09c8c02c7b8f0287d687370bc0fd61c844922e6e3999c1b29abb8bae959cec"
+        },
+        {
+          "frame": 2358,
+          "time_s": 78.6,
+          "state": "out_of_view",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": null,
+          "reference_quality": null,
+          "note": null,
+          "decoded_bgr_sha256": "1f0759f7251f8332275a45f2756f20384795256042fd8176b635f270d9e5898e"
+        },
+        {
+          "frame": 2364,
+          "time_s": 78.8,
+          "state": "out_of_view",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": null,
+          "reference_quality": null,
+          "note": null,
+          "decoded_bgr_sha256": "84b6e92ff04acd8b950242c340485e1eb8a60c520ba771c7f31ac0d703a5088f"
+        },
+        {
+          "frame": 2370,
+          "time_s": 79.0,
+          "state": "out_of_view",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": null,
+          "reference_quality": null,
+          "note": null,
+          "decoded_bgr_sha256": "d4ad62c04f638b483b5d141eccc6e4dc45f636d6d3799146b95b991a443b33cc"
+        },
+        {
+          "frame": 2376,
+          "time_s": 79.2,
+          "state": "out_of_view",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": null,
+          "reference_quality": null,
+          "note": null,
+          "decoded_bgr_sha256": "718e0fddd2885c2f370e14f8fe119541ba750f1338c473914a855329474e5759"
+        },
+        {
+          "frame": 2382,
+          "time_s": 79.4,
+          "state": "out_of_view",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": null,
+          "reference_quality": null,
+          "note": null,
+          "decoded_bgr_sha256": "b7ead5837c200f8ca5e0f2a4ff4625901b7cd2fd6543318553ee55a1a643d077"
+        },
+        {
+          "frame": 2388,
+          "time_s": 79.6,
+          "state": "out_of_view",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": null,
+          "reference_quality": null,
+          "note": null,
+          "decoded_bgr_sha256": "3b00b861ba469d84702419e56dd88746d51c0e8345a79481b35bdc60ac87f32d"
+        },
+        {
+          "frame": 2394,
+          "time_s": 79.8,
+          "state": "out_of_view",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": null,
+          "reference_quality": null,
+          "note": null,
+          "decoded_bgr_sha256": "e28c5d1b559e6c45cc799d18d6017a9aa7b0cb7e7ffdd712d678a33a797d95bd"
+        },
+        {
+          "frame": 2400,
+          "time_s": 80.0,
+          "state": "out_of_view",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": null,
+          "reference_quality": null,
+          "note": null,
+          "decoded_bgr_sha256": "33688a61cdeef6ef43f11660c496d1178cc5bf48285d6ece61f49f1b72c88d6a"
+        },
+        {
+          "frame": 2406,
+          "time_s": 80.2,
+          "state": "uncertain",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": null,
+          "reference_quality": null,
+          "note": "Tray remains centered; only edge ambiguity.",
+          "decoded_bgr_sha256": "d918f0464adad40e6bc6fec2fc9bf37cf349934dc2287dbf01b5d71b76095acf"
+        },
+        {
+          "frame": 2412,
+          "time_s": 80.4,
+          "state": "present",
+          "visible_bounding_box_xyxy": [
+            0,
+            105,
+            45,
+            340
+          ],
+          "edge_truncation": "left",
+          "reference_quality": "approximate",
+          "note": "Thin brown curved board edge returns as the camera pulls back.",
+          "decoded_bgr_sha256": "92075a953dc2cb0168b8b63b557defa3ce12f0e5eca4f292b5f4986073064ee6"
+        },
+        {
+          "frame": 2418,
+          "time_s": 80.6,
+          "state": "present",
+          "visible_bounding_box_xyxy": [
+            0,
+            70,
+            60,
+            360
+          ],
+          "edge_truncation": "left",
+          "reference_quality": "approximate",
+          "note": "Thin brown curved board edge returns as the camera pulls back.",
+          "decoded_bgr_sha256": "9bc9ce9d9d6a01bcbdebdfdc5fa7fd72d2f142f9b64b7d5e35f44f093d1a3101"
+        }
+      ],
+      "boundary": {
+        "last_certain_present_before_pan": 2313,
+        "uncertain_exit": [
+          2314,
+          2317
+        ],
+        "first_certain_out_of_view": 2318,
+        "uncertain_return": [
+          2403,
+          2408
+        ],
+        "first_certain_reentry": 2409
+      },
+      "evidence": [
+        "fish_switch.jpg",
+        "fish_samples.jpg",
+        "fish_pan_precise.jpg",
+        "fish_anchor_coords.jpg",
+        "fish_return.jpg"
+      ],
+      "annotation_note": "One continuous tray shot after an earlier dissolve. Steel tray and fish remain the same as the camera first closes in and then pulls back. The returned board is only a thin visible edge, not a full-board reacquisition. The next dissolve after this scoring window changes the scene.",
+      "state_counts": {
+        "present": 9,
+        "uncertain": 2,
+        "out_of_view": 14
+      }
+    },
+    {
+      "id": "dissolve_bowl",
+      "source": "待导入视频/厨师长介绍朋友应聘头墩，张口就要6660的高薪，切完菜后老板服了 [BV1Ld4y1U7v9].mp4",
+      "video_id": "BV1Ld4y1U7v9",
+      "source_sha256": "c922021129df696eb5efb603c753350e20c2c056c49f0a14a21f78f6642a241a",
+      "width": 1280,
+      "height": 720,
+      "source_frame_count": 2788,
+      "fps": 29.99400119976005,
+      "step_frames": 6,
+      "suggested_keyframes": [
+        2394,
+        2400,
+        2406,
+        2408,
+        2412,
+        2414,
+        2418,
+        2448
+      ],
+      "labels": [
+        {
+          "frame": 2364,
+          "time_s": 78.81576,
+          "state": "present",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": "multiple",
+          "reference_quality": null,
+          "note": null,
+          "decoded_bgr_sha256": "574ac63d57d380768f0926f4b1041e53fe274e1a19dddc45f04eb4c09859c37f"
+        },
+        {
+          "frame": 2370,
+          "time_s": 79.0158,
+          "state": "present",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": "multiple",
+          "reference_quality": null,
+          "note": null,
+          "decoded_bgr_sha256": "d5f824d01ef3f9b3ff4b9629e8445eb0c3067b8f0c8b4741e759462216502470"
+        },
+        {
+          "frame": 2376,
+          "time_s": 79.21584,
+          "state": "present",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": "multiple",
+          "reference_quality": null,
+          "note": null,
+          "decoded_bgr_sha256": "39d9403c705ea0accf897feed1221c478d092fdf1752c3d6b54e0c1b8f1a9bf2"
+        },
+        {
+          "frame": 2382,
+          "time_s": 79.41588,
+          "state": "present",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": "multiple",
+          "reference_quality": null,
+          "note": null,
+          "decoded_bgr_sha256": "f54cb1cdf414a978c082b0a50db6dab876f320862334af60cc98e08b50409683"
+        },
+        {
+          "frame": 2388,
+          "time_s": 79.61592,
+          "state": "present",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": "multiple",
+          "reference_quality": null,
+          "note": null,
+          "decoded_bgr_sha256": "f1917c0d8a037a41bb77d97aa425dad8b69b99427366d513572a10aeb64a1462"
+        },
+        {
+          "frame": 2394,
+          "time_s": 79.81596,
+          "state": "present",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": "multiple",
+          "reference_quality": null,
+          "note": null,
+          "decoded_bgr_sha256": "2af40bfaf9f567ee16b6731f9ec98254cd0af7d110d0953c7ee0526e01f86295"
+        },
+        {
+          "frame": 2400,
+          "time_s": 80.016,
+          "state": "present",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": "multiple",
+          "reference_quality": null,
+          "note": null,
+          "decoded_bgr_sha256": "f1c62cb040ee38973f9a190a7a6cd3dba3e4337f85809b44571fac502528e0c9"
+        },
+        {
+          "frame": 2406,
+          "time_s": 80.21604,
+          "state": "uncertain",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": null,
+          "reference_quality": null,
+          "note": "Board and bowl dissolve; unscored.",
+          "decoded_bgr_sha256": "b76226b3e2816b5ab78be73f19da73f05da09f8ed05b553de49f0ceafb7b4dcd"
+        },
+        {
+          "frame": 2412,
+          "time_s": 80.41608,
+          "state": "uncertain",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": null,
+          "reference_quality": null,
+          "note": "Board and bowl dissolve; unscored.",
+          "decoded_bgr_sha256": "3d7724636bf3c6e2c9b1762d670a7dd30eec07c0fbad9dfffa5b139845a239c0"
+        },
+        {
+          "frame": 2418,
+          "time_s": 80.61612,
+          "state": "absent_after_dissolve",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": null,
+          "reference_quality": null,
+          "note": null,
+          "decoded_bgr_sha256": "4403366694d868795b90bb29275ae33997732d15fc3ae482f4494f6d5eefa538"
+        },
+        {
+          "frame": 2424,
+          "time_s": 80.81616,
+          "state": "absent_after_dissolve",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": null,
+          "reference_quality": null,
+          "note": null,
+          "decoded_bgr_sha256": "472033fd181dfc2b8992c4ebc3f0036534969ed61d8c97beee6398a4e54691ee"
+        },
+        {
+          "frame": 2430,
+          "time_s": 81.0162,
+          "state": "absent_after_dissolve",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": null,
+          "reference_quality": null,
+          "note": null,
+          "decoded_bgr_sha256": "ba55b3d3e1089b6f5ac63b6f781cb55d353dc224ff2ca655eb126f70d4d39d46"
+        },
+        {
+          "frame": 2436,
+          "time_s": 81.21624,
+          "state": "absent_after_dissolve",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": null,
+          "reference_quality": null,
+          "note": null,
+          "decoded_bgr_sha256": "2e19a469322f849d3e683a9ec653663b28fab572f46fac1dcaa28ef875fae8e5"
+        },
+        {
+          "frame": 2442,
+          "time_s": 81.41628,
+          "state": "absent_after_dissolve",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": null,
+          "reference_quality": null,
+          "note": null,
+          "decoded_bgr_sha256": "dccbcdb9c78d1b88867a116561ef709178c76bcc4439d5142baf912b8e1c14bd"
+        },
+        {
+          "frame": 2448,
+          "time_s": 81.61632,
+          "state": "absent_after_dissolve",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": null,
+          "reference_quality": null,
+          "note": null,
+          "decoded_bgr_sha256": "7af16f5c8501b18d8c482f5f34647cfa6d858e0a7b9196003535ec761cfa5911"
+        },
+        {
+          "frame": 2454,
+          "time_s": 81.81636,
+          "state": "absent_after_dissolve",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": null,
+          "reference_quality": null,
+          "note": null,
+          "decoded_bgr_sha256": "99cd5946b509f7a8a3f511048ae45a3d9dcf01630d1b29e708db905f84fd3c23"
+        },
+        {
+          "frame": 2460,
+          "time_s": 82.0164,
+          "state": "absent_after_dissolve",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": null,
+          "reference_quality": null,
+          "note": null,
+          "decoded_bgr_sha256": "7ed7b8fbae3572e7512471fd07303ca9ccaef1b1ac2da37054191c7aee52c7d2"
+        },
+        {
+          "frame": 2466,
+          "time_s": 82.21644,
+          "state": "absent_after_dissolve",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": null,
+          "reference_quality": null,
+          "note": null,
+          "decoded_bgr_sha256": "2419d8add06ba612a797b8b725fa8c636f5f6b32a119ba55cfa23d8b9881433d"
+        }
+      ],
+      "boundary": {
+        "last_certain_board_shot": 2400,
+        "visible_overlap": [
+          2401,
+          2410
+        ],
+        "tail_transition_ambiguous": [
+          2411,
+          2413
+        ],
+        "first_certain_bowl_without_board": 2414
+      },
+      "evidence": [
+        "shred_switch.jpg",
+        "shred_samples.jpg"
+      ],
+      "annotation_note": "Visible superimposition of board and metal bowl over multiple source frames, separate dissolve stress test. The last-frame ambiguous margin is conservative. Not a hard cut or a physical removal.",
+      "state_counts": {
+        "present": 7,
+        "uncertain": 2,
+        "absent_after_dissolve": 9
+      }
+    }
+  ]
+}

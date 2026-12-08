@@ -1,0 +1,347 @@
+{
+  "inputs_sha256": {
+    "exit_windows_labels.json": "809fdea45d95e19bb6b4821ffbcf727cf378ef338a5f01af70bb2176d48cdc62",
+    "white_reentry_labels.json": "265a778a17f61d42c3705d2aceec2fc19d253d574c874719d1125255d722aaa3",
+    "qwen_exit_predictions.json": "c1797fa45aa823f89f4569a982bc8653a585d34159f9077cf48db2c611ca627d",
+    "white_return_qwen.json": "3a1490c65f4a1ed6ef8e10df3a4a806e4f3c42e1f08860c0bfb2eb6d18d10a0f",
+    "supplement_qwen_predictions.json": "23c7b8e2a5e20496239ec94f9928a03548001fa8dd5b51567b366d288a88136f",
+    "qwen_2b_comparison.json": "76716e8e1bab2fd5ae3cb44b0364fc9bcb067060f95b34e021f4cf3943a11d11",
+    "qwen_4b_comparison.json": "deb5a03b5403f9473160065ccfba23cf8a0bd562fc88034eb68f95b9d05bfb6b"
+  },
+  "synthetic_cases": {
+    "same_ids_different_stream": {
+      "naive_overwrites": true,
+      "ttl_and_shot_overwrite": false,
+      "guarded_current_support_only": false,
+      "snapshot_archive_only": true
+    },
+    "old_shot": {
+      "naive_overwrites": true,
+      "ttl_and_shot_overwrite": false,
+      "guarded_current_support_only": false,
+      "snapshot_archive_only": true
+    },
+    "cut_exactly_at_delivery": {
+      "naive_overwrites": true,
+      "ttl_and_shot_overwrite": false,
+      "guarded_current_support_only": false,
+      "snapshot_archive_only": true
+    },
+    "same_shot_panned_away": {
+      "naive_overwrites": true,
+      "ttl_and_shot_overwrite": true,
+      "guarded_current_support_only": false,
+      "snapshot_archive_only": true
+    },
+    "new_track_after_same_shot_reentry": {
+      "naive_overwrites": true,
+      "ttl_and_shot_overwrite": true,
+      "guarded_current_support_only": false,
+      "snapshot_archive_only": true
+    },
+    "old_empty_after_same_shot_reentry": {
+      "naive_overwrites": true,
+      "ttl_and_shot_overwrite": true,
+      "guarded_current_support_only": false,
+      "snapshot_archive_only": true
+    },
+    "late_empty_after_occluder_leaves": {
+      "naive_overwrites": true,
+      "ttl_and_shot_overwrite": true,
+      "guarded_current_support_only": false,
+      "snapshot_archive_only": true
+    },
+    "second_board_visible": {
+      "naive_overwrites": true,
+      "ttl_and_shot_overwrite": true,
+      "guarded_current_support_only": false,
+      "snapshot_archive_only": true
+    },
+    "track_exists_but_current_unverified": {
+      "naive_overwrites": true,
+      "ttl_and_shot_overwrite": true,
+      "guarded_current_support_only": false,
+      "snapshot_archive_only": true
+    },
+    "inference_quick_but_job_waited": {
+      "naive_overwrites": true,
+      "ttl_and_shot_overwrite": false,
+      "guarded_current_support_only": false,
+      "snapshot_archive_only": true
+    },
+    "older_source_delivered_out_of_order": {
+      "naive_overwrites": true,
+      "ttl_and_shot_overwrite": true,
+      "guarded_current_support_only": false,
+      "snapshot_archive_only": true
+    },
+    "unparseable": {
+      "naive_overwrites": false,
+      "ttl_and_shot_overwrite": false,
+      "guarded_current_support_only": false,
+      "snapshot_archive_only": true
+    },
+    "oversize": {
+      "naive_overwrites": true,
+      "ttl_and_shot_overwrite": true,
+      "guarded_current_support_only": false,
+      "snapshot_archive_only": true
+    },
+    "stable_board_current_support": {
+      "naive_overwrites": true,
+      "ttl_and_shot_overwrite": true,
+      "guarded_current_support_only": true,
+      "snapshot_archive_only": false
+    },
+    "exactly_one_second_and_same_track": {
+      "naive_overwrites": true,
+      "ttl_and_shot_overwrite": true,
+      "guarded_current_support_only": true,
+      "snapshot_archive_only": false
+    }
+  },
+  "archived_independent_submissions_crossing_a_reviewed_boundary": [
+    {
+      "method": "4B_complete",
+      "case": "white_return",
+      "source_frame": 4254,
+      "completion_frame_on_30fps_timeline": 4279.83,
+      "seconds": 0.861,
+      "source_truth": "present",
+      "truth_at_completion": "out_of_view",
+      "output_contains_board": false,
+      "within_one_second": true,
+      "returned_boxes": []
+    },
+    {
+      "method": "4B_complete",
+      "case": "white_return",
+      "source_frame": 4260,
+      "completion_frame_on_30fps_timeline": 4287.36,
+      "seconds": 0.912,
+      "source_truth": "present",
+      "truth_at_completion": "out_of_view",
+      "output_contains_board": false,
+      "within_one_second": true,
+      "returned_boxes": []
+    },
+    {
+      "method": "2B_compact",
+      "case": "green_pan",
+      "source_frame": 2604,
+      "completion_frame_on_30fps_timeline": 2650.419,
+      "seconds": 1.5473,
+      "source_truth": "present",
+      "truth_at_completion": "out_of_view",
+      "output_contains_board": true,
+      "within_one_second": false,
+      "returned_boxes": [
+        [
+          172.8,
+          0.0,
+          601.6,
+          319.68
+        ]
+      ]
+    },
+    {
+      "method": "2B_compact",
+      "case": "green_pan",
+      "source_frame": 2622,
+      "completion_frame_on_30fps_timeline": 2651.469,
+      "seconds": 0.9823,
+      "source_truth": "present",
+      "truth_at_completion": "out_of_view",
+      "output_contains_board": true,
+      "within_one_second": true,
+      "returned_boxes": [
+        [
+          156.16,
+          0.0,
+          640.0,
+          360.0
+        ]
+      ]
+    },
+    {
+      "method": "2B_compact",
+      "case": "wood_hold_cut",
+      "source_frame": 4116,
+      "completion_frame_on_30fps_timeline": 4145.556,
+      "seconds": 0.9852,
+      "source_truth": "present",
+      "truth_at_completion": "absent_after_cut",
+      "output_contains_board": true,
+      "within_one_second": true,
+      "returned_boxes": [
+        [
+          0.0,
+          144.0,
+          374.88,
+          374.4
+        ]
+      ]
+    },
+    {
+      "method": "2B_compact",
+      "case": "wood_hold_cut",
+      "source_frame": 4134,
+      "completion_frame_on_30fps_timeline": 4171.5,
+      "seconds": 1.25,
+      "source_truth": "present",
+      "truth_at_completion": "absent_after_cut",
+      "output_contains_board": true,
+      "within_one_second": false,
+      "returned_boxes": [
+        [
+          340.8,
+          86.4,
+          850.296,
+          426.24
+        ]
+      ]
+    },
+    {
+      "method": "2B_compact",
+      "case": "white_return",
+      "source_frame": 4242,
+      "completion_frame_on_30fps_timeline": 4267.995,
+      "seconds": 0.8665,
+      "source_truth": "present",
+      "truth_at_completion": "out_of_view",
+      "output_contains_board": true,
+      "within_one_second": true,
+      "returned_boxes": [
+        [
+          0.0,
+          0.0,
+          224.64,
+          108.0
+        ]
+      ]
+    },
+    {
+      "method": "2B_compact",
+      "case": "white_return",
+      "source_frame": 4266,
+      "completion_frame_on_30fps_timeline": 4298.163,
+      "seconds": 1.0721,
+      "source_truth": "out_of_view",
+      "truth_at_completion": "present",
+      "output_contains_board": true,
+      "within_one_second": false,
+      "returned_boxes": [
+        [
+          309.76,
+          3.6,
+          384.0,
+          36.0
+        ]
+      ]
+    },
+    {
+      "method": "2B_compact",
+      "case": "white_return",
+      "source_frame": 4284,
+      "completion_frame_on_30fps_timeline": 4302.804,
+      "seconds": 0.6268,
+      "source_truth": "out_of_view",
+      "truth_at_completion": "present",
+      "output_contains_board": false,
+      "within_one_second": true,
+      "returned_boxes": []
+    },
+    {
+      "method": "2B_compact",
+      "case": "fish_return_review",
+      "source_frame": 2280,
+      "completion_frame_on_30fps_timeline": 2327.214,
+      "seconds": 1.5738,
+      "source_truth": "present",
+      "truth_at_completion": "out_of_view",
+      "output_contains_board": true,
+      "within_one_second": false,
+      "returned_boxes": [
+        [
+          0.0,
+          0.0,
+          217.6,
+          360.0
+        ]
+      ]
+    },
+    {
+      "method": "4B_compact",
+      "case": "green_pan",
+      "source_frame": 2562,
+      "completion_frame_on_30fps_timeline": 2657.643,
+      "seconds": 3.1881,
+      "source_truth": "present",
+      "truth_at_completion": "out_of_view",
+      "output_contains_board": true,
+      "within_one_second": false,
+      "returned_boxes": [
+        [
+          222.72,
+          99.36,
+          568.32,
+          358.92
+        ]
+      ]
+    },
+    {
+      "method": "4B_compact",
+      "case": "wood_hold_cut",
+      "source_frame": 4134,
+      "completion_frame_on_30fps_timeline": 4143.273,
+      "seconds": 0.3091,
+      "source_truth": "present",
+      "truth_at_completion": "absent_after_cut",
+      "output_contains_board": false,
+      "within_one_second": true,
+      "returned_boxes": []
+    }
+  ],
+  "serial_compact_white_reentry": [
+    {
+      "f": 4242,
+      "status": "admitted_for_inference",
+      "latest_video_frame_at_completion": 4267,
+      "capture_truth": "present",
+      "arrival_truth": "out_of_view",
+      "timely_valid": true,
+      "contains_board": true
+    },
+    {
+      "f": 4266,
+      "status": "skipped_busy"
+    },
+    {
+      "f": 4284,
+      "status": "admitted_for_inference",
+      "latest_video_frame_at_completion": 4302,
+      "capture_truth": "out_of_view",
+      "arrival_truth": "present",
+      "timely_valid": true,
+      "contains_board": false
+    },
+    {
+      "f": 4296,
+      "status": "skipped_busy"
+    },
+    {
+      "f": 4314,
+      "status": "admitted_for_inference",
+      "latest_video_frame_at_completion": 4361,
+      "capture_truth": "present",
+      "arrival_truth": "unknown",
+      "timely_valid": false,
+      "contains_board": true
+    },
+    {
+      "f": 4332,
+      "status": "skipped_busy"
+    }
+  ],
+  "note": "Synthetic fixtures test predicted behavior of a reference policy, not the production pipeline. Archived replay uses independent immediate submissions at stored source frames, not a real streaming or serial-worker result."
+}

@@ -1,0 +1,4949 @@
+{
+  "input_hashes": {
+    "compact_protocol.json": "e03ca3269e38b9ba9001ba32b421137c0801c3266ac39dcd65d771a5711a327d",
+    "qwen_2b_comparison.json": "76716e8e1bab2fd5ae3cb44b0364fc9bcb067060f95b34e021f4cf3943a11d11",
+    "exit_windows_labels.json": "809fdea45d95e19bb6b4821ffbcf727cf378ef338a5f01af70bb2176d48cdc62",
+    "white_reentry_labels.json": "265a778a17f61d42c3705d2aceec2fc19d253d574c874719d1125255d722aaa3",
+    "steel_bowl_board_presence.json": "a7159f66298c28cebe3f25622c63a1cbd55422f833ab16cc51ddd761df0ddbd7",
+    "first_person_board_labels.json": "d20ce61ddd9978c381aaeae206b73bcf93ec2030bfcfaf29437b223f758b15c5",
+    "qwen_exit_predictions.json": "c1797fa45aa823f89f4569a982bc8653a585d34159f9077cf48db2c611ca627d",
+    "supplement_qwen_predictions.json": "23c7b8e2a5e20496239ec94f9928a03548001fa8dd5b51567b366d288a88136f",
+    "white_return_qwen.json": "3a1490c65f4a1ed6ef8e10df3a4a806e4f3c42e1f08860c0bfb2eb6d18d10a0f",
+    "qwen_4b_comparison.json": "deb5a03b5403f9473160065ccfba23cf8a0bd562fc88034eb68f95b9d05bfb6b"
+  },
+  "performance_and_geometry": {
+    "4b_full_same_sample": {
+      "total": {
+        "sampling_count": 25,
+        "valid_json": 25,
+        "p50_seconds": 3.972,
+        "p90_seconds": 8.02,
+        "within_1s": 1,
+        "within_2s": 3,
+        "positive_n": 18,
+        "negative_n": 7,
+        "positive_precise_reference_n": 14,
+        "positive_raw_board": 10,
+        "negative_raw_board": 0,
+        "negative_size_filtered": 0,
+        "negative_short_side_filtered": 0,
+        "positive_usable_by_area": 6,
+        "positive_usable_by_short_side": 6,
+        "raw_timing_count": 25,
+        "raw_p50_seconds": 3.972,
+        "raw_p90_seconds": 8.02,
+        "raw_within_1s": 1,
+        "raw_within_2s": 3
+      },
+      "by_case_and_state": {
+        "green_pan/present": {
+          "sampling_count": 4,
+          "valid_json": 4,
+          "p50_seconds": 6.4125,
+          "p90_seconds": 8.282,
+          "within_1s": 0,
+          "within_2s": 0,
+          "positive_n": 4,
+          "negative_n": 0,
+          "positive_precise_reference_n": 3,
+          "positive_raw_board": 3,
+          "negative_raw_board": 0,
+          "negative_size_filtered": 0,
+          "negative_short_side_filtered": 0,
+          "positive_usable_by_area": 2,
+          "positive_usable_by_short_side": 2
+        },
+        "green_pan/out_of_view": {
+          "sampling_count": 2,
+          "valid_json": 2,
+          "p50_seconds": 3.065,
+          "p90_seconds": 3.218,
+          "within_1s": 0,
+          "within_2s": 0,
+          "positive_n": 0,
+          "negative_n": 2,
+          "positive_precise_reference_n": 0,
+          "positive_raw_board": 0,
+          "negative_raw_board": 0,
+          "negative_size_filtered": 0,
+          "negative_short_side_filtered": 0,
+          "positive_usable_by_area": 0,
+          "positive_usable_by_short_side": 0
+        },
+        "wood_hold_cut/present": {
+          "sampling_count": 4,
+          "valid_json": 4,
+          "p50_seconds": 7.08,
+          "p90_seconds": 16.434,
+          "within_1s": 0,
+          "within_2s": 0,
+          "positive_n": 4,
+          "negative_n": 0,
+          "positive_precise_reference_n": 4,
+          "positive_raw_board": 2,
+          "negative_raw_board": 0,
+          "negative_size_filtered": 0,
+          "negative_short_side_filtered": 0,
+          "positive_usable_by_area": 2,
+          "positive_usable_by_short_side": 2
+        },
+        "wood_hold_cut/absent_after_cut": {
+          "sampling_count": 2,
+          "valid_json": 2,
+          "p50_seconds": 8.0185,
+          "p90_seconds": 8.02,
+          "within_1s": 0,
+          "within_2s": 0,
+          "positive_n": 0,
+          "negative_n": 2,
+          "positive_precise_reference_n": 0,
+          "positive_raw_board": 0,
+          "negative_raw_board": 0,
+          "negative_size_filtered": 0,
+          "negative_short_side_filtered": 0,
+          "positive_usable_by_area": 0,
+          "positive_usable_by_short_side": 0
+        },
+        "fish_return_review/before_exit": {
+          "sampling_count": 1,
+          "valid_json": 1,
+          "p50_seconds": 5.315,
+          "p90_seconds": 5.315,
+          "within_1s": 0,
+          "within_2s": 0,
+          "positive_n": 1,
+          "negative_n": 0,
+          "positive_precise_reference_n": 1,
+          "positive_raw_board": 1,
+          "negative_raw_board": 0,
+          "negative_size_filtered": 0,
+          "negative_short_side_filtered": 0,
+          "positive_usable_by_area": 1,
+          "positive_usable_by_short_side": 1
+        },
+        "fish_return_review/out_of_view": {
+          "sampling_count": 1,
+          "valid_json": 1,
+          "p50_seconds": 3.525,
+          "p90_seconds": 3.525,
+          "within_1s": 0,
+          "within_2s": 0,
+          "positive_n": 0,
+          "negative_n": 1,
+          "positive_precise_reference_n": 0,
+          "positive_raw_board": 0,
+          "negative_raw_board": 0,
+          "negative_size_filtered": 0,
+          "negative_short_side_filtered": 0,
+          "positive_usable_by_area": 0,
+          "positive_usable_by_short_side": 0
+        },
+        "fish_return_review/after_reentry": {
+          "sampling_count": 2,
+          "valid_json": 2,
+          "p50_seconds": 3.4405,
+          "p90_seconds": 3.467,
+          "within_1s": 0,
+          "within_2s": 0,
+          "positive_n": 2,
+          "negative_n": 0,
+          "positive_precise_reference_n": 2,
+          "positive_raw_board": 0,
+          "negative_raw_board": 0,
+          "negative_size_filtered": 0,
+          "negative_short_side_filtered": 0,
+          "positive_usable_by_area": 0,
+          "positive_usable_by_short_side": 0
+        },
+        "real_steel_occluder_review/unobstructed_in_frame_board": {
+          "sampling_count": 1,
+          "valid_json": 1,
+          "p50_seconds": 2.77,
+          "p90_seconds": 2.77,
+          "within_1s": 0,
+          "within_2s": 0,
+          "positive_n": 1,
+          "negative_n": 0,
+          "positive_precise_reference_n": 0,
+          "positive_raw_board": 1,
+          "negative_raw_board": 0,
+          "negative_size_filtered": 0,
+          "negative_short_side_filtered": 0,
+          "positive_usable_by_area": 0,
+          "positive_usable_by_short_side": 0
+        },
+        "real_steel_occluder_review/bowl_over_board": {
+          "sampling_count": 2,
+          "valid_json": 2,
+          "p50_seconds": 3.8520000000000003,
+          "p90_seconds": 3.972,
+          "within_1s": 0,
+          "within_2s": 0,
+          "positive_n": 2,
+          "negative_n": 0,
+          "positive_precise_reference_n": 0,
+          "positive_raw_board": 2,
+          "negative_raw_board": 0,
+          "negative_size_filtered": 0,
+          "negative_short_side_filtered": 0,
+          "positive_usable_by_area": 0,
+          "positive_usable_by_short_side": 0
+        },
+        "white_return/before_exit": {
+          "sampling_count": 1,
+          "valid_json": 1,
+          "p50_seconds": 5.385,
+          "p90_seconds": 5.385,
+          "within_1s": 0,
+          "within_2s": 0,
+          "positive_n": 1,
+          "negative_n": 0,
+          "positive_precise_reference_n": 1,
+          "positive_raw_board": 0,
+          "negative_raw_board": 0,
+          "negative_size_filtered": 0,
+          "negative_short_side_filtered": 0,
+          "positive_usable_by_area": 0,
+          "positive_usable_by_short_side": 0
+        },
+        "white_return/out_of_view": {
+          "sampling_count": 2,
+          "valid_json": 2,
+          "p50_seconds": 1.2995,
+          "p90_seconds": 1.737,
+          "within_1s": 1,
+          "within_2s": 2,
+          "positive_n": 0,
+          "negative_n": 2,
+          "positive_precise_reference_n": 0,
+          "positive_raw_board": 0,
+          "negative_raw_board": 0,
+          "negative_size_filtered": 0,
+          "negative_short_side_filtered": 0,
+          "positive_usable_by_area": 0,
+          "positive_usable_by_short_side": 0
+        },
+        "white_return/after_reentry": {
+          "sampling_count": 3,
+          "valid_json": 3,
+          "p50_seconds": 2.662,
+          "p90_seconds": 3.676,
+          "within_1s": 0,
+          "within_2s": 1,
+          "positive_n": 3,
+          "negative_n": 0,
+          "positive_precise_reference_n": 3,
+          "positive_raw_board": 1,
+          "negative_raw_board": 0,
+          "negative_size_filtered": 0,
+          "negative_short_side_filtered": 0,
+          "positive_usable_by_area": 1,
+          "positive_usable_by_short_side": 1
+        }
+      },
+      "rows": [
+        {
+          "case": "green_pan",
+          "frame": 2562,
+          "state": "present",
+          "group": "present",
+          "reference": [
+            231,
+            102,
+            570,
+            360
+          ],
+          "inference_s": 6.25,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                217.6,
+                100.08,
+                566.4,
+                358.92
+              ],
+              "area": 0.39185499999999995,
+              "short_side": 0.7190000000000001,
+              "iou": 0.9409938303297435
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": true,
+          "short_side_filtered": true,
+          "size_iou50": true,
+          "short_side_iou50": true
+        },
+        {
+          "case": "green_pan",
+          "frame": 2586,
+          "state": "present",
+          "group": "present",
+          "reference": [
+            252,
+            99,
+            568,
+            360
+          ],
+          "inference_s": 6.575,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                254.72,
+                102.96,
+                566.4,
+                358.92
+              ],
+              "area": 0.34625700000000004,
+              "short_side": 0.7110000000000001,
+              "iou": 0.9672827586206897
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": true,
+          "short_side_filtered": true,
+          "size_iou50": true,
+          "short_side_iou50": true
+        },
+        {
+          "case": "green_pan",
+          "frame": 2604,
+          "state": "present",
+          "group": "present",
+          "reference": [
+            147,
+            0,
+            587,
+            356
+          ],
+          "inference_s": 8.282,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                147.84,
+                0.0,
+                588.8,
+                358.92
+              ],
+              "area": 0.686933,
+              "short_side": 0.997,
+              "iou": 0.9859527928953753
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "green_pan",
+          "frame": 2622,
+          "state": "present",
+          "group": "present",
+          "reference": null,
+          "inference_s": 4.477,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "green_pan",
+          "frame": 2652,
+          "state": "out_of_view",
+          "group": "out_of_view",
+          "reference": null,
+          "inference_s": 3.218,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "green_pan",
+          "frame": 2670,
+          "state": "out_of_view",
+          "group": "out_of_view",
+          "reference": null,
+          "inference_s": 2.912,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "wood_hold_cut",
+          "frame": 4086,
+          "state": "present",
+          "group": "present",
+          "reference": [
+            203,
+            69,
+            617,
+            457
+          ],
+          "inference_s": 16.434,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                213.0,
+                75.84,
+                596.4,
+                384.0
+              ],
+              "area": 0.28889999999999993,
+              "short_side": 0.6419999999999999,
+              "iou": 0.7355230838189152
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": true,
+          "short_side_filtered": true,
+          "size_iou50": true,
+          "short_side_iou50": true
+        },
+        {
+          "case": "wood_hold_cut",
+          "frame": 4098,
+          "state": "present",
+          "group": "present",
+          "reference": [
+            0,
+            103,
+            369,
+            410
+          ],
+          "inference_s": 4.437,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "wood_hold_cut",
+          "frame": 4116,
+          "state": "present",
+          "group": "present",
+          "reference": [
+            0,
+            151,
+            307,
+            437
+          ],
+          "inference_s": 6.451,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                0.0,
+                149.76,
+                287.976,
+                479.04
+              ],
+              "area": 0.231868,
+              "short_side": 0.59995,
+              "iou": 0.8214296323820939
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": true,
+          "short_side_filtered": true,
+          "size_iou50": true,
+          "short_side_iou50": true
+        },
+        {
+          "case": "wood_hold_cut",
+          "frame": 4134,
+          "state": "present",
+          "group": "present",
+          "reference": [
+            295,
+            86,
+            677,
+            432
+          ],
+          "inference_s": 7.709,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "wood_hold_cut",
+          "frame": 4146,
+          "state": "absent_after_cut",
+          "group": "absent_after_cut",
+          "reference": null,
+          "inference_s": 8.02,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "wood_hold_cut",
+          "frame": 4170,
+          "state": "absent_after_cut",
+          "group": "absent_after_cut",
+          "reference": null,
+          "inference_s": 8.017,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "fish_return_review",
+          "frame": 2280,
+          "state": "present",
+          "group": "before_exit",
+          "reference": [
+            0,
+            8,
+            204,
+            360
+          ],
+          "inference_s": 5.315,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                0.0,
+                0.0,
+                213.12,
+                360.0
+              ],
+              "area": 0.33299999999999996,
+              "short_side": 0.592,
+              "iou": 0.9359359359359358
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": true,
+          "short_side_filtered": true,
+          "size_iou50": true,
+          "short_side_iou50": true
+        },
+        {
+          "case": "fish_return_review",
+          "frame": 2322,
+          "state": "out_of_view",
+          "group": "out_of_view",
+          "reference": null,
+          "inference_s": 3.525,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "fish_return_review",
+          "frame": 2412,
+          "state": "present",
+          "group": "after_reentry",
+          "reference": [
+            0,
+            105,
+            45,
+            340
+          ],
+          "inference_s": 3.414,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "fish_return_review",
+          "frame": 2418,
+          "state": "present",
+          "group": "after_reentry",
+          "reference": [
+            0,
+            70,
+            60,
+            360
+          ],
+          "inference_s": 3.467,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "real_steel_occluder_review",
+          "frame": 10140,
+          "state": "present",
+          "group": "unobstructed_in_frame_board",
+          "reference": null,
+          "inference_s": 2.77,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                0.0,
+                0.0,
+                1278.0,
+                720.0
+              ],
+              "area": 1.0,
+              "short_side": 1.0,
+              "iou": null
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "real_steel_occluder_review",
+          "frame": 10176,
+          "state": "present",
+          "group": "bowl_over_board",
+          "reference": null,
+          "inference_s": 3.972,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                0.0,
+                0.0,
+                1278.0,
+                720.0
+              ],
+              "area": 1.0,
+              "short_side": 1.0,
+              "iou": null
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "real_steel_occluder_review",
+          "frame": 10464,
+          "state": "present",
+          "group": "bowl_over_board",
+          "reference": null,
+          "inference_s": 3.732,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                0.0,
+                0.0,
+                1278.0,
+                720.0
+              ],
+              "area": 1.0,
+              "short_side": 1.0,
+              "iou": null
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "white_return",
+          "frame": 4242,
+          "state": "present",
+          "group": "before_exit",
+          "reference": [
+            0,
+            0,
+            230,
+            144
+          ],
+          "inference_s": 5.385,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "white_return",
+          "frame": 4266,
+          "state": "out_of_view",
+          "group": "out_of_view",
+          "reference": null,
+          "inference_s": 0.862,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "white_return",
+          "frame": 4284,
+          "state": "out_of_view",
+          "group": "out_of_view",
+          "reference": null,
+          "inference_s": 1.737,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "white_return",
+          "frame": 4296,
+          "state": "present",
+          "group": "after_reentry",
+          "reference": [
+            216,
+            0,
+            412,
+            30
+          ],
+          "inference_s": 2.662,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "white_return",
+          "frame": 4314,
+          "state": "present",
+          "group": "after_reentry",
+          "reference": [
+            349,
+            0,
+            563,
+            181
+          ],
+          "inference_s": 1.897,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "white_return",
+          "frame": 4332,
+          "state": "present",
+          "group": "after_reentry",
+          "reference": [
+            0,
+            11,
+            247,
+            279
+          ],
+          "inference_s": 3.676,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                0.0,
+                36.0,
+                254.72,
+                306.0
+              ],
+              "area": 0.2985,
+              "short_side": 0.7075555555555556,
+              "iou": 0.8008202867534631
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": true,
+          "short_side_filtered": true,
+          "size_iou50": true,
+          "short_side_iou50": true
+        }
+      ],
+      "rows_without_5hz_labels": []
+    },
+    "4b_full_all_archived_keyframes": {
+      "total": {
+        "sampling_count": 60,
+        "valid_json": 60,
+        "p50_seconds": 5.3085,
+        "p90_seconds": 10.763,
+        "within_1s": 6,
+        "within_2s": 8,
+        "positive_n": 43,
+        "negative_n": 17,
+        "positive_precise_reference_n": 35,
+        "positive_raw_board": 31,
+        "negative_raw_board": 0,
+        "negative_size_filtered": 0,
+        "negative_short_side_filtered": 0,
+        "positive_usable_by_area": 22,
+        "positive_usable_by_short_side": 22,
+        "raw_timing_count": 60,
+        "raw_p50_seconds": 5.3085,
+        "raw_p90_seconds": 10.763,
+        "raw_within_1s": 6,
+        "raw_within_2s": 8
+      },
+      "by_case_and_state": {
+        "green_pan/present": {
+          "sampling_count": 10,
+          "valid_json": 10,
+          "p50_seconds": 7.465,
+          "p90_seconds": 9.038,
+          "within_1s": 0,
+          "within_2s": 0,
+          "positive_n": 10,
+          "negative_n": 0,
+          "positive_precise_reference_n": 6,
+          "positive_raw_board": 8,
+          "negative_raw_board": 0,
+          "negative_size_filtered": 0,
+          "negative_short_side_filtered": 0,
+          "positive_usable_by_area": 3,
+          "positive_usable_by_short_side": 3
+        },
+        "green_pan/out_of_view": {
+          "sampling_count": 8,
+          "valid_json": 8,
+          "p50_seconds": 3.241,
+          "p90_seconds": 5.411,
+          "within_1s": 0,
+          "within_2s": 0,
+          "positive_n": 0,
+          "negative_n": 8,
+          "positive_precise_reference_n": 0,
+          "positive_raw_board": 0,
+          "negative_raw_board": 0,
+          "negative_size_filtered": 0,
+          "negative_short_side_filtered": 0,
+          "positive_usable_by_area": 0,
+          "positive_usable_by_short_side": 0
+        },
+        "wood_hold_cut/present": {
+          "sampling_count": 19,
+          "valid_json": 19,
+          "p50_seconds": 9.712,
+          "p90_seconds": 15.445,
+          "within_1s": 0,
+          "within_2s": 0,
+          "positive_n": 19,
+          "negative_n": 0,
+          "positive_precise_reference_n": 19,
+          "positive_raw_board": 16,
+          "negative_raw_board": 0,
+          "negative_size_filtered": 0,
+          "negative_short_side_filtered": 0,
+          "positive_usable_by_area": 16,
+          "positive_usable_by_short_side": 16
+        },
+        "wood_hold_cut/absent_after_cut": {
+          "sampling_count": 5,
+          "valid_json": 5,
+          "p50_seconds": 0.944,
+          "p90_seconds": 8.02,
+          "within_1s": 3,
+          "within_2s": 3,
+          "positive_n": 0,
+          "negative_n": 5,
+          "positive_precise_reference_n": 0,
+          "positive_raw_board": 0,
+          "negative_raw_board": 0,
+          "negative_size_filtered": 0,
+          "negative_short_side_filtered": 0,
+          "positive_usable_by_area": 0,
+          "positive_usable_by_short_side": 0
+        },
+        "fish_return_review/before_exit": {
+          "sampling_count": 2,
+          "valid_json": 2,
+          "p50_seconds": 6.0295000000000005,
+          "p90_seconds": 6.744,
+          "within_1s": 0,
+          "within_2s": 0,
+          "positive_n": 2,
+          "negative_n": 0,
+          "positive_precise_reference_n": 2,
+          "positive_raw_board": 2,
+          "negative_raw_board": 0,
+          "negative_size_filtered": 0,
+          "negative_short_side_filtered": 0,
+          "positive_usable_by_area": 2,
+          "positive_usable_by_short_side": 2
+        },
+        "fish_return_review/out_of_view": {
+          "sampling_count": 2,
+          "valid_json": 2,
+          "p50_seconds": 4.4135,
+          "p90_seconds": 5.302,
+          "within_1s": 0,
+          "within_2s": 0,
+          "positive_n": 0,
+          "negative_n": 2,
+          "positive_precise_reference_n": 0,
+          "positive_raw_board": 0,
+          "negative_raw_board": 0,
+          "negative_size_filtered": 0,
+          "negative_short_side_filtered": 0,
+          "positive_usable_by_area": 0,
+          "positive_usable_by_short_side": 0
+        },
+        "fish_return_review/after_reentry": {
+          "sampling_count": 2,
+          "valid_json": 2,
+          "p50_seconds": 3.4405,
+          "p90_seconds": 3.467,
+          "within_1s": 0,
+          "within_2s": 0,
+          "positive_n": 2,
+          "negative_n": 0,
+          "positive_precise_reference_n": 2,
+          "positive_raw_board": 0,
+          "negative_raw_board": 0,
+          "negative_size_filtered": 0,
+          "negative_short_side_filtered": 0,
+          "positive_usable_by_area": 0,
+          "positive_usable_by_short_side": 0
+        },
+        "real_steel_occluder_review/unobstructed_in_frame_board": {
+          "sampling_count": 1,
+          "valid_json": 1,
+          "p50_seconds": 2.77,
+          "p90_seconds": 2.77,
+          "within_1s": 0,
+          "within_2s": 0,
+          "positive_n": 1,
+          "negative_n": 0,
+          "positive_precise_reference_n": 0,
+          "positive_raw_board": 1,
+          "negative_raw_board": 0,
+          "negative_size_filtered": 0,
+          "negative_short_side_filtered": 0,
+          "positive_usable_by_area": 0,
+          "positive_usable_by_short_side": 0
+        },
+        "real_steel_occluder_review/bowl_over_board": {
+          "sampling_count": 3,
+          "valid_json": 3,
+          "p50_seconds": 3.972,
+          "p90_seconds": 4.789,
+          "within_1s": 0,
+          "within_2s": 0,
+          "positive_n": 3,
+          "negative_n": 0,
+          "positive_precise_reference_n": 0,
+          "positive_raw_board": 3,
+          "negative_raw_board": 0,
+          "negative_size_filtered": 0,
+          "negative_short_side_filtered": 0,
+          "positive_usable_by_area": 0,
+          "positive_usable_by_short_side": 0
+        },
+        "white_return/before_exit": {
+          "sampling_count": 3,
+          "valid_json": 3,
+          "p50_seconds": 0.912,
+          "p90_seconds": 5.385,
+          "within_1s": 2,
+          "within_2s": 2,
+          "positive_n": 3,
+          "negative_n": 0,
+          "positive_precise_reference_n": 3,
+          "positive_raw_board": 0,
+          "negative_raw_board": 0,
+          "negative_size_filtered": 0,
+          "negative_short_side_filtered": 0,
+          "positive_usable_by_area": 0,
+          "positive_usable_by_short_side": 0
+        },
+        "white_return/out_of_view": {
+          "sampling_count": 2,
+          "valid_json": 2,
+          "p50_seconds": 1.2995,
+          "p90_seconds": 1.737,
+          "within_1s": 1,
+          "within_2s": 2,
+          "positive_n": 0,
+          "negative_n": 2,
+          "positive_precise_reference_n": 0,
+          "positive_raw_board": 0,
+          "negative_raw_board": 0,
+          "negative_size_filtered": 0,
+          "negative_short_side_filtered": 0,
+          "positive_usable_by_area": 0,
+          "positive_usable_by_short_side": 0
+        },
+        "white_return/after_reentry": {
+          "sampling_count": 3,
+          "valid_json": 3,
+          "p50_seconds": 2.662,
+          "p90_seconds": 3.676,
+          "within_1s": 0,
+          "within_2s": 1,
+          "positive_n": 3,
+          "negative_n": 0,
+          "positive_precise_reference_n": 3,
+          "positive_raw_board": 1,
+          "negative_raw_board": 0,
+          "negative_size_filtered": 0,
+          "negative_short_side_filtered": 0,
+          "positive_usable_by_area": 1,
+          "positive_usable_by_short_side": 1
+        }
+      },
+      "rows": [
+        {
+          "case": "green_pan",
+          "frame": 2550,
+          "state": "present",
+          "group": "present",
+          "reference": null,
+          "inference_s": 9.038,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                228.48,
+                100.08,
+                567.68,
+                358.92
+              ],
+              "area": 0.38106999999999996,
+              "short_side": 0.7190000000000001,
+              "iou": null
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": true,
+          "short_side_filtered": true,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "green_pan",
+          "frame": 2562,
+          "state": "present",
+          "group": "present",
+          "reference": [
+            231,
+            102,
+            570,
+            360
+          ],
+          "inference_s": 6.25,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                217.6,
+                100.08,
+                566.4,
+                358.92
+              ],
+              "area": 0.39185499999999995,
+              "short_side": 0.7190000000000001,
+              "iou": 0.9409938303297435
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": true,
+          "short_side_filtered": true,
+          "size_iou50": true,
+          "short_side_iou50": true
+        },
+        {
+          "case": "green_pan",
+          "frame": 2568,
+          "state": "present",
+          "group": "present",
+          "reference": null,
+          "inference_s": 8.759,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                230.4,
+                100.08,
+                567.68,
+                358.92
+              ],
+              "area": 0.378913,
+              "short_side": 0.7190000000000001,
+              "iou": null
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": true,
+          "short_side_filtered": true,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "green_pan",
+          "frame": 2580,
+          "state": "present",
+          "group": "present",
+          "reference": null,
+          "inference_s": 6.648,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                236.8,
+                102.96,
+                567.68,
+                358.92
+              ],
+              "area": 0.367587,
+              "short_side": 0.7110000000000001,
+              "iou": null
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": true,
+          "short_side_filtered": true,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "green_pan",
+          "frame": 2586,
+          "state": "present",
+          "group": "present",
+          "reference": [
+            252,
+            99,
+            568,
+            360
+          ],
+          "inference_s": 6.575,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                254.72,
+                102.96,
+                566.4,
+                358.92
+              ],
+              "area": 0.34625700000000004,
+              "short_side": 0.7110000000000001,
+              "iou": 0.9672827586206897
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": true,
+          "short_side_filtered": true,
+          "size_iou50": true,
+          "short_side_iou50": true
+        },
+        {
+          "case": "green_pan",
+          "frame": 2592,
+          "state": "present",
+          "group": "present",
+          "reference": [
+            206,
+            96,
+            550,
+            355
+          ],
+          "inference_s": 8.459,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                209.92,
+                96.12,
+                552.32,
+                358.92
+              ],
+              "area": 0.3905500000000001,
+              "short_side": 0.73,
+              "iou": 0.9670591123370751
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": true,
+          "short_side_filtered": true,
+          "size_iou50": true,
+          "short_side_iou50": true
+        },
+        {
+          "case": "green_pan",
+          "frame": 2604,
+          "state": "present",
+          "group": "present",
+          "reference": [
+            147,
+            0,
+            587,
+            356
+          ],
+          "inference_s": 8.282,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                147.84,
+                0.0,
+                588.8,
+                358.92
+              ],
+              "area": 0.686933,
+              "short_side": 0.997,
+              "iou": 0.9859527928953753
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "green_pan",
+          "frame": 2610,
+          "state": "present",
+          "group": "present",
+          "reference": [
+            114,
+            0,
+            640,
+            360
+          ],
+          "inference_s": 4.736,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                119.68,
+                0.0,
+                640.0,
+                360.0
+              ],
+              "area": 0.813,
+              "short_side": 1.0,
+              "iou": 0.9892015209125475
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "green_pan",
+          "frame": 2622,
+          "state": "present",
+          "group": "present",
+          "reference": null,
+          "inference_s": 4.477,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "green_pan",
+          "frame": 2640,
+          "state": "present",
+          "group": "present",
+          "reference": [
+            263,
+            0,
+            640,
+            360
+          ],
+          "inference_s": 10.674,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "green_pan",
+          "frame": 2652,
+          "state": "out_of_view",
+          "group": "out_of_view",
+          "reference": null,
+          "inference_s": 3.218,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "green_pan",
+          "frame": 2658,
+          "state": "out_of_view",
+          "group": "out_of_view",
+          "reference": null,
+          "inference_s": 5.411,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "green_pan",
+          "frame": 2670,
+          "state": "out_of_view",
+          "group": "out_of_view",
+          "reference": null,
+          "inference_s": 2.912,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "green_pan",
+          "frame": 2676,
+          "state": "out_of_view",
+          "group": "out_of_view",
+          "reference": null,
+          "inference_s": 4.339,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "green_pan",
+          "frame": 2682,
+          "state": "out_of_view",
+          "group": "out_of_view",
+          "reference": null,
+          "inference_s": 3.238,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "green_pan",
+          "frame": 2694,
+          "state": "out_of_view",
+          "group": "out_of_view",
+          "reference": null,
+          "inference_s": 3.244,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "green_pan",
+          "frame": 2700,
+          "state": "out_of_view",
+          "group": "out_of_view",
+          "reference": null,
+          "inference_s": 4.279,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "green_pan",
+          "frame": 2712,
+          "state": "out_of_view",
+          "group": "out_of_view",
+          "reference": null,
+          "inference_s": 2.957,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "wood_hold_cut",
+          "frame": 3954,
+          "state": "present",
+          "group": "present",
+          "reference": [
+            222,
+            48,
+            608,
+            380
+          ],
+          "inference_s": 9.712,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                247.08,
+                60.96,
+                575.1,
+                384.0
+              ],
+              "area": 0.259105,
+              "short_side": 0.673,
+              "iou": 0.8083439112995666
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": true,
+          "short_side_filtered": true,
+          "size_iou50": true,
+          "short_side_iou50": true
+        },
+        {
+          "case": "wood_hold_cut",
+          "frame": 3966,
+          "state": "present",
+          "group": "present",
+          "reference": [
+            232,
+            50,
+            612,
+            376
+          ],
+          "inference_s": 11.153,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                244.524,
+                66.24,
+                536.76,
+                383.04
+              ],
+              "area": 0.22638,
+              "short_side": 0.608825,
+              "iou": 0.7187941425865946
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": true,
+          "short_side_filtered": true,
+          "size_iou50": true,
+          "short_side_iou50": true
+        },
+        {
+          "case": "wood_hold_cut",
+          "frame": 3972,
+          "state": "present",
+          "group": "present",
+          "reference": [
+            226,
+            51,
+            613,
+            380
+          ],
+          "inference_s": 8.32,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                236.004,
+                53.76,
+                624.516,
+                384.0
+              ],
+              "area": 0.31372799999999995,
+              "short_side": 0.6880000000000001,
+              "iou": 0.9272972934846522
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": true,
+          "short_side_filtered": true,
+          "size_iou50": true,
+          "short_side_iou50": true
+        },
+        {
+          "case": "wood_hold_cut",
+          "frame": 3984,
+          "state": "present",
+          "group": "present",
+          "reference": [
+            238,
+            48,
+            626,
+            381
+          ],
+          "inference_s": 13.177,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                244.524,
+                57.6,
+                644.964,
+                384.0
+              ],
+              "area": 0.3196,
+              "short_side": 0.6799999999999999,
+              "iou": 0.9035513012799274
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": true,
+          "short_side_filtered": true,
+          "size_iou50": true,
+          "short_side_iou50": true
+        },
+        {
+          "case": "wood_hold_cut",
+          "frame": 3990,
+          "state": "present",
+          "group": "present",
+          "reference": [
+            235,
+            50,
+            618,
+            380
+          ],
+          "inference_s": 10.99,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                272.64,
+                57.6,
+                596.4,
+                398.4
+              ],
+              "area": 0.26979999999999993,
+              "short_side": 0.6745,
+              "iou": 0.7886848880743845
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": true,
+          "short_side_filtered": true,
+          "size_iou50": true,
+          "short_side_iou50": true
+        },
+        {
+          "case": "wood_hold_cut",
+          "frame": 3996,
+          "state": "present",
+          "group": "present",
+          "reference": [
+            238,
+            50,
+            628,
+            381
+          ],
+          "inference_s": 10.365,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                255.6,
+                71.04,
+                628.776,
+                383.04
+              ],
+              "area": 0.28469999999999995,
+              "short_side": 0.65,
+              "iou": 0.8872895670725093
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": true,
+          "short_side_filtered": true,
+          "size_iou50": true,
+          "short_side_iou50": true
+        },
+        {
+          "case": "wood_hold_cut",
+          "frame": 4008,
+          "state": "present",
+          "group": "present",
+          "reference": [
+            232,
+            44,
+            624,
+            374
+          ],
+          "inference_s": 8.426,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                255.6,
+                56.64,
+                596.4,
+                378.24
+              ],
+              "area": 0.268,
+              "short_side": 0.67,
+              "iou": 0.8268513788831544
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": true,
+          "short_side_filtered": true,
+          "size_iou50": true,
+          "short_side_iou50": true
+        },
+        {
+          "case": "wood_hold_cut",
+          "frame": 4014,
+          "state": "present",
+          "group": "present",
+          "reference": [
+            218,
+            46,
+            601,
+            378
+          ],
+          "inference_s": 14.314,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                264.12,
+                60.96,
+                586.176,
+                396.96
+              ],
+              "area": 0.26460000000000006,
+              "short_side": 0.67095,
+              "iou": 0.7661936259147136
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": true,
+          "short_side_filtered": true,
+          "size_iou50": true,
+          "short_side_iou50": true
+        },
+        {
+          "case": "wood_hold_cut",
+          "frame": 4026,
+          "state": "present",
+          "group": "present",
+          "reference": [
+            188,
+            39,
+            583,
+            371
+          ],
+          "inference_s": 7.955,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                202.776,
+                37.44,
+                596.4,
+                378.24
+              ],
+              "area": 0.32802,
+              "short_side": 0.7100000000000001,
+              "iou": 0.90781679168249
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": true,
+          "short_side_filtered": true,
+          "size_iou50": true,
+          "short_side_iou50": true
+        },
+        {
+          "case": "wood_hold_cut",
+          "frame": 4044,
+          "state": "present",
+          "group": "present",
+          "reference": [
+            53,
+            46,
+            458,
+            410
+          ],
+          "inference_s": 8.375,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                8.52,
+                56.64,
+                426.0,
+                384.0
+              ],
+              "area": 0.33418000000000003,
+              "short_side": 0.682,
+              "iou": 0.7538248344190707
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": true,
+          "short_side_filtered": true,
+          "size_iou50": true,
+          "short_side_iou50": true
+        },
+        {
+          "case": "wood_hold_cut",
+          "frame": 4056,
+          "state": "present",
+          "group": "present",
+          "reference": [
+            12,
+            91,
+            406,
+            425
+          ],
+          "inference_s": 4.801,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                25.56,
+                114.24,
+                407.256,
+                469.44
+              ],
+              "area": 0.3315199999999999,
+              "short_side": 0.74,
+              "iou": 0.7937322562619146
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": true,
+          "short_side_filtered": true,
+          "size_iou50": true,
+          "short_side_iou50": true
+        },
+        {
+          "case": "wood_hold_cut",
+          "frame": 4062,
+          "state": "present",
+          "group": "present",
+          "reference": [
+            85,
+            89,
+            475,
+            450
+          ],
+          "inference_s": 10.763,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                85.2,
+                90.24,
+                500.976,
+                426.24
+              ],
+              "area": 0.3416,
+              "short_side": 0.7,
+              "iou": 0.8759671481821416
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": true,
+          "short_side_filtered": true,
+          "size_iou50": true,
+          "short_side_iou50": true
+        },
+        {
+          "case": "wood_hold_cut",
+          "frame": 4074,
+          "state": "present",
+          "group": "present",
+          "reference": [
+            219,
+            75,
+            628,
+            441
+          ],
+          "inference_s": 10.352,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                213.0,
+                99.84,
+                596.4,
+                479.04
+              ],
+              "area": 0.3555,
+              "short_side": 0.7900000000000001,
+              "iou": 0.7741073202631541
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": true,
+          "short_side_filtered": true,
+          "size_iou50": true,
+          "short_side_iou50": true
+        },
+        {
+          "case": "wood_hold_cut",
+          "frame": 4080,
+          "state": "present",
+          "group": "present",
+          "reference": [
+            231,
+            65,
+            641,
+            441
+          ],
+          "inference_s": 15.445,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                236.004,
+                80.64,
+                662.004,
+                374.88
+              ],
+              "area": 0.3065,
+              "short_side": 0.613,
+              "iou": 0.7432073206544825
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": true,
+          "short_side_filtered": true,
+          "size_iou50": true,
+          "short_side_iou50": true
+        },
+        {
+          "case": "wood_hold_cut",
+          "frame": 4086,
+          "state": "present",
+          "group": "present",
+          "reference": [
+            203,
+            69,
+            617,
+            457
+          ],
+          "inference_s": 16.434,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                213.0,
+                75.84,
+                596.4,
+                384.0
+              ],
+              "area": 0.28889999999999993,
+              "short_side": 0.6419999999999999,
+              "iou": 0.7355230838189152
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": true,
+          "short_side_filtered": true,
+          "size_iou50": true,
+          "short_side_iou50": true
+        },
+        {
+          "case": "wood_hold_cut",
+          "frame": 4098,
+          "state": "present",
+          "group": "present",
+          "reference": [
+            0,
+            103,
+            369,
+            410
+          ],
+          "inference_s": 4.437,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "wood_hold_cut",
+          "frame": 4104,
+          "state": "present",
+          "group": "present",
+          "reference": [
+            0,
+            145,
+            301,
+            424
+          ],
+          "inference_s": 4.982,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "wood_hold_cut",
+          "frame": 4116,
+          "state": "present",
+          "group": "present",
+          "reference": [
+            0,
+            151,
+            307,
+            437
+          ],
+          "inference_s": 6.451,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                0.0,
+                149.76,
+                287.976,
+                479.04
+              ],
+              "area": 0.231868,
+              "short_side": 0.59995,
+              "iou": 0.8214296323820939
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": true,
+          "short_side_filtered": true,
+          "size_iou50": true,
+          "short_side_iou50": true
+        },
+        {
+          "case": "wood_hold_cut",
+          "frame": 4134,
+          "state": "present",
+          "group": "present",
+          "reference": [
+            295,
+            86,
+            677,
+            432
+          ],
+          "inference_s": 7.709,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "wood_hold_cut",
+          "frame": 4146,
+          "state": "absent_after_cut",
+          "group": "absent_after_cut",
+          "reference": null,
+          "inference_s": 8.02,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "wood_hold_cut",
+          "frame": 4152,
+          "state": "absent_after_cut",
+          "group": "absent_after_cut",
+          "reference": null,
+          "inference_s": 0.909,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "wood_hold_cut",
+          "frame": 4164,
+          "state": "absent_after_cut",
+          "group": "absent_after_cut",
+          "reference": null,
+          "inference_s": 0.896,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "wood_hold_cut",
+          "frame": 4170,
+          "state": "absent_after_cut",
+          "group": "absent_after_cut",
+          "reference": null,
+          "inference_s": 8.017,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "wood_hold_cut",
+          "frame": 4176,
+          "state": "absent_after_cut",
+          "group": "absent_after_cut",
+          "reference": null,
+          "inference_s": 0.944,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "fish_return_review",
+          "frame": 2280,
+          "state": "present",
+          "group": "before_exit",
+          "reference": [
+            0,
+            8,
+            204,
+            360
+          ],
+          "inference_s": 5.315,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                0.0,
+                0.0,
+                213.12,
+                360.0
+              ],
+              "area": 0.33299999999999996,
+              "short_side": 0.592,
+              "iou": 0.9359359359359358
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": true,
+          "short_side_filtered": true,
+          "size_iou50": true,
+          "short_side_iou50": true
+        },
+        {
+          "case": "fish_return_review",
+          "frame": 2298,
+          "state": "present",
+          "group": "before_exit",
+          "reference": [
+            0,
+            0,
+            104,
+            360
+          ],
+          "inference_s": 6.744,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                0.0,
+                0.0,
+                127.36,
+                359.64
+              ],
+              "area": 0.19880099999999998,
+              "short_side": 0.3537777777777778,
+              "iou": 0.8159159845901385
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": true,
+          "short_side_filtered": true,
+          "size_iou50": true,
+          "short_side_iou50": true
+        },
+        {
+          "case": "fish_return_review",
+          "frame": 2322,
+          "state": "out_of_view",
+          "group": "out_of_view",
+          "reference": null,
+          "inference_s": 3.525,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "fish_return_review",
+          "frame": 2400,
+          "state": "out_of_view",
+          "group": "out_of_view",
+          "reference": null,
+          "inference_s": 5.302,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "fish_return_review",
+          "frame": 2412,
+          "state": "present",
+          "group": "after_reentry",
+          "reference": [
+            0,
+            105,
+            45,
+            340
+          ],
+          "inference_s": 3.414,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "fish_return_review",
+          "frame": 2418,
+          "state": "present",
+          "group": "after_reentry",
+          "reference": [
+            0,
+            70,
+            60,
+            360
+          ],
+          "inference_s": 3.467,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "real_steel_occluder_review",
+          "frame": 10140,
+          "state": "present",
+          "group": "unobstructed_in_frame_board",
+          "reference": null,
+          "inference_s": 2.77,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                0.0,
+                0.0,
+                1278.0,
+                720.0
+              ],
+              "area": 1.0,
+              "short_side": 1.0,
+              "iou": null
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "real_steel_occluder_review",
+          "frame": 10176,
+          "state": "present",
+          "group": "bowl_over_board",
+          "reference": null,
+          "inference_s": 3.972,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                0.0,
+                0.0,
+                1278.0,
+                720.0
+              ],
+              "area": 1.0,
+              "short_side": 1.0,
+              "iou": null
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "real_steel_occluder_review",
+          "frame": 10380,
+          "state": "present",
+          "group": "bowl_over_board",
+          "reference": null,
+          "inference_s": 4.789,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                0.0,
+                0.0,
+                1278.0,
+                720.0
+              ],
+              "area": 1.0,
+              "short_side": 1.0,
+              "iou": null
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "real_steel_occluder_review",
+          "frame": 10464,
+          "state": "present",
+          "group": "bowl_over_board",
+          "reference": null,
+          "inference_s": 3.732,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                0.0,
+                0.0,
+                1278.0,
+                720.0
+              ],
+              "area": 1.0,
+              "short_side": 1.0,
+              "iou": null
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "white_return",
+          "frame": 4242,
+          "state": "present",
+          "group": "before_exit",
+          "reference": [
+            0,
+            0,
+            230,
+            144
+          ],
+          "inference_s": 5.385,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "white_return",
+          "frame": 4254,
+          "state": "present",
+          "group": "before_exit",
+          "reference": [
+            42,
+            0,
+            242,
+            73
+          ],
+          "inference_s": 0.861,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "white_return",
+          "frame": 4260,
+          "state": "present",
+          "group": "before_exit",
+          "reference": [
+            8,
+            0,
+            269,
+            63
+          ],
+          "inference_s": 0.912,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "white_return",
+          "frame": 4266,
+          "state": "out_of_view",
+          "group": "out_of_view",
+          "reference": null,
+          "inference_s": 0.862,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "white_return",
+          "frame": 4284,
+          "state": "out_of_view",
+          "group": "out_of_view",
+          "reference": null,
+          "inference_s": 1.737,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "white_return",
+          "frame": 4296,
+          "state": "present",
+          "group": "after_reentry",
+          "reference": [
+            216,
+            0,
+            412,
+            30
+          ],
+          "inference_s": 2.662,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "white_return",
+          "frame": 4314,
+          "state": "present",
+          "group": "after_reentry",
+          "reference": [
+            349,
+            0,
+            563,
+            181
+          ],
+          "inference_s": 1.897,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "white_return",
+          "frame": 4332,
+          "state": "present",
+          "group": "after_reentry",
+          "reference": [
+            0,
+            11,
+            247,
+            279
+          ],
+          "inference_s": 3.676,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                0.0,
+                36.0,
+                254.72,
+                306.0
+              ],
+              "area": 0.2985,
+              "short_side": 0.7075555555555556,
+              "iou": 0.8008202867534631
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": true,
+          "short_side_filtered": true,
+          "size_iou50": true,
+          "short_side_iou50": true
+        }
+      ],
+      "rows_without_5hz_labels": []
+    },
+    "2b_full": {
+      "total": {
+        "sampling_count": 25,
+        "valid_json": 18,
+        "p50_seconds": 6.1093,
+        "p90_seconds": 12.7469,
+        "within_1s": 0,
+        "within_2s": 0,
+        "positive_n": 18,
+        "negative_n": 7,
+        "positive_precise_reference_n": 14,
+        "positive_raw_board": 12,
+        "negative_raw_board": 2,
+        "negative_size_filtered": 2,
+        "negative_short_side_filtered": 2,
+        "positive_usable_by_area": 4,
+        "positive_usable_by_short_side": 4,
+        "raw_timing_count": 25,
+        "raw_p50_seconds": 6.1093,
+        "raw_p90_seconds": 12.7469,
+        "raw_within_1s": 0,
+        "raw_within_2s": 0
+      },
+      "by_case_and_state": {
+        "green_pan/present": {
+          "sampling_count": 4,
+          "valid_json": 2,
+          "p50_seconds": 8.3232,
+          "p90_seconds": 12.3604,
+          "within_1s": 0,
+          "within_2s": 0,
+          "positive_n": 4,
+          "negative_n": 0,
+          "positive_precise_reference_n": 3,
+          "positive_raw_board": 2,
+          "negative_raw_board": 0,
+          "negative_size_filtered": 0,
+          "negative_short_side_filtered": 0,
+          "positive_usable_by_area": 0,
+          "positive_usable_by_short_side": 0
+        },
+        "green_pan/out_of_view": {
+          "sampling_count": 2,
+          "valid_json": 2,
+          "p50_seconds": 4.51645,
+          "p90_seconds": 5.0534,
+          "within_1s": 0,
+          "within_2s": 0,
+          "positive_n": 0,
+          "negative_n": 2,
+          "positive_precise_reference_n": 0,
+          "positive_raw_board": 0,
+          "negative_raw_board": 1,
+          "negative_size_filtered": 1,
+          "negative_short_side_filtered": 1,
+          "positive_usable_by_area": 0,
+          "positive_usable_by_short_side": 0
+        },
+        "wood_hold_cut/present": {
+          "sampling_count": 4,
+          "valid_json": 2,
+          "p50_seconds": 8.56485,
+          "p90_seconds": 14.7175,
+          "within_1s": 0,
+          "within_2s": 0,
+          "positive_n": 4,
+          "negative_n": 0,
+          "positive_precise_reference_n": 4,
+          "positive_raw_board": 2,
+          "negative_raw_board": 0,
+          "negative_size_filtered": 0,
+          "negative_short_side_filtered": 0,
+          "positive_usable_by_area": 2,
+          "positive_usable_by_short_side": 2
+        },
+        "wood_hold_cut/absent_after_cut": {
+          "sampling_count": 2,
+          "valid_json": 1,
+          "p50_seconds": 9.68465,
+          "p90_seconds": 11.9546,
+          "within_1s": 0,
+          "within_2s": 0,
+          "positive_n": 0,
+          "negative_n": 2,
+          "positive_precise_reference_n": 0,
+          "positive_raw_board": 0,
+          "negative_raw_board": 0,
+          "negative_size_filtered": 0,
+          "negative_short_side_filtered": 0,
+          "positive_usable_by_area": 0,
+          "positive_usable_by_short_side": 0
+        },
+        "white_return/before_exit": {
+          "sampling_count": 1,
+          "valid_json": 1,
+          "p50_seconds": 2.8883,
+          "p90_seconds": 2.8883,
+          "within_1s": 0,
+          "within_2s": 0,
+          "positive_n": 1,
+          "negative_n": 0,
+          "positive_precise_reference_n": 1,
+          "positive_raw_board": 1,
+          "negative_raw_board": 0,
+          "negative_size_filtered": 0,
+          "negative_short_side_filtered": 0,
+          "positive_usable_by_area": 1,
+          "positive_usable_by_short_side": 1
+        },
+        "white_return/out_of_view": {
+          "sampling_count": 2,
+          "valid_json": 1,
+          "p50_seconds": 7.8036,
+          "p90_seconds": 12.7469,
+          "within_1s": 0,
+          "within_2s": 0,
+          "positive_n": 0,
+          "negative_n": 2,
+          "positive_precise_reference_n": 0,
+          "positive_raw_board": 0,
+          "negative_raw_board": 1,
+          "negative_size_filtered": 1,
+          "negative_short_side_filtered": 1,
+          "positive_usable_by_area": 0,
+          "positive_usable_by_short_side": 0
+        },
+        "white_return/after_reentry": {
+          "sampling_count": 3,
+          "valid_json": 2,
+          "p50_seconds": 6.285,
+          "p90_seconds": 16.9091,
+          "within_1s": 0,
+          "within_2s": 0,
+          "positive_n": 3,
+          "negative_n": 0,
+          "positive_precise_reference_n": 3,
+          "positive_raw_board": 1,
+          "negative_raw_board": 0,
+          "negative_size_filtered": 0,
+          "negative_short_side_filtered": 0,
+          "positive_usable_by_area": 0,
+          "positive_usable_by_short_side": 0
+        },
+        "fish_return_review/before_exit": {
+          "sampling_count": 1,
+          "valid_json": 1,
+          "p50_seconds": 6.5976,
+          "p90_seconds": 6.5976,
+          "within_1s": 0,
+          "within_2s": 0,
+          "positive_n": 1,
+          "negative_n": 0,
+          "positive_precise_reference_n": 1,
+          "positive_raw_board": 1,
+          "negative_raw_board": 0,
+          "negative_size_filtered": 0,
+          "negative_short_side_filtered": 0,
+          "positive_usable_by_area": 1,
+          "positive_usable_by_short_side": 1
+        },
+        "fish_return_review/out_of_view": {
+          "sampling_count": 1,
+          "valid_json": 1,
+          "p50_seconds": 2.8692,
+          "p90_seconds": 2.8692,
+          "within_1s": 0,
+          "within_2s": 0,
+          "positive_n": 0,
+          "negative_n": 1,
+          "positive_precise_reference_n": 0,
+          "positive_raw_board": 0,
+          "negative_raw_board": 0,
+          "negative_size_filtered": 0,
+          "negative_short_side_filtered": 0,
+          "positive_usable_by_area": 0,
+          "positive_usable_by_short_side": 0
+        },
+        "fish_return_review/after_reentry": {
+          "sampling_count": 2,
+          "valid_json": 2,
+          "p50_seconds": 3.57935,
+          "p90_seconds": 3.911,
+          "within_1s": 0,
+          "within_2s": 0,
+          "positive_n": 2,
+          "negative_n": 0,
+          "positive_precise_reference_n": 2,
+          "positive_raw_board": 2,
+          "negative_raw_board": 0,
+          "negative_size_filtered": 0,
+          "negative_short_side_filtered": 0,
+          "positive_usable_by_area": 0,
+          "positive_usable_by_short_side": 0
+        },
+        "real_steel_occluder_review/unobstructed_in_frame_board": {
+          "sampling_count": 1,
+          "valid_json": 1,
+          "p50_seconds": 3.8814,
+          "p90_seconds": 3.8814,
+          "within_1s": 0,
+          "within_2s": 0,
+          "positive_n": 1,
+          "negative_n": 0,
+          "positive_precise_reference_n": 0,
+          "positive_raw_board": 1,
+          "negative_raw_board": 0,
+          "negative_size_filtered": 0,
+          "negative_short_side_filtered": 0,
+          "positive_usable_by_area": 0,
+          "positive_usable_by_short_side": 0
+        },
+        "real_steel_occluder_review/bowl_over_board": {
+          "sampling_count": 2,
+          "valid_json": 2,
+          "p50_seconds": 4.9139,
+          "p90_seconds": 5.9501,
+          "within_1s": 0,
+          "within_2s": 0,
+          "positive_n": 2,
+          "negative_n": 0,
+          "positive_precise_reference_n": 0,
+          "positive_raw_board": 2,
+          "negative_raw_board": 0,
+          "negative_size_filtered": 0,
+          "negative_short_side_filtered": 0,
+          "positive_usable_by_area": 0,
+          "positive_usable_by_short_side": 0
+        }
+      },
+      "rows": [
+        {
+          "case": "green_pan",
+          "frame": 2562,
+          "state": "present",
+          "group": "present",
+          "reference": [
+            231,
+            102,
+            570,
+            360
+          ],
+          "inference_s": 12.3604,
+          "parse_ok": false,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "green_pan",
+          "frame": 2586,
+          "state": "present",
+          "group": "present",
+          "reference": [
+            252,
+            99,
+            568,
+            360
+          ],
+          "inference_s": 9.6697,
+          "parse_ok": false,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "green_pan",
+          "frame": 2604,
+          "state": "present",
+          "group": "present",
+          "reference": [
+            147,
+            0,
+            587,
+            356
+          ],
+          "inference_s": 6.9767,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                140.8,
+                0.0,
+                608.0,
+                319.68
+              ],
+              "area": 0.64824,
+              "short_side": 0.888,
+              "iou": 0.8507511910826348
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "green_pan",
+          "frame": 2622,
+          "state": "present",
+          "group": "present",
+          "reference": null,
+          "inference_s": 2.9199,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                76.8,
+                0.0,
+                640.0,
+                360.0
+              ],
+              "area": 0.8800000000000001,
+              "short_side": 1.0,
+              "iou": null
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "green_pan",
+          "frame": 2652,
+          "state": "out_of_view",
+          "group": "out_of_view",
+          "reference": null,
+          "inference_s": 5.0534,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                108.8,
+                0.0,
+                160.0,
+                36.0
+              ],
+              "area": 0.008,
+              "short_side": 0.1,
+              "iou": null
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": true,
+          "short_side_filtered": true,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "green_pan",
+          "frame": 2670,
+          "state": "out_of_view",
+          "group": "out_of_view",
+          "reference": null,
+          "inference_s": 3.9795,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "wood_hold_cut",
+          "frame": 4086,
+          "state": "present",
+          "group": "present",
+          "reference": [
+            203,
+            69,
+            617,
+            457
+          ],
+          "inference_s": 14.7175,
+          "parse_ok": false,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "wood_hold_cut",
+          "frame": 4098,
+          "state": "present",
+          "group": "present",
+          "reference": [
+            0,
+            103,
+            369,
+            410
+          ],
+          "inference_s": 6.1093,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                0.0,
+                88.8,
+                381.696,
+                357.12
+              ],
+              "area": 0.25043200000000004,
+              "short_side": 0.5589999999999999,
+              "iou": 0.7690539536553177
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": true,
+          "short_side_filtered": true,
+          "size_iou50": true,
+          "short_side_iou50": true
+        },
+        {
+          "case": "wood_hold_cut",
+          "frame": 4116,
+          "state": "present",
+          "group": "present",
+          "reference": [
+            0,
+            151,
+            307,
+            437
+          ],
+          "inference_s": 9.9624,
+          "parse_ok": false,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "wood_hold_cut",
+          "frame": 4134,
+          "state": "present",
+          "group": "present",
+          "reference": [
+            295,
+            86,
+            677,
+            432
+          ],
+          "inference_s": 7.1673,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                299.052,
+                88.8,
+                850.296,
+                407.04
+              ],
+              "area": 0.428961,
+              "short_side": 0.663,
+              "iou": 0.6420941049249941
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": true,
+          "short_side_filtered": true,
+          "size_iou50": true,
+          "short_side_iou50": true
+        },
+        {
+          "case": "wood_hold_cut",
+          "frame": 4146,
+          "state": "absent_after_cut",
+          "group": "absent_after_cut",
+          "reference": null,
+          "inference_s": 11.9546,
+          "parse_ok": false,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "wood_hold_cut",
+          "frame": 4170,
+          "state": "absent_after_cut",
+          "group": "absent_after_cut",
+          "reference": null,
+          "inference_s": 7.4147,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "white_return",
+          "frame": 4242,
+          "state": "present",
+          "group": "before_exit",
+          "reference": [
+            0,
+            0,
+            230,
+            144
+          ],
+          "inference_s": 2.8883,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                0.0,
+                0.0,
+                236.8,
+                103.68
+              ],
+              "area": 0.10656000000000002,
+              "short_side": 0.28800000000000003,
+              "iou": 0.7049928478986446
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": true,
+          "short_side_filtered": true,
+          "size_iou50": true,
+          "short_side_iou50": true
+        },
+        {
+          "case": "white_return",
+          "frame": 4266,
+          "state": "out_of_view",
+          "group": "out_of_view",
+          "reference": null,
+          "inference_s": 12.7469,
+          "parse_ok": false,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "white_return",
+          "frame": 4284,
+          "state": "out_of_view",
+          "group": "out_of_view",
+          "reference": null,
+          "inference_s": 2.8603,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                440.32,
+                0.0,
+                640.0,
+                123.48
+              ],
+              "area": 0.107016,
+              "short_side": 0.343,
+              "iou": null
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": true,
+          "short_side_filtered": true,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "white_return",
+          "frame": 4296,
+          "state": "present",
+          "group": "after_reentry",
+          "reference": [
+            216,
+            0,
+            412,
+            30
+          ],
+          "inference_s": 2.763,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "white_return",
+          "frame": 4314,
+          "state": "present",
+          "group": "after_reentry",
+          "reference": [
+            349,
+            0,
+            563,
+            181
+          ],
+          "inference_s": 6.285,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                418.56,
+                37.44,
+                638.72,
+                159.84
+              ],
+              "area": 0.11696000000000001,
+              "short_side": 0.34,
+              "iou": 0.3683056717818844
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": true,
+          "short_side_filtered": true,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "white_return",
+          "frame": 4332,
+          "state": "present",
+          "group": "after_reentry",
+          "reference": [
+            0,
+            11,
+            247,
+            279
+          ],
+          "inference_s": 16.9091,
+          "parse_ok": false,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "fish_return_review",
+          "frame": 2280,
+          "state": "present",
+          "group": "before_exit",
+          "reference": [
+            0,
+            8,
+            204,
+            360
+          ],
+          "inference_s": 6.5976,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                0.0,
+                0.0,
+                217.6,
+                360.0
+              ],
+              "area": 0.34,
+              "short_side": 0.6044444444444445,
+              "iou": 0.9166666666666666
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": true,
+          "short_side_filtered": true,
+          "size_iou50": true,
+          "short_side_iou50": true
+        },
+        {
+          "case": "fish_return_review",
+          "frame": 2322,
+          "state": "out_of_view",
+          "group": "out_of_view",
+          "reference": null,
+          "inference_s": 2.8692,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "fish_return_review",
+          "frame": 2412,
+          "state": "present",
+          "group": "after_reentry",
+          "reference": [
+            0,
+            105,
+            45,
+            340
+          ],
+          "inference_s": 3.2477,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                0.0,
+                0.0,
+                640.0,
+                360.0
+              ],
+              "area": 1.0,
+              "short_side": 1.0,
+              "iou": 0.0458984375
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "fish_return_review",
+          "frame": 2418,
+          "state": "present",
+          "group": "after_reentry",
+          "reference": [
+            0,
+            70,
+            60,
+            360
+          ],
+          "inference_s": 3.911,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                66.56,
+                0.0,
+                638.72,
+                360.0
+              ],
+              "area": 0.8940000000000001,
+              "short_side": 1.0,
+              "iou": 0.0
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "real_steel_occluder_review",
+          "frame": 10140,
+          "state": "present",
+          "group": "unobstructed_in_frame_board",
+          "reference": null,
+          "inference_s": 3.8814,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                0.0,
+                0.0,
+                1278.0,
+                720.0
+              ],
+              "area": 1.0,
+              "short_side": 1.0,
+              "iou": null
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "real_steel_occluder_review",
+          "frame": 10176,
+          "state": "present",
+          "group": "bowl_over_board",
+          "reference": null,
+          "inference_s": 3.8777,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                0.0,
+                0.0,
+                1278.0,
+                720.0
+              ],
+              "area": 1.0,
+              "short_side": 1.0,
+              "iou": null
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "real_steel_occluder_review",
+          "frame": 10464,
+          "state": "present",
+          "group": "bowl_over_board",
+          "reference": null,
+          "inference_s": 5.9501,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                0.0,
+                0.0,
+                1278.0,
+                720.0
+              ],
+              "area": 1.0,
+              "short_side": 1.0,
+              "iou": null
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        }
+      ],
+      "rows_without_5hz_labels": []
+    },
+    "2b_compact": {
+      "total": {
+        "sampling_count": 25,
+        "valid_json": 23,
+        "p50_seconds": 0.9852,
+        "p90_seconds": 1.5738,
+        "within_1s": 14,
+        "within_2s": 25,
+        "positive_n": 18,
+        "negative_n": 7,
+        "positive_precise_reference_n": 14,
+        "positive_raw_board": 15,
+        "negative_raw_board": 1,
+        "negative_size_filtered": 1,
+        "negative_short_side_filtered": 1,
+        "positive_usable_by_area": 11,
+        "positive_usable_by_short_side": 10,
+        "raw_timing_count": 25,
+        "raw_p50_seconds": 0.9852,
+        "raw_p90_seconds": 1.5738,
+        "raw_within_1s": 14,
+        "raw_within_2s": 25
+      },
+      "by_case_and_state": {
+        "green_pan/present": {
+          "sampling_count": 4,
+          "valid_json": 4,
+          "p50_seconds": 1.05515,
+          "p90_seconds": 1.5473,
+          "within_1s": 1,
+          "within_2s": 4,
+          "positive_n": 4,
+          "negative_n": 0,
+          "positive_precise_reference_n": 3,
+          "positive_raw_board": 4,
+          "negative_raw_board": 0,
+          "negative_size_filtered": 0,
+          "negative_short_side_filtered": 0,
+          "positive_usable_by_area": 3,
+          "positive_usable_by_short_side": 2
+        },
+        "green_pan/out_of_view": {
+          "sampling_count": 2,
+          "valid_json": 2,
+          "p50_seconds": 0.3857,
+          "p90_seconds": 0.3967,
+          "within_1s": 2,
+          "within_2s": 2,
+          "positive_n": 0,
+          "negative_n": 2,
+          "positive_precise_reference_n": 0,
+          "positive_raw_board": 0,
+          "negative_raw_board": 0,
+          "negative_size_filtered": 0,
+          "negative_short_side_filtered": 0,
+          "positive_usable_by_area": 0,
+          "positive_usable_by_short_side": 0
+        },
+        "wood_hold_cut/present": {
+          "sampling_count": 4,
+          "valid_json": 4,
+          "p50_seconds": 1.014,
+          "p90_seconds": 1.25,
+          "within_1s": 2,
+          "within_2s": 4,
+          "positive_n": 4,
+          "negative_n": 0,
+          "positive_precise_reference_n": 4,
+          "positive_raw_board": 4,
+          "negative_raw_board": 0,
+          "negative_size_filtered": 0,
+          "negative_short_side_filtered": 0,
+          "positive_usable_by_area": 4,
+          "positive_usable_by_short_side": 4
+        },
+        "wood_hold_cut/absent_after_cut": {
+          "sampling_count": 2,
+          "valid_json": 2,
+          "p50_seconds": 0.46614999999999995,
+          "p90_seconds": 0.5558,
+          "within_1s": 2,
+          "within_2s": 2,
+          "positive_n": 0,
+          "negative_n": 2,
+          "positive_precise_reference_n": 0,
+          "positive_raw_board": 0,
+          "negative_raw_board": 0,
+          "negative_size_filtered": 0,
+          "negative_short_side_filtered": 0,
+          "positive_usable_by_area": 0,
+          "positive_usable_by_short_side": 0
+        },
+        "white_return/before_exit": {
+          "sampling_count": 1,
+          "valid_json": 1,
+          "p50_seconds": 0.8665,
+          "p90_seconds": 0.8665,
+          "within_1s": 1,
+          "within_2s": 1,
+          "positive_n": 1,
+          "negative_n": 0,
+          "positive_precise_reference_n": 1,
+          "positive_raw_board": 1,
+          "negative_raw_board": 0,
+          "negative_size_filtered": 0,
+          "negative_short_side_filtered": 0,
+          "positive_usable_by_area": 1,
+          "positive_usable_by_short_side": 1
+        },
+        "white_return/out_of_view": {
+          "sampling_count": 2,
+          "valid_json": 2,
+          "p50_seconds": 0.84945,
+          "p90_seconds": 1.0721,
+          "within_1s": 1,
+          "within_2s": 2,
+          "positive_n": 0,
+          "negative_n": 2,
+          "positive_precise_reference_n": 0,
+          "positive_raw_board": 0,
+          "negative_raw_board": 1,
+          "negative_size_filtered": 1,
+          "negative_short_side_filtered": 1,
+          "positive_usable_by_area": 0,
+          "positive_usable_by_short_side": 0
+        },
+        "white_return/after_reentry": {
+          "sampling_count": 3,
+          "valid_json": 3,
+          "p50_seconds": 0.9479,
+          "p90_seconds": 1.5818,
+          "within_1s": 2,
+          "within_2s": 3,
+          "positive_n": 3,
+          "negative_n": 0,
+          "positive_precise_reference_n": 3,
+          "positive_raw_board": 2,
+          "negative_raw_board": 0,
+          "negative_size_filtered": 0,
+          "negative_short_side_filtered": 0,
+          "positive_usable_by_area": 1,
+          "positive_usable_by_short_side": 1
+        },
+        "fish_return_review/before_exit": {
+          "sampling_count": 1,
+          "valid_json": 1,
+          "p50_seconds": 1.5738,
+          "p90_seconds": 1.5738,
+          "within_1s": 0,
+          "within_2s": 1,
+          "positive_n": 1,
+          "negative_n": 0,
+          "positive_precise_reference_n": 1,
+          "positive_raw_board": 1,
+          "negative_raw_board": 0,
+          "negative_size_filtered": 0,
+          "negative_short_side_filtered": 0,
+          "positive_usable_by_area": 1,
+          "positive_usable_by_short_side": 1
+        },
+        "fish_return_review/out_of_view": {
+          "sampling_count": 1,
+          "valid_json": 1,
+          "p50_seconds": 0.4304,
+          "p90_seconds": 0.4304,
+          "within_1s": 1,
+          "within_2s": 1,
+          "positive_n": 0,
+          "negative_n": 1,
+          "positive_precise_reference_n": 0,
+          "positive_raw_board": 0,
+          "negative_raw_board": 0,
+          "negative_size_filtered": 0,
+          "negative_short_side_filtered": 0,
+          "positive_usable_by_area": 0,
+          "positive_usable_by_short_side": 0
+        },
+        "fish_return_review/after_reentry": {
+          "sampling_count": 2,
+          "valid_json": 2,
+          "p50_seconds": 1.3742,
+          "p90_seconds": 1.829,
+          "within_1s": 1,
+          "within_2s": 2,
+          "positive_n": 2,
+          "negative_n": 0,
+          "positive_precise_reference_n": 2,
+          "positive_raw_board": 2,
+          "negative_raw_board": 0,
+          "negative_size_filtered": 0,
+          "negative_short_side_filtered": 0,
+          "positive_usable_by_area": 1,
+          "positive_usable_by_short_side": 1
+        },
+        "real_steel_occluder_review/unobstructed_in_frame_board": {
+          "sampling_count": 1,
+          "valid_json": 0,
+          "p50_seconds": 0.96,
+          "p90_seconds": 0.96,
+          "within_1s": 1,
+          "within_2s": 1,
+          "positive_n": 1,
+          "negative_n": 0,
+          "positive_precise_reference_n": 0,
+          "positive_raw_board": 0,
+          "negative_raw_board": 0,
+          "negative_size_filtered": 0,
+          "negative_short_side_filtered": 0,
+          "positive_usable_by_area": 0,
+          "positive_usable_by_short_side": 0
+        },
+        "real_steel_occluder_review/bowl_over_board": {
+          "sampling_count": 2,
+          "valid_json": 1,
+          "p50_seconds": 1.1775,
+          "p90_seconds": 1.2379,
+          "within_1s": 0,
+          "within_2s": 2,
+          "positive_n": 2,
+          "negative_n": 0,
+          "positive_precise_reference_n": 0,
+          "positive_raw_board": 1,
+          "negative_raw_board": 0,
+          "negative_size_filtered": 0,
+          "negative_short_side_filtered": 0,
+          "positive_usable_by_area": 0,
+          "positive_usable_by_short_side": 0
+        }
+      },
+      "rows": [
+        {
+          "case": "green_pan",
+          "frame": 2562,
+          "state": "present",
+          "group": "present",
+          "reference": [
+            231,
+            102,
+            570,
+            360
+          ],
+          "inference_s": 1.1089,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                236.8,
+                103.68,
+                576.0,
+                359.64
+              ],
+              "area": 0.37682999999999994,
+              "short_side": 0.711,
+              "iou": 0.958292343537635
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": true,
+          "short_side_filtered": true,
+          "size_iou50": true,
+          "short_side_iou50": true
+        },
+        {
+          "case": "green_pan",
+          "frame": 2586,
+          "state": "present",
+          "group": "present",
+          "reference": [
+            252,
+            99,
+            568,
+            360
+          ],
+          "inference_s": 1.0014,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                262.4,
+                103.68,
+                568.32,
+                359.64
+              ],
+              "area": 0.33985800000000005,
+              "short_side": 0.711,
+              "iou": 0.9474728545444524
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": true,
+          "short_side_filtered": true,
+          "size_iou50": true,
+          "short_side_iou50": true
+        },
+        {
+          "case": "green_pan",
+          "frame": 2604,
+          "state": "present",
+          "group": "present",
+          "reference": [
+            147,
+            0,
+            587,
+            356
+          ],
+          "inference_s": 1.5473,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                172.8,
+                0.0,
+                601.6,
+                319.68
+              ],
+              "area": 0.59496,
+              "short_side": 0.888,
+              "iou": 0.8208644805027087
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": true,
+          "short_side_filtered": false,
+          "size_iou50": true,
+          "short_side_iou50": false
+        },
+        {
+          "case": "green_pan",
+          "frame": 2622,
+          "state": "present",
+          "group": "present",
+          "reference": null,
+          "inference_s": 0.9823,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                156.16,
+                0.0,
+                640.0,
+                360.0
+              ],
+              "area": 0.7560000000000001,
+              "short_side": 1.0,
+              "iou": null
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "green_pan",
+          "frame": 2652,
+          "state": "out_of_view",
+          "group": "out_of_view",
+          "reference": null,
+          "inference_s": 0.3967,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "green_pan",
+          "frame": 2670,
+          "state": "out_of_view",
+          "group": "out_of_view",
+          "reference": null,
+          "inference_s": 0.3747,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "wood_hold_cut",
+          "frame": 4086,
+          "state": "present",
+          "group": "present",
+          "reference": [
+            203,
+            69,
+            617,
+            457
+          ],
+          "inference_s": 1.042,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                230.04,
+                52.8,
+                756.576,
+                378.24
+              ],
+              "area": 0.41900400000000004,
+              "short_side": 0.678,
+              "iou": 0.5635882163218584
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": true,
+          "short_side_filtered": true,
+          "size_iou50": true,
+          "short_side_iou50": true
+        },
+        {
+          "case": "wood_hold_cut",
+          "frame": 4098,
+          "state": "present",
+          "group": "present",
+          "reference": [
+            0,
+            103,
+            369,
+            410
+          ],
+          "inference_s": 0.986,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                0.0,
+                96.0,
+                426.0,
+                336.0
+              ],
+              "area": 0.25,
+              "short_side": 0.5,
+              "iou": 0.6636793108239544
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": true,
+          "short_side_filtered": true,
+          "size_iou50": true,
+          "short_side_iou50": true
+        },
+        {
+          "case": "wood_hold_cut",
+          "frame": 4116,
+          "state": "present",
+          "group": "present",
+          "reference": [
+            0,
+            151,
+            307,
+            437
+          ],
+          "inference_s": 0.9852,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                0.0,
+                144.0,
+                374.88,
+                374.4
+              ],
+              "area": 0.21119999999999997,
+              "short_side": 0.4799999999999999,
+              "iou": 0.649525915917174
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": true,
+          "short_side_filtered": true,
+          "size_iou50": true,
+          "short_side_iou50": true
+        },
+        {
+          "case": "wood_hold_cut",
+          "frame": 4134,
+          "state": "present",
+          "group": "present",
+          "reference": [
+            295,
+            86,
+            677,
+            432
+          ],
+          "inference_s": 1.25,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                340.8,
+                86.4,
+                850.296,
+                426.24
+              ],
+              "area": 0.4233840000000001,
+              "short_side": 0.7080000000000001,
+              "iou": 0.597986340983889
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": true,
+          "short_side_filtered": true,
+          "size_iou50": true,
+          "short_side_iou50": true
+        },
+        {
+          "case": "wood_hold_cut",
+          "frame": 4146,
+          "state": "absent_after_cut",
+          "group": "absent_after_cut",
+          "reference": null,
+          "inference_s": 0.5558,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "wood_hold_cut",
+          "frame": 4170,
+          "state": "absent_after_cut",
+          "group": "absent_after_cut",
+          "reference": null,
+          "inference_s": 0.3765,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "white_return",
+          "frame": 4242,
+          "state": "present",
+          "group": "before_exit",
+          "reference": [
+            0,
+            0,
+            230,
+            144
+          ],
+          "inference_s": 0.8665,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                0.0,
+                0.0,
+                224.64,
+                108.0
+              ],
+              "area": 0.10529999999999999,
+              "short_side": 0.3,
+              "iou": 0.7325217391304347
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": true,
+          "short_side_filtered": true,
+          "size_iou50": true,
+          "short_side_iou50": true
+        },
+        {
+          "case": "white_return",
+          "frame": 4266,
+          "state": "out_of_view",
+          "group": "out_of_view",
+          "reference": null,
+          "inference_s": 1.0721,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                309.76,
+                3.6,
+                384.0,
+                36.0
+              ],
+              "area": 0.010440000000000001,
+              "short_side": 0.09,
+              "iou": null
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": true,
+          "short_side_filtered": true,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "white_return",
+          "frame": 4284,
+          "state": "out_of_view",
+          "group": "out_of_view",
+          "reference": null,
+          "inference_s": 0.6268,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "white_return",
+          "frame": 4296,
+          "state": "present",
+          "group": "after_reentry",
+          "reference": [
+            216,
+            0,
+            412,
+            30
+          ],
+          "inference_s": 0.3722,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "white_return",
+          "frame": 4314,
+          "state": "present",
+          "group": "after_reentry",
+          "reference": [
+            349,
+            0,
+            563,
+            181
+          ],
+          "inference_s": 1.5818,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                416.0,
+                37.44,
+                638.72,
+                174.24
+              ],
+              "area": 0.13224000000000002,
+              "short_side": 0.38,
+              "iou": 0.4096267584357496
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": true,
+          "short_side_filtered": true,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "white_return",
+          "frame": 4332,
+          "state": "present",
+          "group": "after_reentry",
+          "reference": [
+            0,
+            11,
+            247,
+            279
+          ],
+          "inference_s": 0.9479,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                0.0,
+                56.16,
+                309.76,
+                267.84
+              ],
+              "area": 0.28459199999999996,
+              "short_side": 0.588,
+              "iou": 0.6578293654065669
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": true,
+          "short_side_filtered": true,
+          "size_iou50": true,
+          "short_side_iou50": true
+        },
+        {
+          "case": "fish_return_review",
+          "frame": 2280,
+          "state": "present",
+          "group": "before_exit",
+          "reference": [
+            0,
+            8,
+            204,
+            360
+          ],
+          "inference_s": 1.5738,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                0.0,
+                0.0,
+                217.6,
+                360.0
+              ],
+              "area": 0.34,
+              "short_side": 0.6044444444444445,
+              "iou": 0.9166666666666666
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": true,
+          "short_side_filtered": true,
+          "size_iou50": true,
+          "short_side_iou50": true
+        },
+        {
+          "case": "fish_return_review",
+          "frame": 2322,
+          "state": "out_of_view",
+          "group": "out_of_view",
+          "reference": null,
+          "inference_s": 0.4304,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "fish_return_review",
+          "frame": 2412,
+          "state": "present",
+          "group": "after_reentry",
+          "reference": [
+            0,
+            105,
+            45,
+            340
+          ],
+          "inference_s": 1.829,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                0.0,
+                0.0,
+                96.0,
+                360.0
+              ],
+              "area": 0.15,
+              "short_side": 0.26666666666666666,
+              "iou": 0.3059895833333333
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": true,
+          "short_side_filtered": true,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "fish_return_review",
+          "frame": 2418,
+          "state": "present",
+          "group": "after_reentry",
+          "reference": [
+            0,
+            70,
+            60,
+            360
+          ],
+          "inference_s": 0.9194,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                0.0,
+                0.0,
+                96.0,
+                360.0
+              ],
+              "area": 0.15,
+              "short_side": 0.26666666666666666,
+              "iou": 0.5034722222222222
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": true,
+          "short_side_filtered": true,
+          "size_iou50": true,
+          "short_side_iou50": true
+        },
+        {
+          "case": "real_steel_occluder_review",
+          "frame": 10140,
+          "state": "present",
+          "group": "unobstructed_in_frame_board",
+          "reference": null,
+          "inference_s": 0.96,
+          "parse_ok": false,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "real_steel_occluder_review",
+          "frame": 10176,
+          "state": "present",
+          "group": "bowl_over_board",
+          "reference": null,
+          "inference_s": 1.2379,
+          "parse_ok": false,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "real_steel_occluder_review",
+          "frame": 10464,
+          "state": "present",
+          "group": "bowl_over_board",
+          "reference": null,
+          "inference_s": 1.1171,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                0.0,
+                0.0,
+                1278.0,
+                720.0
+              ],
+              "area": 1.0,
+              "short_side": 1.0,
+              "iou": null
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        }
+      ],
+      "rows_without_5hz_labels": []
+    },
+    "4b_compact_rerun": {
+      "total": {
+        "sampling_count": 25,
+        "valid_json": 25,
+        "p50_seconds": 0.3217,
+        "p90_seconds": 1.3443,
+        "within_1s": 21,
+        "within_2s": 24,
+        "positive_n": 18,
+        "negative_n": 7,
+        "positive_precise_reference_n": 14,
+        "positive_raw_board": 5,
+        "negative_raw_board": 0,
+        "negative_size_filtered": 0,
+        "negative_short_side_filtered": 0,
+        "positive_usable_by_area": 4,
+        "positive_usable_by_short_side": 4,
+        "raw_timing_count": 25,
+        "raw_p50_seconds": 0.3217,
+        "raw_p90_seconds": 1.3443,
+        "raw_within_1s": 21,
+        "raw_within_2s": 24
+      },
+      "by_case_and_state": {
+        "green_pan/present": {
+          "sampling_count": 4,
+          "valid_json": 4,
+          "p50_seconds": 1.2876,
+          "p90_seconds": 3.1881,
+          "within_1s": 1,
+          "within_2s": 3,
+          "positive_n": 4,
+          "negative_n": 0,
+          "positive_precise_reference_n": 3,
+          "positive_raw_board": 3,
+          "negative_raw_board": 0,
+          "negative_size_filtered": 0,
+          "negative_short_side_filtered": 0,
+          "positive_usable_by_area": 2,
+          "positive_usable_by_short_side": 2
+        },
+        "green_pan/out_of_view": {
+          "sampling_count": 2,
+          "valid_json": 2,
+          "p50_seconds": 0.3074,
+          "p90_seconds": 0.3164,
+          "within_1s": 2,
+          "within_2s": 2,
+          "positive_n": 0,
+          "negative_n": 2,
+          "positive_precise_reference_n": 0,
+          "positive_raw_board": 0,
+          "negative_raw_board": 0,
+          "negative_size_filtered": 0,
+          "negative_short_side_filtered": 0,
+          "positive_usable_by_area": 0,
+          "positive_usable_by_short_side": 0
+        },
+        "wood_hold_cut/present": {
+          "sampling_count": 4,
+          "valid_json": 4,
+          "p50_seconds": 0.40325,
+          "p90_seconds": 1.5054,
+          "within_1s": 3,
+          "within_2s": 4,
+          "positive_n": 4,
+          "negative_n": 0,
+          "positive_precise_reference_n": 4,
+          "positive_raw_board": 1,
+          "negative_raw_board": 0,
+          "negative_size_filtered": 0,
+          "negative_short_side_filtered": 0,
+          "positive_usable_by_area": 1,
+          "positive_usable_by_short_side": 1
+        },
+        "wood_hold_cut/absent_after_cut": {
+          "sampling_count": 2,
+          "valid_json": 2,
+          "p50_seconds": 0.3639,
+          "p90_seconds": 0.4165,
+          "within_1s": 2,
+          "within_2s": 2,
+          "positive_n": 0,
+          "negative_n": 2,
+          "positive_precise_reference_n": 0,
+          "positive_raw_board": 0,
+          "negative_raw_board": 0,
+          "negative_size_filtered": 0,
+          "negative_short_side_filtered": 0,
+          "positive_usable_by_area": 0,
+          "positive_usable_by_short_side": 0
+        },
+        "white_return/before_exit": {
+          "sampling_count": 1,
+          "valid_json": 1,
+          "p50_seconds": 0.4246,
+          "p90_seconds": 0.4246,
+          "within_1s": 1,
+          "within_2s": 1,
+          "positive_n": 1,
+          "negative_n": 0,
+          "positive_precise_reference_n": 1,
+          "positive_raw_board": 0,
+          "negative_raw_board": 0,
+          "negative_size_filtered": 0,
+          "negative_short_side_filtered": 0,
+          "positive_usable_by_area": 0,
+          "positive_usable_by_short_side": 0
+        },
+        "white_return/out_of_view": {
+          "sampling_count": 2,
+          "valid_json": 2,
+          "p50_seconds": 0.3141,
+          "p90_seconds": 0.3253,
+          "within_1s": 2,
+          "within_2s": 2,
+          "positive_n": 0,
+          "negative_n": 2,
+          "positive_precise_reference_n": 0,
+          "positive_raw_board": 0,
+          "negative_raw_board": 0,
+          "negative_size_filtered": 0,
+          "negative_short_side_filtered": 0,
+          "positive_usable_by_area": 0,
+          "positive_usable_by_short_side": 0
+        },
+        "white_return/after_reentry": {
+          "sampling_count": 3,
+          "valid_json": 3,
+          "p50_seconds": 0.3052,
+          "p90_seconds": 0.3089,
+          "within_1s": 3,
+          "within_2s": 3,
+          "positive_n": 3,
+          "negative_n": 0,
+          "positive_precise_reference_n": 3,
+          "positive_raw_board": 0,
+          "negative_raw_board": 0,
+          "negative_size_filtered": 0,
+          "negative_short_side_filtered": 0,
+          "positive_usable_by_area": 0,
+          "positive_usable_by_short_side": 0
+        },
+        "fish_return_review/before_exit": {
+          "sampling_count": 1,
+          "valid_json": 1,
+          "p50_seconds": 0.9124,
+          "p90_seconds": 0.9124,
+          "within_1s": 1,
+          "within_2s": 1,
+          "positive_n": 1,
+          "negative_n": 0,
+          "positive_precise_reference_n": 1,
+          "positive_raw_board": 1,
+          "negative_raw_board": 0,
+          "negative_size_filtered": 0,
+          "negative_short_side_filtered": 0,
+          "positive_usable_by_area": 1,
+          "positive_usable_by_short_side": 1
+        },
+        "fish_return_review/out_of_view": {
+          "sampling_count": 1,
+          "valid_json": 1,
+          "p50_seconds": 0.4687,
+          "p90_seconds": 0.4687,
+          "within_1s": 1,
+          "within_2s": 1,
+          "positive_n": 0,
+          "negative_n": 1,
+          "positive_precise_reference_n": 0,
+          "positive_raw_board": 0,
+          "negative_raw_board": 0,
+          "negative_size_filtered": 0,
+          "negative_short_side_filtered": 0,
+          "positive_usable_by_area": 0,
+          "positive_usable_by_short_side": 0
+        },
+        "fish_return_review/after_reentry": {
+          "sampling_count": 2,
+          "valid_json": 2,
+          "p50_seconds": 0.32165,
+          "p90_seconds": 0.3279,
+          "within_1s": 2,
+          "within_2s": 2,
+          "positive_n": 2,
+          "negative_n": 0,
+          "positive_precise_reference_n": 2,
+          "positive_raw_board": 0,
+          "negative_raw_board": 0,
+          "negative_size_filtered": 0,
+          "negative_short_side_filtered": 0,
+          "positive_usable_by_area": 0,
+          "positive_usable_by_short_side": 0
+        },
+        "real_steel_occluder_review/unobstructed_in_frame_board": {
+          "sampling_count": 1,
+          "valid_json": 1,
+          "p50_seconds": 0.3132,
+          "p90_seconds": 0.3132,
+          "within_1s": 1,
+          "within_2s": 1,
+          "positive_n": 1,
+          "negative_n": 0,
+          "positive_precise_reference_n": 0,
+          "positive_raw_board": 0,
+          "negative_raw_board": 0,
+          "negative_size_filtered": 0,
+          "negative_short_side_filtered": 0,
+          "positive_usable_by_area": 0,
+          "positive_usable_by_short_side": 0
+        },
+        "real_steel_occluder_review/bowl_over_board": {
+          "sampling_count": 2,
+          "valid_json": 2,
+          "p50_seconds": 0.35005,
+          "p90_seconds": 0.3784,
+          "within_1s": 2,
+          "within_2s": 2,
+          "positive_n": 2,
+          "negative_n": 0,
+          "positive_precise_reference_n": 0,
+          "positive_raw_board": 0,
+          "negative_raw_board": 0,
+          "negative_size_filtered": 0,
+          "negative_short_side_filtered": 0,
+          "positive_usable_by_area": 0,
+          "positive_usable_by_short_side": 0
+        }
+      },
+      "rows": [
+        {
+          "case": "green_pan",
+          "frame": 2562,
+          "state": "present",
+          "group": "present",
+          "reference": [
+            231,
+            102,
+            570,
+            360
+          ],
+          "inference_s": 3.1881,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                222.72,
+                99.36,
+                568.32,
+                358.92
+              ],
+              "area": 0.38934,
+              "short_side": 0.721,
+              "iou": 0.9575982773783073
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": true,
+          "short_side_filtered": true,
+          "size_iou50": true,
+          "short_side_iou50": true
+        },
+        {
+          "case": "green_pan",
+          "frame": 2586,
+          "state": "present",
+          "group": "present",
+          "reference": [
+            252,
+            99,
+            568,
+            360
+          ],
+          "inference_s": 1.3443,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                254.72,
+                102.96,
+                566.4,
+                358.92
+              ],
+              "area": 0.34625700000000004,
+              "short_side": 0.7110000000000001,
+              "iou": 0.9672827586206897
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": true,
+          "short_side_filtered": true,
+          "size_iou50": true,
+          "short_side_iou50": true
+        },
+        {
+          "case": "green_pan",
+          "frame": 2604,
+          "state": "present",
+          "group": "present",
+          "reference": [
+            147,
+            0,
+            587,
+            356
+          ],
+          "inference_s": 1.2309,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                147.84,
+                0.0,
+                588.8,
+                358.92
+              ],
+              "area": 0.686933,
+              "short_side": 0.997,
+              "iou": 0.9859527928953753
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "green_pan",
+          "frame": 2622,
+          "state": "present",
+          "group": "present",
+          "reference": null,
+          "inference_s": 0.3056,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "green_pan",
+          "frame": 2652,
+          "state": "out_of_view",
+          "group": "out_of_view",
+          "reference": null,
+          "inference_s": 0.2984,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "green_pan",
+          "frame": 2670,
+          "state": "out_of_view",
+          "group": "out_of_view",
+          "reference": null,
+          "inference_s": 0.3164,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "wood_hold_cut",
+          "frame": 4086,
+          "state": "present",
+          "group": "present",
+          "reference": [
+            203,
+            69,
+            617,
+            457
+          ],
+          "inference_s": 1.5054,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                213.0,
+                72.0,
+                613.44,
+                384.0
+              ],
+              "area": 0.30550000000000005,
+              "short_side": 0.65,
+              "iou": 0.7777857463021067
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": true,
+          "short_side_filtered": true,
+          "size_iou50": true,
+          "short_side_iou50": true
+        },
+        {
+          "case": "wood_hold_cut",
+          "frame": 4098,
+          "state": "present",
+          "group": "present",
+          "reference": [
+            0,
+            103,
+            369,
+            410
+          ],
+          "inference_s": 0.3017,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "wood_hold_cut",
+          "frame": 4116,
+          "state": "present",
+          "group": "present",
+          "reference": [
+            0,
+            151,
+            307,
+            437
+          ],
+          "inference_s": 0.4974,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "wood_hold_cut",
+          "frame": 4134,
+          "state": "present",
+          "group": "present",
+          "reference": [
+            295,
+            86,
+            677,
+            432
+          ],
+          "inference_s": 0.3091,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "wood_hold_cut",
+          "frame": 4146,
+          "state": "absent_after_cut",
+          "group": "absent_after_cut",
+          "reference": null,
+          "inference_s": 0.4165,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "wood_hold_cut",
+          "frame": 4170,
+          "state": "absent_after_cut",
+          "group": "absent_after_cut",
+          "reference": null,
+          "inference_s": 0.3113,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "white_return",
+          "frame": 4242,
+          "state": "present",
+          "group": "before_exit",
+          "reference": [
+            0,
+            0,
+            230,
+            144
+          ],
+          "inference_s": 0.4246,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "white_return",
+          "frame": 4266,
+          "state": "out_of_view",
+          "group": "out_of_view",
+          "reference": null,
+          "inference_s": 0.3253,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "white_return",
+          "frame": 4284,
+          "state": "out_of_view",
+          "group": "out_of_view",
+          "reference": null,
+          "inference_s": 0.3029,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "white_return",
+          "frame": 4296,
+          "state": "present",
+          "group": "after_reentry",
+          "reference": [
+            216,
+            0,
+            412,
+            30
+          ],
+          "inference_s": 0.3089,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "white_return",
+          "frame": 4314,
+          "state": "present",
+          "group": "after_reentry",
+          "reference": [
+            349,
+            0,
+            563,
+            181
+          ],
+          "inference_s": 0.3052,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "white_return",
+          "frame": 4332,
+          "state": "present",
+          "group": "after_reentry",
+          "reference": [
+            0,
+            11,
+            247,
+            279
+          ],
+          "inference_s": 0.3035,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "fish_return_review",
+          "frame": 2280,
+          "state": "present",
+          "group": "before_exit",
+          "reference": [
+            0,
+            8,
+            204,
+            360
+          ],
+          "inference_s": 0.9124,
+          "parse_ok": true,
+          "boxes": [
+            {
+              "box": [
+                0.0,
+                12.96,
+                209.92,
+                358.92
+              ],
+              "area": 0.31520800000000004,
+              "short_side": 0.583111111111111,
+              "iou": 0.9555860119048393
+            }
+          ],
+          "raw_board": true,
+          "size_filtered": true,
+          "short_side_filtered": true,
+          "size_iou50": true,
+          "short_side_iou50": true
+        },
+        {
+          "case": "fish_return_review",
+          "frame": 2322,
+          "state": "out_of_view",
+          "group": "out_of_view",
+          "reference": null,
+          "inference_s": 0.4687,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "fish_return_review",
+          "frame": 2412,
+          "state": "present",
+          "group": "after_reentry",
+          "reference": [
+            0,
+            105,
+            45,
+            340
+          ],
+          "inference_s": 0.3279,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "fish_return_review",
+          "frame": 2418,
+          "state": "present",
+          "group": "after_reentry",
+          "reference": [
+            0,
+            70,
+            60,
+            360
+          ],
+          "inference_s": 0.3154,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "real_steel_occluder_review",
+          "frame": 10140,
+          "state": "present",
+          "group": "unobstructed_in_frame_board",
+          "reference": null,
+          "inference_s": 0.3132,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "real_steel_occluder_review",
+          "frame": 10176,
+          "state": "present",
+          "group": "bowl_over_board",
+          "reference": null,
+          "inference_s": 0.3784,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        },
+        {
+          "case": "real_steel_occluder_review",
+          "frame": 10464,
+          "state": "present",
+          "group": "bowl_over_board",
+          "reference": null,
+          "inference_s": 0.3217,
+          "parse_ok": true,
+          "boxes": [],
+          "raw_board": false,
+          "size_filtered": false,
+          "short_side_filtered": false,
+          "size_iou50": false,
+          "short_side_iou50": false
+        }
+      ],
+      "rows_without_5hz_labels": []
+    }
+  },
+  "note": "Prompt variants and checkpoints were tested on existing development clips. Geometry matches the visible primary instance only. Empty outputs and parse errors are separated. Offline runtime measurements exclude model load."
+}

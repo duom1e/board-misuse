@@ -1,0 +1,675 @@
+[
+  {
+    "source": "BV1Vc411b7ov",
+    "start": 41,
+    "stop_exclusive": 55,
+    "fps": 30.0,
+    "video_sha256": "1d59318a5d3fea3b7c9dee32b57498ca1ab5d9266043184b92671227cdeb7466",
+    "frames": [
+      {
+        "frame": 1230,
+        "requested_seconds": 41.0,
+        "frame_seconds": 41.0,
+        "board_present": "unclear",
+        "food_board_contact": "unclear",
+        "reason": "人员挡着操作区，远处边界不清"
+      },
+      {
+        "frame": 1245,
+        "requested_seconds": 41.5,
+        "frame_seconds": 41.5,
+        "board_present": "unclear",
+        "food_board_contact": "unclear",
+        "reason": "人员挡着操作区，远处边界不清"
+      },
+      {
+        "frame": 1260,
+        "requested_seconds": 42.0,
+        "frame_seconds": 42.0,
+        "board_present": "yes",
+        "food_board_contact": "yes",
+        "reason": "鱼与浅色板直接接触，手和鱼挡住部分板面；42.5附近构图跳变"
+      },
+      {
+        "frame": 1275,
+        "requested_seconds": 42.5,
+        "frame_seconds": 42.5,
+        "board_present": "yes",
+        "food_board_contact": "yes",
+        "reason": "鱼与浅色板直接接触，手和鱼挡住部分板面；42.5附近构图跳变"
+      },
+      {
+        "frame": 1290,
+        "requested_seconds": 43.0,
+        "frame_seconds": 43.0,
+        "board_present": "yes",
+        "food_board_contact": "yes",
+        "reason": "鱼与浅色板直接接触，手和鱼挡住部分板面；42.5附近构图跳变"
+      },
+      {
+        "frame": 1305,
+        "requested_seconds": 43.5,
+        "frame_seconds": 43.5,
+        "board_present": "yes",
+        "food_board_contact": "yes",
+        "reason": "鱼与浅色板直接接触，手和鱼挡住部分板面；42.5附近构图跳变"
+      },
+      {
+        "frame": 1320,
+        "requested_seconds": 44.0,
+        "frame_seconds": 44.0,
+        "board_present": "yes",
+        "food_board_contact": "yes",
+        "reason": "鱼与浅色板直接接触，手和鱼挡住部分板面；42.5附近构图跳变"
+      },
+      {
+        "frame": 1335,
+        "requested_seconds": 44.5,
+        "frame_seconds": 44.5,
+        "board_present": "yes",
+        "food_board_contact": "yes",
+        "reason": "鱼与浅色板直接接触，手和鱼挡住部分板面；42.5附近构图跳变"
+      },
+      {
+        "frame": 1350,
+        "requested_seconds": 45.0,
+        "frame_seconds": 45.0,
+        "board_present": "yes",
+        "food_board_contact": "yes",
+        "reason": "鱼与浅色板直接接触，手和鱼挡住部分板面；42.5附近构图跳变"
+      },
+      {
+        "frame": 1365,
+        "requested_seconds": 45.5,
+        "frame_seconds": 45.5,
+        "board_present": "yes",
+        "food_board_contact": "yes",
+        "reason": "鱼与浅色板直接接触，手和鱼挡住部分板面；42.5附近构图跳变"
+      },
+      {
+        "frame": 1380,
+        "requested_seconds": 46.0,
+        "frame_seconds": 46.0,
+        "board_present": "yes",
+        "food_board_contact": "yes",
+        "reason": "鱼与浅色板直接接触，手和鱼挡住部分板面；42.5附近构图跳变"
+      },
+      {
+        "frame": 1395,
+        "requested_seconds": 46.5,
+        "frame_seconds": 46.5,
+        "board_present": "yes",
+        "food_board_contact": "yes",
+        "reason": "鱼与浅色板直接接触，手和鱼挡住部分板面；42.5附近构图跳变"
+      },
+      {
+        "frame": 1410,
+        "requested_seconds": 47.0,
+        "frame_seconds": 47.0,
+        "board_present": "yes",
+        "food_board_contact": "yes",
+        "reason": "鱼与浅色板直接接触，手和鱼挡住部分板面；42.5附近构图跳变"
+      },
+      {
+        "frame": 1425,
+        "requested_seconds": 47.5,
+        "frame_seconds": 47.5,
+        "board_present": "yes",
+        "food_board_contact": "yes",
+        "reason": "鱼与浅色板直接接触，手和鱼挡住部分板面；42.5附近构图跳变"
+      },
+      {
+        "frame": 1440,
+        "requested_seconds": 48.0,
+        "frame_seconds": 48.0,
+        "board_present": "yes",
+        "food_board_contact": "yes",
+        "reason": "鱼与浅色板直接接触，手和鱼挡住部分板面；42.5附近构图跳变"
+      },
+      {
+        "frame": 1455,
+        "requested_seconds": 48.5,
+        "frame_seconds": 48.5,
+        "board_present": "yes",
+        "food_board_contact": "yes",
+        "reason": "鱼与浅色板直接接触，手和鱼挡住部分板面；42.5附近构图跳变"
+      },
+      {
+        "frame": 1470,
+        "requested_seconds": 49.0,
+        "frame_seconds": 49.0,
+        "board_present": "yes",
+        "food_board_contact": "yes",
+        "reason": "鱼与浅色板直接接触，手和鱼挡住部分板面；42.5附近构图跳变"
+      },
+      {
+        "frame": 1485,
+        "requested_seconds": 49.5,
+        "frame_seconds": 49.5,
+        "board_present": "yes",
+        "food_board_contact": "yes",
+        "reason": "鱼与浅色板直接接触，手和鱼挡住部分板面；42.5附近构图跳变"
+      },
+      {
+        "frame": 1500,
+        "requested_seconds": 50.0,
+        "frame_seconds": 50.0,
+        "board_present": "yes",
+        "food_board_contact": "yes",
+        "reason": "鱼与浅色板直接接触，手和鱼挡住部分板面；42.5附近构图跳变"
+      },
+      {
+        "frame": 1515,
+        "requested_seconds": 50.5,
+        "frame_seconds": 50.5,
+        "board_present": "yes",
+        "food_board_contact": "yes",
+        "reason": "鱼与浅色板直接接触，手和鱼挡住部分板面；42.5附近构图跳变"
+      },
+      {
+        "frame": 1530,
+        "requested_seconds": 51.0,
+        "frame_seconds": 51.0,
+        "board_present": "yes",
+        "food_board_contact": "yes",
+        "reason": "鱼与浅色板直接接触，手和鱼挡住部分板面；42.5附近构图跳变"
+      },
+      {
+        "frame": 1545,
+        "requested_seconds": 51.5,
+        "frame_seconds": 51.5,
+        "board_present": "yes",
+        "food_board_contact": "yes",
+        "reason": "鱼与浅色板直接接触，手和鱼挡住部分板面；42.5附近构图跳变"
+      },
+      {
+        "frame": 1560,
+        "requested_seconds": 52.0,
+        "frame_seconds": 52.0,
+        "board_present": "no",
+        "food_board_contact": "no",
+        "reason": "剪到鱼放入不锈钢托盘的镜头"
+      },
+      {
+        "frame": 1575,
+        "requested_seconds": 52.5,
+        "frame_seconds": 52.5,
+        "board_present": "no",
+        "food_board_contact": "no",
+        "reason": "剪到鱼放入不锈钢托盘的镜头"
+      },
+      {
+        "frame": 1590,
+        "requested_seconds": 53.0,
+        "frame_seconds": 53.0,
+        "board_present": "no",
+        "food_board_contact": "no",
+        "reason": "手持鱼展示，画面未见板"
+      },
+      {
+        "frame": 1605,
+        "requested_seconds": 53.5,
+        "frame_seconds": 53.5,
+        "board_present": "no",
+        "food_board_contact": "no",
+        "reason": "手持鱼展示，画面未见板"
+      },
+      {
+        "frame": 1620,
+        "requested_seconds": 54.0,
+        "frame_seconds": 54.0,
+        "board_present": "no",
+        "food_board_contact": "no",
+        "reason": "手持鱼展示，画面未见板"
+      },
+      {
+        "frame": 1635,
+        "requested_seconds": 54.5,
+        "frame_seconds": 54.5,
+        "board_present": "no",
+        "food_board_contact": "no",
+        "reason": "手持鱼展示，画面未见板"
+      }
+    ],
+    "use": "development_visual_screening_no_model_results",
+    "sampling_note": "0.5 s samples. Cut boundaries are bounded by adjacent sampled frames."
+  },
+  {
+    "source": "BV1Vc411b7ov",
+    "start": 718,
+    "stop_exclusive": 732,
+    "fps": 30.0,
+    "video_sha256": "1d59318a5d3fea3b7c9dee32b57498ca1ab5d9266043184b92671227cdeb7466",
+    "frames": [
+      {
+        "frame": 21540,
+        "requested_seconds": 718.0,
+        "frame_seconds": 718.0,
+        "board_present": "unclear",
+        "food_board_contact": "unclear",
+        "reason": "采访与厨房中景，边角工作台材料无法确认"
+      },
+      {
+        "frame": 21555,
+        "requested_seconds": 718.5,
+        "frame_seconds": 718.5,
+        "board_present": "unclear",
+        "food_board_contact": "unclear",
+        "reason": "采访与厨房中景，边角工作台材料无法确认"
+      },
+      {
+        "frame": 21570,
+        "requested_seconds": 719.0,
+        "frame_seconds": 719.0,
+        "board_present": "unclear",
+        "food_board_contact": "unclear",
+        "reason": "采访与厨房中景，边角工作台材料无法确认"
+      },
+      {
+        "frame": 21585,
+        "requested_seconds": 719.5,
+        "frame_seconds": 719.5,
+        "board_present": "unclear",
+        "food_board_contact": "unclear",
+        "reason": "采访与厨房中景，边角工作台材料无法确认"
+      },
+      {
+        "frame": 21600,
+        "requested_seconds": 720.0,
+        "frame_seconds": 720.0,
+        "board_present": "unclear",
+        "food_board_contact": "unclear",
+        "reason": "采访与厨房中景，边角工作台材料无法确认"
+      },
+      {
+        "frame": 21615,
+        "requested_seconds": 720.5,
+        "frame_seconds": 720.5,
+        "board_present": "unclear",
+        "food_board_contact": "unclear",
+        "reason": "采访与厨房中景，边角工作台材料无法确认"
+      },
+      {
+        "frame": 21630,
+        "requested_seconds": 721.0,
+        "frame_seconds": 721.0,
+        "board_present": "unclear",
+        "food_board_contact": "unclear",
+        "reason": "采访与厨房中景，边角工作台材料无法确认"
+      },
+      {
+        "frame": 21645,
+        "requested_seconds": 721.5,
+        "frame_seconds": 721.5,
+        "board_present": "unclear",
+        "food_board_contact": "unclear",
+        "reason": "采访与厨房中景，边角工作台材料无法确认"
+      },
+      {
+        "frame": 21660,
+        "requested_seconds": 722.0,
+        "frame_seconds": 722.0,
+        "board_present": "unclear",
+        "food_board_contact": "unclear",
+        "reason": "采访与厨房中景，边角工作台材料无法确认"
+      },
+      {
+        "frame": 21675,
+        "requested_seconds": 722.5,
+        "frame_seconds": 722.5,
+        "board_present": "unclear",
+        "food_board_contact": "unclear",
+        "reason": "采访与厨房中景，边角工作台材料无法确认"
+      },
+      {
+        "frame": 21690,
+        "requested_seconds": 723.0,
+        "frame_seconds": 723.0,
+        "board_present": "unclear",
+        "food_board_contact": "unclear",
+        "reason": "采访与厨房中景，边角工作台材料无法确认"
+      },
+      {
+        "frame": 21705,
+        "requested_seconds": 723.5,
+        "frame_seconds": 723.5,
+        "board_present": "unclear",
+        "food_board_contact": "unclear",
+        "reason": "采访与厨房中景，边角工作台材料无法确认"
+      },
+      {
+        "frame": 21720,
+        "requested_seconds": 724.0,
+        "frame_seconds": 724.0,
+        "board_present": "unclear",
+        "food_board_contact": "unclear",
+        "reason": "采访与厨房中景，边角工作台材料无法确认"
+      },
+      {
+        "frame": 21735,
+        "requested_seconds": 724.5,
+        "frame_seconds": 724.5,
+        "board_present": "unclear",
+        "food_board_contact": "unclear",
+        "reason": "采访与厨房中景，边角工作台材料无法确认"
+      },
+      {
+        "frame": 21750,
+        "requested_seconds": 725.0,
+        "frame_seconds": 725.0,
+        "board_present": "unclear",
+        "food_board_contact": "unclear",
+        "reason": "采访与厨房中景，边角工作台材料无法确认"
+      },
+      {
+        "frame": 21765,
+        "requested_seconds": 725.5,
+        "frame_seconds": 725.5,
+        "board_present": "unclear",
+        "food_board_contact": "unclear",
+        "reason": "切到后厨近景前，边界尚不能确认"
+      },
+      {
+        "frame": 21780,
+        "requested_seconds": 726.0,
+        "frame_seconds": 726.0,
+        "board_present": "yes",
+        "food_board_contact": "yes",
+        "reason": "鱼片铺在厚黄板上并在切割"
+      },
+      {
+        "frame": 21795,
+        "requested_seconds": 726.5,
+        "frame_seconds": 726.5,
+        "board_present": "yes",
+        "food_board_contact": "yes",
+        "reason": "鱼片铺在厚黄板上并在切割"
+      },
+      {
+        "frame": 21810,
+        "requested_seconds": 727.0,
+        "frame_seconds": 727.0,
+        "board_present": "yes",
+        "food_board_contact": "yes",
+        "reason": "鱼片铺在厚黄板上并在切割"
+      },
+      {
+        "frame": 21825,
+        "requested_seconds": 727.5,
+        "frame_seconds": 727.5,
+        "board_present": "yes",
+        "food_board_contact": "yes",
+        "reason": "鱼片铺在厚黄板上并在切割"
+      },
+      {
+        "frame": 21840,
+        "requested_seconds": 728.0,
+        "frame_seconds": 728.0,
+        "board_present": "no",
+        "food_board_contact": "no",
+        "reason": "切到金属盘中处理卷状食材"
+      },
+      {
+        "frame": 21855,
+        "requested_seconds": 728.5,
+        "frame_seconds": 728.5,
+        "board_present": "no",
+        "food_board_contact": "no",
+        "reason": "切到金属盘中处理卷状食材"
+      },
+      {
+        "frame": 21870,
+        "requested_seconds": 729.0,
+        "frame_seconds": 729.0,
+        "board_present": "no",
+        "food_board_contact": "no",
+        "reason": "切到金属盘中处理卷状食材"
+      },
+      {
+        "frame": 21885,
+        "requested_seconds": 729.5,
+        "frame_seconds": 729.5,
+        "board_present": "no",
+        "food_board_contact": "no",
+        "reason": "切到金属盘中处理卷状食材"
+      },
+      {
+        "frame": 21900,
+        "requested_seconds": 730.0,
+        "frame_seconds": 730.0,
+        "board_present": "no",
+        "food_board_contact": "no",
+        "reason": "切到金属盘中处理卷状食材"
+      },
+      {
+        "frame": 21915,
+        "requested_seconds": 730.5,
+        "frame_seconds": 730.5,
+        "board_present": "no",
+        "food_board_contact": "no",
+        "reason": "切到金属盘中处理卷状食材"
+      },
+      {
+        "frame": 21930,
+        "requested_seconds": 731.0,
+        "frame_seconds": 731.0,
+        "board_present": "no",
+        "food_board_contact": "no",
+        "reason": "切到金属盘中处理卷状食材"
+      },
+      {
+        "frame": 21945,
+        "requested_seconds": 731.5,
+        "frame_seconds": 731.5,
+        "board_present": "no",
+        "food_board_contact": "no",
+        "reason": "切到金属盘中处理卷状食材"
+      }
+    ],
+    "use": "development_visual_screening_no_model_results",
+    "sampling_note": "0.5 s samples. Cut boundaries are bounded by adjacent sampled frames."
+  },
+  {
+    "source": "BV1Gz4y1y7UH",
+    "start": 89,
+    "stop_exclusive": 101,
+    "fps": 30.0,
+    "video_sha256": "d062ddf01f51781259bb009c1d477736f1d686d53d417b4279db57e65659dfe1",
+    "frames": [
+      {
+        "frame": 2670,
+        "requested_seconds": 89.0,
+        "frame_seconds": 89.0,
+        "board_present": "unclear",
+        "food_board_contact": "unclear",
+        "reason": "人员或远处工作台遮挡，无法确定是否有板"
+      },
+      {
+        "frame": 2685,
+        "requested_seconds": 89.5,
+        "frame_seconds": 89.5,
+        "board_present": "unclear",
+        "food_board_contact": "unclear",
+        "reason": "人员或远处工作台遮挡，无法确定是否有板"
+      },
+      {
+        "frame": 2700,
+        "requested_seconds": 90.0,
+        "frame_seconds": 90.0,
+        "board_present": "unclear",
+        "food_board_contact": "unclear",
+        "reason": "人员或远处工作台遮挡，无法确定是否有板"
+      },
+      {
+        "frame": 2715,
+        "requested_seconds": 90.5,
+        "frame_seconds": 90.5,
+        "board_present": "unclear",
+        "food_board_contact": "unclear",
+        "reason": "人员或远处工作台遮挡，无法确定是否有板"
+      },
+      {
+        "frame": 2730,
+        "requested_seconds": 91.0,
+        "frame_seconds": 91.0,
+        "board_present": "unclear",
+        "food_board_contact": "unclear",
+        "reason": "人员或远处工作台遮挡，无法确定是否有板"
+      },
+      {
+        "frame": 2745,
+        "requested_seconds": 91.5,
+        "frame_seconds": 91.5,
+        "board_present": "unclear",
+        "food_board_contact": "unclear",
+        "reason": "人员或远处工作台遮挡，无法确定是否有板"
+      },
+      {
+        "frame": 2760,
+        "requested_seconds": 92.0,
+        "frame_seconds": 92.0,
+        "board_present": "unclear",
+        "food_board_contact": "unclear",
+        "reason": "人员或远处工作台遮挡，无法确定是否有板"
+      },
+      {
+        "frame": 2775,
+        "requested_seconds": 92.5,
+        "frame_seconds": 92.5,
+        "board_present": "unclear",
+        "food_board_contact": "no_for_main_food",
+        "reason": "工作人员把菜从金属盆分装到白盘，主食材没有直接接触可见案板；画面背景物体身份不明"
+      },
+      {
+        "frame": 2790,
+        "requested_seconds": 93.0,
+        "frame_seconds": 93.0,
+        "board_present": "unclear",
+        "food_board_contact": "no_for_main_food",
+        "reason": "工作人员把菜从金属盆分装到白盘，主食材没有直接接触可见案板；画面背景物体身份不明"
+      },
+      {
+        "frame": 2805,
+        "requested_seconds": 93.5,
+        "frame_seconds": 93.5,
+        "board_present": "unclear",
+        "food_board_contact": "no_for_main_food",
+        "reason": "工作人员把菜从金属盆分装到白盘，主食材没有直接接触可见案板；画面背景物体身份不明"
+      },
+      {
+        "frame": 2820,
+        "requested_seconds": 94.0,
+        "frame_seconds": 94.0,
+        "board_present": "unclear",
+        "food_board_contact": "no_for_main_food",
+        "reason": "工作人员把菜从金属盆分装到白盘，主食材没有直接接触可见案板；画面背景物体身份不明"
+      },
+      {
+        "frame": 2835,
+        "requested_seconds": 94.5,
+        "frame_seconds": 94.5,
+        "board_present": "unclear",
+        "food_board_contact": "no_for_main_food",
+        "reason": "工作人员把菜从金属盆分装到白盘，主食材没有直接接触可见案板；画面背景物体身份不明"
+      },
+      {
+        "frame": 2850,
+        "requested_seconds": 95.0,
+        "frame_seconds": 95.0,
+        "board_present": "unclear",
+        "food_board_contact": "no_for_main_food",
+        "reason": "工作人员把菜从金属盆分装到白盘，主食材没有直接接触可见案板；画面背景物体身份不明"
+      },
+      {
+        "frame": 2865,
+        "requested_seconds": 95.5,
+        "frame_seconds": 95.5,
+        "board_present": "unclear",
+        "food_board_contact": "no_for_main_food",
+        "reason": "工作人员把菜从金属盆分装到白盘，主食材没有直接接触可见案板；画面背景物体身份不明"
+      },
+      {
+        "frame": 2880,
+        "requested_seconds": 96.0,
+        "frame_seconds": 96.0,
+        "board_present": "unclear",
+        "food_board_contact": "no_for_main_food",
+        "reason": "工作人员把菜从金属盆分装到白盘，主食材没有直接接触可见案板；画面背景物体身份不明"
+      },
+      {
+        "frame": 2895,
+        "requested_seconds": 96.5,
+        "frame_seconds": 96.5,
+        "board_present": "unclear",
+        "food_board_contact": "no_for_main_food",
+        "reason": "工作人员把菜从金属盆分装到白盘，主食材没有直接接触可见案板；画面背景物体身份不明"
+      },
+      {
+        "frame": 2910,
+        "requested_seconds": 97.0,
+        "frame_seconds": 97.0,
+        "board_present": "unclear",
+        "food_board_contact": "no_for_main_food",
+        "reason": "工作人员把菜从金属盆分装到白盘，主食材没有直接接触可见案板；画面背景物体身份不明"
+      },
+      {
+        "frame": 2925,
+        "requested_seconds": 97.5,
+        "frame_seconds": 97.5,
+        "board_present": "unclear",
+        "food_board_contact": "no_for_main_food",
+        "reason": "工作人员把菜从金属盆分装到白盘，主食材没有直接接触可见案板；画面背景物体身份不明"
+      },
+      {
+        "frame": 2940,
+        "requested_seconds": 98.0,
+        "frame_seconds": 98.0,
+        "board_present": "unclear",
+        "food_board_contact": "no_for_main_food",
+        "reason": "工作人员把菜从金属盆分装到白盘，主食材没有直接接触可见案板；画面背景物体身份不明"
+      },
+      {
+        "frame": 2955,
+        "requested_seconds": 98.5,
+        "frame_seconds": 98.5,
+        "board_present": "unclear",
+        "food_board_contact": "no_for_main_food",
+        "reason": "工作人员把菜从金属盆分装到白盘，主食材没有直接接触可见案板；画面背景物体身份不明"
+      },
+      {
+        "frame": 2970,
+        "requested_seconds": 99.0,
+        "frame_seconds": 99.0,
+        "board_present": "unclear",
+        "food_board_contact": "no_for_main_food",
+        "reason": "工作人员把菜从金属盆分装到白盘，主食材没有直接接触可见案板；画面背景物体身份不明"
+      },
+      {
+        "frame": 2985,
+        "requested_seconds": 99.5,
+        "frame_seconds": 99.5,
+        "board_present": "unclear",
+        "food_board_contact": "no_for_main_food",
+        "reason": "工作人员把菜从金属盆分装到白盘，主食材没有直接接触可见案板；画面背景物体身份不明"
+      },
+      {
+        "frame": 3000,
+        "requested_seconds": 100.0,
+        "frame_seconds": 100.0,
+        "board_present": "unclear",
+        "food_board_contact": "no_for_main_food",
+        "reason": "工作人员把菜从金属盆分装到白盘，主食材没有直接接触可见案板；画面背景物体身份不明"
+      },
+      {
+        "frame": 3015,
+        "requested_seconds": 100.5,
+        "frame_seconds": 100.5,
+        "board_present": "unclear",
+        "food_board_contact": "no_for_main_food",
+        "reason": "工作人员把菜从金属盆分装到白盘，主食材没有直接接触可见案板；画面背景物体身份不明"
+      }
+    ],
+    "use": "development_visual_screening_no_model_results",
+    "sampling_note": "0.5 s samples. Cut boundaries are bounded by adjacent sampled frames."
+  }
+]

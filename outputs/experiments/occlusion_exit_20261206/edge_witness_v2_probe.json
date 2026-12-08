@@ -1,0 +1,99 @@
+{
+  "calibration_three_frame": {
+    "ready": true,
+    "slope": -0.03702310746358216,
+    "intercept": 159.48975357848104,
+    "inlier_fraction": 0.9195402298850575,
+    "polarity": 1,
+    "median_calibrated_luma_step": 29.578125,
+    "calibrated_from_frames": [
+      710,
+      744,
+      760
+    ]
+  },
+  "calibration_single_frame": {
+    "ready": true,
+    "slope": -0.03569023395621742,
+    "intercept": 159.26578693845997,
+    "inlier_fraction": 0.9770114942528736,
+    "polarity": 1,
+    "median_calibrated_luma_step": 31.78125,
+    "calibrated_from_frames": [
+      740
+    ]
+  },
+  "target_bands": [
+    [
+      688,
+      733
+    ],
+    [
+      734,
+      778
+    ],
+    [
+      779,
+      825
+    ]
+  ],
+  "cases": {
+    "original_f750": {
+      "label": "板仍在（无伪造）",
+      "frame": 750,
+      "result": {
+        "A_single_line_evidence": true,
+        "B_band_fractions": [
+          1.0,
+          0.818,
+          0.0
+        ],
+        "B_multi_region_pass": true,
+        "C_median_residual_px": 2.69,
+        "C_slope": 0.0329,
+        "C_slope_gap": 0.0699,
+        "C_continuity_pass": false,
+        "column_fraction": 0.6,
+        "median_step": 13.36
+      }
+    },
+    "real_f775": {
+      "label": "板移开、露出真后沿",
+      "frame": 775,
+      "result": {
+        "A_single_line_evidence": true,
+        "B_band_fractions": [
+          1.0,
+          1.0,
+          0.583
+        ],
+        "B_multi_region_pass": true,
+        "C_median_residual_px": 5.2,
+        "C_slope": -0.0039,
+        "C_slope_gap": 0.0331,
+        "C_continuity_pass": false,
+        "column_fraction": 0.857,
+        "median_step": 22.19
+      }
+    },
+    "forged_f750": {
+      "label": "板仍在 + 搬来的边缘",
+      "frame": 750,
+      "result": {
+        "A_single_line_evidence": true,
+        "B_band_fractions": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "B_multi_region_pass": true,
+        "C_median_residual_px": 2.0,
+        "C_slope": -0.0116,
+        "C_slope_gap": 0.0241,
+        "C_continuity_pass": true,
+        "column_fraction": 1.0,
+        "median_step": 27.04
+      }
+    }
+  }
+}

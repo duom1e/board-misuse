@@ -1,0 +1,13 @@
+{
+  "study": "Offline, fixed camera. Same native 5-Hz samples and frozen candidate model, with separately marked counterfactual VLM replies and separately marked detection deletion.",
+  "history_seconds": 1.0,
+  "delays_seconds": [0.2, 0.6, 1.4],
+  "empty_patch_votes": 2,
+  "empty_patch_overlap": 0.5,
+  "localization_max_area_exclusive": 0.6,
+  "localization_max_short_side_exclusive": 0.85,
+  "detector_confidence": 0.25,
+  "shift": {"id":"fixed_shift","capture_frame":760,"box_source":"Frozen candidate YOLO old-position box selected by highest confidence in F760, verify original probe coverage","roi_truth_windows":{"old_board_before_move":[710,760],"old_position_empty":[775,840]}},
+  "retained": {"id":"fixed_partial","capture_frame":1680,"box_source":"Prior hand-specified preexisting controlled-dropout seed, treated solely as a synthetic positive delayed response","roi_truth_windows":{"board_still_present":[1680,1734],"board_reexposed":[1770,1782]}},
+  "steel": {"id":"steel","states":"No counterfactual changes. Existing frozen YOLO, 4B complete prompts, 2B and 4B compact where captured, protected by no image geometry from oversized and no treating parse-failure as no-board. Replay confirmed-view condition, no local vacate rule."}
+}

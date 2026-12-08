@@ -1,0 +1,2178 @@
+{
+  "frame_manifest_sha256": "b54f99baf742c34c8bc7af44d6e8d514b26015caef3e27c8c8a97febccfe024e",
+  "exit_protocol_sha256": "80856b99659a54f69da8e32aff023a6017f72965860e9aba0cf00877dd462da6",
+  "registration_script_sha256": "7a7ec643b0b2906ea1440bfe1b8b287fa18bc7e037c8c89fc837de7ee37ad1e3",
+  "opencv": "5.0.0",
+  "cases": {
+    "green_pan": [
+      {
+        "frame": 2550,
+        "hard_cut": false,
+        "valid_registration": true
+      },
+      {
+        "frame": 2556,
+        "hard_cut": false,
+        "valid_registration": true,
+        "hs_distance": 0.11736195809971366,
+        "gray_mad": 0.022069396451115608,
+        "registration": {
+          "source_keypoints": 940,
+          "dest_keypoints": 1023,
+          "n_matches": 542,
+          "accepted": true,
+          "inliers": 526,
+          "inlier_fraction": 0.9704797047970479,
+          "source_x_span_fraction": 0.871284008026123,
+          "source_y_span_fraction": 0.9593336582183838,
+          "source_hull_fraction": 0.7333428159703325,
+          "median_error_px": 0.5203766822814941,
+          "scale": 1.0013824816055306,
+          "rotation_deg": -0.1298199360377682,
+          "matrix": [
+            [
+              1.0013799111663948,
+              0.002268915783757774,
+              1.085318442821797
+            ],
+            [
+              -0.002268915783757774,
+              1.0013799111663948,
+              0.7693296442029114
+            ]
+          ],
+          "reject": []
+        }
+      },
+      {
+        "frame": 2562,
+        "hard_cut": false,
+        "valid_registration": true,
+        "hs_distance": 0.09924135275843518,
+        "gray_mad": 0.011573432944715023,
+        "registration": {
+          "source_keypoints": 1023,
+          "dest_keypoints": 1034,
+          "n_matches": 588,
+          "accepted": true,
+          "inliers": 574,
+          "inlier_fraction": 0.9761904761904762,
+          "source_x_span_fraction": 0.9376739263534546,
+          "source_y_span_fraction": 0.9566543698310852,
+          "source_hull_fraction": 0.7896181710262886,
+          "median_error_px": 0.33621567487716675,
+          "scale": 0.9978751974372853,
+          "rotation_deg": -0.15758581693866822,
+          "matrix": [
+            [
+              0.9978714231500445,
+              0.002744543861158017,
+              -0.16158529109520786
+            ],
+            [
+              -0.002744543861158017,
+              0.9978714231500445,
+              1.6571653085665266
+            ]
+          ],
+          "reject": []
+        }
+      },
+      {
+        "frame": 2568,
+        "hard_cut": false,
+        "valid_registration": true,
+        "hs_distance": 0.09696902634179974,
+        "gray_mad": 0.019394462928175926,
+        "registration": {
+          "source_keypoints": 1034,
+          "dest_keypoints": 1072,
+          "n_matches": 574,
+          "accepted": true,
+          "inliers": 556,
+          "inlier_fraction": 0.9686411149825784,
+          "source_x_span_fraction": 0.9338250160217285,
+          "source_y_span_fraction": 0.9772831201553345,
+          "source_hull_fraction": 0.8096971455578472,
+          "median_error_px": 0.4393351674079895,
+          "scale": 0.9953868060080997,
+          "rotation_deg": -0.02772881005577121,
+          "matrix": [
+            [
+              0.9953866894401718,
+              0.0004817264174246429,
+              3.0303008638243165
+            ],
+            [
+              -0.0004817264174246429,
+              0.9953866894401718,
+              0.6853112109296653
+            ]
+          ],
+          "reject": []
+        }
+      },
+      {
+        "frame": 2574,
+        "hard_cut": false,
+        "valid_registration": true,
+        "hs_distance": 0.09141828893658818,
+        "gray_mad": 0.0193560179322958,
+        "registration": {
+          "source_keypoints": 1072,
+          "dest_keypoints": 1040,
+          "n_matches": 537,
+          "accepted": true,
+          "inliers": 497,
+          "inlier_fraction": 0.925512104283054,
+          "source_x_span_fraction": 0.9646176099777222,
+          "source_y_span_fraction": 0.9748261570930481,
+          "source_hull_fraction": 0.7719716366954443,
+          "median_error_px": 0.5918044447898865,
+          "scale": 0.9974097699707349,
+          "rotation_deg": 0.11272455480869305,
+          "matrix": [
+            [
+              0.9974078396242239,
+              -0.001962317306872966,
+              1.1961050264666948
+            ],
+            [
+              0.001962317306872966,
+              0.9974078396242239,
+              -0.46593029697297894
+            ]
+          ],
+          "reject": []
+        }
+      },
+      {
+        "frame": 2580,
+        "hard_cut": false,
+        "valid_registration": true,
+        "hs_distance": 0.17228768570478797,
+        "gray_mad": 0.055612266063690186,
+        "registration": {
+          "source_keypoints": 1040,
+          "dest_keypoints": 1001,
+          "n_matches": 353,
+          "accepted": true,
+          "inliers": 347,
+          "inlier_fraction": 0.9830028328611898,
+          "source_x_span_fraction": 0.8186460733413696,
+          "source_y_span_fraction": 0.9732463359832764,
+          "source_hull_fraction": 0.574880275070428,
+          "median_error_px": 0.3022140562534332,
+          "scale": 0.9973865844761926,
+          "rotation_deg": 0.05784398712947409,
+          "matrix": [
+            [
+              0.9973860761942669,
+              -0.001006929436085718,
+              2.6155769581361406
+            ],
+            [
+              0.001006929436085718,
+              0.9973860761942669,
+              -0.11367463572283562
+            ]
+          ],
+          "reject": []
+        }
+      },
+      {
+        "frame": 2586,
+        "hard_cut": false,
+        "valid_registration": true,
+        "hs_distance": 0.16320651668976452,
+        "gray_mad": 0.0758117064833641,
+        "registration": {
+          "source_keypoints": 1001,
+          "dest_keypoints": 987,
+          "n_matches": 377,
+          "accepted": true,
+          "inliers": 368,
+          "inlier_fraction": 0.9761273209549072,
+          "source_x_span_fraction": 0.8698322176933289,
+          "source_y_span_fraction": 0.9588094353675842,
+          "source_hull_fraction": 0.6430337139847123,
+          "median_error_px": 0.3171865940093994,
+          "scale": 1.004068298582289,
+          "rotation_deg": 0.1208443529587231,
+          "matrix": [
+            [
+              1.0040660653157691,
+              -0.002117710849568055,
+              -4.6406295093925864
+            ],
+            [
+              0.002117710849568055,
+              1.0040660653157691,
+              0.2652941650771955
+            ]
+          ],
+          "reject": []
+        }
+      },
+      {
+        "frame": 2592,
+        "hard_cut": false,
+        "valid_registration": true,
+        "hs_distance": 0.18890585248997502,
+        "gray_mad": 0.11597510427236557,
+        "registration": {
+          "source_keypoints": 987,
+          "dest_keypoints": 946,
+          "n_matches": 261,
+          "accepted": true,
+          "inliers": 234,
+          "inlier_fraction": 0.896551724137931,
+          "source_x_span_fraction": 0.4147401750087738,
+          "source_y_span_fraction": 0.7746085524559021,
+          "source_hull_fraction": 0.21418732855596495,
+          "median_error_px": 0.712709367275238,
+          "scale": 1.0138293131419094,
+          "rotation_deg": -0.8881111284680568,
+          "matrix": [
+            [
+              1.0137075220533918,
+              0.015714194798596526,
+              -23.585337489514394
+            ],
+            [
+              -0.015714194798596526,
+              1.0137075220533918,
+              -5.145523100377549
+            ]
+          ],
+          "reject": []
+        }
+      },
+      {
+        "frame": 2598,
+        "hard_cut": false,
+        "valid_registration": false,
+        "hs_distance": 0.264754018023819,
+        "gray_mad": 0.15209919214248657,
+        "registration": {
+          "source_keypoints": 946,
+          "dest_keypoints": 802,
+          "n_matches": 115,
+          "accepted": false,
+          "inliers": 43,
+          "inlier_fraction": 0.3739130434782609,
+          "source_x_span_fraction": 0.7942591309547424,
+          "source_y_span_fraction": 0.8071784377098083,
+          "source_hull_fraction": 0.30023329641353896,
+          "median_error_px": 1.3807008266448975,
+          "scale": 1.0684853597710366,
+          "rotation_deg": -2.3238985286424647,
+          "matrix": [
+            [
+              1.0676066041847885,
+              0.0433255438057739,
+              -40.80677433326841
+            ],
+            [
+              -0.0433255438057739,
+              1.0676066041847885,
+              -20.084901430220636
+            ]
+          ],
+          "reject": [
+            "min_inlier_fraction"
+          ]
+        }
+      },
+      {
+        "frame": 2604,
+        "hard_cut": false,
+        "valid_registration": false,
+        "hs_distance": 0.23366320230347826,
+        "gray_mad": 0.1557948887348175,
+        "registration": {
+          "source_keypoints": 802,
+          "dest_keypoints": 917,
+          "n_matches": 103,
+          "accepted": false,
+          "inliers": 43,
+          "inlier_fraction": 0.4174757281553398,
+          "source_x_span_fraction": 0.5243409872055054,
+          "source_y_span_fraction": 0.29796552658081055,
+          "source_hull_fraction": 0.09135399140270768,
+          "median_error_px": 1.8317039012908936,
+          "scale": 1.201629784027609,
+          "rotation_deg": -0.6856641406679176,
+          "matrix": [
+            [
+              1.201543741508897,
+              0.014379676736242865,
+              -89.76706263108017
+            ],
+            [
+              -0.014379676736242865,
+              1.201543741508897,
+              -72.04130476279764
+            ]
+          ],
+          "reject": [
+            "min_inlier_fraction"
+          ]
+        }
+      },
+      {
+        "frame": 2610,
+        "hard_cut": false,
+        "valid_registration": false,
+        "hs_distance": 0.402569592815583,
+        "gray_mad": 0.16868992149829865,
+        "registration": {
+          "source_keypoints": 917,
+          "dest_keypoints": 926,
+          "n_matches": 118,
+          "accepted": false,
+          "inliers": 35,
+          "inlier_fraction": 0.2966101694915254,
+          "source_x_span_fraction": 0.4371050000190735,
+          "source_y_span_fraction": 0.34502533078193665,
+          "source_hull_fraction": 0.05355131718243658,
+          "median_error_px": 1.5004931688308716,
+          "scale": 1.3143227736817933,
+          "rotation_deg": 0.29880337196340384,
+          "matrix": [
+            [
+              1.314304900709727,
+              -0.006854297119127643,
+              -93.62946298580069
+            ],
+            [
+              0.006854297119127643,
+              1.314304900709727,
+              -11.474154267883062
+            ]
+          ],
+          "reject": [
+            "min_inlier_fraction"
+          ]
+        }
+      },
+      {
+        "frame": 2616,
+        "hard_cut": false,
+        "valid_registration": false,
+        "hs_distance": 0.31147445720234074,
+        "gray_mad": 0.17959582805633545,
+        "registration": {
+          "source_keypoints": 926,
+          "dest_keypoints": 516,
+          "n_matches": 24,
+          "accepted": false,
+          "inliers": 10,
+          "inlier_fraction": 0.4166666666666667,
+          "source_x_span_fraction": 0.3260939121246338,
+          "source_y_span_fraction": 0.17486408352851868,
+          "source_hull_fraction": 0.029086889081115463,
+          "median_error_px": 0.4860481917858124,
+          "scale": 1.2152741737770874,
+          "rotation_deg": 3.172693866318304,
+          "matrix": [
+            [
+              1.2134114675298644,
+              -0.06726015103018333,
+              -23.356657434054846
+            ],
+            [
+              0.06726015103018333,
+              1.2134114675298644,
+              -38.71416743387807
+            ]
+          ],
+          "reject": [
+            "min_inliers",
+            "min_inlier_fraction"
+          ]
+        }
+      },
+      {
+        "frame": 2622,
+        "hard_cut": false,
+        "valid_registration": true,
+        "hs_distance": 0.3259607527355957,
+        "gray_mad": 0.19108468294143677,
+        "registration": {
+          "source_keypoints": 516,
+          "dest_keypoints": 469,
+          "n_matches": 29,
+          "accepted": true,
+          "inliers": 19,
+          "inlier_fraction": 0.6551724137931034,
+          "source_x_span_fraction": 0.4791601300239563,
+          "source_y_span_fraction": 0.6538905501365662,
+          "source_hull_fraction": 0.0983232093882129,
+          "median_error_px": 1.1008508205413818,
+          "scale": 1.195286694400217,
+          "rotation_deg": 1.648175815720022,
+          "matrix": [
+            [
+              1.194792185683657,
+              -0.03437898834269716,
+              -46.45162908137475
+            ],
+            [
+              0.03437898834269716,
+              1.194792185683657,
+              -72.44396705326793
+            ]
+          ],
+          "reject": []
+        }
+      },
+      {
+        "frame": 2628,
+        "hard_cut": false,
+        "valid_registration": false,
+        "hs_distance": 0.3318917978830147,
+        "gray_mad": 0.15356305241584778,
+        "registration": {
+          "source_keypoints": 469,
+          "dest_keypoints": 347,
+          "n_matches": 17,
+          "accepted": false,
+          "inliers": 14,
+          "inlier_fraction": 0.8235294117647058,
+          "source_x_span_fraction": 0.12217430770397186,
+          "source_y_span_fraction": 0.302781879901886,
+          "source_hull_fraction": 0.013611149361324553,
+          "median_error_px": 0.7332960367202759,
+          "scale": 1.108721212555606,
+          "rotation_deg": 1.0972474730836652,
+          "matrix": [
+            [
+              1.1085179099232154,
+              -0.021231357710694277,
+              -20.463105919971706
+            ],
+            [
+              0.021231357710694277,
+              1.1085179099232154,
+              -37.237703212948894
+            ]
+          ],
+          "reject": [
+            "min_source_x_span_fraction"
+          ]
+        }
+      },
+      {
+        "frame": 2634,
+        "hard_cut": false,
+        "valid_registration": false,
+        "hs_distance": 0.43218847441919267,
+        "gray_mad": 0.2302052080631256,
+        "registration": {
+          "source_keypoints": 347,
+          "dest_keypoints": 99,
+          "n_matches": 6,
+          "accepted": false,
+          "reject": [
+            "insufficient_matches"
+          ]
+        }
+      },
+      {
+        "frame": 2640,
+        "hard_cut": true,
+        "valid_registration": false,
+        "hs_distance": 0.6584707050696346,
+        "gray_mad": 0.24218714237213135,
+        "registration": {
+          "source_keypoints": 99,
+          "dest_keypoints": 60,
+          "n_matches": 3,
+          "accepted": false,
+          "reject": [
+            "insufficient_matches"
+          ]
+        }
+      },
+      {
+        "frame": 2646,
+        "hard_cut": true,
+        "valid_registration": false,
+        "hs_distance": 0.6857480511771755,
+        "gray_mad": 0.2750057876110077,
+        "registration": {
+          "source_keypoints": 60,
+          "dest_keypoints": 184,
+          "n_matches": 1,
+          "accepted": false,
+          "reject": [
+            "insufficient_matches"
+          ]
+        }
+      },
+      {
+        "frame": 2652,
+        "hard_cut": false,
+        "valid_registration": false,
+        "hs_distance": 0.32896171434158117,
+        "gray_mad": 0.21572135388851166,
+        "registration": {
+          "source_keypoints": 184,
+          "dest_keypoints": 288,
+          "n_matches": 6,
+          "accepted": false,
+          "reject": [
+            "insufficient_matches"
+          ]
+        }
+      },
+      {
+        "frame": 2658,
+        "hard_cut": false,
+        "valid_registration": false,
+        "hs_distance": 0.4356178079534048,
+        "gray_mad": 0.17737744748592377,
+        "registration": {
+          "source_keypoints": 288,
+          "dest_keypoints": 454,
+          "n_matches": 10,
+          "accepted": false,
+          "reject": [
+            "insufficient_matches"
+          ]
+        }
+      },
+      {
+        "frame": 2664,
+        "hard_cut": false,
+        "valid_registration": false,
+        "hs_distance": 0.2832792697617157,
+        "gray_mad": 0.13321943581104279,
+        "registration": {
+          "source_keypoints": 454,
+          "dest_keypoints": 265,
+          "n_matches": 23,
+          "accepted": false,
+          "inliers": 6,
+          "inlier_fraction": 0.2608695652173913,
+          "source_x_span_fraction": 0.624686598777771,
+          "source_y_span_fraction": 0.29785266518592834,
+          "source_hull_fraction": 0.009536733029264926,
+          "median_error_px": 0.7275632619857788,
+          "scale": 0.9476781128813447,
+          "rotation_deg": 0.908794487141328,
+          "matrix": [
+            [
+              0.9475589042086133,
+              -0.015030924433274286,
+              -11.104099916660719
+            ],
+            [
+              0.015030924433274286,
+              0.9475589042086133,
+              -12.637978307805952
+            ]
+          ],
+          "reject": [
+            "min_inliers",
+            "min_inlier_fraction",
+            "min_source_hull_fraction"
+          ]
+        }
+      },
+      {
+        "frame": 2670,
+        "hard_cut": false,
+        "valid_registration": false,
+        "hs_distance": 0.2739429431834985,
+        "gray_mad": 0.10238081216812134,
+        "registration": {
+          "source_keypoints": 265,
+          "dest_keypoints": 191,
+          "n_matches": 27,
+          "accepted": false,
+          "inliers": 11,
+          "inlier_fraction": 0.4074074074074074,
+          "source_x_span_fraction": 0.053029656410217285,
+          "source_y_span_fraction": 0.8139267563819885,
+          "source_hull_fraction": 0.014708953831301604,
+          "median_error_px": 0.3295056223869324,
+          "scale": 1.0028401047587194,
+          "rotation_deg": -2.8087487397330055,
+          "matrix": [
+            [
+              1.001635359461586,
+              0.04914145285538959,
+              -20.517962370209943
+            ],
+            [
+              -0.04914145285538959,
+              1.001635359461586,
+              -5.605748215245122
+            ]
+          ],
+          "reject": [
+            "min_inliers",
+            "min_inlier_fraction",
+            "min_source_x_span_fraction"
+          ]
+        }
+      },
+      {
+        "frame": 2676,
+        "hard_cut": false,
+        "valid_registration": false,
+        "hs_distance": 0.2515177360872058,
+        "gray_mad": 0.13630911707878113,
+        "registration": {
+          "source_keypoints": 191,
+          "dest_keypoints": 298,
+          "n_matches": 31,
+          "accepted": false,
+          "inliers": 11,
+          "inlier_fraction": 0.3548387096774194,
+          "source_x_span_fraction": 0.7420030236244202,
+          "source_y_span_fraction": 0.5595884323120117,
+          "source_hull_fraction": 0.17008907607954105,
+          "median_error_px": 0.8801905512809753,
+          "scale": 1.0350189472271698,
+          "rotation_deg": 0.9549328388139331,
+          "matrix": [
+            [
+              1.0348751969657326,
+              -0.017249574614317878,
+              17.97938961627174
+            ],
+            [
+              0.017249574614317878,
+              1.0348751969657326,
+              -27.186834693842652
+            ]
+          ],
+          "reject": [
+            "min_inliers",
+            "min_inlier_fraction"
+          ]
+        }
+      },
+      {
+        "frame": 2682,
+        "hard_cut": false,
+        "valid_registration": false,
+        "hs_distance": 0.2882226953448001,
+        "gray_mad": 0.15599527955055237,
+        "registration": {
+          "source_keypoints": 298,
+          "dest_keypoints": 150,
+          "n_matches": 17,
+          "accepted": false,
+          "inliers": 9,
+          "inlier_fraction": 0.5294117647058824,
+          "source_x_span_fraction": 0.6574756503105164,
+          "source_y_span_fraction": 0.20296965539455414,
+          "source_hull_fraction": 0.059424011375261265,
+          "median_error_px": 1.8280473947525024,
+          "scale": 0.9841680633139414,
+          "rotation_deg": -0.10798303193695996,
+          "matrix": [
+            [
+              0.9841663154609038,
+              0.001854820536564462,
+              8.011103529878865
+            ],
+            [
+              -0.001854820536564462,
+              0.9841663154609038,
+              -8.027216854671492
+            ]
+          ],
+          "reject": [
+            "min_inliers",
+            "min_inlier_fraction"
+          ]
+        }
+      },
+      {
+        "frame": 2688,
+        "hard_cut": false,
+        "valid_registration": false,
+        "hs_distance": 0.5100049443683224,
+        "gray_mad": 0.1533544808626175,
+        "registration": {
+          "source_keypoints": 150,
+          "dest_keypoints": 200,
+          "n_matches": 5,
+          "accepted": false,
+          "reject": [
+            "insufficient_matches"
+          ]
+        }
+      },
+      {
+        "frame": 2694,
+        "hard_cut": false,
+        "valid_registration": true,
+        "hs_distance": 0.4725337810171176,
+        "gray_mad": 0.11909842491149902,
+        "registration": {
+          "source_keypoints": 200,
+          "dest_keypoints": 226,
+          "n_matches": 36,
+          "accepted": true,
+          "inliers": 27,
+          "inlier_fraction": 0.75,
+          "source_x_span_fraction": 0.9479463696479797,
+          "source_y_span_fraction": 0.5808199048042297,
+          "source_hull_fraction": 0.3627280251330966,
+          "median_error_px": 1.1473983526229858,
+          "scale": 0.9777933621683198,
+          "rotation_deg": -0.6154146851071775,
+          "matrix": [
+            [
+              0.9777369590182948,
+              0.010502288802171616,
+              2.5320887516297335
+            ],
+            [
+              -0.010502288802171616,
+              0.9777369590182948,
+              6.270405495698029
+            ]
+          ],
+          "reject": []
+        }
+      },
+      {
+        "frame": 2700,
+        "hard_cut": false,
+        "valid_registration": false,
+        "hs_distance": 0.48958616619067646,
+        "gray_mad": 0.1517733484506607,
+        "registration": {
+          "source_keypoints": 226,
+          "dest_keypoints": 326,
+          "n_matches": 25,
+          "accepted": false,
+          "inliers": 11,
+          "inlier_fraction": 0.44,
+          "source_x_span_fraction": 0.6937869787216187,
+          "source_y_span_fraction": 0.8910328149795532,
+          "source_hull_fraction": 0.2608562324635005,
+          "median_error_px": 1.170741081237793,
+          "scale": 0.9689558006885978,
+          "rotation_deg": -0.34137232562294595,
+          "matrix": [
+            [
+              0.9689386024470853,
+              0.005773073355740547,
+              23.072812813036183
+            ],
+            [
+              -0.005773073355740547,
+              0.9689386024470853,
+              -0.9123841851691401
+            ]
+          ],
+          "reject": [
+            "min_inliers",
+            "min_inlier_fraction"
+          ]
+        }
+      },
+      {
+        "frame": 2706,
+        "hard_cut": false,
+        "valid_registration": false,
+        "hs_distance": 0.3467628307284561,
+        "gray_mad": 0.09279172122478485,
+        "registration": {
+          "source_keypoints": 326,
+          "dest_keypoints": 344,
+          "n_matches": 61,
+          "accepted": false,
+          "inliers": 31,
+          "inlier_fraction": 0.5081967213114754,
+          "source_x_span_fraction": 0.7486923933029175,
+          "source_y_span_fraction": 0.8335549831390381,
+          "source_hull_fraction": 0.4714250414067961,
+          "median_error_px": 0.7157949805259705,
+          "scale": 0.9653799797441899,
+          "rotation_deg": 0.7678633980868432,
+          "matrix": [
+            [
+              0.9652932866586664,
+              -0.012937388554193071,
+              20.90527875160764
+            ],
+            [
+              0.012937388554193071,
+              0.9652932866586664,
+              -2.3148948249106653
+            ]
+          ],
+          "reject": [
+            "min_inlier_fraction"
+          ]
+        }
+      },
+      {
+        "frame": 2712,
+        "hard_cut": false,
+        "valid_registration": false,
+        "hs_distance": 0.21872029237987867,
+        "gray_mad": 0.06349913775920868,
+        "registration": {
+          "source_keypoints": 344,
+          "dest_keypoints": 423,
+          "n_matches": 75,
+          "accepted": false,
+          "inliers": 40,
+          "inlier_fraction": 0.5333333333333333,
+          "source_x_span_fraction": 0.6749269962310791,
+          "source_y_span_fraction": 0.720896303653717,
+          "source_hull_fraction": 0.30089934505131943,
+          "median_error_px": 0.7368850708007812,
+          "scale": 0.9672845093277292,
+          "rotation_deg": 0.14053763412664308,
+          "matrix": [
+            [
+              0.9672815995217573,
+              -0.002372596050024728,
+              9.725419435747838
+            ],
+            [
+              0.002372596050024728,
+              0.9672815995217573,
+              17.029413556091075
+            ]
+          ],
+          "reject": [
+            "min_inlier_fraction"
+          ]
+        }
+      }
+    ],
+    "wood_hold_cut": [
+      {
+        "frame": 3954,
+        "hard_cut": false,
+        "valid_registration": true
+      },
+      {
+        "frame": 3960,
+        "hard_cut": false,
+        "valid_registration": true,
+        "hs_distance": 0.1277852111907803,
+        "gray_mad": 0.053069014102220535,
+        "registration": {
+          "source_keypoints": 1221,
+          "dest_keypoints": 1224,
+          "n_matches": 597,
+          "accepted": true,
+          "inliers": 574,
+          "inlier_fraction": 0.9614740368509213,
+          "source_x_span_fraction": 0.974746584892273,
+          "source_y_span_fraction": 0.7906560301780701,
+          "source_hull_fraction": 0.6913821924777653,
+          "median_error_px": 0.5782917737960815,
+          "scale": 0.9945547733383513,
+          "rotation_deg": -0.44710211520744647,
+          "matrix": [
+            [
+              0.9945244927233955,
+              0.007760833935355001,
+              0.8935552181281975
+            ],
+            [
+              -0.007760833935355001,
+              0.9945244927233955,
+              3.6073534982584534
+            ]
+          ],
+          "reject": []
+        }
+      },
+      {
+        "frame": 3966,
+        "hard_cut": false,
+        "valid_registration": true,
+        "hs_distance": 0.12819040914324312,
+        "gray_mad": 0.04961216822266579,
+        "registration": {
+          "source_keypoints": 1224,
+          "dest_keypoints": 1222,
+          "n_matches": 621,
+          "accepted": true,
+          "inliers": 580,
+          "inlier_fraction": 0.9339774557165862,
+          "source_x_span_fraction": 0.9702432155609131,
+          "source_y_span_fraction": 0.8010485172271729,
+          "source_hull_fraction": 0.6635303568070097,
+          "median_error_px": 0.43459320068359375,
+          "scale": 1.0056005549088105,
+          "rotation_deg": -0.4606366898089097,
+          "matrix": [
+            [
+              1.0055680562859568,
+              0.008084566172056874,
+              -1.937593081471067
+            ],
+            [
+              -0.008084566172056874,
+              1.0055680562859568,
+              3.6585072686342692
+            ]
+          ],
+          "reject": []
+        }
+      },
+      {
+        "frame": 3972,
+        "hard_cut": false,
+        "valid_registration": true,
+        "hs_distance": 0.1345027884847665,
+        "gray_mad": 0.05413350462913513,
+        "registration": {
+          "source_keypoints": 1222,
+          "dest_keypoints": 1226,
+          "n_matches": 551,
+          "accepted": true,
+          "inliers": 510,
+          "inlier_fraction": 0.925589836660617,
+          "source_x_span_fraction": 0.9661493301391602,
+          "source_y_span_fraction": 0.8084482550621033,
+          "source_hull_fraction": 0.6513576075037021,
+          "median_error_px": 0.38117143511772156,
+          "scale": 1.0002232709367878,
+          "rotation_deg": -0.24450888906440155,
+          "matrix": [
+            [
+              1.0002141632027535,
+              0.004268425014263296,
+              1.1013454683114743
+            ],
+            [
+              -0.004268425014263296,
+              1.0002141632027535,
+              4.3011033849807205
+            ]
+          ],
+          "reject": []
+        }
+      },
+      {
+        "frame": 3978,
+        "hard_cut": false,
+        "valid_registration": true,
+        "hs_distance": 0.14554405197322945,
+        "gray_mad": 0.047294311225414276,
+        "registration": {
+          "source_keypoints": 1226,
+          "dest_keypoints": 1227,
+          "n_matches": 685,
+          "accepted": true,
+          "inliers": 671,
+          "inlier_fraction": 0.9795620437956204,
+          "source_x_span_fraction": 0.9700788855552673,
+          "source_y_span_fraction": 0.8199812769889832,
+          "source_hull_fraction": 0.7088529190895232,
+          "median_error_px": 0.30686596035957336,
+          "scale": 0.9991416579004527,
+          "rotation_deg": -0.1236940805047382,
+          "matrix": [
+            [
+              0.9991393295439862,
+              0.002157014246371121,
+              0.3203891310729082
+            ],
+            [
+              -0.002157014246371121,
+              0.9991393295439862,
+              -0.9299119192713593
+            ]
+          ],
+          "reject": []
+        }
+      },
+      {
+        "frame": 3984,
+        "hard_cut": false,
+        "valid_registration": true,
+        "hs_distance": 0.10517680776562036,
+        "gray_mad": 0.0699034035205841,
+        "registration": {
+          "source_keypoints": 1227,
+          "dest_keypoints": 1220,
+          "n_matches": 634,
+          "accepted": true,
+          "inliers": 619,
+          "inlier_fraction": 0.9763406940063092,
+          "source_x_span_fraction": 0.9681975245475769,
+          "source_y_span_fraction": 0.8132451176643372,
+          "source_hull_fraction": 0.6946106015194583,
+          "median_error_px": 0.39809802174568176,
+          "scale": 1.007935167083971,
+          "rotation_deg": 0.07045123285482792,
+          "matrix": [
+            [
+              1.0079344051199275,
+              -0.0012393627919630506,
+              0.11847645331907249
+            ],
+            [
+              0.0012393627919630506,
+              1.0079344051199275,
+              -0.1559152571378493
+            ]
+          ],
+          "reject": []
+        }
+      },
+      {
+        "frame": 3990,
+        "hard_cut": false,
+        "valid_registration": true,
+        "hs_distance": 0.10620235883419465,
+        "gray_mad": 0.06806708872318268,
+        "registration": {
+          "source_keypoints": 1220,
+          "dest_keypoints": 1229,
+          "n_matches": 560,
+          "accepted": true,
+          "inliers": 497,
+          "inlier_fraction": 0.8875,
+          "source_x_span_fraction": 0.9726802706718445,
+          "source_y_span_fraction": 0.8178547024726868,
+          "source_hull_fraction": 0.6846241622526363,
+          "median_error_px": 0.44799986481666565,
+          "scale": 0.9932728944360449,
+          "rotation_deg": 0.08927578606262192,
+          "matrix": [
+            [
+              0.9932716886767976,
+              -0.0015476739001957726,
+              3.1060908015300064
+            ],
+            [
+              0.0015476739001957726,
+              0.9932716886767976,
+              -2.290383196463451
+            ]
+          ],
+          "reject": []
+        }
+      },
+      {
+        "frame": 3996,
+        "hard_cut": false,
+        "valid_registration": true,
+        "hs_distance": 0.12307589075004674,
+        "gray_mad": 0.07220540195703506,
+        "registration": {
+          "source_keypoints": 1229,
+          "dest_keypoints": 1222,
+          "n_matches": 644,
+          "accepted": true,
+          "inliers": 599,
+          "inlier_fraction": 0.9301242236024845,
+          "source_x_span_fraction": 0.9667080640792847,
+          "source_y_span_fraction": 0.8042482137680054,
+          "source_hull_fraction": 0.6450741584829359,
+          "median_error_px": 0.20789751410484314,
+          "scale": 1.0086014920926132,
+          "rotation_deg": 0.2068082717366965,
+          "matrix": [
+            [
+              1.0085949218760473,
+              -0.003640524316068676,
+              0.965652936704283
+            ],
+            [
+              0.003640524316068676,
+              1.0085949218760473,
+              -3.9847317428317517
+            ]
+          ],
+          "reject": []
+        }
+      },
+      {
+        "frame": 4002,
+        "hard_cut": false,
+        "valid_registration": true,
+        "hs_distance": 0.13616180199957284,
+        "gray_mad": 0.06481016427278519,
+        "registration": {
+          "source_keypoints": 1222,
+          "dest_keypoints": 1223,
+          "n_matches": 611,
+          "accepted": true,
+          "inliers": 558,
+          "inlier_fraction": 0.9132569558101473,
+          "source_x_span_fraction": 0.9745672345161438,
+          "source_y_span_fraction": 0.8021858334541321,
+          "source_hull_fraction": 0.6608967148736079,
+          "median_error_px": 0.59300297498703,
+          "scale": 0.9904514199213821,
+          "rotation_deg": 0.20895433760909238,
+          "matrix": [
+            [
+              0.9904448333376226,
+              -0.003612110060761404,
+              7.517341331608774
+            ],
+            [
+              0.003612110060761404,
+              0.9904448333376226,
+              1.637859664955896
+            ]
+          ],
+          "reject": []
+        }
+      },
+      {
+        "frame": 4008,
+        "hard_cut": false,
+        "valid_registration": true,
+        "hs_distance": 0.11756594660794469,
+        "gray_mad": 0.09528162330389023,
+        "registration": {
+          "source_keypoints": 1223,
+          "dest_keypoints": 1225,
+          "n_matches": 650,
+          "accepted": true,
+          "inliers": 615,
+          "inlier_fraction": 0.9461538461538461,
+          "source_x_span_fraction": 0.9668664932250977,
+          "source_y_span_fraction": 0.8018795847892761,
+          "source_hull_fraction": 0.6672393078352364,
+          "median_error_px": 0.37328463792800903,
+          "scale": 1.002023824653683,
+          "rotation_deg": -0.04556729498387902,
+          "matrix": [
+            [
+              1.0020235077631532,
+              0.000796908791077048,
+              -7.198710691643941
+            ],
+            [
+              -0.000796908791077048,
+              1.0020235077631532,
+              -2.047703667139458
+            ]
+          ],
+          "reject": []
+        }
+      },
+      {
+        "frame": 4014,
+        "hard_cut": false,
+        "valid_registration": true,
+        "hs_distance": 0.124893252180582,
+        "gray_mad": 0.11246780306100845,
+        "registration": {
+          "source_keypoints": 1225,
+          "dest_keypoints": 1221,
+          "n_matches": 391,
+          "accepted": true,
+          "inliers": 330,
+          "inlier_fraction": 0.8439897698209718,
+          "source_x_span_fraction": 0.9553092122077942,
+          "source_y_span_fraction": 0.791583776473999,
+          "source_hull_fraction": 0.4884403452265724,
+          "median_error_px": 0.7558492422103882,
+          "scale": 1.0107342805688342,
+          "rotation_deg": -0.21166994392312258,
+          "matrix": [
+            [
+              1.0107273832606614,
+              0.003733985009998292,
+              -19.913855979754715
+            ],
+            [
+              -0.003733985009998292,
+              1.0107273832606614,
+              -2.7101645492747193
+            ]
+          ],
+          "reject": []
+        }
+      },
+      {
+        "frame": 4020,
+        "hard_cut": false,
+        "valid_registration": true,
+        "hs_distance": 0.13235229967558096,
+        "gray_mad": 0.11217272281646729,
+        "registration": {
+          "source_keypoints": 1221,
+          "dest_keypoints": 1227,
+          "n_matches": 367,
+          "accepted": true,
+          "inliers": 298,
+          "inlier_fraction": 0.8119891008174387,
+          "source_x_span_fraction": 0.8920058012008667,
+          "source_y_span_fraction": 0.5812683701515198,
+          "source_hull_fraction": 0.4012106622282172,
+          "median_error_px": 0.7212866544723511,
+          "scale": 1.009140659210941,
+          "rotation_deg": -0.02737641603376269,
+          "matrix": [
+            [
+              1.0091405440170045,
+              0.0004821760643929667,
+              -22.888301399514866
+            ],
+            [
+              -0.0004821760643929667,
+              1.0091405440170045,
+              -4.750928844937237
+            ]
+          ],
+          "reject": []
+        }
+      },
+      {
+        "frame": 4026,
+        "hard_cut": false,
+        "valid_registration": true,
+        "hs_distance": 0.11633277930950685,
+        "gray_mad": 0.06744329631328583,
+        "registration": {
+          "source_keypoints": 1227,
+          "dest_keypoints": 1214,
+          "n_matches": 443,
+          "accepted": true,
+          "inliers": 425,
+          "inlier_fraction": 0.9593679458239278,
+          "source_x_span_fraction": 0.9665877223014832,
+          "source_y_span_fraction": 0.6022132039070129,
+          "source_hull_fraction": 0.5307982483727453,
+          "median_error_px": 0.7137333750724792,
+          "scale": 1.0060613452855787,
+          "rotation_deg": 0.781207022579455,
+          "matrix": [
+            [
+              1.0059678316908867,
+              -0.013716853901839663,
+              -4.81906876933736
+            ],
+            [
+              0.013716853901839663,
+              1.0059678316908867,
+              -8.821236932566494
+            ]
+          ],
+          "reject": []
+        }
+      },
+      {
+        "frame": 4032,
+        "hard_cut": false,
+        "valid_registration": true,
+        "hs_distance": 0.12127974689824353,
+        "gray_mad": 0.09521529823541641,
+        "registration": {
+          "source_keypoints": 1214,
+          "dest_keypoints": 1217,
+          "n_matches": 566,
+          "accepted": true,
+          "inliers": 532,
+          "inlier_fraction": 0.9399293286219081,
+          "source_x_span_fraction": 0.9732911586761475,
+          "source_y_span_fraction": 0.7618999481201172,
+          "source_hull_fraction": 0.6251487105506964,
+          "median_error_px": 0.5181381702423096,
+          "scale": 1.0102681578988746,
+          "rotation_deg": 0.43673629364087335,
+          "matrix": [
+            [
+              1.0102388085906016,
+              -0.007700680608055793,
+              -3.080807693503081
+            ],
+            [
+              0.007700680608055793,
+              1.0102388085906016,
+              -9.11769554462126
+            ]
+          ],
+          "reject": []
+        }
+      },
+      {
+        "frame": 4038,
+        "hard_cut": false,
+        "valid_registration": true,
+        "hs_distance": 0.09439746730238441,
+        "gray_mad": 0.09586649388074875,
+        "registration": {
+          "source_keypoints": 1217,
+          "dest_keypoints": 1215,
+          "n_matches": 353,
+          "accepted": true,
+          "inliers": 215,
+          "inlier_fraction": 0.6090651558073654,
+          "source_x_span_fraction": 0.9494182467460632,
+          "source_y_span_fraction": 0.6776731610298157,
+          "source_hull_fraction": 0.5317236436797735,
+          "median_error_px": 1.133682131767273,
+          "scale": 1.0042151366596748,
+          "rotation_deg": -1.4965015673676194,
+          "matrix": [
+            [
+              1.0038726204217658,
+              0.026225992144174773,
+              -36.22053875535263
+            ],
+            [
+              -0.026225992144174773,
+              1.0038726204217658,
+              12.525204705967344
+            ]
+          ],
+          "reject": []
+        }
+      },
+      {
+        "frame": 4044,
+        "hard_cut": false,
+        "valid_registration": false,
+        "hs_distance": 0.19355778505798654,
+        "gray_mad": 0.15298490226268768,
+        "registration": {
+          "source_keypoints": 1215,
+          "dest_keypoints": 868,
+          "n_matches": 33,
+          "accepted": false,
+          "inliers": 15,
+          "inlier_fraction": 0.45454545454545453,
+          "source_x_span_fraction": 0.7591442465782166,
+          "source_y_span_fraction": 0.24174214899539948,
+          "source_hull_fraction": 0.08449799119251777,
+          "median_error_px": 1.5249111652374268,
+          "scale": 1.067450388630909,
+          "rotation_deg": -3.7820970104566136,
+          "matrix": [
+            [
+              1.065125618242959,
+              0.07041128851848492,
+              -120.20051502978113
+            ],
+            [
+              -0.07041128851848492,
+              1.065125618242959,
+              44.52341770965118
+            ]
+          ],
+          "reject": [
+            "min_inlier_fraction"
+          ]
+        }
+      },
+      {
+        "frame": 4050,
+        "hard_cut": false,
+        "valid_registration": false,
+        "hs_distance": 0.23950794895660357,
+        "gray_mad": 0.16141436994075775,
+        "registration": {
+          "source_keypoints": 868,
+          "dest_keypoints": 908,
+          "n_matches": 40,
+          "accepted": false,
+          "inliers": 19,
+          "inlier_fraction": 0.475,
+          "source_x_span_fraction": 0.8034608960151672,
+          "source_y_span_fraction": 0.28380152583122253,
+          "source_hull_fraction": 0.09481914427226559,
+          "median_error_px": 1.8144549131393433,
+          "scale": 1.0473024183766924,
+          "rotation_deg": -3.1498557776309095,
+          "matrix": [
+            [
+              1.0457201913403094,
+              0.05754682407270825,
+              -86.05001007055225
+            ],
+            [
+              -0.05754682407270825,
+              1.0457201913403094,
+              41.85800829736898
+            ]
+          ],
+          "reject": [
+            "min_inlier_fraction"
+          ]
+        }
+      },
+      {
+        "frame": 4056,
+        "hard_cut": false,
+        "valid_registration": true,
+        "hs_distance": 0.2557139977516569,
+        "gray_mad": 0.13793973624706268,
+        "registration": {
+          "source_keypoints": 908,
+          "dest_keypoints": 898,
+          "n_matches": 229,
+          "accepted": true,
+          "inliers": 132,
+          "inlier_fraction": 0.5764192139737991,
+          "source_x_span_fraction": 0.6739093065261841,
+          "source_y_span_fraction": 0.6139705181121826,
+          "source_hull_fraction": 0.22742456385220822,
+          "median_error_px": 0.9051865339279175,
+          "scale": 1.012808488939881,
+          "rotation_deg": 0.3038163313098001,
+          "matrix": [
+            [
+              1.0127942501433198,
+              -0.005370488368424224,
+              12.079207124155756
+            ],
+            [
+              0.005370488368424224,
+              1.0127942501433198,
+              9.482582289585444
+            ]
+          ],
+          "reject": []
+        }
+      },
+      {
+        "frame": 4062,
+        "hard_cut": false,
+        "valid_registration": false,
+        "hs_distance": 0.21216779192105847,
+        "gray_mad": 0.15989908576011658,
+        "registration": {
+          "source_keypoints": 898,
+          "dest_keypoints": 924,
+          "n_matches": 75,
+          "accepted": false,
+          "inliers": 22,
+          "inlier_fraction": 0.29333333333333333,
+          "source_x_span_fraction": 0.9188052415847778,
+          "source_y_span_fraction": 0.05342509597539902,
+          "source_hull_fraction": 0.024262611426059007,
+          "median_error_px": 0.9683278799057007,
+          "scale": 1.0557396039651552,
+          "rotation_deg": 1.3211674780337144,
+          "matrix": [
+            [
+              1.055458945556124,
+              -0.024341849273576015,
+              -3.295202056058733
+            ],
+            [
+              0.024341849273576015,
+              1.055458945556124,
+              -3.8154162118473565
+            ]
+          ],
+          "reject": [
+            "min_inlier_fraction",
+            "min_source_y_span_fraction"
+          ]
+        }
+      },
+      {
+        "frame": 4068,
+        "hard_cut": false,
+        "valid_registration": false,
+        "hs_distance": 0.13393758306023032,
+        "gray_mad": 0.11624374985694885,
+        "registration": {
+          "source_keypoints": 924,
+          "dest_keypoints": 964,
+          "n_matches": 82,
+          "accepted": false,
+          "inliers": 22,
+          "inlier_fraction": 0.2682926829268293,
+          "source_x_span_fraction": 0.8233298063278198,
+          "source_y_span_fraction": 0.26802271604537964,
+          "source_hull_fraction": 0.11384293940769771,
+          "median_error_px": 1.040693759918213,
+          "scale": 0.9860333585544725,
+          "rotation_deg": 2.6061822486186417,
+          "matrix": [
+            [
+              0.9850134739628479,
+              -0.0448357033384664,
+              70.48906176022538
+            ],
+            [
+              0.0448357033384664,
+              0.9850134739628479,
+              -16.722151358359323
+            ]
+          ],
+          "reject": [
+            "min_inlier_fraction"
+          ]
+        }
+      },
+      {
+        "frame": 4074,
+        "hard_cut": false,
+        "valid_registration": false,
+        "hs_distance": 0.1291180904774317,
+        "gray_mad": 0.09299836307764053,
+        "registration": {
+          "source_keypoints": 964,
+          "dest_keypoints": 955,
+          "n_matches": 127,
+          "accepted": false,
+          "inliers": 48,
+          "inlier_fraction": 0.3779527559055118,
+          "source_x_span_fraction": 0.8188234567642212,
+          "source_y_span_fraction": 0.4640267789363861,
+          "source_hull_fraction": 0.27359384556764,
+          "median_error_px": 1.2823734283447266,
+          "scale": 1.0288243972094726,
+          "rotation_deg": 1.4606069431332744,
+          "matrix": [
+            [
+              1.0284901181311585,
+              -0.026224362718481817,
+              26.68845574830393
+            ],
+            [
+              0.026224362718481817,
+              1.0284901181311585,
+              -15.688088848333578
+            ]
+          ],
+          "reject": [
+            "min_inlier_fraction"
+          ]
+        }
+      },
+      {
+        "frame": 4080,
+        "hard_cut": false,
+        "valid_registration": true,
+        "hs_distance": 0.1390048383908265,
+        "gray_mad": 0.09694300591945648,
+        "registration": {
+          "source_keypoints": 955,
+          "dest_keypoints": 961,
+          "n_matches": 215,
+          "accepted": true,
+          "inliers": 121,
+          "inlier_fraction": 0.5627906976744186,
+          "source_x_span_fraction": 0.9280843138694763,
+          "source_y_span_fraction": 0.5917425155639648,
+          "source_hull_fraction": 0.44852094744081566,
+          "median_error_px": 1.3439732789993286,
+          "scale": 1.0065307991765995,
+          "rotation_deg": 0.17818927539269316,
+          "matrix": [
+            [
+              1.0065259315799715,
+              -0.003130295218460606,
+              1.5940717143377645
+            ],
+            [
+              0.003130295218460606,
+              1.0065259315799715,
+              -5.759070689414194
+            ]
+          ],
+          "reject": []
+        }
+      },
+      {
+        "frame": 4086,
+        "hard_cut": false,
+        "valid_registration": true,
+        "hs_distance": 0.12056316890834202,
+        "gray_mad": 0.10228662192821503,
+        "registration": {
+          "source_keypoints": 961,
+          "dest_keypoints": 971,
+          "n_matches": 231,
+          "accepted": true,
+          "inliers": 145,
+          "inlier_fraction": 0.6277056277056277,
+          "source_x_span_fraction": 0.8718596696853638,
+          "source_y_span_fraction": 0.6521578431129456,
+          "source_hull_fraction": 0.4133138117855619,
+          "median_error_px": 0.9189427495002747,
+          "scale": 1.0038040606358278,
+          "rotation_deg": -1.4971219613393356,
+          "matrix": [
+            [
+              1.0034614006916724,
+              0.026226121918491073,
+              -29.393473332119793
+            ],
+            [
+              -0.026226121918491073,
+              1.0034614006916724,
+              2.7636341560083793
+            ]
+          ],
+          "reject": []
+        }
+      },
+      {
+        "frame": 4092,
+        "hard_cut": false,
+        "valid_registration": false,
+        "hs_distance": 0.16553661955478505,
+        "gray_mad": 0.13871203362941742,
+        "registration": {
+          "source_keypoints": 971,
+          "dest_keypoints": 953,
+          "n_matches": 47,
+          "accepted": false,
+          "inliers": 11,
+          "inlier_fraction": 0.23404255319148937,
+          "source_x_span_fraction": 0.18007241189479828,
+          "source_y_span_fraction": 0.1928052306175232,
+          "source_hull_fraction": 0.011114993378847509,
+          "median_error_px": 1.3595837354660034,
+          "scale": 1.2027464145318452,
+          "rotation_deg": 1.1575123074480247,
+          "matrix": [
+            [
+              1.2025009802216777,
+              -0.024296712434264033,
+              -205.48122351855395
+            ],
+            [
+              0.024296712434264033,
+              1.2025009802216777,
+              -57.873952850400485
+            ]
+          ],
+          "reject": [
+            "min_inliers",
+            "min_inlier_fraction",
+            "min_source_x_span_fraction"
+          ]
+        }
+      },
+      {
+        "frame": 4098,
+        "hard_cut": false,
+        "valid_registration": false,
+        "hs_distance": 0.23753564293750856,
+        "gray_mad": 0.14662005007266998,
+        "registration": {
+          "source_keypoints": 953,
+          "dest_keypoints": 899,
+          "n_matches": 28,
+          "accepted": false,
+          "inliers": 7,
+          "inlier_fraction": 0.25,
+          "source_x_span_fraction": 0.09403219819068909,
+          "source_y_span_fraction": 0.01816854439675808,
+          "source_hull_fraction": 0.0011101227423925325,
+          "median_error_px": 0.1604938954114914,
+          "scale": 1.0001017718264225,
+          "rotation_deg": -0.003620466344855516,
+          "matrix": [
+            [
+              1.0001017698297907,
+              6.319548899917855e-05,
+              0.04851973044834219
+            ],
+            [
+              -6.319548899917855e-05,
+              1.0001017698297907,
+              -0.07445611637547146
+            ]
+          ],
+          "reject": [
+            "min_inliers",
+            "min_inlier_fraction",
+            "min_source_x_span_fraction",
+            "min_source_y_span_fraction",
+            "min_source_hull_fraction"
+          ]
+        }
+      },
+      {
+        "frame": 4104,
+        "hard_cut": false,
+        "valid_registration": false,
+        "hs_distance": 0.13991189041429464,
+        "gray_mad": 0.10485342144966125,
+        "registration": {
+          "source_keypoints": 899,
+          "dest_keypoints": 920,
+          "n_matches": 86,
+          "accepted": false,
+          "inliers": 21,
+          "inlier_fraction": 0.2441860465116279,
+          "source_x_span_fraction": 0.7371484041213989,
+          "source_y_span_fraction": 0.14722581207752228,
+          "source_hull_fraction": 0.05908829703983543,
+          "median_error_px": 1.1874202489852905,
+          "scale": 0.986523805165886,
+          "rotation_deg": -5.343208211877138,
+          "matrix": [
+            [
+              0.9822371185533038,
+              0.09186653958369285,
+              -26.053892170221726
+            ],
+            [
+              -0.09186653958369285,
+              0.9822371185533038,
+              50.77033677797557
+            ]
+          ],
+          "reject": [
+            "min_inlier_fraction"
+          ]
+        }
+      },
+      {
+        "frame": 4110,
+        "hard_cut": false,
+        "valid_registration": false,
+        "hs_distance": 0.11732196420630364,
+        "gray_mad": 0.09742839634418488,
+        "registration": {
+          "source_keypoints": 920,
+          "dest_keypoints": 926,
+          "n_matches": 184,
+          "accepted": false,
+          "inliers": 65,
+          "inlier_fraction": 0.3532608695652174,
+          "source_x_span_fraction": 0.6218683123588562,
+          "source_y_span_fraction": 0.3873691260814667,
+          "source_hull_fraction": 0.11688452788989949,
+          "median_error_px": 1.1747608184814453,
+          "scale": 1.0435015795675286,
+          "rotation_deg": -1.8392392067384467,
+          "matrix": [
+            [
+              1.042963982379172,
+              0.03349146189262462,
+              -30.41128909462855
+            ],
+            [
+              -0.03349146189262462,
+              1.042963982379172,
+              16.242806816503755
+            ]
+          ],
+          "reject": [
+            "min_inlier_fraction"
+          ]
+        }
+      },
+      {
+        "frame": 4116,
+        "hard_cut": false,
+        "valid_registration": true,
+        "hs_distance": 0.11151883612420191,
+        "gray_mad": 0.11262158304452896,
+        "registration": {
+          "source_keypoints": 926,
+          "dest_keypoints": 1170,
+          "n_matches": 279,
+          "accepted": true,
+          "inliers": 209,
+          "inlier_fraction": 0.7491039426523297,
+          "source_x_span_fraction": 0.8170523643493652,
+          "source_y_span_fraction": 0.7897182106971741,
+          "source_hull_fraction": 0.3481537292764522,
+          "median_error_px": 1.1055339574813843,
+          "scale": 1.0056768048597837,
+          "rotation_deg": 2.3317122060763733,
+          "matrix": [
+            [
+              1.0048441344610568,
+              -0.04091578267848656,
+              34.079555354449624
+            ],
+            [
+              0.04091578267848656,
+              1.0048441344610568,
+              -19.716671231163073
+            ]
+          ],
+          "reject": []
+        }
+      },
+      {
+        "frame": 4122,
+        "hard_cut": false,
+        "valid_registration": false,
+        "hs_distance": 0.2016070668628223,
+        "gray_mad": 0.14780853688716888,
+        "registration": {
+          "source_keypoints": 1170,
+          "dest_keypoints": 1188,
+          "n_matches": 141,
+          "accepted": false,
+          "inliers": 28,
+          "inlier_fraction": 0.19858156028368795,
+          "source_x_span_fraction": 0.5622541904449463,
+          "source_y_span_fraction": 0.41960248351097107,
+          "source_hull_fraction": 0.048068529207601074,
+          "median_error_px": 1.5478743314743042,
+          "scale": 0.9456663642434066,
+          "rotation_deg": 5.632445431242636,
+          "matrix": [
+            [
+              0.9411006692659128,
+              -0.09281380699332557,
+              112.82984273671119
+            ],
+            [
+              0.09281380699332557,
+              0.9411006692659128,
+              -37.67494275561945
+            ]
+          ],
+          "reject": [
+            "min_inlier_fraction"
+          ]
+        }
+      },
+      {
+        "frame": 4128,
+        "hard_cut": false,
+        "valid_registration": false,
+        "hs_distance": 0.16269410736806864,
+        "gray_mad": 0.13737601041793823,
+        "registration": {
+          "source_keypoints": 1188,
+          "dest_keypoints": 1196,
+          "n_matches": 49,
+          "accepted": false,
+          "inliers": 13,
+          "inlier_fraction": 0.2653061224489796,
+          "source_x_span_fraction": 0.8049418926239014,
+          "source_y_span_fraction": 0.4053017795085907,
+          "source_hull_fraction": 0.10110924932255697,
+          "median_error_px": 1.5420597791671753,
+          "scale": 1.0171236365628427,
+          "rotation_deg": 7.527923364088651,
+          "matrix": [
+            [
+              1.0083571812734513,
+              -0.13325271865549942,
+              98.92974426773144
+            ],
+            [
+              0.13325271865549942,
+              1.0083571812734513,
+              -60.20832975311048
+            ]
+          ],
+          "reject": [
+            "min_inlier_fraction"
+          ]
+        }
+      },
+      {
+        "frame": 4134,
+        "hard_cut": false,
+        "valid_registration": false,
+        "hs_distance": 0.19883672970294447,
+        "gray_mad": 0.13960783183574677,
+        "registration": {
+          "source_keypoints": 1196,
+          "dest_keypoints": 1212,
+          "n_matches": 32,
+          "accepted": false,
+          "inliers": 15,
+          "inlier_fraction": 0.46875,
+          "source_x_span_fraction": 0.8792864084243774,
+          "source_y_span_fraction": 0.6987292170524597,
+          "source_hull_fraction": 0.04751533000548186,
+          "median_error_px": 1.3001405000686646,
+          "scale": 1.0125361505519386,
+          "rotation_deg": 2.4269841161729793,
+          "matrix": [
+            [
+              1.0116279030596174,
+              -0.04287705593600452,
+              0.4455693770669551
+            ],
+            [
+              0.04287705593600452,
+              1.0116279030596174,
+              -4.28966910251259
+            ]
+          ],
+          "reject": [
+            "min_inlier_fraction"
+          ]
+        }
+      },
+      {
+        "frame": 4140,
+        "hard_cut": false,
+        "valid_registration": false,
+        "hs_distance": 0.5155443312984201,
+        "gray_mad": 0.21996010839939117,
+        "registration": {
+          "source_keypoints": 1212,
+          "dest_keypoints": 981,
+          "n_matches": 9,
+          "accepted": false,
+          "reject": [
+            "insufficient_matches"
+          ]
+        }
+      },
+      {
+        "frame": 4146,
+        "hard_cut": false,
+        "valid_registration": false,
+        "hs_distance": 0.2020375618520648,
+        "gray_mad": 0.1743752360343933,
+        "registration": {
+          "source_keypoints": 981,
+          "dest_keypoints": 876,
+          "n_matches": 45,
+          "accepted": false,
+          "inliers": 12,
+          "inlier_fraction": 0.26666666666666666,
+          "source_x_span_fraction": 0.21121111512184143,
+          "source_y_span_fraction": 0.6320151686668396,
+          "source_hull_fraction": 0.009804932310353771,
+          "median_error_px": 0.9029229283332825,
+          "scale": 0.9509899010286313,
+          "rotation_deg": 12.00973514939188,
+          "matrix": [
+            [
+              0.9301748815738355,
+              -0.19787996752462586,
+              104.251612602611
+            ],
+            [
+              0.19787996752462586,
+              0.9301748815738355,
+              -32.18533208854467
+            ]
+          ],
+          "reject": [
+            "min_inlier_fraction",
+            "min_source_hull_fraction"
+          ]
+        }
+      },
+      {
+        "frame": 4152,
+        "hard_cut": false,
+        "valid_registration": false,
+        "hs_distance": 0.1474160282576092,
+        "gray_mad": 0.16114284098148346,
+        "registration": {
+          "source_keypoints": 876,
+          "dest_keypoints": 918,
+          "n_matches": 143,
+          "accepted": false,
+          "inliers": 49,
+          "inlier_fraction": 0.34265734265734266,
+          "source_x_span_fraction": 0.2485102266073227,
+          "source_y_span_fraction": 0.7971082925796509,
+          "source_hull_fraction": 0.12579986645250574,
+          "median_error_px": 1.1446601152420044,
+          "scale": 0.9572339824944301,
+          "rotation_deg": 9.107005758219506,
+          "matrix": [
+            [
+              0.94516753202528,
+              -0.15150984670109147,
+              110.21588268566362
+            ],
+            [
+              0.15150984670109147,
+              0.94516753202528,
+              -44.95329606492559
+            ]
+          ],
+          "reject": [
+            "min_inlier_fraction"
+          ]
+        }
+      },
+      {
+        "frame": 4158,
+        "hard_cut": false,
+        "valid_registration": false,
+        "hs_distance": 0.13801973524301597,
+        "gray_mad": 0.1674875020980835,
+        "registration": {
+          "source_keypoints": 918,
+          "dest_keypoints": 937,
+          "n_matches": 146,
+          "accepted": false,
+          "inliers": 60,
+          "inlier_fraction": 0.410958904109589,
+          "source_x_span_fraction": 0.9212477207183838,
+          "source_y_span_fraction": 0.30522313714027405,
+          "source_hull_fraction": 0.1565194364683416,
+          "median_error_px": 1.2482357025146484,
+          "scale": 1.0174414027457521,
+          "rotation_deg": 6.463640418825121,
+          "matrix": [
+            [
+              1.0109740300972652,
+              -0.11453610125256554,
+              73.97248363200664
+            ],
+            [
+              0.11453610125256554,
+              1.0109740300972652,
+              -46.34977351575173
+            ]
+          ],
+          "reject": [
+            "min_inlier_fraction"
+          ]
+        }
+      },
+      {
+        "frame": 4164,
+        "hard_cut": false,
+        "valid_registration": true,
+        "hs_distance": 0.1501933413835641,
+        "gray_mad": 0.12565551698207855,
+        "registration": {
+          "source_keypoints": 937,
+          "dest_keypoints": 582,
+          "n_matches": 132,
+          "accepted": true,
+          "inliers": 75,
+          "inlier_fraction": 0.5681818181818182,
+          "source_x_span_fraction": 0.6385883688926697,
+          "source_y_span_fraction": 0.4227244555950165,
+          "source_hull_fraction": 0.11440331748631646,
+          "median_error_px": 1.2557485103607178,
+          "scale": 1.0531013821269757,
+          "rotation_deg": 3.1184391906312707,
+          "matrix": [
+            [
+              1.0515419651072981,
+              -0.05728888771854676,
+              21.90790665467831
+            ],
+            [
+              0.05728888771854676,
+              1.0515419651072981,
+              -32.88730370736083
+            ]
+          ],
+          "reject": []
+        }
+      },
+      {
+        "frame": 4170,
+        "hard_cut": false,
+        "valid_registration": false,
+        "hs_distance": 0.1279488493856571,
+        "gray_mad": 0.07314109802246094,
+        "registration": {
+          "source_keypoints": 582,
+          "dest_keypoints": 565,
+          "n_matches": 170,
+          "accepted": false,
+          "inliers": 79,
+          "inlier_fraction": 0.4647058823529412,
+          "source_x_span_fraction": 0.4403846859931946,
+          "source_y_span_fraction": 0.6856011152267456,
+          "source_hull_fraction": 0.15216765674123,
+          "median_error_px": 1.1131677627563477,
+          "scale": 1.0485189827761756,
+          "rotation_deg": 0.41009129725164406,
+          "matrix": [
+            [
+              1.0484921256036503,
+              -0.007504651166106131,
+              -11.607176167861377
+            ],
+            [
+              0.007504651166106131,
+              1.0484921256036503,
+              -14.962936009190166
+            ]
+          ],
+          "reject": [
+            "min_inlier_fraction"
+          ]
+        }
+      },
+      {
+        "frame": 4176,
+        "hard_cut": false,
+        "valid_registration": true,
+        "hs_distance": 0.12088679546818551,
+        "gray_mad": 0.09740965068340302,
+        "registration": {
+          "source_keypoints": 565,
+          "dest_keypoints": 546,
+          "n_matches": 191,
+          "accepted": true,
+          "inliers": 110,
+          "inlier_fraction": 0.5759162303664922,
+          "source_x_span_fraction": 0.6792722940444946,
+          "source_y_span_fraction": 0.8245505690574646,
+          "source_hull_fraction": 0.2768485489353485,
+          "median_error_px": 0.5227310657501221,
+          "scale": 1.0202238845049547,
+          "rotation_deg": -0.919850559978093,
+          "matrix": [
+            [
+              1.0200924088169385,
+              0.01637840005724232,
+              -20.48506696417959
+            ],
+            [
+              -0.01637840005724232,
+              1.0200924088169385,
+              2.6090664127582928
+            ]
+          ],
+          "reject": []
+        }
+      },
+      {
+        "frame": 4182,
+        "hard_cut": false,
+        "valid_registration": true,
+        "hs_distance": 0.12065468268302085,
+        "gray_mad": 0.08925509452819824,
+        "registration": {
+          "source_keypoints": 546,
+          "dest_keypoints": 511,
+          "n_matches": 217,
+          "accepted": true,
+          "inliers": 164,
+          "inlier_fraction": 0.7557603686635944,
+          "source_x_span_fraction": 0.7627453804016113,
+          "source_y_span_fraction": 0.9331892728805542,
+          "source_hull_fraction": 0.430212073076495,
+          "median_error_px": 0.6205636262893677,
+          "scale": 1.014813684362176,
+          "rotation_deg": -1.0911849132648062,
+          "matrix": [
+            [
+              1.0146296518166582,
+              0.01932572438852705,
+              -18.34765259038099
+            ],
+            [
+              -0.01932572438852705,
+              1.0146296518166582,
+              7.156953485743718
+            ]
+          ],
+          "reject": []
+        }
+      }
+    ]
+  }
+}

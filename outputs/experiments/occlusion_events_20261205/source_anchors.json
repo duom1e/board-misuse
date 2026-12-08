@@ -1,0 +1,260 @@
+[
+  {
+    "id": "fixed_shift",
+    "video_id": "BV1T5411K76L",
+    "source": "待导入视频/厨师长分享：“案板的选用”，总有一款适合你的案板 [BV1T5411K76L].mp4",
+    "sha256": "df0a077caa6891c5cd0768ae0eee7ac0e284dbc9b43b91d79a3dcb3820771937",
+    "fps": 25.0,
+    "width": 852,
+    "height": 480,
+    "replay_span_s": [
+      28.4,
+      33.6
+    ],
+    "anchors": [
+      {
+        "frame": 744,
+        "time_s": 29.76,
+        "image": "frames/fixed_shift/f000744.jpg",
+        "jpeg_sha256": "32fa3c25d756f70f0ae07f38517be6de7409ba04957d3fab99fc5703f3e9b77c"
+      },
+      {
+        "frame": 769,
+        "time_s": 30.76,
+        "image": "frames/fixed_shift/f000769.jpg",
+        "jpeg_sha256": "64607b29bc234acb63843c06a429b5254c2140a08a03ce2692eeba831e65f6b1"
+      },
+      {
+        "frame": 775,
+        "time_s": 31.0,
+        "image": "frames/fixed_shift/f000775.jpg",
+        "jpeg_sha256": "f88e89f71796e67254ff53c05191139f0cb165de8150dd52356682549c089d70"
+      },
+      {
+        "frame": 826,
+        "time_s": 33.04,
+        "image": "frames/fixed_shift/f000826.jpg",
+        "jpeg_sha256": "ae15f503cab16493f2cda4dacce5b9639f033c39f0e67bf90d25f997d60e7639"
+      }
+    ]
+  },
+  {
+    "id": "mobile_pan",
+    "video_id": "BV1nm4y1Z7qs",
+    "source": "待导入视频/厨房江湖绝技，看大厨秀刀工，切土豆丝。从削皮的到切丝一气呵成 [BV1nm4y1Z7qs].mp4",
+    "sha256": "88157b0758390eef4ef224274ff01d03ed9b6c8a5b3347dfb5b2b530e9a3e1b1",
+    "fps": 30.0,
+    "width": 640,
+    "height": 360,
+    "replay_span_s": [
+      84.6,
+      89.2
+    ],
+    "anchors": [
+      {
+        "frame": 2598,
+        "time_s": 86.6,
+        "image": "frames/mobile_pan/f002598.jpg",
+        "jpeg_sha256": "b85625e5a07432ee7d518767579d992622423d810767f2ff389da23d059fd9e2"
+      },
+      {
+        "frame": 2637,
+        "time_s": 87.9,
+        "image": "frames/mobile_pan/f002637.jpg",
+        "jpeg_sha256": "8d83b0da3a9871ba81a296d7f338ceecf872882c91aa344d4462497cc57c2987"
+      },
+      {
+        "frame": 2647,
+        "time_s": 88.233333,
+        "image": "frames/mobile_pan/f002647.jpg",
+        "jpeg_sha256": "9ff01a9dbf377d381b512f1c56d74b6ac550cb2839b061711b2c6147d690b31e"
+      },
+      {
+        "frame": 2648,
+        "time_s": 88.266667,
+        "image": "frames/mobile_pan/f002648.jpg",
+        "jpeg_sha256": "9b1d0b806f302a178f94cd733ce2b58acdb7bd28ab97277086ff9f5cad0abb90"
+      },
+      {
+        "frame": 2658,
+        "time_s": 88.6,
+        "image": "frames/mobile_pan/f002658.jpg",
+        "jpeg_sha256": "e313ee29828646385e614d1ef5975ece5a10ff0719d9a15874ed4bc3f60063f7"
+      }
+    ]
+  },
+  {
+    "id": "mobile_partial",
+    "video_id": "BV1UALG6XEPE",
+    "source": "待导入视频/日常第一视角厨房 [BV1UALG6XEPE].mp4",
+    "sha256": "7441ceef49b2b058771c2316aba15ebf4f318bd1ef650e9df36e13bbd0345298",
+    "fps": 30.0,
+    "width": 852,
+    "height": 480,
+    "replay_span_s": [
+      131.6,
+      138
+    ],
+    "anchors": [
+      {
+        "frame": 3960,
+        "time_s": 132.0,
+        "image": "frames/mobile_partial/f003960.jpg",
+        "jpeg_sha256": "ce2ce6095081f44a5cfb8eb0098aeaade96ec53d4d2a848fe11fc0a12d733ed2"
+      },
+      {
+        "frame": 4035,
+        "time_s": 134.5,
+        "image": "frames/mobile_partial/f004035.jpg",
+        "jpeg_sha256": "521524c21ec7327080f922cbdb138ae6133db56403a15094f33b4c5c6545adc7"
+      },
+      {
+        "frame": 4095,
+        "time_s": 136.5,
+        "image": "frames/mobile_partial/f004095.jpg",
+        "jpeg_sha256": "284986d044ae366fd3c2218750a073cc7fee361e793e20a76c47da268f7643b8"
+      },
+      {
+        "frame": 4125,
+        "time_s": 137.5,
+        "image": "frames/mobile_partial/f004125.jpg",
+        "jpeg_sha256": "2f9a3cbc3c05fff79be74682212bf336cd417e68845f443cc11c439ba4155316"
+      }
+    ]
+  },
+  {
+    "id": "top_board_exit",
+    "video_id": "BV1KM4y1M7rb",
+    "source": "待导入视频/哪一款菜板比较适合家常用？大厨给你普及一下 [BV1KM4y1M7rb].mp4",
+    "sha256": "952fe68668205e76f82f045a0548845e67686fd8e3318ff44e8309d2b181e760",
+    "fps": 30.0,
+    "width": 852,
+    "height": 480,
+    "replay_span_s": [
+      98.2,
+      100.4
+    ],
+    "anchors": [
+      {
+        "frame": 2985,
+        "time_s": 99.5,
+        "image": "frames/top_board_exit/f002985.jpg",
+        "jpeg_sha256": "50cfbd6776fe2b815ac554a47212e79fd7de3d61995e6804121e2b1bf0426fdb"
+      },
+      {
+        "frame": 2995,
+        "time_s": 99.833333,
+        "image": "frames/top_board_exit/f002995.jpg",
+        "jpeg_sha256": "906e2c8d5b5692156f488e43d80fce66fef87fa8a21e902b4f661fab570f2147"
+      },
+      {
+        "frame": 3001,
+        "time_s": 100.033333,
+        "image": "frames/top_board_exit/f003001.jpg",
+        "jpeg_sha256": "cc85d0463eead00d75dd1224d73519174ce9c2fb31acbf6bb0e4e03aceefaeef"
+      },
+      {
+        "frame": 3008,
+        "time_s": 100.266667,
+        "image": "frames/top_board_exit/f003008.jpg",
+        "jpeg_sha256": "bfb3154177cbfdaee683924bdb2d18fd15f2445d0720614944ea693781a67af7"
+      },
+      {
+        "frame": 3012,
+        "time_s": 100.4,
+        "image": "frames/top_board_exit/f003012.jpg",
+        "jpeg_sha256": "728b96c522a8d9819fa6b3ac674ca120856f199317bba419fa8561fb9be2a70a"
+      }
+    ]
+  },
+  {
+    "id": "edited_cover",
+    "video_id": "BV1pu411U7Zh",
+    "source": "待导入视频/每天餐厅后厨都在在忙些什么？真实厨房记录，部分工作展示 [BV1pu411U7Zh].mp4",
+    "sha256": "acacbe7f68473b1e149c3697a8506f14a82a3f47456ef08c68f0eac15fea421c",
+    "fps": 30.0,
+    "width": 1280,
+    "height": 720,
+    "replay_span_s": [
+      118.8,
+      123.2
+    ],
+    "anchors": [
+      {
+        "frame": 3589,
+        "time_s": 119.633333,
+        "image": "frames/edited_cover/f003589.jpg",
+        "jpeg_sha256": "8324c0a089a0d1c406e723a1d3ea37ae79bf7319858bf56e03e833f35060f932"
+      },
+      {
+        "frame": 3590,
+        "time_s": 119.666667,
+        "image": "frames/edited_cover/f003590.jpg",
+        "jpeg_sha256": "50ce66b96d486ffa2631a607889bba3a66f9b2783967ad95bbd1329b84efb70b"
+      },
+      {
+        "frame": 3630,
+        "time_s": 121.0,
+        "image": "frames/edited_cover/f003630.jpg",
+        "jpeg_sha256": "6f63ff73c4dde09920c67f3a657402a2d97dd4314a75c79841f5e26b6a508adf"
+      },
+      {
+        "frame": 3669,
+        "time_s": 122.3,
+        "image": "frames/edited_cover/f003669.jpg",
+        "jpeg_sha256": "00d554179414192abb8a88b1f6a1fcce7ce74ebd59b8ab9750cea2638eb73dc5"
+      },
+      {
+        "frame": 3675,
+        "time_s": 122.5,
+        "image": "frames/edited_cover/f003675.jpg",
+        "jpeg_sha256": "20dfddfe5d40c6f496578ae91b81becdc7cd34a8d7283dac0f10db58b75fc87f"
+      }
+    ]
+  },
+  {
+    "id": "fixed_lift",
+    "video_id": "BV1j441157px",
+    "source": "待导入视频/【德叔助眠】听起来像是在雪峰上切菜的声音 [BV1j441157px].mp4",
+    "sha256": "9c554af6bb2b3478c5fa62e4682f2d20438b28ed24dfd5fae16a1c551dbec20d",
+    "fps": 25.0,
+    "width": 852,
+    "height": 480,
+    "replay_span_s": [
+      144.8,
+      149.2
+    ],
+    "anchors": [
+      {
+        "frame": 3630,
+        "time_s": 145.2,
+        "image": "frames/fixed_lift/f003630.jpg",
+        "jpeg_sha256": "d4e2b1034214af8f48687d5f8b2e3a53d5a39ca4dd7acf4f4675e5dc0316c7ea"
+      },
+      {
+        "frame": 3675,
+        "time_s": 147.0,
+        "image": "frames/fixed_lift/f003675.jpg",
+        "jpeg_sha256": "2085da284f1f78ec6798159e73e67f7ff490848b7f8933baef0a9a95872fc2d0"
+      },
+      {
+        "frame": 3700,
+        "time_s": 148.0,
+        "image": "frames/fixed_lift/f003700.jpg",
+        "jpeg_sha256": "0a8e13d7328b97719f8e4d2cd947d8c33abfd251e4c30d494f46b08714966607"
+      },
+      {
+        "frame": 4450,
+        "time_s": 178.0,
+        "image": "frames/fixed_lift/f004450.jpg",
+        "jpeg_sha256": "82889db9e9f8b75dadbd5e68726e9155f63e48cb7b67ae2c369c41a207535e2c"
+      },
+      {
+        "frame": 4479,
+        "time_s": 179.16,
+        "image": "frames/fixed_lift/f004479.jpg",
+        "jpeg_sha256": "6be2aa7e1d6639aaa4852a02b609b3b6924505f47c3ef6267bb3f4ae628f5e0d"
+      }
+    ]
+  }
+]

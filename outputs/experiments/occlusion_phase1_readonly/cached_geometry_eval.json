@@ -1,0 +1,858 @@
+{
+  "scope": "Post-hoc evaluation of the cached 640 px predictions on a fixed-index sample with reference boxes drawn without predictions.",
+  "cached_baseline_sha256": "c33d3d97f31d80a364828b0c8633fe98ef6444849fc1baefbc8cc057ef1eead4",
+  "weight_record": "D:\\CodexProjects\\board-misuse\\outputs\\training_runs\\board_neg15_v1\\weights\\last.pt",
+  "coordinate_system": "xyxy, original JPEG pixels, right/bottom exclusive",
+  "cache_score_digits": 4,
+  "cache_box_coordinate_digits": 1,
+  "match_iou": 0.5,
+  "summary": {
+    "0.25": {
+      "all": {
+        "total": 16,
+        "positive": 14,
+        "negative": 2,
+        "predicted_positive": 11,
+        "localized": 11,
+        "false_frames": 0
+      },
+      "camera=fixed": {
+        "total": 8,
+        "positive": 8,
+        "negative": 0,
+        "predicted_positive": 7,
+        "localized": 7,
+        "false_frames": 0
+      },
+      "camera=mixed_source": {
+        "total": 4,
+        "positive": 4,
+        "negative": 0,
+        "predicted_positive": 2,
+        "localized": 2,
+        "false_frames": 0
+      },
+      "camera=mobile_source": {
+        "total": 4,
+        "positive": 2,
+        "negative": 2,
+        "predicted_positive": 2,
+        "localized": 2,
+        "false_frames": 0
+      },
+      "level=mild": {
+        "total": 12,
+        "positive": 12,
+        "negative": 0,
+        "predicted_positive": 9,
+        "localized": 9,
+        "false_frames": 0
+      },
+      "level=none": {
+        "total": 2,
+        "positive": 2,
+        "negative": 0,
+        "predicted_positive": 2,
+        "localized": 2,
+        "false_frames": 0
+      },
+      "level=not_applicable": {
+        "total": 2,
+        "positive": 0,
+        "negative": 2,
+        "predicted_positive": 0,
+        "localized": 0,
+        "false_frames": 0
+      },
+      "source=BV1684y1r7HX": {
+        "total": 4,
+        "positive": 4,
+        "negative": 0,
+        "predicted_positive": 3,
+        "localized": 3,
+        "false_frames": 0
+      },
+      "source=BV1dh41187N8": {
+        "total": 4,
+        "positive": 4,
+        "negative": 0,
+        "predicted_positive": 2,
+        "localized": 2,
+        "false_frames": 0
+      },
+      "source=BV1j441157px": {
+        "total": 4,
+        "positive": 4,
+        "negative": 0,
+        "predicted_positive": 4,
+        "localized": 4,
+        "false_frames": 0
+      },
+      "source=BV1nm4y1Z7qs": {
+        "total": 4,
+        "positive": 2,
+        "negative": 2,
+        "predicted_positive": 2,
+        "localized": 2,
+        "false_frames": 0
+      }
+    },
+    "0.5": {
+      "all": {
+        "total": 16,
+        "positive": 14,
+        "negative": 2,
+        "predicted_positive": 9,
+        "localized": 9,
+        "false_frames": 0
+      },
+      "camera=fixed": {
+        "total": 8,
+        "positive": 8,
+        "negative": 0,
+        "predicted_positive": 7,
+        "localized": 7,
+        "false_frames": 0
+      },
+      "camera=mixed_source": {
+        "total": 4,
+        "positive": 4,
+        "negative": 0,
+        "predicted_positive": 0,
+        "localized": 0,
+        "false_frames": 0
+      },
+      "camera=mobile_source": {
+        "total": 4,
+        "positive": 2,
+        "negative": 2,
+        "predicted_positive": 2,
+        "localized": 2,
+        "false_frames": 0
+      },
+      "level=mild": {
+        "total": 12,
+        "positive": 12,
+        "negative": 0,
+        "predicted_positive": 7,
+        "localized": 7,
+        "false_frames": 0
+      },
+      "level=none": {
+        "total": 2,
+        "positive": 2,
+        "negative": 0,
+        "predicted_positive": 2,
+        "localized": 2,
+        "false_frames": 0
+      },
+      "level=not_applicable": {
+        "total": 2,
+        "positive": 0,
+        "negative": 2,
+        "predicted_positive": 0,
+        "localized": 0,
+        "false_frames": 0
+      },
+      "source=BV1684y1r7HX": {
+        "total": 4,
+        "positive": 4,
+        "negative": 0,
+        "predicted_positive": 3,
+        "localized": 3,
+        "false_frames": 0
+      },
+      "source=BV1dh41187N8": {
+        "total": 4,
+        "positive": 4,
+        "negative": 0,
+        "predicted_positive": 0,
+        "localized": 0,
+        "false_frames": 0
+      },
+      "source=BV1j441157px": {
+        "total": 4,
+        "positive": 4,
+        "negative": 0,
+        "predicted_positive": 4,
+        "localized": 4,
+        "false_frames": 0
+      },
+      "source=BV1nm4y1Z7qs": {
+        "total": 4,
+        "positive": 2,
+        "negative": 2,
+        "predicted_positive": 2,
+        "localized": 2,
+        "false_frames": 0
+      }
+    }
+  },
+  "frames": [
+    {
+      "name": "BV1684y1r7HX_0045.9s.jpg",
+      "source": "BV1684y1r7HX",
+      "camera": "fixed",
+      "box": [
+        0,
+        215,
+        480,
+        591
+      ],
+      "level": "mild",
+      "reason": "手臂覆盖木板中上部，刀和洋葱也占据局部。取可见木纹与木板实体外缘，左侧碰画面边界，右侧局部碰边。",
+      "width": 480,
+      "height": 852,
+      "sha256": "f0e45614263786139dd3c7e02ff3cdcfaa0cdb4b18616279b3c893ac76c85afd",
+      "source_index": 0,
+      "frame_truncated": true,
+      "presence": "yes",
+      "seconds": 45.93,
+      "predictions": [
+        {
+          "score": 0.206,
+          "area": 0.438,
+          "box": [
+            2.6,
+            211.8,
+            479.4,
+            587.8
+          ],
+          "iou": 0.9766231574209517
+        }
+      ],
+      "scores": {
+        "0.25": {
+          "has_prediction": false,
+          "best_iou": 0,
+          "located": false
+        },
+        "0.5": {
+          "has_prediction": false,
+          "best_iou": 0,
+          "located": false
+        }
+      }
+    },
+    {
+      "name": "BV1684y1r7HX_0263.5s.jpg",
+      "source": "BV1684y1r7HX",
+      "camera": "fixed",
+      "box": [
+        0,
+        159,
+        480,
+        551
+      ],
+      "level": "none",
+      "reason": "空木板的上缘与底缘清晰。左缘被画面切掉，右缘中部贴到画面边界，按当前画面可见范围标框。",
+      "width": 480,
+      "height": 852,
+      "sha256": "c70687fedcdfa6b6fcd52cc495e69bf4ab256c147466e1fda64cd80535947a3a",
+      "source_index": 5,
+      "frame_truncated": true,
+      "presence": "yes",
+      "seconds": 263.48,
+      "predictions": [
+        {
+          "score": 0.8937,
+          "area": 0.444,
+          "box": [
+            6.6,
+            164.6,
+            479.4,
+            548.6
+          ],
+          "iou": 0.9648979591836735
+        }
+      ],
+      "scores": {
+        "0.25": {
+          "has_prediction": true,
+          "best_iou": 0.9648979591836735,
+          "located": true
+        },
+        "0.5": {
+          "has_prediction": true,
+          "best_iou": 0.9648979591836735,
+          "located": true
+        }
+      }
+    },
+    {
+      "name": "BV1684y1r7HX_0481.0s.jpg",
+      "source": "BV1684y1r7HX",
+      "camera": "fixed",
+      "box": [
+        0,
+        198,
+        468,
+        575
+      ],
+      "level": "mild",
+      "reason": "双手、刀和土豆挡住部分木板。取仍可见的木板外缘，左端在画面边界，下方露出的土豆不属于板。",
+      "width": 480,
+      "height": 852,
+      "sha256": "2e241271213ca3f43002e409985764becbd24191580fe7a4f42093779e0d5b51",
+      "source_index": 10,
+      "frame_truncated": true,
+      "presence": "yes",
+      "seconds": 481.04,
+      "predictions": [
+        {
+          "score": 0.9651,
+          "area": 0.431,
+          "box": [
+            1.2,
+            195.2,
+            468.0,
+            572.6
+          ],
+          "iou": 0.9837981841651862
+        }
+      ],
+      "scores": {
+        "0.25": {
+          "has_prediction": true,
+          "best_iou": 0.9837981841651862,
+          "located": true
+        },
+        "0.5": {
+          "has_prediction": true,
+          "best_iou": 0.9837981841651862,
+          "located": true
+        }
+      }
+    },
+    {
+      "name": "BV1684y1r7HX_0698.6s.jpg",
+      "source": "BV1684y1r7HX",
+      "camera": "fixed",
+      "box": [
+        0,
+        225,
+        480,
+        600
+      ],
+      "level": "mild",
+      "reason": "双手切土豆，木板上边和下边可辨。木板从画面左缘入画，右边缘一段与画面边界相接。",
+      "width": 480,
+      "height": 852,
+      "sha256": "87c1d709a16171de417c5abb3f842c437a4e9153374be5415e011c7791842a0d",
+      "source_index": 15,
+      "frame_truncated": true,
+      "presence": "yes",
+      "seconds": 698.59,
+      "predictions": [
+        {
+          "score": 0.9481,
+          "area": 0.437,
+          "box": [
+            3.8,
+            219.5,
+            477.2,
+            597.1
+          ],
+          "iou": 0.9646690620179112
+        }
+      ],
+      "scores": {
+        "0.25": {
+          "has_prediction": true,
+          "best_iou": 0.9646690620179112,
+          "located": true
+        },
+        "0.5": {
+          "has_prediction": true,
+          "best_iou": 0.9646690620179112,
+          "located": true
+        }
+      }
+    },
+    {
+      "name": "BV1j441157px_0024.1s.jpg",
+      "source": "BV1j441157px",
+      "camera": "fixed",
+      "box": [
+        86,
+        95,
+        784,
+        419
+      ],
+      "level": "mild",
+      "reason": "双手、红椒和刀遮挡板面中部。可见木板外缘足以定位，前缘金属扣突出部分不纳入木板主体。",
+      "width": 852,
+      "height": 480,
+      "sha256": "67e85694fe3e5f3ef4785f1368951bce22db3693012016cdbcf1380811d3883b",
+      "source_index": 0,
+      "frame_truncated": false,
+      "presence": "yes",
+      "seconds": 24.15,
+      "predictions": [
+        {
+          "score": 0.9619,
+          "area": 0.548,
+          "box": [
+            97.9,
+            88.6,
+            782.1,
+            416.4
+          ],
+          "iou": 0.9538933786224214
+        }
+      ],
+      "scores": {
+        "0.25": {
+          "has_prediction": true,
+          "best_iou": 0.9538933786224214,
+          "located": true
+        },
+        "0.5": {
+          "has_prediction": true,
+          "best_iou": 0.9538933786224214,
+          "located": true
+        }
+      }
+    },
+    {
+      "name": "BV1j441157px_0138.5s.jpg",
+      "source": "BV1j441157px",
+      "camera": "fixed",
+      "box": [
+        86,
+        95,
+        784,
+        419
+      ],
+      "level": "none",
+      "reason": "刀横跨左侧，上下边及两侧的可见木板外接框清楚。保留原遮挡等级，前缘金属扣突出部分不纳入。",
+      "width": 852,
+      "height": 480,
+      "sha256": "20bf9a71e98b16d38a8d2c248063fe8c2c61f076738a75ddc907685c004e7d1a",
+      "source_index": 5,
+      "frame_truncated": false,
+      "presence": "yes",
+      "seconds": 138.54,
+      "predictions": [
+        {
+          "score": 0.9355,
+          "area": 0.547,
+          "box": [
+            84.6,
+            90.3,
+            782.2,
+            411.2
+          ],
+          "iou": 0.957650776470875
+        }
+      ],
+      "scores": {
+        "0.25": {
+          "has_prediction": true,
+          "best_iou": 0.957650776470875,
+          "located": true
+        },
+        "0.5": {
+          "has_prediction": true,
+          "best_iou": 0.957650776470875,
+          "located": true
+        }
+      }
+    },
+    {
+      "name": "BV1j441157px_0252.9s.jpg",
+      "source": "BV1j441157px",
+      "camera": "fixed",
+      "box": [
+        81,
+        99,
+        784,
+        424
+      ],
+      "level": "mild",
+      "reason": "叶菜和手大面积覆盖上半与右半板面，仍可见上、左、下及右下木板边界。前缘金属扣突出部分不纳入。",
+      "width": 852,
+      "height": 480,
+      "sha256": "85f98956b0e877aeef44a31a9365453d576b5764ab1010bc0b2b11c8d27e47c2",
+      "source_index": 10,
+      "frame_truncated": false,
+      "presence": "yes",
+      "seconds": 252.94,
+      "predictions": [
+        {
+          "score": 0.9599,
+          "area": 0.561,
+          "box": [
+            94.7,
+            84.0,
+            780.2,
+            418.4
+          ],
+          "iou": 0.9170338104562161
+        }
+      ],
+      "scores": {
+        "0.25": {
+          "has_prediction": true,
+          "best_iou": 0.9170338104562161,
+          "located": true
+        },
+        "0.5": {
+          "has_prediction": true,
+          "best_iou": 0.9170338104562161,
+          "located": true
+        }
+      }
+    },
+    {
+      "name": "BV1j441157px_0367.3s.jpg",
+      "source": "BV1j441157px",
+      "camera": "fixed",
+      "box": [
+        81,
+        99,
+        784,
+        424
+      ],
+      "level": "mild",
+      "reason": "手、横放的刀和叶菜覆盖局部，木板上缘两端和底缘清楚。框取木板主体，排除金属扣突出部分。",
+      "width": 852,
+      "height": 480,
+      "sha256": "0bf835a24702762a1272b538dd0d79a4f0490eca4a5747601d8739f5119b7962",
+      "source_index": 15,
+      "frame_truncated": false,
+      "presence": "yes",
+      "seconds": 367.33,
+      "predictions": [
+        {
+          "score": 0.9229,
+          "area": 0.536,
+          "box": [
+            97.0,
+            93.7,
+            778.6,
+            415.0
+          ],
+          "iou": 0.9280362732190465
+        }
+      ],
+      "scores": {
+        "0.25": {
+          "has_prediction": true,
+          "best_iou": 0.9280362732190465,
+          "located": true
+        },
+        "0.5": {
+          "has_prediction": true,
+          "best_iou": 0.9280362732190465,
+          "located": true
+        }
+      }
+    },
+    {
+      "name": "BV1nm4y1Z7qs_0004.5s.jpg",
+      "source": "BV1nm4y1Z7qs",
+      "camera": "mobile_source",
+      "index": 0,
+      "box": null,
+      "level": "not_applicable",
+      "reason": "人物在金属托盘上方手持土豆削皮，画面可见不锈钢台面与托盘，未见主案板。",
+      "width": 640,
+      "height": 360,
+      "sha256": "eb16e0e75a008115aa9abafdc0fac93057de87a2815953c718014ecec3bd2c09",
+      "presence": "no",
+      "seconds": 4.53,
+      "predictions": [],
+      "scores": {
+        "0.25": {
+          "has_prediction": false,
+          "best_iou": null,
+          "located": null
+        },
+        "0.5": {
+          "has_prediction": false,
+          "best_iou": null,
+          "located": null
+        }
+      }
+    },
+    {
+      "name": "BV1nm4y1Z7qs_0026.0s.jpg",
+      "source": "BV1nm4y1Z7qs",
+      "camera": "mobile_source",
+      "index": 5,
+      "box": null,
+      "level": "not_applicable",
+      "reason": "人物仍在金属托盘上方手持土豆，托盘中是土豆与皮，未见主案板。",
+      "width": 640,
+      "height": 360,
+      "sha256": "837e7b417828213518c5b32567d99d7d537c5a85fb84d058d6f7bdc35a14db2e",
+      "presence": "no",
+      "seconds": 25.96,
+      "predictions": [],
+      "scores": {
+        "0.25": {
+          "has_prediction": false,
+          "best_iou": null,
+          "located": null
+        },
+        "0.5": {
+          "has_prediction": false,
+          "best_iou": null,
+          "located": null
+        }
+      }
+    },
+    {
+      "name": "BV1nm4y1Z7qs_0047.4s.jpg",
+      "source": "BV1nm4y1Z7qs",
+      "camera": "mobile_source",
+      "index": 10,
+      "box": [
+        221,
+        94,
+        574,
+        360
+      ],
+      "level": "mild",
+      "reason": "绿色圆砧墩可见上缘、右侧与侧壁，左下被手及袖遮挡，底缘出画。框住实际可见板体。",
+      "width": 640,
+      "height": 360,
+      "sha256": "cd4a3f25439130e035b12e54b437e2c67d917385694145fb315e3c08f7ff6b54",
+      "presence": "yes",
+      "seconds": 47.39,
+      "predictions": [
+        {
+          "score": 0.7341,
+          "area": 0.651,
+          "box": [
+            0.0,
+            97.7,
+            572.7,
+            359.5
+          ],
+          "iou": 0.6067317361181583
+        },
+        {
+          "score": 0.2469,
+          "area": 0.4,
+          "box": [
+            225.7,
+            93.2,
+            573.3,
+            358.4
+          ],
+          "iou": 0.97588941905418
+        }
+      ],
+      "scores": {
+        "0.25": {
+          "has_prediction": true,
+          "best_iou": 0.6067317361181583,
+          "located": true
+        },
+        "0.5": {
+          "has_prediction": true,
+          "best_iou": 0.6067317361181583,
+          "located": true
+        }
+      }
+    },
+    {
+      "name": "BV1nm4y1Z7qs_0068.8s.jpg",
+      "source": "BV1nm4y1Z7qs",
+      "camera": "mobile_source",
+      "index": 15,
+      "box": [
+        198,
+        129,
+        544,
+        360
+      ],
+      "level": "mild",
+      "reason": "绿色圆砧墩外缘轮廓明显，刀、手与土豆丝遮住部分板面，底缘出画。",
+      "width": 640,
+      "height": 360,
+      "sha256": "9697a85e6b81b282cacda39276ae5a2593b0108ca56e5e95ecb2c2632b451924",
+      "presence": "yes",
+      "seconds": 68.83,
+      "predictions": [
+        {
+          "score": 0.9365,
+          "area": 0.343,
+          "box": [
+            197.1,
+            129.9,
+            542.4,
+            358.7
+          ],
+          "iou": 0.9833624353441174
+        }
+      ],
+      "scores": {
+        "0.25": {
+          "has_prediction": true,
+          "best_iou": 0.9833624353441174,
+          "located": true
+        },
+        "0.5": {
+          "has_prediction": true,
+          "best_iou": 0.9833624353441174,
+          "located": true
+        }
+      }
+    },
+    {
+      "name": "BV1dh41187N8_0024.0s.jpg",
+      "source": "BV1dh41187N8",
+      "camera": "mixed_source",
+      "index": 0,
+      "box": [
+        102,
+        297,
+        480,
+        682
+      ],
+      "level": "mild",
+      "reason": "白色圆板的左缘、上缘、下沿和薄侧壁可见，刀和手压住左上部，右缘出画。",
+      "width": 480,
+      "height": 846,
+      "sha256": "ae2d059c059ae34639753950f114ec77a025f34c94e35469bdd2aa0f0481c65a",
+      "presence": "yes",
+      "seconds": 24.0,
+      "predictions": [
+        {
+          "score": 0.3531,
+          "area": 0.447,
+          "box": [
+            0.0,
+            305.7,
+            478.1,
+            685.5
+          ],
+          "iou": 0.7625923729678892
+        }
+      ],
+      "scores": {
+        "0.25": {
+          "has_prediction": true,
+          "best_iou": 0.7625923729678892,
+          "located": true
+        },
+        "0.5": {
+          "has_prediction": false,
+          "best_iou": 0,
+          "located": false
+        }
+      }
+    },
+    {
+      "name": "BV1dh41187N8_0137.7s.jpg",
+      "source": "BV1dh41187N8",
+      "camera": "mixed_source",
+      "index": 5,
+      "box": [
+        104,
+        300,
+        480,
+        677
+      ],
+      "level": "mild",
+      "reason": "白色圆板的可见轮廓从上方萝卜两侧延伸到左下和底沿，刀及萝卜丝遮住局部，右缘出画。",
+      "width": 480,
+      "height": 846,
+      "sha256": "0b8753e2fc1f59d168bce3b4237dfcd4237082d0a1a318e029fba64a1280bbfb",
+      "presence": "yes",
+      "seconds": 137.67,
+      "predictions": [],
+      "scores": {
+        "0.25": {
+          "has_prediction": false,
+          "best_iou": 0,
+          "located": false
+        },
+        "0.5": {
+          "has_prediction": false,
+          "best_iou": 0,
+          "located": false
+        }
+      }
+    },
+    {
+      "name": "BV1dh41187N8_0251.3s.jpg",
+      "source": "BV1dh41187N8",
+      "camera": "mixed_source",
+      "index": 10,
+      "box": [
+        88,
+        200,
+        480,
+        659
+      ],
+      "level": "mild",
+      "reason": "白色圆板在刀的左上和下方均可见，底部板边与台面由浅阴影区分，右缘出画。",
+      "width": 480,
+      "height": 846,
+      "sha256": "3b606ccc217775602f70581c6bf1d6ce6a4bbff162e81e43d6eb5ec25dfa298a",
+      "presence": "yes",
+      "seconds": 251.33,
+      "predictions": [],
+      "scores": {
+        "0.25": {
+          "has_prediction": false,
+          "best_iou": 0,
+          "located": false
+        },
+        "0.5": {
+          "has_prediction": false,
+          "best_iou": 0,
+          "located": false
+        }
+      }
+    },
+    {
+      "name": "BV1dh41187N8_0365.0s.jpg",
+      "source": "BV1dh41187N8",
+      "camera": "mixed_source",
+      "index": 15,
+      "box": [
+        51,
+        209,
+        480,
+        688
+      ],
+      "level": "mild",
+      "reason": "白色圆板左缘和下沿清晰，上缘在袖子两侧可见，手、菜刀和萝卜块遮住板面，右缘出画。",
+      "width": 480,
+      "height": 846,
+      "sha256": "1ea50bccfbe07382d377d5e31a0377e5547cac1f950b6589fa5597b340b60f26",
+      "presence": "yes",
+      "seconds": 365.0,
+      "predictions": [
+        {
+          "score": 0.3019,
+          "area": 0.809,
+          "box": [
+            0.0,
+            7.6,
+            477.2,
+            695.8
+          ],
+          "iou": 0.619104325746662
+        }
+      ],
+      "scores": {
+        "0.25": {
+          "has_prediction": true,
+          "best_iou": 0.619104325746662,
+          "located": true
+        },
+        "0.5": {
+          "has_prediction": false,
+          "best_iou": 0,
+          "located": false
+        }
+      }
+    }
+  ]
+}

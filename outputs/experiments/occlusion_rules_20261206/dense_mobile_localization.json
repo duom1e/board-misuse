@@ -1,0 +1,4111 @@
+{
+  "sha256": {
+    "first_person_board_labels.json": "d20ce61ddd9978c381aaeae206b73bcf93ec2030bfcfaf29437b223f758b15c5",
+    "two_frozen_weights.json": "58d00cf69f81b5bc8bc65321c82e07a668d688b5e56622a10f15f982e7e28c1a",
+    "low_confidence_ablation.json": "dfe1be40f4b1400320773ac079add329015a5facc655fd46af9b7a237169556c",
+    "frozen_yolo_replay.json": "4b79648d4fa0d027125b729e07c03e0204e8e3e491b7da55e9991c34aac1f344"
+  },
+  "note": "Perturbation is +/-12 px tightening or widening of the manual box. Consecutive frame counts on one source.",
+  "results": {
+    "default": {
+      "summary": {
+        "all": {
+          "single": {
+            "n": 31,
+            "presence": 14,
+            "iou50": 0,
+            "min_iou50_over_label_perturbations": 0,
+            "max_iou50_over_label_perturbations": 0
+          },
+          "hold": {
+            "n": 31,
+            "presence": 28,
+            "iou50": 0,
+            "min_iou50_over_label_perturbations": 0,
+            "max_iou50_over_label_perturbations": 4
+          },
+          "hold_output_area_filter": {
+            "n": 31,
+            "presence": 1,
+            "iou50": 0,
+            "min_iou50_over_label_perturbations": 0,
+            "max_iou50_over_label_perturbations": 0
+          },
+          "hold_anchor_area_filter": {
+            "n": 31,
+            "presence": 6,
+            "iou50": 0,
+            "min_iou50_over_label_perturbations": 0,
+            "max_iou50_over_label_perturbations": 0
+          },
+          "high_area_limited": {
+            "n": 31,
+            "presence": 1,
+            "iou50": 0,
+            "min_iou50_over_label_perturbations": 0,
+            "max_iou50_over_label_perturbations": 0
+          },
+          "ungated_low_area_limited": {
+            "n": 31,
+            "presence": 7,
+            "iou50": 1,
+            "min_iou50_over_label_perturbations": 1,
+            "max_iou50_over_label_perturbations": 2
+          },
+          "low_with_recent_anchor_and_area": {
+            "n": 31,
+            "presence": 1,
+            "iou50": 0,
+            "min_iou50_over_label_perturbations": 0,
+            "max_iou50_over_label_perturbations": 0
+          }
+        },
+        "board_entirely_in_frame": {
+          "single": {
+            "n": 26,
+            "presence": 12,
+            "iou50": 0,
+            "min_iou50_over_label_perturbations": 0,
+            "max_iou50_over_label_perturbations": 0
+          },
+          "hold": {
+            "n": 26,
+            "presence": 23,
+            "iou50": 0,
+            "min_iou50_over_label_perturbations": 0,
+            "max_iou50_over_label_perturbations": 4
+          },
+          "hold_output_area_filter": {
+            "n": 26,
+            "presence": 1,
+            "iou50": 0,
+            "min_iou50_over_label_perturbations": 0,
+            "max_iou50_over_label_perturbations": 0
+          },
+          "hold_anchor_area_filter": {
+            "n": 26,
+            "presence": 6,
+            "iou50": 0,
+            "min_iou50_over_label_perturbations": 0,
+            "max_iou50_over_label_perturbations": 0
+          },
+          "high_area_limited": {
+            "n": 26,
+            "presence": 1,
+            "iou50": 0,
+            "min_iou50_over_label_perturbations": 0,
+            "max_iou50_over_label_perturbations": 0
+          },
+          "ungated_low_area_limited": {
+            "n": 26,
+            "presence": 4,
+            "iou50": 1,
+            "min_iou50_over_label_perturbations": 1,
+            "max_iou50_over_label_perturbations": 2
+          },
+          "low_with_recent_anchor_and_area": {
+            "n": 26,
+            "presence": 1,
+            "iou50": 0,
+            "min_iou50_over_label_perturbations": 0,
+            "max_iou50_over_label_perturbations": 0
+          }
+        },
+        "edge_truncated": {
+          "single": {
+            "n": 5,
+            "presence": 2,
+            "iou50": 0,
+            "min_iou50_over_label_perturbations": 0,
+            "max_iou50_over_label_perturbations": 0
+          },
+          "hold": {
+            "n": 5,
+            "presence": 5,
+            "iou50": 0,
+            "min_iou50_over_label_perturbations": 0,
+            "max_iou50_over_label_perturbations": 0
+          },
+          "hold_output_area_filter": {
+            "n": 5,
+            "presence": 0,
+            "iou50": 0,
+            "min_iou50_over_label_perturbations": 0,
+            "max_iou50_over_label_perturbations": 0
+          },
+          "hold_anchor_area_filter": {
+            "n": 5,
+            "presence": 0,
+            "iou50": 0,
+            "min_iou50_over_label_perturbations": 0,
+            "max_iou50_over_label_perturbations": 0
+          },
+          "high_area_limited": {
+            "n": 5,
+            "presence": 0,
+            "iou50": 0,
+            "min_iou50_over_label_perturbations": 0,
+            "max_iou50_over_label_perturbations": 0
+          },
+          "ungated_low_area_limited": {
+            "n": 5,
+            "presence": 3,
+            "iou50": 0,
+            "min_iou50_over_label_perturbations": 0,
+            "max_iou50_over_label_perturbations": 0
+          },
+          "low_with_recent_anchor_and_area": {
+            "n": 5,
+            "presence": 0,
+            "iou50": 0,
+            "min_iou50_over_label_perturbations": 0,
+            "max_iou50_over_label_perturbations": 0
+          }
+        }
+      },
+      "rows": [
+        {
+          "frame": 3954,
+          "by_method": {
+            "single": {
+              "present": true,
+              "iou": 0.39565299600688003,
+              "iou_range": [
+                0.36063894624360654,
+                0.42973788462202783
+              ]
+            },
+            "hold": {
+              "present": true,
+              "iou": 0.39565299600688003,
+              "iou_range": [
+                0.36063894624360654,
+                0.42973788462202783
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": true,
+              "iou": 0.39565299600688003,
+              "iou_range": [
+                0.36063894624360654,
+                0.4292915102975774
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": true,
+              "iou": 0.39565299600688003,
+              "iou_range": [
+                0.36063894624360654,
+                0.4292915102975774
+              ]
+            },
+            "high_area_limited": {
+              "present": true,
+              "iou": 0.39565299600688003,
+              "iou_range": [
+                0.36063894624360654,
+                0.4292915102975774
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": true,
+              "iou": 0.39565299600688003,
+              "iou_range": [
+                0.36063894624360654,
+                0.4292915102975774
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": true,
+              "iou": 0.39565299600688003,
+              "iou_range": [
+                0.36063894624360654,
+                0.4292915102975774
+              ]
+            }
+          }
+        },
+        {
+          "frame": 3960,
+          "by_method": {
+            "single": {
+              "present": true,
+              "iou": 0.3782548082051552,
+              "iou_range": [
+                0.328786897950015,
+                0.4272314804115007
+              ]
+            },
+            "hold": {
+              "present": true,
+              "iou": 0.3782548082051552,
+              "iou_range": [
+                0.328786897950015,
+                0.4272314804115007
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": true,
+              "iou": 0.385651957587565,
+              "iou_range": [
+                0.3511710843620554,
+                0.4188268207555158
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "frame": 3966,
+          "by_method": {
+            "single": {
+              "present": true,
+              "iou": 0.35147572471300587,
+              "iou_range": [
+                0.30503598736958903,
+                0.39454607708018685
+              ]
+            },
+            "hold": {
+              "present": true,
+              "iou": 0.35147572471300587,
+              "iou_range": [
+                0.30503598736958903,
+                0.39454607708018685
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": true,
+              "iou": 0.37432893146436197,
+              "iou_range": [
+                0.3402267887227159,
+                0.40821396224243445
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "frame": 3972,
+          "by_method": {
+            "single": {
+              "present": true,
+              "iou": 0.35357450264566037,
+              "iou_range": [
+                0.30745427817766063,
+                0.39890302956760537
+              ]
+            },
+            "hold": {
+              "present": true,
+              "iou": 0.35357450264566037,
+              "iou_range": [
+                0.30745427817766063,
+                0.39890302956760537
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": true,
+              "iou": 0.3847034300637619,
+              "iou_range": [
+                0.35028412715951474,
+                0.41885209015114117
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "frame": 3978,
+          "by_method": {
+            "single": {
+              "present": true,
+              "iou": 0.37633443526990557,
+              "iou_range": [
+                0.3270601118946514,
+                0.41667960760628364
+              ]
+            },
+            "hold": {
+              "present": true,
+              "iou": 0.37633443526990557,
+              "iou_range": [
+                0.3270601118946514,
+                0.41667960760628364
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": true,
+              "iou": 0.37347429460398274,
+              "iou_range": [
+                0.33986044010685273,
+                0.4042481755224031
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "frame": 3984,
+          "by_method": {
+            "single": {
+              "present": true,
+              "iou": 0.3560680007210706,
+              "iou_range": [
+                0.30996799208308673,
+                0.39816295096008847
+              ]
+            },
+            "hold": {
+              "present": true,
+              "iou": 0.3560680007210706,
+              "iou_range": [
+                0.30996799208308673,
+                0.39816295096008847
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": true,
+              "iou": 0.3666853295333575,
+              "iou_range": [
+                0.33392487017040884,
+                0.39823671840297975
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "frame": 3990,
+          "by_method": {
+            "single": {
+              "present": true,
+              "iou": 0.34926555868852227,
+              "iou_range": [
+                0.3035700505116617,
+                0.39556829833099905
+              ]
+            },
+            "hold": {
+              "present": true,
+              "iou": 0.34926555868852227,
+              "iou_range": [
+                0.3035700505116617,
+                0.39556829833099905
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "frame": 3996,
+          "by_method": {
+            "single": {
+              "present": true,
+              "iou": 0.34933928654651514,
+              "iou_range": [
+                0.30407050054178897,
+                0.3975070382543154
+              ]
+            },
+            "hold": {
+              "present": true,
+              "iou": 0.34933928654651514,
+              "iou_range": [
+                0.30407050054178897,
+                0.3975070382543154
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "frame": 4002,
+          "by_method": {
+            "single": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold": {
+              "present": true,
+              "iou": 0.3318357889449747,
+              "iou_range": [
+                0.28773606771511945,
+                0.374312366831014
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "frame": 4008,
+          "by_method": {
+            "single": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold": {
+              "present": true,
+              "iou": 0.35006995203080954,
+              "iou_range": [
+                0.3047362179830349,
+                0.3889213419343041
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "frame": 4014,
+          "by_method": {
+            "single": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold": {
+              "present": true,
+              "iou": 0.34410555674419924,
+              "iou_range": [
+                0.2992264589977634,
+                0.38578384969837526
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "frame": 4020,
+          "by_method": {
+            "single": {
+              "present": true,
+              "iou": 0.4027545027786301,
+              "iou_range": [
+                0.3523271351475817,
+                0.45653903219371506
+              ]
+            },
+            "hold": {
+              "present": true,
+              "iou": 0.4027545027786301,
+              "iou_range": [
+                0.3523271351475817,
+                0.45653903219371506
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "frame": 4026,
+          "by_method": {
+            "single": {
+              "present": true,
+              "iou": 0.3656362297777764,
+              "iou_range": [
+                0.3185947895702833,
+                0.41588960331380387
+              ]
+            },
+            "hold": {
+              "present": true,
+              "iou": 0.3656362297777764,
+              "iou_range": [
+                0.3185947895702833,
+                0.41588960331380387
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "frame": 4032,
+          "by_method": {
+            "single": {
+              "present": true,
+              "iou": 0.3531415107727099,
+              "iou_range": [
+                0.3082631268597817,
+                0.40104540371347597
+              ]
+            },
+            "hold": {
+              "present": true,
+              "iou": 0.3531415107727099,
+              "iou_range": [
+                0.3082631268597817,
+                0.40104540371347597
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "frame": 4038,
+          "by_method": {
+            "single": {
+              "present": true,
+              "iou": 0.40940591509770274,
+              "iou_range": [
+                0.35924795029195783,
+                0.46281736951246893
+              ]
+            },
+            "hold": {
+              "present": true,
+              "iou": 0.40940591509770274,
+              "iou_range": [
+                0.35924795029195783,
+                0.46281736951246893
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "frame": 4044,
+          "by_method": {
+            "single": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold": {
+              "present": true,
+              "iou": 0.3895472045659251,
+              "iou_range": [
+                0.35703966728742914,
+                0.4221595540063061
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "frame": 4050,
+          "by_method": {
+            "single": {
+              "present": true,
+              "iou": 0.42502100129422393,
+              "iou_range": [
+                0.37059333162821395,
+                0.46891927825102003
+              ]
+            },
+            "hold": {
+              "present": true,
+              "iou": 0.42502100129422393,
+              "iou_range": [
+                0.37059333162821395,
+                0.46891927825102003
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "frame": 4056,
+          "by_method": {
+            "single": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold": {
+              "present": true,
+              "iou": 0.42451775826032767,
+              "iou_range": [
+                0.37001266658910287,
+                0.4827391061818632
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "frame": 4062,
+          "by_method": {
+            "single": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold": {
+              "present": true,
+              "iou": 0.454176838091367,
+              "iou_range": [
+                0.3978910403002016,
+                0.5141788921328432
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": true,
+              "iou": 0.760228621370226,
+              "iou_range": [
+                0.6660140536760168,
+                0.8248366502771893
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "frame": 4068,
+          "by_method": {
+            "single": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold": {
+              "present": true,
+              "iou": 0.44680239209465655,
+              "iou_range": [
+                0.3909037043295652,
+                0.5064173361100587
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "frame": 4074,
+          "by_method": {
+            "single": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold": {
+              "present": true,
+              "iou": 0.4829004020260607,
+              "iou_range": [
+                0.42475647610974,
+                0.5447605841926922
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": true,
+              "iou": 0.4920843137638207,
+              "iou_range": [
+                0.4567456434900894,
+                0.5119575075135482
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "frame": 4080,
+          "by_method": {
+            "single": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold": {
+              "present": true,
+              "iou": 0.4973073468297829,
+              "iou_range": [
+                0.4383117788560993,
+                0.5600191710537773
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "frame": 4086,
+          "by_method": {
+            "single": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "frame": 4092,
+          "by_method": {
+            "single": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": true,
+              "iou": 0.012009129445541115,
+              "iou_range": [
+                0.0,
+                0.02634012929490599
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "frame": 4098,
+          "by_method": {
+            "single": {
+              "present": true,
+              "iou": 0.3829055216383565,
+              "iou_range": [
+                0.3370813423312598,
+                0.4046226073728919
+              ]
+            },
+            "hold": {
+              "present": true,
+              "iou": 0.3829055216383565,
+              "iou_range": [
+                0.3370813423312598,
+                0.4046226073728919
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "frame": 4104,
+          "by_method": {
+            "single": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold": {
+              "present": true,
+              "iou": 0.2899344911930851,
+              "iou_range": [
+                0.24386480888583537,
+                0.3274282524233558
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": true,
+              "iou": 0.391153584302254,
+              "iou_range": [
+                0.3479202976980254,
+                0.4170956291052041
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "frame": 4110,
+          "by_method": {
+            "single": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold": {
+              "present": true,
+              "iou": 0.2715708341043365,
+              "iou_range": [
+                0.2270754754730539,
+                0.3076145603699006
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": true,
+              "iou": 0.3173407090929935,
+              "iou_range": [
+                0.2807185979466588,
+                0.34264249074375147
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "frame": 4116,
+          "by_method": {
+            "single": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold": {
+              "present": true,
+              "iou": 0.3031332618361169,
+              "iou_range": [
+                0.2559864106979422,
+                0.3414141849043712
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": true,
+              "iou": 0.3132617415428704,
+              "iou_range": [
+                0.27941757245398,
+                0.3362076156850188
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "frame": 4122,
+          "by_method": {
+            "single": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold": {
+              "present": true,
+              "iou": 0.395548823586751,
+              "iou_range": [
+                0.3414418046179846,
+                0.445133782801439
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "frame": 4128,
+          "by_method": {
+            "single": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold": {
+              "present": true,
+              "iou": 0.3922043084835437,
+              "iou_range": [
+                0.35914516657589457,
+                0.4252867488480326
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "frame": 4134,
+          "by_method": {
+            "single": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "candidate": {
+      "summary": {
+        "all": {
+          "single": {
+            "n": 31,
+            "presence": 3,
+            "iou50": 1,
+            "min_iou50_over_label_perturbations": 0,
+            "max_iou50_over_label_perturbations": 2
+          },
+          "hold": {
+            "n": 31,
+            "presence": 18,
+            "iou50": 2,
+            "min_iou50_over_label_perturbations": 0,
+            "max_iou50_over_label_perturbations": 7
+          },
+          "hold_output_area_filter": {
+            "n": 31,
+            "presence": 0,
+            "iou50": 0,
+            "min_iou50_over_label_perturbations": 0,
+            "max_iou50_over_label_perturbations": 0
+          },
+          "hold_anchor_area_filter": {
+            "n": 31,
+            "presence": 0,
+            "iou50": 0,
+            "min_iou50_over_label_perturbations": 0,
+            "max_iou50_over_label_perturbations": 0
+          },
+          "high_area_limited": {
+            "n": 31,
+            "presence": 0,
+            "iou50": 0,
+            "min_iou50_over_label_perturbations": 0,
+            "max_iou50_over_label_perturbations": 0
+          },
+          "ungated_low_area_limited": {
+            "n": 31,
+            "presence": 4,
+            "iou50": 4,
+            "min_iou50_over_label_perturbations": 3,
+            "max_iou50_over_label_perturbations": 4
+          },
+          "low_with_recent_anchor_and_area": {
+            "n": 31,
+            "presence": 0,
+            "iou50": 0,
+            "min_iou50_over_label_perturbations": 0,
+            "max_iou50_over_label_perturbations": 0
+          }
+        },
+        "board_entirely_in_frame": {
+          "single": {
+            "n": 26,
+            "presence": 3,
+            "iou50": 1,
+            "min_iou50_over_label_perturbations": 0,
+            "max_iou50_over_label_perturbations": 2
+          },
+          "hold": {
+            "n": 26,
+            "presence": 13,
+            "iou50": 2,
+            "min_iou50_over_label_perturbations": 0,
+            "max_iou50_over_label_perturbations": 7
+          },
+          "hold_output_area_filter": {
+            "n": 26,
+            "presence": 0,
+            "iou50": 0,
+            "min_iou50_over_label_perturbations": 0,
+            "max_iou50_over_label_perturbations": 0
+          },
+          "hold_anchor_area_filter": {
+            "n": 26,
+            "presence": 0,
+            "iou50": 0,
+            "min_iou50_over_label_perturbations": 0,
+            "max_iou50_over_label_perturbations": 0
+          },
+          "high_area_limited": {
+            "n": 26,
+            "presence": 0,
+            "iou50": 0,
+            "min_iou50_over_label_perturbations": 0,
+            "max_iou50_over_label_perturbations": 0
+          },
+          "ungated_low_area_limited": {
+            "n": 26,
+            "presence": 3,
+            "iou50": 3,
+            "min_iou50_over_label_perturbations": 2,
+            "max_iou50_over_label_perturbations": 3
+          },
+          "low_with_recent_anchor_and_area": {
+            "n": 26,
+            "presence": 0,
+            "iou50": 0,
+            "min_iou50_over_label_perturbations": 0,
+            "max_iou50_over_label_perturbations": 0
+          }
+        },
+        "edge_truncated": {
+          "single": {
+            "n": 5,
+            "presence": 0,
+            "iou50": 0,
+            "min_iou50_over_label_perturbations": 0,
+            "max_iou50_over_label_perturbations": 0
+          },
+          "hold": {
+            "n": 5,
+            "presence": 5,
+            "iou50": 0,
+            "min_iou50_over_label_perturbations": 0,
+            "max_iou50_over_label_perturbations": 0
+          },
+          "hold_output_area_filter": {
+            "n": 5,
+            "presence": 0,
+            "iou50": 0,
+            "min_iou50_over_label_perturbations": 0,
+            "max_iou50_over_label_perturbations": 0
+          },
+          "hold_anchor_area_filter": {
+            "n": 5,
+            "presence": 0,
+            "iou50": 0,
+            "min_iou50_over_label_perturbations": 0,
+            "max_iou50_over_label_perturbations": 0
+          },
+          "high_area_limited": {
+            "n": 5,
+            "presence": 0,
+            "iou50": 0,
+            "min_iou50_over_label_perturbations": 0,
+            "max_iou50_over_label_perturbations": 0
+          },
+          "ungated_low_area_limited": {
+            "n": 5,
+            "presence": 1,
+            "iou50": 1,
+            "min_iou50_over_label_perturbations": 1,
+            "max_iou50_over_label_perturbations": 1
+          },
+          "low_with_recent_anchor_and_area": {
+            "n": 5,
+            "presence": 0,
+            "iou50": 0,
+            "min_iou50_over_label_perturbations": 0,
+            "max_iou50_over_label_perturbations": 0
+          }
+        }
+      },
+      "rows": [
+        {
+          "frame": 3954,
+          "by_method": {
+            "single": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "frame": 3960,
+          "by_method": {
+            "single": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "frame": 3966,
+          "by_method": {
+            "single": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "frame": 3972,
+          "by_method": {
+            "single": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "frame": 3978,
+          "by_method": {
+            "single": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "frame": 3984,
+          "by_method": {
+            "single": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "frame": 3990,
+          "by_method": {
+            "single": {
+              "present": true,
+              "iou": 0.4474938965470811,
+              "iou_range": [
+                0.38894686693000274,
+                0.49908748637973704
+              ]
+            },
+            "hold": {
+              "present": true,
+              "iou": 0.4474938965470811,
+              "iou_range": [
+                0.38894686693000274,
+                0.49908748637973704
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "frame": 3996,
+          "by_method": {
+            "single": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold": {
+              "present": true,
+              "iou": 0.45705346234087113,
+              "iou_range": [
+                0.3978266413784566,
+                0.5090624298885741
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "frame": 4002,
+          "by_method": {
+            "single": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold": {
+              "present": true,
+              "iou": 0.43415299139485863,
+              "iou_range": [
+                0.37645570095945047,
+                0.47869686816876983
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "frame": 4008,
+          "by_method": {
+            "single": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold": {
+              "present": true,
+              "iou": 0.4580094189202501,
+              "iou_range": [
+                0.3986976240396686,
+                0.496911548713242
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "frame": 4014,
+          "by_method": {
+            "single": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold": {
+              "present": true,
+              "iou": 0.4502059807685786,
+              "iou_range": [
+                0.3914890033151662,
+                0.4934032778128127
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "frame": 4020,
+          "by_method": {
+            "single": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold": {
+              "present": true,
+              "iou": 0.48493556938641497,
+              "iou_range": [
+                0.4280561127663748,
+                0.5227239682900339
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "frame": 4026,
+          "by_method": {
+            "single": {
+              "present": true,
+              "iou": 0.46018301544888446,
+              "iou_range": [
+                0.40097752637877937,
+                0.5161925263924987
+              ]
+            },
+            "hold": {
+              "present": true,
+              "iou": 0.46018301544888446,
+              "iou_range": [
+                0.40097752637877937,
+                0.5161925263924987
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "frame": 4032,
+          "by_method": {
+            "single": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold": {
+              "present": true,
+              "iou": 0.4718437456634387,
+              "iou_range": [
+                0.41188029158390127,
+                0.517276067501107
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": true,
+              "iou": 0.5551475653011402,
+              "iou_range": [
+                0.48459758801470537,
+                0.6133566400672491
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "frame": 4038,
+          "by_method": {
+            "single": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold": {
+              "present": true,
+              "iou": 0.5086892669552893,
+              "iou_range": [
+                0.4463676995130734,
+                0.536051001972618
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "frame": 4044,
+          "by_method": {
+            "single": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold": {
+              "present": true,
+              "iou": 0.4727074341848518,
+              "iou_range": [
+                0.4366839131060365,
+                0.4925600856527197
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "frame": 4050,
+          "by_method": {
+            "single": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold": {
+              "present": true,
+              "iou": 0.32886895534330307,
+              "iou_range": [
+                0.3140514951511039,
+                0.3475476367269667
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": true,
+              "iou": 0.9128890560637875,
+              "iou_range": [
+                0.801663126123331,
+                0.9384724954843838
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "frame": 4056,
+          "by_method": {
+            "single": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold": {
+              "present": true,
+              "iou": 0.3412308505194497,
+              "iou_range": [
+                0.32609223298434586,
+                0.3554391032563568
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "frame": 4062,
+          "by_method": {
+            "single": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "frame": 4068,
+          "by_method": {
+            "single": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "frame": 4074,
+          "by_method": {
+            "single": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": true,
+              "iou": 0.8678961329297582,
+              "iou_range": [
+                0.8146118878466728,
+                0.8678961329297582
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "frame": 4080,
+          "by_method": {
+            "single": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "frame": 4086,
+          "by_method": {
+            "single": {
+              "present": true,
+              "iou": 0.5077491048861145,
+              "iou_range": [
+                0.4487279180339709,
+                0.5464891291626333
+              ]
+            },
+            "hold": {
+              "present": true,
+              "iou": 0.5077491048861145,
+              "iou_range": [
+                0.4487279180339709,
+                0.5464891291626333
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "frame": 4092,
+          "by_method": {
+            "single": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold": {
+              "present": true,
+              "iou": 0.4721473681939715,
+              "iou_range": [
+                0.4152503371668408,
+                0.519205234631456
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "frame": 4098,
+          "by_method": {
+            "single": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold": {
+              "present": true,
+              "iou": 0.25593493027021486,
+              "iou_range": [
+                0.22962957972248565,
+                0.28587291307153206
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "frame": 4104,
+          "by_method": {
+            "single": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold": {
+              "present": true,
+              "iou": 0.17835690443481209,
+              "iou_range": [
+                0.15634135401747937,
+                0.20319856004051018
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "frame": 4110,
+          "by_method": {
+            "single": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold": {
+              "present": true,
+              "iou": 0.1635621220995138,
+              "iou_range": [
+                0.14254621390330335,
+                0.18727935599743745
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "frame": 4116,
+          "by_method": {
+            "single": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold": {
+              "present": true,
+              "iou": 0.18755878691787994,
+              "iou_range": [
+                0.16508225007151722,
+                0.2129698044469409
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "frame": 4122,
+          "by_method": {
+            "single": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "frame": 4128,
+          "by_method": {
+            "single": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "frame": 4134,
+          "by_method": {
+            "single": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_output_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "hold_anchor_area_filter": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "high_area_limited": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            },
+            "ungated_low_area_limited": {
+              "present": true,
+              "iou": 0.9225938579902178,
+              "iou_range": [
+                0.8658987287669404,
+                0.9225938579902178
+              ]
+            },
+            "low_with_recent_anchor_and_area": {
+              "present": false,
+              "iou": 0.0,
+              "iou_range": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        }
+      ]
+    }
+  }
+}

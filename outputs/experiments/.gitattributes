@@ -1,0 +1,2 @@
+# Keep experiment inputs byte-identical for their SHA-256 records.
+/occlusion_*/** -text

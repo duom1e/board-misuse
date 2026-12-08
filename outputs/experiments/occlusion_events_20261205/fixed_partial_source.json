@@ -1,0 +1,45 @@
+{
+  "id": "fixed_partial",
+  "video_id": "BV14W4y1T7LC",
+  "source": "待导入视频/我在后厨的日常工作 [BV14W4y1T7LC].mp4",
+  "sha256": "76c6af89db7183998d2ab52edcf6f798bfe0bd7b235ef10ce40a874f7a11dd85",
+  "fps": 30,
+  "width": 1280,
+  "height": 720,
+  "replay_span_s": [
+    51.0,
+    59.4
+  ],
+  "anchors": [
+    {
+      "frame": 1530,
+      "time_s": 51.0,
+      "image": "frames/fixed_partial/f001530.jpg",
+      "jpeg_sha256": "81cc588ed23a9b3a28e1920ec9e342715673bc70e610f428e4838d5a6c643add"
+    },
+    {
+      "frame": 1680,
+      "time_s": 56.0,
+      "image": "frames/fixed_partial/f001680.jpg",
+      "jpeg_sha256": "b9b204b420cacb3853c7c7d2db27d847b59063215db8c399c40681a85b638022"
+    },
+    {
+      "frame": 1737,
+      "time_s": 57.9,
+      "image": "frames/fixed_partial/f001737.jpg",
+      "jpeg_sha256": "725bb01c4d22e007403aaeba676132b6e174d88fb1afc436cd18e9a1ad11eadf"
+    },
+    {
+      "frame": 1755,
+      "time_s": 58.5,
+      "image": "frames/fixed_partial/f001755.jpg",
+      "jpeg_sha256": "6141025f5ce66606166d13236dc552ca3e900228d4a5bdf0a48365da695fd34e"
+    },
+    {
+      "frame": 1770,
+      "time_s": 59.0,
+      "image": "frames/fixed_partial/f001770.jpg",
+      "jpeg_sha256": "2b2ce8446236fc8950ef35d50ac308553b1be714f0bac248bcf597173c44e0f9"
+    }
+  ]
+}

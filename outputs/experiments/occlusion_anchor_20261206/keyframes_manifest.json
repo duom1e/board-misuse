@@ -1,0 +1,216 @@
+{
+  "sets": {
+    "wood_board": {
+      "id": "wood_board",
+      "source": "待导入视频/日常第一视角厨房 [BV1UALG6XEPE].mp4",
+      "video_id": "BV1UALG6XEPE",
+      "source_sha256": "7441ceef49b2b058771c2316aba15ebf4f318bd1ef650e9df36e13bbd0345298",
+      "fps": 30.0,
+      "width": 852,
+      "height": 480,
+      "keyframes": [
+        {
+          "frame": 3954,
+          "image": "keyframes/wood_board_003954.jpg",
+          "image_sha256": "5f42393667fef234bdb50afbdd6b2397a2418f14f43b287ebf092fa3107670b3"
+        },
+        {
+          "frame": 3984,
+          "image": "keyframes/wood_board_003984.jpg",
+          "image_sha256": "e74df0d326878bedb684c1838ccb6088c694740e6d587a501a0451f8ee3b6d2b"
+        },
+        {
+          "frame": 4014,
+          "image": "keyframes/wood_board_004014.jpg",
+          "image_sha256": "8a59ae3cb40abc58d57f563e7845b8f6407451694991871129658f94e58d2a56"
+        },
+        {
+          "frame": 4044,
+          "image": "keyframes/wood_board_004044.jpg",
+          "image_sha256": "a7ec05b8534f38db94166b928d9dcc69532c1ab2428d90644a21cbfd73aa8206"
+        },
+        {
+          "frame": 4074,
+          "image": "keyframes/wood_board_004074.jpg",
+          "image_sha256": "9d3361db2c32a0869cc911f392aef63fdc4f4765a9028431d72dfa705941ae0c"
+        },
+        {
+          "frame": 4104,
+          "image": "keyframes/wood_board_004104.jpg",
+          "image_sha256": "96e86e1934734972b47aa3f5f2784f9e93a8fab9afca6e1c85ea6a687229e2f1"
+        },
+        {
+          "frame": 4134,
+          "image": "keyframes/wood_board_004134.jpg",
+          "image_sha256": "1382ee77c0be6491b29160893b21b75bb918d1d9a4f4c004e28cce555cb0c67a"
+        }
+      ],
+      "confirmed_no_board_at": [],
+      "detector_frame_numbers": []
+    },
+    "white_board": {
+      "id": "white_board",
+      "source": "待导入视频/kitchennew_BV1dHckzwEBA.mp4",
+      "video_id": "BV1dHckzwEBA",
+      "source_sha256": "325b3279fac3c0280d5ffc04416ff11e70fff61b047adbc026f22182652a44cf",
+      "fps": 30.0,
+      "width": 640,
+      "height": 360,
+      "keyframes": [
+        {
+          "frame": 3942,
+          "image": "keyframes/white_board_003942.jpg",
+          "image_sha256": "91d33972e07627b7eeddbc66a79c058e46e8ee1bc116eedf1b0532f62ec6c889"
+        },
+        {
+          "frame": 3972,
+          "image": "keyframes/white_board_003972.jpg",
+          "image_sha256": "a0d6cf036ef5fd98e4bf5b37328182480de63ee86c6fd0d4a925b954f5565151"
+        },
+        {
+          "frame": 4002,
+          "image": "keyframes/white_board_004002.jpg",
+          "image_sha256": "57f1ca8ab5209e49c77530687bbf7c705c20bf0681243ac23dfb5718626e0e8a"
+        },
+        {
+          "frame": 4032,
+          "image": "keyframes/white_board_004032.jpg",
+          "image_sha256": "0518b75988fcd8c1cc5906a53fd0f8aa7850e00dfbb0983c87e16cfa69a3b0df"
+        },
+        {
+          "frame": 4062,
+          "image": "keyframes/white_board_004062.jpg",
+          "image_sha256": "9eae3dab62f604b52f1727b442a59b44f7562674f8e00a36d197e476cddd3ef5"
+        }
+      ],
+      "confirmed_no_board_at": [],
+      "detector_frame_numbers": [
+        3942,
+        3948,
+        3954,
+        3960,
+        3966,
+        3972,
+        3978,
+        3984,
+        3990,
+        3996,
+        4002,
+        4008,
+        4014,
+        4020,
+        4026,
+        4032,
+        4038,
+        4044,
+        4050,
+        4056,
+        4062,
+        4068,
+        4074
+      ]
+    },
+    "potato_out_of_view": {
+      "id": "potato_out_of_view",
+      "source": "待导入视频/厨房江湖绝技，看大厨秀刀工，切土豆丝。从削皮的到切丝一气呵成 [BV1nm4y1Z7qs].mp4",
+      "video_id": "BV1nm4y1Z7qs",
+      "source_sha256": "88157b0758390eef4ef224274ff01d03ed9b6c8a5b3347dfb5b2b530e9a3e1b1",
+      "fps": 30.0,
+      "width": 640,
+      "height": 360,
+      "keyframes": [
+        {
+          "frame": 2652,
+          "image": "keyframes/potato_out_of_view_002652.jpg",
+          "image_sha256": "7f17c9087d875928fb6c22b37ff966df9c9f9757bba96036351630af653dccde"
+        },
+        {
+          "frame": 2658,
+          "image": "keyframes/potato_out_of_view_002658.jpg",
+          "image_sha256": "e313ee29828646385e614d1ef5975ece5a10ff0719d9a15874ed4bc3f60063f7"
+        },
+        {
+          "frame": 2664,
+          "image": "keyframes/potato_out_of_view_002664.jpg",
+          "image_sha256": "1ecd5b1abd2ab755c111bf6b46f3dad7388f01aba588226600f9b1379aca4002"
+        },
+        {
+          "frame": 2670,
+          "image": "keyframes/potato_out_of_view_002670.jpg",
+          "image_sha256": "971948875af8740a2d507a5c4993c9b88c2289dca43407aa2df54d12d039e152"
+        },
+        {
+          "frame": 2676,
+          "image": "keyframes/potato_out_of_view_002676.jpg",
+          "image_sha256": "bd57b0c35a14eb0986afb7223238337df4745da89212485e991e94ff4ea3a15d"
+        }
+      ],
+      "confirmed_no_board_at": [
+        2652,
+        2658,
+        2664,
+        2670,
+        2676
+      ],
+      "detector_frame_numbers": []
+    },
+    "fish_tray": {
+      "id": "fish_tray",
+      "source": "待导入视频/二十多年刀工的师傅切顺德鱼生   片片薄如蝉翼 [BV1wS4y1T78o].mp4",
+      "video_id": "BV1wS4y1T78o",
+      "source_sha256": "6097c02ad31d97bd72c1b689d354a361672d280be8ba826f8aa024c37a234940",
+      "fps": 30.0,
+      "width": 640,
+      "height": 360,
+      "keyframes": [
+        {
+          "frame": 2325,
+          "image": "keyframes/fish_tray_002325.jpg",
+          "image_sha256": "53cac0770c5fa65fcf2bce17ff095b497c699b5933bdcfae81d4156e0cc268b0"
+        },
+        {
+          "frame": 2340,
+          "image": "keyframes/fish_tray_002340.jpg",
+          "image_sha256": "4a889d907ae8039aca46ce9e306bd6ddf7f2defcaffcbcf7b554bb7157e05f31"
+        },
+        {
+          "frame": 2355,
+          "image": "keyframes/fish_tray_002355.jpg",
+          "image_sha256": "4da123023121bccd210380396558049ef968ca522ba5ec228c998ba8419e4940"
+        },
+        {
+          "frame": 2370,
+          "image": "keyframes/fish_tray_002370.jpg",
+          "image_sha256": "df179bb2cf8412964e87587d59b8b00267d7fbee2abbc68636c68900b5f4ca00"
+        },
+        {
+          "frame": 2385,
+          "image": "keyframes/fish_tray_002385.jpg",
+          "image_sha256": "f026a97a2ce68d7aaba338cc1e6f616fc93f60ee0fee97c36912b1e7dc3f7357"
+        },
+        {
+          "frame": 2400,
+          "image": "keyframes/fish_tray_002400.jpg",
+          "image_sha256": "7c277ab206ed9937e421f5decc4bb0fae59a71a0a4d09c49a86cf5eb4f4e119f"
+        }
+      ],
+      "confirmed_no_board_at": [
+        2325,
+        2340,
+        2355,
+        2370,
+        2385,
+        2400
+      ],
+      "detector_frame_numbers": [
+        2325,
+        2340,
+        2355,
+        2370,
+        2385,
+        2400
+      ]
+    }
+  },
+  "selection": "Positive clips take a fixed one-second sequence. Negatives are previously manually verified. All clips were known to the project."
+}

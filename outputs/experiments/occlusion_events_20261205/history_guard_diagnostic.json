@@ -1,0 +1,90 @@
+{
+  "area_guard": {
+    "rule": "Treat a box covering at least 0.60 of the image as unusable for localization. Presence output stays unchanged.",
+    "mobile_history_anchors": [
+      {
+        "frame": 4038,
+        "area_fraction": 0.6968250611991393,
+        "iou": 0.5122482599285771,
+        "valid_under_area_guard": false
+      },
+      {
+        "frame": 4098,
+        "area_fraction": 0.7735743625366784,
+        "iou": 0.25439225203055943,
+        "valid_under_area_guard": false
+      }
+    ]
+  },
+  "fixed_shift_controlled_dropout": {
+    "purpose": "Counterfactual diagnostic, separate from natural replay. Single-frame predictions are masked from F765 onward.",
+    "unmodified_last_observation": {
+      "frame": 760,
+      "boxes": [
+        {
+          "xyxy": [
+            507.588,
+            88.979,
+            851.772,
+            420.033
+          ],
+          "score": 0.289841,
+          "class": 0
+        }
+      ],
+      "area_fraction": [
+        0.2786176886150235
+      ]
+    },
+    "masked_frames": [
+      765,
+      770,
+      775,
+      780,
+      785,
+      790,
+      795,
+      800,
+      805,
+      810,
+      815,
+      820,
+      825,
+      830,
+      835,
+      840
+    ],
+    "scored_old_roi_empty_frames": [
+      775,
+      780,
+      785,
+      790,
+      795,
+      800,
+      805,
+      810,
+      815,
+      820,
+      825,
+      830,
+      835,
+      840
+    ],
+    "single_frame_stale": [],
+    "one_second_stale": [
+      775,
+      780,
+      785
+    ],
+    "one_second_plus_area_guard_stale": [
+      775,
+      780,
+      785
+    ],
+    "observed_clear_sample": 775,
+    "last_stale_sample": 785,
+    "first_silent_sample": 790
+  },
+  "main_predictions_sha256": "4b79648d4fa0d027125b729e07c03e0204e8e3e491b7da55e9991c34aac1f344",
+  "supplemental_predictions_sha256": "14856b7b9359b37571eb087b9f31defd7d47707b321413d969fe1d6921a2bc3f"
+}

@@ -1,0 +1,425 @@
+{
+  "horizon_seconds": 1,
+  "source_cache_sha256": "a868c0decbc285ebd26215ad83c96ebfa9fe7d6153872d187201ffdc35c23785",
+  "scope": "Exploratory comparison on prior 2 Hz output. Presence only; current hit resets the timer. No position or removal estimate.",
+  "windows": [
+    {
+      "source": "BV1wS4y1T78o",
+      "positives": 7,
+      "negatives": 6,
+      "hits": 5,
+      "carried_positives": 1,
+      "false_alerts": 5,
+      "carried_false": 2,
+      "frames": [
+        {
+          "seconds": 74.0,
+          "board": "yes",
+          "current": true,
+          "carried": false
+        },
+        {
+          "seconds": 74.5,
+          "board": "yes",
+          "current": true,
+          "carried": false
+        },
+        {
+          "seconds": 75.0,
+          "board": "yes",
+          "current": true,
+          "carried": false
+        },
+        {
+          "seconds": 75.5,
+          "board": "unclear",
+          "current": false,
+          "carried": true
+        },
+        {
+          "seconds": 76.0,
+          "board": "yes",
+          "current": false,
+          "carried": true
+        },
+        {
+          "seconds": 76.5,
+          "board": "yes",
+          "current": false,
+          "carried": false
+        },
+        {
+          "seconds": 77.0,
+          "board": "yes",
+          "current": false,
+          "carried": false
+        },
+        {
+          "seconds": 77.5,
+          "board": "no",
+          "current": false,
+          "carried": false
+        },
+        {
+          "seconds": 78.0,
+          "board": "no",
+          "current": true,
+          "carried": false
+        },
+        {
+          "seconds": 78.5,
+          "board": "no",
+          "current": true,
+          "carried": false
+        },
+        {
+          "seconds": 79.0,
+          "board": "no",
+          "current": false,
+          "carried": true
+        },
+        {
+          "seconds": 79.5,
+          "board": "no",
+          "current": true,
+          "carried": false
+        },
+        {
+          "seconds": 80.0,
+          "board": "no",
+          "current": false,
+          "carried": true
+        },
+        {
+          "seconds": 80.5,
+          "board": "yes",
+          "current": true,
+          "carried": false
+        },
+        {
+          "seconds": 81.0,
+          "board": "unclear",
+          "current": false,
+          "carried": true
+        },
+        {
+          "seconds": 81.5,
+          "board": "unclear",
+          "current": false,
+          "carried": true
+        },
+        {
+          "seconds": 82.0,
+          "board": "unclear",
+          "current": false,
+          "carried": false
+        },
+        {
+          "seconds": 82.5,
+          "board": "unclear",
+          "current": false,
+          "carried": false
+        },
+        {
+          "seconds": 83.0,
+          "board": "unclear",
+          "current": false,
+          "carried": false
+        },
+        {
+          "seconds": 83.5,
+          "board": "unclear",
+          "current": false,
+          "carried": false
+        },
+        {
+          "seconds": 84.0,
+          "board": "unclear",
+          "current": false,
+          "carried": false
+        },
+        {
+          "seconds": 84.5,
+          "board": "unclear",
+          "current": false,
+          "carried": false
+        },
+        {
+          "seconds": 85.0,
+          "board": "unclear",
+          "current": false,
+          "carried": false
+        },
+        {
+          "seconds": 85.5,
+          "board": "unclear",
+          "current": false,
+          "carried": false
+        },
+        {
+          "seconds": 86.0,
+          "board": "unclear",
+          "current": false,
+          "carried": false
+        },
+        {
+          "seconds": 86.5,
+          "board": "unclear",
+          "current": false,
+          "carried": false
+        }
+      ]
+    },
+    {
+      "source": "BV1dh41187N8",
+      "positives": 40,
+      "negatives": 0,
+      "hits": 24,
+      "carried_positives": 15,
+      "false_alerts": 0,
+      "carried_false": 0,
+      "frames": [
+        {
+          "seconds": 424.0,
+          "board": "yes",
+          "current": false,
+          "carried": false
+        },
+        {
+          "seconds": 424.5,
+          "board": "yes",
+          "current": true,
+          "carried": false
+        },
+        {
+          "seconds": 425.0,
+          "board": "yes",
+          "current": false,
+          "carried": true
+        },
+        {
+          "seconds": 425.5,
+          "board": "yes",
+          "current": true,
+          "carried": false
+        },
+        {
+          "seconds": 426.0,
+          "board": "yes",
+          "current": false,
+          "carried": true
+        },
+        {
+          "seconds": 426.5,
+          "board": "yes",
+          "current": false,
+          "carried": true
+        },
+        {
+          "seconds": 427.0,
+          "board": "yes",
+          "current": false,
+          "carried": false
+        },
+        {
+          "seconds": 427.5,
+          "board": "yes",
+          "current": true,
+          "carried": false
+        },
+        {
+          "seconds": 428.0,
+          "board": "yes",
+          "current": false,
+          "carried": true
+        },
+        {
+          "seconds": 428.5,
+          "board": "yes",
+          "current": false,
+          "carried": true
+        },
+        {
+          "seconds": 429.0,
+          "board": "yes",
+          "current": true,
+          "carried": false
+        },
+        {
+          "seconds": 429.5,
+          "board": "yes",
+          "current": false,
+          "carried": true
+        },
+        {
+          "seconds": 430.0,
+          "board": "yes",
+          "current": false,
+          "carried": true
+        },
+        {
+          "seconds": 430.5,
+          "board": "yes",
+          "current": false,
+          "carried": false
+        },
+        {
+          "seconds": 431.0,
+          "board": "yes",
+          "current": true,
+          "carried": false
+        },
+        {
+          "seconds": 431.5,
+          "board": "yes",
+          "current": false,
+          "carried": true
+        },
+        {
+          "seconds": 432.0,
+          "board": "yes",
+          "current": false,
+          "carried": true
+        },
+        {
+          "seconds": 432.5,
+          "board": "yes",
+          "current": true,
+          "carried": false
+        },
+        {
+          "seconds": 433.0,
+          "board": "yes",
+          "current": true,
+          "carried": false
+        },
+        {
+          "seconds": 433.5,
+          "board": "yes",
+          "current": false,
+          "carried": true
+        },
+        {
+          "seconds": 434.0,
+          "board": "yes",
+          "current": false,
+          "carried": true
+        },
+        {
+          "seconds": 434.5,
+          "board": "yes",
+          "current": false,
+          "carried": false
+        },
+        {
+          "seconds": 435.0,
+          "board": "yes",
+          "current": false,
+          "carried": false
+        },
+        {
+          "seconds": 435.5,
+          "board": "yes",
+          "current": false,
+          "carried": false
+        },
+        {
+          "seconds": 436.0,
+          "board": "yes",
+          "current": false,
+          "carried": false
+        },
+        {
+          "seconds": 436.5,
+          "board": "yes",
+          "current": false,
+          "carried": false
+        },
+        {
+          "seconds": 437.0,
+          "board": "yes",
+          "current": true,
+          "carried": false
+        },
+        {
+          "seconds": 437.5,
+          "board": "yes",
+          "current": false,
+          "carried": true
+        },
+        {
+          "seconds": 438.0,
+          "board": "yes",
+          "current": false,
+          "carried": true
+        },
+        {
+          "seconds": 438.5,
+          "board": "yes",
+          "current": true,
+          "carried": false
+        },
+        {
+          "seconds": 439.0,
+          "board": "yes",
+          "current": false,
+          "carried": true
+        },
+        {
+          "seconds": 439.5,
+          "board": "yes",
+          "current": false,
+          "carried": true
+        },
+        {
+          "seconds": 440.0,
+          "board": "yes",
+          "current": false,
+          "carried": false
+        },
+        {
+          "seconds": 440.5,
+          "board": "yes",
+          "current": false,
+          "carried": false
+        },
+        {
+          "seconds": 441.0,
+          "board": "yes",
+          "current": false,
+          "carried": false
+        },
+        {
+          "seconds": 441.5,
+          "board": "yes",
+          "current": false,
+          "carried": false
+        },
+        {
+          "seconds": 442.0,
+          "board": "yes",
+          "current": false,
+          "carried": false
+        },
+        {
+          "seconds": 442.5,
+          "board": "yes",
+          "current": false,
+          "carried": false
+        },
+        {
+          "seconds": 443.0,
+          "board": "yes",
+          "current": false,
+          "carried": false
+        },
+        {
+          "seconds": 443.5,
+          "board": "yes",
+          "current": false,
+          "carried": false
+        }
+      ]
+    }
+  ]
+}

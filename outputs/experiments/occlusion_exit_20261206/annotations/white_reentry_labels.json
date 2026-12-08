@@ -1,0 +1,347 @@
+{
+  "schema": "board-misuse/exit-labels-v1",
+  "development_only": true,
+  "cases": [
+    {
+      "id": "mobile_white_return",
+      "source": "待导入视频/kitchennew_BV1dHckzwEBA.mp4",
+      "video_id": "BV1dHckzwEBA",
+      "source_sha256": "325b3279fac3c0280d5ffc04416ff11e70fff61b047adbc026f22182652a44cf",
+      "width": 640,
+      "height": 360,
+      "fps": 30.0,
+      "step_frames": 6,
+      "historically_used_for_training": true,
+      "suggested_keyframes": [
+        4224,
+        4236,
+        4248,
+        4260,
+        4266,
+        4272,
+        4284,
+        4290,
+        4296,
+        4314,
+        4326,
+        4332
+      ],
+      "boundary": {
+        "last_certain_present": 4262,
+        "uncertain_exit": [
+          4263,
+          4263
+        ],
+        "first_certain_out_of_view": 4264,
+        "uncertain_return": [
+          4290,
+          4293
+        ],
+        "first_certain_reentry": 4294,
+        "first_mostly_full_return": 4324
+      },
+      "labels": [
+        {
+          "frame": 4212,
+          "time_s": 140.4,
+          "state": "present",
+          "visible_bounding_box_xyxy": [
+            3,
+            155,
+            292,
+            360
+          ],
+          "edge_truncation": "bottom",
+          "reference_quality": "approximate",
+          "board_instance": "white_round_primary",
+          "decoded_bgr_sha256": "0495fa21a86a87a975a1be55b0743c75a49ed61d3be7f855670a2a811fc1d42a"
+        },
+        {
+          "frame": 4218,
+          "time_s": 140.6,
+          "state": "present",
+          "visible_bounding_box_xyxy": [
+            0,
+            148,
+            278,
+            360
+          ],
+          "edge_truncation": "multiple",
+          "reference_quality": "approximate",
+          "board_instance": "white_round_primary",
+          "decoded_bgr_sha256": "4a3f522f25f2aa7725fadfaa50cad5e5cc1a28d39612ad3bed04709b28a7e7a5"
+        },
+        {
+          "frame": 4224,
+          "time_s": 140.8,
+          "state": "present",
+          "visible_bounding_box_xyxy": [
+            0,
+            153,
+            268,
+            360
+          ],
+          "edge_truncation": "multiple",
+          "reference_quality": "approximate",
+          "board_instance": "white_round_primary",
+          "decoded_bgr_sha256": "1ad9826be9bc63872dec25d5d36c96e84ec4d1e5ee51319437895248610e4f9d"
+        },
+        {
+          "frame": 4230,
+          "time_s": 141.0,
+          "state": "present",
+          "visible_bounding_box_xyxy": [
+            0,
+            147,
+            290,
+            346
+          ],
+          "edge_truncation": "left",
+          "reference_quality": "approximate",
+          "board_instance": "white_round_primary",
+          "decoded_bgr_sha256": "de9ab9660c3539b7acd1945c210570199710dc5bdea98457d9640c617508f35e"
+        },
+        {
+          "frame": 4236,
+          "time_s": 141.2,
+          "state": "present",
+          "visible_bounding_box_xyxy": [
+            7,
+            45,
+            264,
+            294
+          ],
+          "edge_truncation": null,
+          "reference_quality": "approximate",
+          "board_instance": "white_round_primary",
+          "decoded_bgr_sha256": "a26c82f219a858941e3347f98005c8dfd6eafb867816f128e63abceda95bbdce"
+        },
+        {
+          "frame": 4242,
+          "time_s": 141.4,
+          "state": "present",
+          "visible_bounding_box_xyxy": [
+            0,
+            0,
+            230,
+            144
+          ],
+          "edge_truncation": "top",
+          "reference_quality": "approximate",
+          "board_instance": "white_round_primary",
+          "decoded_bgr_sha256": "69ca1218ae7488f612f4326a777185fba8baea762d5eb0a50d8eb5cb110d6f96"
+        },
+        {
+          "frame": 4248,
+          "time_s": 141.6,
+          "state": "present",
+          "visible_bounding_box_xyxy": [
+            0,
+            0,
+            200,
+            76
+          ],
+          "edge_truncation": "top",
+          "reference_quality": "approximate",
+          "board_instance": "white_round_primary",
+          "decoded_bgr_sha256": "96d5bf5650108f5c15ca88ddb893413386d0543b36b009759d1404b58abad5ab"
+        },
+        {
+          "frame": 4254,
+          "time_s": 141.8,
+          "state": "present",
+          "visible_bounding_box_xyxy": [
+            42,
+            0,
+            242,
+            73
+          ],
+          "edge_truncation": "top",
+          "reference_quality": "approximate",
+          "board_instance": "white_round_primary",
+          "decoded_bgr_sha256": "fb195608432561e44a0c2036cde05f0812ab0cb5b5241d69690591f75143a7be"
+        },
+        {
+          "frame": 4260,
+          "time_s": 142.0,
+          "state": "present",
+          "visible_bounding_box_xyxy": [
+            8,
+            0,
+            269,
+            63
+          ],
+          "edge_truncation": "top",
+          "reference_quality": "approximate",
+          "board_instance": "white_round_primary",
+          "decoded_bgr_sha256": "58b658fadd3335b2c8e2c694d10977c7ca223611f2373011992a2a475cc46816"
+        },
+        {
+          "frame": 4266,
+          "time_s": 142.2,
+          "state": "out_of_view",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": null,
+          "reference_quality": null,
+          "board_instance": "white_round_primary",
+          "decoded_bgr_sha256": "01bf5ba505ed8190b53fd8754f243d1f91c1652747b0ad9520b6c634d8c297ad"
+        },
+        {
+          "frame": 4272,
+          "time_s": 142.4,
+          "state": "out_of_view",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": null,
+          "reference_quality": null,
+          "board_instance": "white_round_primary",
+          "decoded_bgr_sha256": "beefa9c928021dae361fad5e2344e5dc9d5414199b608890227565f69f771af6"
+        },
+        {
+          "frame": 4278,
+          "time_s": 142.6,
+          "state": "out_of_view",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": null,
+          "reference_quality": null,
+          "board_instance": "white_round_primary",
+          "decoded_bgr_sha256": "3fc3e30dc769870fb1786860bcd3423d12a3ce09cb3e90f7f3624d3de747c912"
+        },
+        {
+          "frame": 4284,
+          "time_s": 142.8,
+          "state": "out_of_view",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": null,
+          "reference_quality": null,
+          "board_instance": "white_round_primary",
+          "decoded_bgr_sha256": "55e632478ffbfbbbe097922f2a905128b42bc657ec908bc76aed603313994bd3"
+        },
+        {
+          "frame": 4290,
+          "time_s": 143.0,
+          "state": "uncertain",
+          "visible_bounding_box_xyxy": null,
+          "edge_truncation": null,
+          "reference_quality": null,
+          "board_instance": "white_round_primary",
+          "decoded_bgr_sha256": "0cb119b46b51ee139300ac0994dffa9fe2165ffe4307337f5a92e206912539a2"
+        },
+        {
+          "frame": 4296,
+          "time_s": 143.2,
+          "state": "present",
+          "visible_bounding_box_xyxy": [
+            216,
+            0,
+            412,
+            30
+          ],
+          "edge_truncation": "top",
+          "reference_quality": "approximate",
+          "board_instance": "white_round_primary",
+          "decoded_bgr_sha256": "814f209d8fb5a2629ae3d0813aea7abbb24372db683835f67c69ca2efad84107"
+        },
+        {
+          "frame": 4302,
+          "time_s": 143.4,
+          "state": "present",
+          "visible_bounding_box_xyxy": [
+            355,
+            0,
+            535,
+            112
+          ],
+          "edge_truncation": "top",
+          "reference_quality": "approximate",
+          "board_instance": "white_round_primary",
+          "decoded_bgr_sha256": "81fc8d896858ff99b0ba5c86a02c0c16c927dc35ba2eff9d6fbc88e13d150659"
+        },
+        {
+          "frame": 4308,
+          "time_s": 143.6,
+          "state": "present",
+          "visible_bounding_box_xyxy": [
+            365,
+            0,
+            488,
+            143
+          ],
+          "edge_truncation": "top",
+          "reference_quality": "approximate",
+          "board_instance": "white_round_primary",
+          "decoded_bgr_sha256": "0cb7ff1b9c5fd1f5556675be34a188db977911242359cceb435d617ee7acaee5"
+        },
+        {
+          "frame": 4314,
+          "time_s": 143.8,
+          "state": "present",
+          "visible_bounding_box_xyxy": [
+            349,
+            0,
+            563,
+            181
+          ],
+          "edge_truncation": "top",
+          "reference_quality": "approximate",
+          "board_instance": "white_round_primary",
+          "decoded_bgr_sha256": "b90ae69f463ffa433d9873525ba9188a36203a137941c9348011741adc8e973d"
+        },
+        {
+          "frame": 4320,
+          "time_s": 144.0,
+          "state": "present",
+          "visible_bounding_box_xyxy": [
+            340,
+            73,
+            589,
+            256
+          ],
+          "edge_truncation": null,
+          "reference_quality": "approximate",
+          "board_instance": "white_round_primary",
+          "decoded_bgr_sha256": "954a10a9ba3e4bd9d06524e392d5a08ffeef84abbdb42bffbc8abf234dbaea36"
+        },
+        {
+          "frame": 4326,
+          "time_s": 144.2,
+          "state": "present",
+          "visible_bounding_box_xyxy": [
+            211,
+            28,
+            493,
+            296
+          ],
+          "edge_truncation": null,
+          "reference_quality": "approximate",
+          "board_instance": "white_round_primary",
+          "decoded_bgr_sha256": "f05bb2298d9e3a444147c7bff64e8e1d9460557eeda015a89a294548760f139f"
+        },
+        {
+          "frame": 4332,
+          "time_s": 144.4,
+          "state": "present",
+          "visible_bounding_box_xyxy": [
+            0,
+            11,
+            247,
+            279
+          ],
+          "edge_truncation": "left",
+          "reference_quality": "approximate",
+          "board_instance": "white_round_primary",
+          "decoded_bgr_sha256": "b5a51a419b07974e935132b6114b40c46eed850fc7d4d6d7c78ec657adaad409"
+        }
+      ],
+      "state_counts": {
+        "present": 16,
+        "out_of_view": 4,
+        "uncertain": 1
+      },
+      "evidence": [
+        "white_cut_check.jpg",
+        "white_reentry_5hz.jpg"
+      ],
+      "annotation_note": "Camera follows hand opening the cabinet, taking a container, closing the door, and returning upward. No edit seen on dense frames. White board stays in same position beside the packaging slips and the cleaver remains on it. The secondary brown chopping block at the right is not the scored instance. All four confirmed out-of-view sample frames show neither board. Historical source used in board_tony_mix_v1."
+    }
+  ]
+}

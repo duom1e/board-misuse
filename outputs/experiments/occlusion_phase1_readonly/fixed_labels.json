@@ -1,0 +1,146 @@
+[
+  {
+    "name": "BV1684y1r7HX_0045.9s.jpg",
+    "source": "BV1684y1r7HX",
+    "camera": "fixed",
+    "box": [
+      0,
+      215,
+      480,
+      591
+    ],
+    "level": "mild",
+    "reason": "手臂覆盖木板中上部，刀和洋葱也占据局部。取可见木纹与木板实体外缘，左侧碰画面边界，右侧局部碰边。",
+    "width": 480,
+    "height": 852,
+    "sha256": "f0e45614263786139dd3c7e02ff3cdcfaa0cdb4b18616279b3c893ac76c85afd",
+    "source_index": 0,
+    "frame_truncated": true
+  },
+  {
+    "name": "BV1684y1r7HX_0263.5s.jpg",
+    "source": "BV1684y1r7HX",
+    "camera": "fixed",
+    "box": [
+      0,
+      159,
+      480,
+      551
+    ],
+    "level": "none",
+    "reason": "空木板的上缘与底缘清晰。左缘被画面切掉，右缘中部贴到画面边界，按当前画面可见范围标框。",
+    "width": 480,
+    "height": 852,
+    "sha256": "c70687fedcdfa6b6fcd52cc495e69bf4ab256c147466e1fda64cd80535947a3a",
+    "source_index": 5,
+    "frame_truncated": true
+  },
+  {
+    "name": "BV1684y1r7HX_0481.0s.jpg",
+    "source": "BV1684y1r7HX",
+    "camera": "fixed",
+    "box": [
+      0,
+      198,
+      468,
+      575
+    ],
+    "level": "mild",
+    "reason": "双手、刀和土豆挡住部分木板。取仍可见的木板外缘，左端在画面边界，下方露出的土豆不属于板。",
+    "width": 480,
+    "height": 852,
+    "sha256": "2e241271213ca3f43002e409985764becbd24191580fe7a4f42093779e0d5b51",
+    "source_index": 10,
+    "frame_truncated": true
+  },
+  {
+    "name": "BV1684y1r7HX_0698.6s.jpg",
+    "source": "BV1684y1r7HX",
+    "camera": "fixed",
+    "box": [
+      0,
+      225,
+      480,
+      600
+    ],
+    "level": "mild",
+    "reason": "双手切土豆，木板上边和下边可辨。木板从画面左缘入画，右边缘一段与画面边界相接。",
+    "width": 480,
+    "height": 852,
+    "sha256": "87c1d709a16171de417c5abb3f842c437a4e9153374be5415e011c7791842a0d",
+    "source_index": 15,
+    "frame_truncated": true
+  },
+  {
+    "name": "BV1j441157px_0024.1s.jpg",
+    "source": "BV1j441157px",
+    "camera": "fixed",
+    "box": [
+      86,
+      95,
+      784,
+      419
+    ],
+    "level": "mild",
+    "reason": "双手、红椒和刀遮挡板面中部。可见木板外缘足以定位，前缘金属扣突出部分不纳入木板主体。",
+    "width": 852,
+    "height": 480,
+    "sha256": "67e85694fe3e5f3ef4785f1368951bce22db3693012016cdbcf1380811d3883b",
+    "source_index": 0,
+    "frame_truncated": false
+  },
+  {
+    "name": "BV1j441157px_0138.5s.jpg",
+    "source": "BV1j441157px",
+    "camera": "fixed",
+    "box": [
+      86,
+      95,
+      784,
+      419
+    ],
+    "level": "none",
+    "reason": "刀横跨左侧，上下边及两侧的可见木板外接框清楚。保留原遮挡等级，前缘金属扣突出部分不纳入。",
+    "width": 852,
+    "height": 480,
+    "sha256": "20bf9a71e98b16d38a8d2c248063fe8c2c61f076738a75ddc907685c004e7d1a",
+    "source_index": 5,
+    "frame_truncated": false
+  },
+  {
+    "name": "BV1j441157px_0252.9s.jpg",
+    "source": "BV1j441157px",
+    "camera": "fixed",
+    "box": [
+      81,
+      99,
+      784,
+      424
+    ],
+    "level": "mild",
+    "reason": "叶菜和手大面积覆盖上半与右半板面，仍可见上、左、下及右下木板边界。前缘金属扣突出部分不纳入。",
+    "width": 852,
+    "height": 480,
+    "sha256": "85f98956b0e877aeef44a31a9365453d576b5764ab1010bc0b2b11c8d27e47c2",
+    "source_index": 10,
+    "frame_truncated": false
+  },
+  {
+    "name": "BV1j441157px_0367.3s.jpg",
+    "source": "BV1j441157px",
+    "camera": "fixed",
+    "box": [
+      81,
+      99,
+      784,
+      424
+    ],
+    "level": "mild",
+    "reason": "手、横放的刀和叶菜覆盖局部，木板上缘两端和底缘清楚。框取木板主体，排除金属扣突出部分。",
+    "width": 852,
+    "height": 480,
+    "sha256": "0bf835a24702762a1272b538dd0d79a4f0490eca4a5747601d8739f5119b7962",
+    "source_index": 15,
+    "frame_truncated": false
+  }
+]

@@ -1,0 +1,304 @@
+{
+  "schema_version": 1,
+  "protocol": {
+    "selection": "每个60秒窗口在人工复核前固定10个原视频时间点。",
+    "visual_review": "只查看原视频指定帧，没有查看检测器或视觉语言模型的预测。",
+    "state_definition": {
+      "present": "画面内可识别主案板。",
+      "absent": "画面内未见可识别案板，画面外的实体位置未知。",
+      "uncertain": "当前帧内证据不足以区分案板和背景或遮挡物。"
+    },
+    "bbox_definition": "在原始解码帧上用xyxy像素坐标手工估计主案板可见范围。矩形可包含遮挡物，估计值适合定位抽查。",
+    "truncation_definition": "被画面边缘截掉。台沿、容器、手等画面内遮挡单独记录。",
+    "limitations": "两个60秒片段、单次人工判读、稀疏取样，固定机位锚点全为正例。框坐标为人工近似，可用于个例核查。此前也使用过这些来源，不能充当独立盲测集，也不用于训练。"
+  },
+  "clips": [
+    {
+      "camera": "fixed",
+      "source_id": "BV14W4y1T7LC",
+      "source_filename": "我在后厨的日常工作 [BV14W4y1T7LC].mp4",
+      "source_sha256": "76c6af89db7183998d2ab52edcf6f798bfe0bd7b235ef10ce40a874f7a11dd85",
+      "fps": 30.0,
+      "width": 1280,
+      "height": 720,
+      "window_seconds": [
+        40,
+        100
+      ],
+      "frames": [
+        {
+          "time_s": 40,
+          "source_frame": 1200,
+          "decoded_bgr_sha256": "36ca3eb10019563f34b616c282e9f9de1b48234d8219f801bea347be3de742c2",
+          "state": "present",
+          "bbox_xyxy_visible": [
+            366,
+            299,
+            853,
+            547
+          ],
+          "edge_truncation": false,
+          "note": "手、刀、青椒及前景台沿遮挡。"
+        },
+        {
+          "time_s": 48,
+          "source_frame": 1440,
+          "decoded_bgr_sha256": "819c7ec4639fc024f93fcc966113e16d4f6b2485839e73bb60e259766a94ad04",
+          "state": "present",
+          "bbox_xyxy_visible": [
+            383,
+            286,
+            853,
+            543
+          ],
+          "edge_truncation": false,
+          "note": "手、刀、辣椒、抹布及前景台沿遮挡。"
+        },
+        {
+          "time_s": 56,
+          "source_frame": 1680,
+          "decoded_bgr_sha256": "7fcb546817235220fe6727d8bf94af950afb2dd9af1afe6547caf55feb499b97",
+          "state": "present",
+          "bbox_xyxy_visible": [
+            385,
+            286,
+            857,
+            543
+          ],
+          "edge_truncation": false,
+          "note": "红色食材篮、刀和前景台沿遮挡。"
+        },
+        {
+          "time_s": 58,
+          "source_frame": 1740,
+          "decoded_bgr_sha256": "660bcd9946050a7a46ce048631223df61bb6d3fc003db1f4b63335e68d0cee67",
+          "state": "present",
+          "bbox_xyxy_visible": [
+            385,
+            286,
+            855,
+            543
+          ],
+          "edge_truncation": false,
+          "note": "红色食材篮、刀和前景台沿遮挡。"
+        },
+        {
+          "time_s": 60,
+          "source_frame": 1800,
+          "decoded_bgr_sha256": "89b6ea44cfad6978ccad3bae7d4854adb7be121d8a199e0df68aaf256fd316a1",
+          "state": "present",
+          "bbox_xyxy_visible": [
+            382,
+            289,
+            855,
+            545
+          ],
+          "edge_truncation": false,
+          "note": "篮子已移开，刀及前景台沿仍遮挡。"
+        },
+        {
+          "time_s": 68,
+          "source_frame": 2040,
+          "decoded_bgr_sha256": "88ccced180811404d4a93ef27aac151603d9f61f493f5f7b57b186c951966820",
+          "state": "present",
+          "bbox_xyxy_visible": [
+            383,
+            291,
+            858,
+            545
+          ],
+          "edge_truncation": false,
+          "note": "手、刀、食材及前景台沿遮挡。"
+        },
+        {
+          "time_s": 76,
+          "source_frame": 2280,
+          "decoded_bgr_sha256": "2920719ac2aa63a7c93b03706c0d2c52b99df2db94a2b462ca2c0b401e8bee35",
+          "state": "present",
+          "bbox_xyxy_visible": [
+            382,
+            290,
+            880,
+            547
+          ],
+          "edge_truncation": false,
+          "note": "手、刀、食材及前景台沿遮挡。"
+        },
+        {
+          "time_s": 84,
+          "source_frame": 2520,
+          "decoded_bgr_sha256": "74aaddce8495711ed3614628159e549cd002954f4b514830b993ec38f4a1fb18",
+          "state": "present",
+          "bbox_xyxy_visible": [
+            384,
+            294,
+            845,
+            548
+          ],
+          "edge_truncation": false,
+          "note": "手、刀、食材及前景台沿遮挡。"
+        },
+        {
+          "time_s": 92,
+          "source_frame": 2760,
+          "decoded_bgr_sha256": "caef96d648848a47319a7778717ae7a8f165cd9d8dc716c491aa5f6b0e83eda6",
+          "state": "present",
+          "bbox_xyxy_visible": [
+            378,
+            292,
+            873,
+            548
+          ],
+          "edge_truncation": false,
+          "note": "手、刀、食材及前景台沿遮挡。"
+        },
+        {
+          "time_s": 98,
+          "source_frame": 2940,
+          "decoded_bgr_sha256": "7624d36461717132891656502db90b69528b3667a8308bc835877784b895e0f9",
+          "state": "present",
+          "bbox_xyxy_visible": [
+            378,
+            288,
+            862,
+            545
+          ],
+          "edge_truncation": false,
+          "note": "手、刀、食材及前景台沿遮挡。"
+        }
+      ],
+      "counts": {
+        "present": 10
+      }
+    },
+    {
+      "camera": "moving",
+      "source_id": "BV1UALG6XEPE",
+      "source_filename": "日常第一视角厨房 [BV1UALG6XEPE].mp4",
+      "source_sha256": "7441ceef49b2b058771c2316aba15ebf4f318bd1ef650e9df36e13bbd0345298",
+      "fps": 30.0,
+      "width": 852,
+      "height": 480,
+      "window_seconds": [
+        100,
+        160
+      ],
+      "frames": [
+        {
+          "time_s": 100,
+          "source_frame": 3000,
+          "decoded_bgr_sha256": "b742495fc54f981794f36b845758a6615212bf02c9d7cbc2638bb2514bacc4e8",
+          "state": "absent",
+          "bbox_xyxy_visible": null,
+          "edge_truncation": null,
+          "note": "灶台与炒锅，未见案板。"
+        },
+        {
+          "time_s": 108,
+          "source_frame": 3240,
+          "decoded_bgr_sha256": "db23d4f95c6f2dd7774c3d9bfc02207ba3bde6c52ced8c803e16f203980348f2",
+          "state": "absent",
+          "bbox_xyxy_visible": null,
+          "edge_truncation": null,
+          "note": "灶台、炒锅和漏勺，未见案板。"
+        },
+        {
+          "time_s": 116,
+          "source_frame": 3480,
+          "decoded_bgr_sha256": "6f1a1195bb3b32195b75229f24885376a9c025e7467dd71a8db02bea3b7e39d4",
+          "state": "absent",
+          "bbox_xyxy_visible": null,
+          "edge_truncation": null,
+          "note": "装盘台与炒锅，未见案板。"
+        },
+        {
+          "time_s": 124,
+          "source_frame": 3720,
+          "decoded_bgr_sha256": "5dab6f12d08da8b62ca39079e6b23988635d4d22811f646a644eeea535b34233",
+          "state": "present",
+          "bbox_xyxy_visible": [
+            75,
+            113,
+            471,
+            422
+          ],
+          "edge_truncation": false,
+          "note": "手、前臂、刀、肉块和字幕遮挡。"
+        },
+        {
+          "time_s": 128,
+          "source_frame": 3840,
+          "decoded_bgr_sha256": "31b75bc4d342c1619ebc4fb08cc5365db9bea4c8176fd8805cd3967b3887c78b",
+          "state": "present",
+          "bbox_xyxy_visible": [
+            242,
+            92,
+            613,
+            424
+          ],
+          "edge_truncation": false,
+          "note": "手、前臂、刀、肉块和字幕遮挡。"
+        },
+        {
+          "time_s": 132,
+          "source_frame": 3960,
+          "decoded_bgr_sha256": "567516ea5e1c065843d4b9ee9151473380673dc64fce87c1f8e52f3a19f6446a",
+          "state": "present",
+          "bbox_xyxy_visible": [
+            225,
+            46,
+            612,
+            373
+          ],
+          "edge_truncation": false,
+          "note": "双手、前臂、刀、肉块遮挡。"
+        },
+        {
+          "time_s": 136,
+          "source_frame": 4080,
+          "decoded_bgr_sha256": "e51f9ae6a8f0f77bf14d98aa7afb9809352596e458a1c0aeda5983bf33613bc0",
+          "state": "present",
+          "bbox_xyxy_visible": [
+            237,
+            74,
+            654,
+            427
+          ],
+          "edge_truncation": false,
+          "note": "双手、前臂、刀、肉块和字幕遮挡。"
+        },
+        {
+          "time_s": 138,
+          "source_frame": 4140,
+          "decoded_bgr_sha256": "f88da7022e82deb8c60bcac6468f2d7875fc7a08ec463bbcb4fa47fb7d26834b",
+          "state": "absent",
+          "bbox_xyxy_visible": null,
+          "edge_truncation": null,
+          "note": "已切至灶台和汤锅，未见案板。"
+        },
+        {
+          "time_s": 146,
+          "source_frame": 4380,
+          "decoded_bgr_sha256": "9621ab2442ca5d5f5372115ebcab69fd1491fb2a8fd9bf530f3c54e9228f52b8",
+          "state": "absent",
+          "bbox_xyxy_visible": null,
+          "edge_truncation": null,
+          "note": "工作台与纸箱，未见案板。"
+        },
+        {
+          "time_s": 154,
+          "source_frame": 4620,
+          "decoded_bgr_sha256": "4ebf889769fb595b7c407e64a7e48a8c6baf8c10058fc80c425612dbbbe149ad",
+          "state": "absent",
+          "bbox_xyxy_visible": null,
+          "edge_truncation": null,
+          "note": "灶台和汤锅，未见案板。"
+        }
+      ],
+      "counts": {
+        "absent": 6,
+        "present": 4
+      }
+    }
+  ]
+}

@@ -1,0 +1,434 @@
+{
+  "schema": "board-misuse/manually-reviewed-visible-board-v1",
+  "source_video_id": "BV1dHckzwEBA",
+  "relative_source_video": "待导入视频/kitchennew_BV1dHckzwEBA.mp4",
+  "source_sha256": "325b3279fac3c0280d5ffc04416ff11e70fff61b047adbc026f22182652a44cf",
+  "fps": 30.0,
+  "width": 640,
+  "height": 360,
+  "sample_hz": 5,
+  "sample_first_inclusive": 3942,
+  "sample_last_inclusive": 4074,
+  "development_only": true,
+  "annotation_basis": "Manually approximated visible-primary-board xyxy from original frames, with target excluding visibly occluded extremities and excluding paper, gloves, cleaver, arm and nearby countertop; detector cache not viewed. Right/bottom coordinates are exclusive. Decoded image hashes refer to contiguous source BGR bytes.",
+  "primary_board": "Left white round cutting board with silver/black cleaver on it.",
+  "secondary_board_note": "Separate brown round chopping block partly visible at the right side. This is a primary-instance localization check; the labels do not supply generic per-box false positives or negative frames.",
+  "window_note": "Checked frames 3942 to 4074 of a continuous camera move. The panning near F4056 changes the board and nearby fixtures together. Final frame top edge is ambiguous. Board remains visible throughout. There is no reliable measure of amodal occlusion fraction, so none should be scored as a verified severe frame.",
+  "source_history": "This source was previously used for board_tony_mix_v1 and associated board_tony_train10_v1 diagnostics. Do not use it as an independent blind or holdout evaluation.",
+  "labels": [
+    {
+      "frame": 3942,
+      "time_s": 131.4,
+      "state": "present",
+      "visible_bounding_box_xyxy": [
+        81,
+        48,
+        319,
+        253
+      ],
+      "edge_truncation": null,
+      "edge_proximity": null,
+      "cut": false,
+      "occlusion_state": "partial_person_or_object",
+      "uncertainty": "blurred_or_visible_arc_ambiguous",
+      "review_quality": "approximate",
+      "decoded_bgr_sha256": "815647c32710f3c644fe617388ccbb5d41ea4ddaba8ab74e9dce8cedf0b8d927"
+    },
+    {
+      "frame": 3948,
+      "time_s": 131.6,
+      "state": "present",
+      "visible_bounding_box_xyxy": [
+        71,
+        52,
+        326,
+        237
+      ],
+      "edge_truncation": null,
+      "edge_proximity": null,
+      "cut": false,
+      "occlusion_state": "partial_person_or_object",
+      "uncertainty": null,
+      "review_quality": "approximate",
+      "decoded_bgr_sha256": "8987107bea3977d08dc15bdc80c026fffe55c072f66719b38da3a0f8d0809cac"
+    },
+    {
+      "frame": 3954,
+      "time_s": 131.8,
+      "state": "present",
+      "visible_bounding_box_xyxy": [
+        85,
+        70,
+        326,
+        267
+      ],
+      "edge_truncation": null,
+      "edge_proximity": null,
+      "cut": false,
+      "occlusion_state": "partial_person_or_object",
+      "uncertainty": null,
+      "review_quality": "approximate",
+      "decoded_bgr_sha256": "e8a34e6dc16a6e6c1af8c4ebcdcf879e498cfd2faeb129594605065f2d3e3146"
+    },
+    {
+      "frame": 3960,
+      "time_s": 132.0,
+      "state": "present",
+      "visible_bounding_box_xyxy": [
+        92,
+        79,
+        334,
+        273
+      ],
+      "edge_truncation": null,
+      "edge_proximity": null,
+      "cut": false,
+      "occlusion_state": "partial_person_or_object",
+      "uncertainty": null,
+      "review_quality": "approximate",
+      "decoded_bgr_sha256": "79ebacdb417461c296e3ecfb984cae086c9d2ad048bca303c630475915bc135a"
+    },
+    {
+      "frame": 3966,
+      "time_s": 132.2,
+      "state": "present",
+      "visible_bounding_box_xyxy": [
+        82,
+        83,
+        336,
+        270
+      ],
+      "edge_truncation": null,
+      "edge_proximity": null,
+      "cut": false,
+      "occlusion_state": "partial_person_or_object",
+      "uncertainty": null,
+      "review_quality": "approximate",
+      "decoded_bgr_sha256": "0b6adf61a3a95b8881a1c21b306d2d3bd4ddd8d279e920ccf0d9904a305710c3"
+    },
+    {
+      "frame": 3972,
+      "time_s": 132.4,
+      "state": "present",
+      "visible_bounding_box_xyxy": [
+        72,
+        85,
+        329,
+        278
+      ],
+      "edge_truncation": null,
+      "edge_proximity": null,
+      "cut": false,
+      "occlusion_state": "partial_person_or_object",
+      "uncertainty": null,
+      "review_quality": "approximate",
+      "decoded_bgr_sha256": "845feffc33dbb1ef58c7338ca6bd6f7d151e50c7923a05aa45d25a4d61b0532b"
+    },
+    {
+      "frame": 3978,
+      "time_s": 132.6,
+      "state": "present",
+      "visible_bounding_box_xyxy": [
+        67,
+        88,
+        335,
+        279
+      ],
+      "edge_truncation": null,
+      "edge_proximity": null,
+      "cut": false,
+      "occlusion_state": "partial_person_or_object",
+      "uncertainty": null,
+      "review_quality": "approximate",
+      "decoded_bgr_sha256": "d47e0587f26cdb497321cd5a5e1718a68b93a181de7503b36abac0be2480a576"
+    },
+    {
+      "frame": 3984,
+      "time_s": 132.8,
+      "state": "present",
+      "visible_bounding_box_xyxy": [
+        73,
+        86,
+        305,
+        292
+      ],
+      "edge_truncation": null,
+      "edge_proximity": null,
+      "cut": false,
+      "occlusion_state": "partial_person_or_object",
+      "uncertainty": null,
+      "review_quality": "approximate",
+      "decoded_bgr_sha256": "906e2fb410e5e7fc1f2523ca9ad37e7b10cdb852aeee5a130b3a65ed54840958"
+    },
+    {
+      "frame": 3990,
+      "time_s": 133.0,
+      "state": "present",
+      "visible_bounding_box_xyxy": [
+        81,
+        83,
+        314,
+        290
+      ],
+      "edge_truncation": null,
+      "edge_proximity": null,
+      "cut": false,
+      "occlusion_state": "partial_person_or_object",
+      "uncertainty": null,
+      "review_quality": "approximate",
+      "decoded_bgr_sha256": "223cc9709468fc33323188820c2c3a853524a2138c40254306265bd079dee42a"
+    },
+    {
+      "frame": 3996,
+      "time_s": 133.2,
+      "state": "present",
+      "visible_bounding_box_xyxy": [
+        75,
+        82,
+        307,
+        287
+      ],
+      "edge_truncation": null,
+      "edge_proximity": null,
+      "cut": false,
+      "occlusion_state": "partial_person_or_object",
+      "uncertainty": null,
+      "review_quality": "approximate",
+      "decoded_bgr_sha256": "1f022869c0fa366f7ea1da163b90a9879d83b4859a551adf9001089cea337093"
+    },
+    {
+      "frame": 4002,
+      "time_s": 133.4,
+      "state": "present",
+      "visible_bounding_box_xyxy": [
+        77,
+        82,
+        311,
+        283
+      ],
+      "edge_truncation": null,
+      "edge_proximity": null,
+      "cut": false,
+      "occlusion_state": "partial_person_or_object",
+      "uncertainty": null,
+      "review_quality": "approximate",
+      "decoded_bgr_sha256": "faf08345f0674f4a75465a4ee41b18fb0526de02ef97a643b2bbfe0269327cc5"
+    },
+    {
+      "frame": 4008,
+      "time_s": 133.6,
+      "state": "present",
+      "visible_bounding_box_xyxy": [
+        83,
+        82,
+        311,
+        283
+      ],
+      "edge_truncation": null,
+      "edge_proximity": null,
+      "cut": false,
+      "occlusion_state": "partial_person_or_object",
+      "uncertainty": null,
+      "review_quality": "approximate",
+      "decoded_bgr_sha256": "e9fff1a5426e0b2a0fed5683ae73ec500637c7c5cb69c296619defe49e52a244"
+    },
+    {
+      "frame": 4014,
+      "time_s": 133.8,
+      "state": "present",
+      "visible_bounding_box_xyxy": [
+        86,
+        86,
+        312,
+        283
+      ],
+      "edge_truncation": null,
+      "edge_proximity": null,
+      "cut": false,
+      "occlusion_state": "partial_person_or_object",
+      "uncertainty": null,
+      "review_quality": "approximate",
+      "decoded_bgr_sha256": "8c0bb9099ed14e1296a46dc179aac027a05484fa1413e656a397df4134f8ab97"
+    },
+    {
+      "frame": 4020,
+      "time_s": 134.0,
+      "state": "present",
+      "visible_bounding_box_xyxy": [
+        135,
+        83,
+        310,
+        280
+      ],
+      "edge_truncation": null,
+      "edge_proximity": null,
+      "cut": false,
+      "occlusion_state": "partial_person_or_object",
+      "uncertainty": "blurred_or_visible_arc_ambiguous",
+      "review_quality": "approximate",
+      "decoded_bgr_sha256": "496140731495c4d5032e27b5f15209dadcd5728e5342ed1bb940ce937ba94b61"
+    },
+    {
+      "frame": 4026,
+      "time_s": 134.2,
+      "state": "present",
+      "visible_bounding_box_xyxy": [
+        86,
+        89,
+        309,
+        278
+      ],
+      "edge_truncation": null,
+      "edge_proximity": null,
+      "cut": false,
+      "occlusion_state": "partial_person_or_object",
+      "uncertainty": "blurred_or_visible_arc_ambiguous",
+      "review_quality": "approximate",
+      "decoded_bgr_sha256": "18b22e2e74fc7193f016bc04bce927eb976e3a3aaf27a2171fa65b1718ca4744"
+    },
+    {
+      "frame": 4032,
+      "time_s": 134.4,
+      "state": "present",
+      "visible_bounding_box_xyxy": [
+        80,
+        78,
+        314,
+        270
+      ],
+      "edge_truncation": null,
+      "edge_proximity": null,
+      "cut": false,
+      "occlusion_state": "partial_person_or_object",
+      "uncertainty": null,
+      "review_quality": "approximate",
+      "decoded_bgr_sha256": "d0f5fcdc0cc20648f3add486933a40f84aafdb0b4c5088a021600dec407c1bb8"
+    },
+    {
+      "frame": 4038,
+      "time_s": 134.6,
+      "state": "present",
+      "visible_bounding_box_xyxy": [
+        85,
+        79,
+        321,
+        280
+      ],
+      "edge_truncation": null,
+      "edge_proximity": null,
+      "cut": false,
+      "occlusion_state": "partial_person_or_object",
+      "uncertainty": null,
+      "review_quality": "approximate",
+      "decoded_bgr_sha256": "cc60a9232b410592d08725312a061123fea9aa509396e2b9532c279de21ca323"
+    },
+    {
+      "frame": 4044,
+      "time_s": 134.8,
+      "state": "present",
+      "visible_bounding_box_xyxy": [
+        77,
+        86,
+        310,
+        277
+      ],
+      "edge_truncation": null,
+      "edge_proximity": null,
+      "cut": false,
+      "occlusion_state": "partial_person_or_object",
+      "uncertainty": null,
+      "review_quality": "approximate",
+      "decoded_bgr_sha256": "0cfca44bf923e020a1e1b92e2022f08371b252efd3cb834bd03931d63b5a9cdb"
+    },
+    {
+      "frame": 4050,
+      "time_s": 135.0,
+      "state": "present",
+      "visible_bounding_box_xyxy": [
+        74,
+        61,
+        307,
+        265
+      ],
+      "edge_truncation": null,
+      "edge_proximity": null,
+      "cut": false,
+      "occlusion_state": "partial_person_or_object",
+      "uncertainty": null,
+      "review_quality": "approximate",
+      "decoded_bgr_sha256": "bd48229e75bfc50dfe48382eb0d7484d85130cee48704f38f12b17ad64c24d5e"
+    },
+    {
+      "frame": 4056,
+      "time_s": 135.2,
+      "state": "present",
+      "visible_bounding_box_xyxy": [
+        32,
+        38,
+        281,
+        242
+      ],
+      "edge_truncation": null,
+      "edge_proximity": null,
+      "cut": false,
+      "occlusion_state": "partial_person_or_object",
+      "uncertainty": "blurred_or_visible_arc_ambiguous",
+      "review_quality": "approximate",
+      "decoded_bgr_sha256": "5b4e9ad569586f3030146d9973592eecf4ae1c62bd958c1c07249710e15338f1"
+    },
+    {
+      "frame": 4062,
+      "time_s": 135.4,
+      "state": "present",
+      "visible_bounding_box_xyxy": [
+        2,
+        19,
+        272,
+        234
+      ],
+      "edge_truncation": null,
+      "edge_proximity": "left_2px",
+      "cut": false,
+      "occlusion_state": "partial_person_or_object",
+      "uncertainty": "blurred_or_visible_arc_ambiguous",
+      "review_quality": "approximate",
+      "decoded_bgr_sha256": "43cf93530a5ba2da77e7a8c575399ea25b240fc8a5413c0662e9955eb12b3c71"
+    },
+    {
+      "frame": 4068,
+      "time_s": 135.6,
+      "state": "present",
+      "visible_bounding_box_xyxy": [
+        30,
+        3,
+        299,
+        248
+      ],
+      "edge_truncation": null,
+      "edge_proximity": "top_3px",
+      "cut": false,
+      "occlusion_state": "mostly_visible_knife_remains",
+      "uncertainty": null,
+      "review_quality": "approximate",
+      "decoded_bgr_sha256": "c38dfdb7aaeafea25aadb107adfeca2df0787f5a992e8517b357ab28949e910c"
+    },
+    {
+      "frame": 4074,
+      "time_s": 135.8,
+      "state": "present",
+      "visible_bounding_box_xyxy": [
+        36,
+        0,
+        295,
+        235
+      ],
+      "edge_truncation": "top_uncertain",
+      "edge_proximity": null,
+      "cut": false,
+      "occlusion_state": "mostly_visible_knife_remains",
+      "uncertainty": "blurred_or_visible_arc_ambiguous",
+      "review_quality": "approximate",
+      "decoded_bgr_sha256": "708f3d4b0fe085682d2140b55f30acc20e0921dd33e560c93e4c1bcd0623b1ed"
+    }
+  ]
+}

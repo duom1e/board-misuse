@@ -1,0 +1,17 @@
+{
+  "conditions": [
+    {"id":"fixed_solo","source_id":"BV14W4y1T7LC","start_s":40,"duration_s":60,"qwen":false},
+    {"id":"mobile_async","source_id":"BV1UALG6XEPE","start_s":100,"duration_s":60,"qwen":true},
+    {"id":"fixed_async","source_id":"BV14W4y1T7LC","start_s":40,"duration_s":60,"qwen":true},
+    {"id":"mobile_solo","source_id":"BV1UALG6XEPE","start_s":100,"duration_s":60,"qwen":false}
+  ],
+  "sample_hz":5,
+  "qwen_request_period_s":2,
+  "freshness_s":1.0,
+  "board_input_size":640,
+  "board_conf":0.25,
+  "qwen_long_side":512,
+  "qwen_max_new_tokens":96,
+  "queue":"single in flight, immediately skip when worker busy. Responses are retained with source frame only. No Qwen response is applied to current live state.",
+  "scope":"Offline clips paced to 5 Hz live wall-clock. Decode the native frames between samples in the YOLO thread, pace only the sampled decision frames. Existing known development videos. Matches fixed and moving clips across both load settings. State flags use existing exploratory native cut rule."
+}

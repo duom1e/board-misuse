@@ -1,0 +1,520 @@
+{
+  "case_scope": "Known project videos, developmental causal replay.",
+  "cases": {
+    "green_pan": {
+      "source_id": "BV1nm4y1Z7qs",
+      "sha256": "88157b0758390eef4ef224274ff01d03ed9b6c8a5b3347dfb5b2b530e9a3e1b1",
+      "video_range": [
+        2550,
+        2712
+      ],
+      "positive": [
+        2550,
+        2622
+      ],
+      "uncertain": [
+        2628,
+        2646
+      ],
+      "negative": [
+        2652,
+        2706
+      ],
+      "review": "Prior reviewers established first certain original-frame exit F2649. Fast motion and edge frames excluded initially.",
+      "source": "待导入视频/厨房江湖绝技，看大厨秀刀工，切土豆丝。从削皮的到切丝一气呵成 [BV1nm4y1Z7qs].mp4",
+      "fps": 30.0,
+      "rows": [
+        {
+          "frame": 2550,
+          "sha256": "ef26d29a4ff4795f38e12613e7629c30735d95fb0400737f00b4aa85dcc1b00c",
+          "file": "frames/green_pan/f002550.jpg",
+          "time_s": 85.0,
+          "initial_state": "positive"
+        },
+        {
+          "frame": 2556,
+          "sha256": "8bfffc01ba4cee737b0ea197addc2b15bb14e8e8f22c13fc6976a6e75f715b27",
+          "file": "frames/green_pan/f002556.jpg",
+          "time_s": 85.2,
+          "initial_state": "positive"
+        },
+        {
+          "frame": 2562,
+          "sha256": "54200cea46e470543ffd5d95e8db74f5a4f50d23ebcc2005235f1cf79e7c67d7",
+          "file": "frames/green_pan/f002562.jpg",
+          "time_s": 85.4,
+          "initial_state": "positive"
+        },
+        {
+          "frame": 2568,
+          "sha256": "30ab64876cd419f071c0c50cfec1fb272ba5d43b8bb2d457af5aca25e7fa4655",
+          "file": "frames/green_pan/f002568.jpg",
+          "time_s": 85.6,
+          "initial_state": "positive"
+        },
+        {
+          "frame": 2574,
+          "sha256": "743191ae23813cb2f23d47c2824d781b9c44fd38ca415376a3c2ac25661630f7",
+          "file": "frames/green_pan/f002574.jpg",
+          "time_s": 85.8,
+          "initial_state": "positive"
+        },
+        {
+          "frame": 2580,
+          "sha256": "b898ac5a7e0ec20dbcbbffbbbd8f6284deea566419dd4dbd0417e540e4ca17ad",
+          "file": "frames/green_pan/f002580.jpg",
+          "time_s": 86.0,
+          "initial_state": "positive"
+        },
+        {
+          "frame": 2586,
+          "sha256": "3a7880564af7a208bf7f381d86992d32dbf3aefccb04da498c7c2163af7eaa1f",
+          "file": "frames/green_pan/f002586.jpg",
+          "time_s": 86.2,
+          "initial_state": "positive"
+        },
+        {
+          "frame": 2592,
+          "sha256": "bfdace3b4ef38bd25823c1d40a05649a938f3c4758226360b0db9931ed3a587e",
+          "file": "frames/green_pan/f002592.jpg",
+          "time_s": 86.4,
+          "initial_state": "positive"
+        },
+        {
+          "frame": 2598,
+          "sha256": "b85625e5a07432ee7d518767579d992622423d810767f2ff389da23d059fd9e2",
+          "file": "frames/green_pan/f002598.jpg",
+          "time_s": 86.6,
+          "initial_state": "positive"
+        },
+        {
+          "frame": 2604,
+          "sha256": "4ae219cee6ff35eb94c21bf53c87b37c41095f772a3bb3d83f314bb04412c866",
+          "file": "frames/green_pan/f002604.jpg",
+          "time_s": 86.8,
+          "initial_state": "positive"
+        },
+        {
+          "frame": 2610,
+          "sha256": "fd0a9d1748e52de19816a3a21acf850c0485c26203ba7c978779e46fbec599b5",
+          "file": "frames/green_pan/f002610.jpg",
+          "time_s": 87.0,
+          "initial_state": "positive"
+        },
+        {
+          "frame": 2616,
+          "sha256": "7b8d10d2cc992f44fcb63ef8ff634d51bbb32f5ac4cec9495cb6d77e0b5a903d",
+          "file": "frames/green_pan/f002616.jpg",
+          "time_s": 87.2,
+          "initial_state": "positive"
+        },
+        {
+          "frame": 2622,
+          "sha256": "a6cf3467114541bae8c6e18e2c6e5f9223f6053878a32ed3cf00626eebb29641",
+          "file": "frames/green_pan/f002622.jpg",
+          "time_s": 87.4,
+          "initial_state": "positive"
+        },
+        {
+          "frame": 2628,
+          "sha256": "622117547952a3c16f98df8d61267b1e48246c2f5afa2963f59cb676133a1ef0",
+          "file": "frames/green_pan/f002628.jpg",
+          "time_s": 87.6,
+          "initial_state": "uncertain"
+        },
+        {
+          "frame": 2634,
+          "sha256": "7c282473d4fe13828fa99e819177e5724d46a4ad328f718f9221d73cbc2171ad",
+          "file": "frames/green_pan/f002634.jpg",
+          "time_s": 87.8,
+          "initial_state": "uncertain"
+        },
+        {
+          "frame": 2640,
+          "sha256": "316ec6a58ba8e802e1be378945f0d8f40509d2df4a769fd1d04e140f366fbf8f",
+          "file": "frames/green_pan/f002640.jpg",
+          "time_s": 88.0,
+          "initial_state": "uncertain"
+        },
+        {
+          "frame": 2646,
+          "sha256": "be8529fdb8a6d56e73fef7b6b59621b60161027cc7ce2f65f72cc02bf05a5364",
+          "file": "frames/green_pan/f002646.jpg",
+          "time_s": 88.2,
+          "initial_state": "uncertain"
+        },
+        {
+          "frame": 2652,
+          "sha256": "7f17c9087d875928fb6c22b37ff966df9c9f9757bba96036351630af653dccde",
+          "file": "frames/green_pan/f002652.jpg",
+          "time_s": 88.4,
+          "initial_state": "negative"
+        },
+        {
+          "frame": 2658,
+          "sha256": "e313ee29828646385e614d1ef5975ece5a10ff0719d9a15874ed4bc3f60063f7",
+          "file": "frames/green_pan/f002658.jpg",
+          "time_s": 88.6,
+          "initial_state": "negative"
+        },
+        {
+          "frame": 2664,
+          "sha256": "1ecd5b1abd2ab755c111bf6b46f3dad7388f01aba588226600f9b1379aca4002",
+          "file": "frames/green_pan/f002664.jpg",
+          "time_s": 88.8,
+          "initial_state": "negative"
+        },
+        {
+          "frame": 2670,
+          "sha256": "971948875af8740a2d507a5c4993c9b88c2289dca43407aa2df54d12d039e152",
+          "file": "frames/green_pan/f002670.jpg",
+          "time_s": 89.0,
+          "initial_state": "negative"
+        },
+        {
+          "frame": 2676,
+          "sha256": "bd57b0c35a14eb0986afb7223238337df4745da89212485e991e94ff4ea3a15d",
+          "file": "frames/green_pan/f002676.jpg",
+          "time_s": 89.2,
+          "initial_state": "negative"
+        },
+        {
+          "frame": 2682,
+          "sha256": "21be92fe16ea54157e3c83d20ce62860ebd808f075a6afd6fb2fdc0f7bd25255",
+          "file": "frames/green_pan/f002682.jpg",
+          "time_s": 89.4,
+          "initial_state": "negative"
+        },
+        {
+          "frame": 2688,
+          "sha256": "00898836dbd8f2a6111d3d2fb1bf97d68e3efae2199381c2430da28f9f2160ba",
+          "file": "frames/green_pan/f002688.jpg",
+          "time_s": 89.6,
+          "initial_state": "negative"
+        },
+        {
+          "frame": 2694,
+          "sha256": "b382fc4b038f1f2e3f644564ddbe9238cb2057851be8bca7b88b171a37688466",
+          "file": "frames/green_pan/f002694.jpg",
+          "time_s": 89.8,
+          "initial_state": "negative"
+        },
+        {
+          "frame": 2700,
+          "sha256": "a96eb4dff877d6affd33735033a42342ffdf2d0ab859a0e02d04c7158b4600fc",
+          "file": "frames/green_pan/f002700.jpg",
+          "time_s": 90.0,
+          "initial_state": "negative"
+        },
+        {
+          "frame": 2706,
+          "sha256": "70cdabd014f3d75388640f6d8e961c83ee6f4c2f9c6de7c3dfa0b959866a0bdb",
+          "file": "frames/green_pan/f002706.jpg",
+          "time_s": 90.2,
+          "initial_state": "negative"
+        },
+        {
+          "frame": 2712,
+          "sha256": "f2e73d49e0b58d9a258d14da51507a47905f6c6f002c04322d9fbad040a91db2",
+          "file": "frames/green_pan/f002712.jpg",
+          "time_s": 90.4,
+          "initial_state": "uncertain"
+        }
+      ]
+    },
+    "wood_hold_cut": {
+      "source_id": "BV1UALG6XEPE",
+      "sha256": "7441ceef49b2b058771c2316aba15ebf4f318bd1ef650e9df36e13bbd0345298",
+      "video_range": [
+        3954,
+        4182
+      ],
+      "positive": [
+        3954,
+        4134
+      ],
+      "uncertain": [
+        4140,
+        4182
+      ],
+      "review": "Existing 31-frame annotations are positive. Verified edit F4138 to F4139. Post-cut frames require additional visual review.",
+      "source": "待导入视频/日常第一视角厨房 [BV1UALG6XEPE].mp4",
+      "fps": 30.0,
+      "rows": [
+        {
+          "frame": 3954,
+          "sha256": "5f42393667fef234bdb50afbdd6b2397a2418f14f43b287ebf092fa3107670b3",
+          "file": "frames/wood_hold_cut/f003954.jpg",
+          "time_s": 131.8,
+          "initial_state": "positive"
+        },
+        {
+          "frame": 3960,
+          "sha256": "ce2ce6095081f44a5cfb8eb0098aeaade96ec53d4d2a848fe11fc0a12d733ed2",
+          "file": "frames/wood_hold_cut/f003960.jpg",
+          "time_s": 132.0,
+          "initial_state": "positive"
+        },
+        {
+          "frame": 3966,
+          "sha256": "432de4400a4cae26fa3e058f25b90dd50f9216d16a879a460f8951618973b3f6",
+          "file": "frames/wood_hold_cut/f003966.jpg",
+          "time_s": 132.2,
+          "initial_state": "positive"
+        },
+        {
+          "frame": 3972,
+          "sha256": "edbf2095d0a6a467a1a120dd0798241db6337c41edf797290bdec44582bc343d",
+          "file": "frames/wood_hold_cut/f003972.jpg",
+          "time_s": 132.4,
+          "initial_state": "positive"
+        },
+        {
+          "frame": 3978,
+          "sha256": "424c1bd705ea9678e68ca7398d0c476d88ec632d944748b5752ea75c46aeebec",
+          "file": "frames/wood_hold_cut/f003978.jpg",
+          "time_s": 132.6,
+          "initial_state": "positive"
+        },
+        {
+          "frame": 3984,
+          "sha256": "e74df0d326878bedb684c1838ccb6088c694740e6d587a501a0451f8ee3b6d2b",
+          "file": "frames/wood_hold_cut/f003984.jpg",
+          "time_s": 132.8,
+          "initial_state": "positive"
+        },
+        {
+          "frame": 3990,
+          "sha256": "7c6d8bdfbb93b81590ff16267fc744b46f3881858ab6651d5f2f3be3f7e6db99",
+          "file": "frames/wood_hold_cut/f003990.jpg",
+          "time_s": 133.0,
+          "initial_state": "positive"
+        },
+        {
+          "frame": 3996,
+          "sha256": "1feea2bb9cf627fd924ce92cfaec985a6045d0afc41cdc27b208a6df644a1a32",
+          "file": "frames/wood_hold_cut/f003996.jpg",
+          "time_s": 133.2,
+          "initial_state": "positive"
+        },
+        {
+          "frame": 4002,
+          "sha256": "f2eba0c45bebbc374a1f3571477de73aa64da58e2f166918ce68745f4625cf84",
+          "file": "frames/wood_hold_cut/f004002.jpg",
+          "time_s": 133.4,
+          "initial_state": "positive"
+        },
+        {
+          "frame": 4008,
+          "sha256": "8969c50b35c427c22866a2280daa5b282fb9cd4b63e8e42aea4ee2abaf66be5e",
+          "file": "frames/wood_hold_cut/f004008.jpg",
+          "time_s": 133.6,
+          "initial_state": "positive"
+        },
+        {
+          "frame": 4014,
+          "sha256": "8a59ae3cb40abc58d57f563e7845b8f6407451694991871129658f94e58d2a56",
+          "file": "frames/wood_hold_cut/f004014.jpg",
+          "time_s": 133.8,
+          "initial_state": "positive"
+        },
+        {
+          "frame": 4020,
+          "sha256": "263050c5490ab5e357cb1a12727931ae6f8e59e522adc7e12e45b2c6760872ff",
+          "file": "frames/wood_hold_cut/f004020.jpg",
+          "time_s": 134.0,
+          "initial_state": "positive"
+        },
+        {
+          "frame": 4026,
+          "sha256": "17672fd276762c0a4d8d23519231f716478c61a442240a0ce89e159177eed373",
+          "file": "frames/wood_hold_cut/f004026.jpg",
+          "time_s": 134.2,
+          "initial_state": "positive"
+        },
+        {
+          "frame": 4032,
+          "sha256": "f3e7ed21c021aedfc37cc9c0eb656e4f1b89384192fdef32e5967f0ad2318a6c",
+          "file": "frames/wood_hold_cut/f004032.jpg",
+          "time_s": 134.4,
+          "initial_state": "positive"
+        },
+        {
+          "frame": 4038,
+          "sha256": "df93024d1d263eeeec6acde41d0a9790617e8042dc22d5812630ad427ac6940b",
+          "file": "frames/wood_hold_cut/f004038.jpg",
+          "time_s": 134.6,
+          "initial_state": "positive"
+        },
+        {
+          "frame": 4044,
+          "sha256": "a7ec05b8534f38db94166b928d9dcc69532c1ab2428d90644a21cbfd73aa8206",
+          "file": "frames/wood_hold_cut/f004044.jpg",
+          "time_s": 134.8,
+          "initial_state": "positive"
+        },
+        {
+          "frame": 4050,
+          "sha256": "86ea91b0fa9dbb1e3bdf134fc09d17224bda80eb55e4da9a9a4503f96f550281",
+          "file": "frames/wood_hold_cut/f004050.jpg",
+          "time_s": 135.0,
+          "initial_state": "positive"
+        },
+        {
+          "frame": 4056,
+          "sha256": "d9cf1457b929cd2c3ddfeaadffff8005039f21cc27efb558842ce4121ee939da",
+          "file": "frames/wood_hold_cut/f004056.jpg",
+          "time_s": 135.2,
+          "initial_state": "positive"
+        },
+        {
+          "frame": 4062,
+          "sha256": "801e28dbdff4c79313315142a4a6b11cec3528b03336a0b682d20b6644fca13f",
+          "file": "frames/wood_hold_cut/f004062.jpg",
+          "time_s": 135.4,
+          "initial_state": "positive"
+        },
+        {
+          "frame": 4068,
+          "sha256": "c3a543f230219826d27822b76ee3d4c76c78020295eb257e59d80a411a843fd1",
+          "file": "frames/wood_hold_cut/f004068.jpg",
+          "time_s": 135.6,
+          "initial_state": "positive"
+        },
+        {
+          "frame": 4074,
+          "sha256": "9d3361db2c32a0869cc911f392aef63fdc4f4765a9028431d72dfa705941ae0c",
+          "file": "frames/wood_hold_cut/f004074.jpg",
+          "time_s": 135.8,
+          "initial_state": "positive"
+        },
+        {
+          "frame": 4080,
+          "sha256": "dd71a449a0065ccd831e58f30ed43875bc0a5ff2760d999816180a93e0ba2c08",
+          "file": "frames/wood_hold_cut/f004080.jpg",
+          "time_s": 136.0,
+          "initial_state": "positive"
+        },
+        {
+          "frame": 4086,
+          "sha256": "57853dd8ec991263bd884cf6a5728d8dfd8a0466197c5b0f063a5eaea62691ef",
+          "file": "frames/wood_hold_cut/f004086.jpg",
+          "time_s": 136.2,
+          "initial_state": "positive"
+        },
+        {
+          "frame": 4092,
+          "sha256": "8e241f45fdd74a47afacd7e0f1e24632f014561b909355150f4878b45449aeb9",
+          "file": "frames/wood_hold_cut/f004092.jpg",
+          "time_s": 136.4,
+          "initial_state": "positive"
+        },
+        {
+          "frame": 4098,
+          "sha256": "0662123063eb6466d0f8db5ef785440f54e220abb605416bd60881c48402fa75",
+          "file": "frames/wood_hold_cut/f004098.jpg",
+          "time_s": 136.6,
+          "initial_state": "positive"
+        },
+        {
+          "frame": 4104,
+          "sha256": "96e86e1934734972b47aa3f5f2784f9e93a8fab9afca6e1c85ea6a687229e2f1",
+          "file": "frames/wood_hold_cut/f004104.jpg",
+          "time_s": 136.8,
+          "initial_state": "positive"
+        },
+        {
+          "frame": 4110,
+          "sha256": "0f023f6a004764ca9edb06165536deb71bc0892ba07ffdd6d427496ca5c07918",
+          "file": "frames/wood_hold_cut/f004110.jpg",
+          "time_s": 137.0,
+          "initial_state": "positive"
+        },
+        {
+          "frame": 4116,
+          "sha256": "0a4b47a2a11a484a46180fdae502f3d652c116652ceaecbfb6c3b44ca4b84367",
+          "file": "frames/wood_hold_cut/f004116.jpg",
+          "time_s": 137.2,
+          "initial_state": "positive"
+        },
+        {
+          "frame": 4122,
+          "sha256": "a690a356472651144a8153ed4b26caabb218fc1f0d9107ef5fb681090e1d9bf8",
+          "file": "frames/wood_hold_cut/f004122.jpg",
+          "time_s": 137.4,
+          "initial_state": "positive"
+        },
+        {
+          "frame": 4128,
+          "sha256": "cbf365aad49a6502ce72df844d8fe2ab0cbb60db15cc9498f35aa68084e0b774",
+          "file": "frames/wood_hold_cut/f004128.jpg",
+          "time_s": 137.6,
+          "initial_state": "positive"
+        },
+        {
+          "frame": 4134,
+          "sha256": "1382ee77c0be6491b29160893b21b75bb918d1d9a4f4c004e28cce555cb0c67a",
+          "file": "frames/wood_hold_cut/f004134.jpg",
+          "time_s": 137.8,
+          "initial_state": "positive"
+        },
+        {
+          "frame": 4140,
+          "sha256": "ad2220c6784777456e6e4f0d1c1c82c1454dc831ef0fe5c6a7e355ecba0c0dbe",
+          "file": "frames/wood_hold_cut/f004140.jpg",
+          "time_s": 138.0,
+          "initial_state": "uncertain"
+        },
+        {
+          "frame": 4146,
+          "sha256": "0256aac8720b78b4ce0d78311944791e600973816c5e0427610b2b461f63df3d",
+          "file": "frames/wood_hold_cut/f004146.jpg",
+          "time_s": 138.2,
+          "initial_state": "uncertain"
+        },
+        {
+          "frame": 4152,
+          "sha256": "d2985c01c2b6e30a744b4c3713b530a1dd3b4a4490ed306b18d77245602563af",
+          "file": "frames/wood_hold_cut/f004152.jpg",
+          "time_s": 138.4,
+          "initial_state": "uncertain"
+        },
+        {
+          "frame": 4158,
+          "sha256": "359e1a129b7d5be58d0d11c497449d0cfa465c655eb7da92a1faee522ff177ed",
+          "file": "frames/wood_hold_cut/f004158.jpg",
+          "time_s": 138.6,
+          "initial_state": "uncertain"
+        },
+        {
+          "frame": 4164,
+          "sha256": "094add61e059ae01a226fcc728b468d89cd07ca6a4bd9ae6b4df290b5d1de310",
+          "file": "frames/wood_hold_cut/f004164.jpg",
+          "time_s": 138.8,
+          "initial_state": "uncertain"
+        },
+        {
+          "frame": 4170,
+          "sha256": "6dcc316402b2c3d584c5c6cd58674ec490c82848f6ad0bb1394651854fcd11a8",
+          "file": "frames/wood_hold_cut/f004170.jpg",
+          "time_s": 139.0,
+          "initial_state": "uncertain"
+        },
+        {
+          "frame": 4176,
+          "sha256": "5e0cd6b3f2a14681dad6e787f4473ac5abce6c7f6cbbcbdafc8f605765107b20",
+          "file": "frames/wood_hold_cut/f004176.jpg",
+          "time_s": 139.2,
+          "initial_state": "uncertain"
+        },
+        {
+          "frame": 4182,
+          "sha256": "c22e3fb5b447d158135fd101a2cb41053f25e6071af5f624bfb11bcfb8c05e35",
+          "file": "frames/wood_hold_cut/f004182.jpg",
+          "time_s": 139.4,
+          "initial_state": "uncertain"
+        }
+      ]
+    }
+  }
+}

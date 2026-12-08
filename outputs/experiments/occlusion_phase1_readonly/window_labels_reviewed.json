@@ -1,0 +1,991 @@
+[
+  {
+    "source": "BV1ux411g7tW",
+    "fps": 29.97002997002997,
+    "video_sha256": "48e4fa08670041bb70e72ed15b4469d20ede08fea20b4e21dce124bd185682c3",
+    "rows": [
+      {
+        "name": "w_BV1ux411g7tW_0205.00s.jpg",
+        "seconds": 205.0,
+        "frame_index": 6143,
+        "board_visible": "yes",
+        "image_sha256": "1767bef31b5282a11553e0a5930ea1b6c5364ef3dfca30260f43d7f3d1786ccc",
+        "reason": "宽景中见台面上完整木板，近景仍见木面纹理和与台面的分界，手和洋葱造成短时局部遮挡。"
+      },
+      {
+        "name": "w_BV1ux411g7tW_0205.50s.jpg",
+        "seconds": 205.5,
+        "frame_index": 6158,
+        "board_visible": "yes",
+        "image_sha256": "f91b0f362d2045df65659e94e9ebbeb19c8b93731fe64a3da9c99d1cf0c445dd",
+        "reason": "宽景中见台面上完整木板，近景仍见木面纹理和与台面的分界，手和洋葱造成短时局部遮挡。"
+      },
+      {
+        "name": "w_BV1ux411g7tW_0206.00s.jpg",
+        "seconds": 206.0,
+        "frame_index": 6173,
+        "board_visible": "yes",
+        "image_sha256": "e22a2e7d003f892c3b204bfef3a38ece0acb425715cc8edfb5bf279b9a178aba",
+        "reason": "宽景中见台面上完整木板，近景仍见木面纹理和与台面的分界，手和洋葱造成短时局部遮挡。"
+      },
+      {
+        "name": "w_BV1ux411g7tW_0206.50s.jpg",
+        "seconds": 206.5,
+        "frame_index": 6188,
+        "board_visible": "yes",
+        "image_sha256": "4c6f6fac8bcdae55d13269d4574624a5918227a240e4c2438fd306ec447c2042",
+        "reason": "宽景中见台面上完整木板，近景仍见木面纹理和与台面的分界，手和洋葱造成短时局部遮挡。"
+      },
+      {
+        "name": "w_BV1ux411g7tW_0207.00s.jpg",
+        "seconds": 207.0,
+        "frame_index": 6203,
+        "board_visible": "yes",
+        "image_sha256": "238544f4742e3ddf9207a33ddf34ea51da60f8dcac55aedc97421784e302be08",
+        "reason": "宽景中见台面上完整木板，近景仍见木面纹理和与台面的分界，手和洋葱造成短时局部遮挡。"
+      },
+      {
+        "name": "w_BV1ux411g7tW_0207.50s.jpg",
+        "seconds": 207.5,
+        "frame_index": 6218,
+        "board_visible": "yes",
+        "image_sha256": "1a0e60131034655384ed46ca838996631d43b474c9940fc44821153e459c27e5",
+        "reason": "宽景中见台面上完整木板，近景仍见木面纹理和与台面的分界，手和洋葱造成短时局部遮挡。"
+      },
+      {
+        "name": "w_BV1ux411g7tW_0208.00s.jpg",
+        "seconds": 208.0,
+        "frame_index": 6233,
+        "board_visible": "yes",
+        "image_sha256": "4e241f8aeb1366ea7c206e391c36aefbafc89ff65acf3675c06bd8dd4692c5e1",
+        "reason": "宽景中见台面上完整木板，近景仍见木面纹理和与台面的分界，手和洋葱造成短时局部遮挡。"
+      },
+      {
+        "name": "w_BV1ux411g7tW_0208.50s.jpg",
+        "seconds": 208.5,
+        "frame_index": 6248,
+        "board_visible": "yes",
+        "image_sha256": "5ee39c230f69ece4e0eedce89bcdbd8337a76119a3a18e46ff25afd6a18f6d28",
+        "reason": "宽景中见台面上完整木板，近景仍见木面纹理和与台面的分界，手和洋葱造成短时局部遮挡。"
+      },
+      {
+        "name": "w_BV1ux411g7tW_0209.00s.jpg",
+        "seconds": 209.0,
+        "frame_index": 6263,
+        "board_visible": "yes",
+        "image_sha256": "cc9e19c10513ba75fb8ebf2329665dbb57f3b87fd4a2e58ef517bcc977f48c1b",
+        "reason": "宽景中见台面上完整木板，近景仍见木面纹理和与台面的分界，手和洋葱造成短时局部遮挡。"
+      },
+      {
+        "name": "w_BV1ux411g7tW_0209.50s.jpg",
+        "seconds": 209.5,
+        "frame_index": 6278,
+        "board_visible": "yes",
+        "image_sha256": "4554c7722385afc01d20359b0a3e5f86a29410c60290c6cef6a78cd1df9b3f63",
+        "reason": "宽景中见台面上完整木板，近景仍见木面纹理和与台面的分界，手和洋葱造成短时局部遮挡。"
+      },
+      {
+        "name": "w_BV1ux411g7tW_0210.00s.jpg",
+        "seconds": 210.0,
+        "frame_index": 6293,
+        "board_visible": "yes",
+        "image_sha256": "da2f9a79d448ba45b28d6218c32083fc7a57332dd58ce5778d8fdb7836d65edf",
+        "reason": "宽景中见台面上完整木板，近景仍见木面纹理和与台面的分界，手和洋葱造成短时局部遮挡。"
+      },
+      {
+        "name": "w_BV1ux411g7tW_0210.50s.jpg",
+        "seconds": 210.5,
+        "frame_index": 6308,
+        "board_visible": "yes",
+        "image_sha256": "518d0cecf8136b91f49559a279b96420c10c82d9cc30c0f0b0849d0f9922ffe7",
+        "reason": "宽景中见台面上完整木板，近景仍见木面纹理和与台面的分界，手和洋葱造成短时局部遮挡。"
+      },
+      {
+        "name": "w_BV1ux411g7tW_0211.00s.jpg",
+        "seconds": 211.0,
+        "frame_index": 6323,
+        "board_visible": "yes",
+        "image_sha256": "e15e7f34c7a54ec0c819fbe5374ea774e5c1f8336a89ceccd4d225e6d33cf54b",
+        "reason": "宽景中见台面上完整木板，近景仍见木面纹理和与台面的分界，手和洋葱造成短时局部遮挡。"
+      },
+      {
+        "name": "w_BV1ux411g7tW_0211.50s.jpg",
+        "seconds": 211.5,
+        "frame_index": 6338,
+        "board_visible": "yes",
+        "image_sha256": "291cc4ec0cb7789b34163be7c9f2f914ceadd74bf534f015147c86bbbfe5e765",
+        "reason": "宽景中见台面上完整木板，近景仍见木面纹理和与台面的分界，手和洋葱造成短时局部遮挡。"
+      },
+      {
+        "name": "w_BV1ux411g7tW_0212.00s.jpg",
+        "seconds": 212.0,
+        "frame_index": 6353,
+        "board_visible": "yes",
+        "image_sha256": "90d5f90f2d6680692dbbcb9d80ab4b6445c7cbce014efdf79782fd5f5d2f7dca",
+        "reason": "宽景中见台面上完整木板，近景仍见木面纹理和与台面的分界，手和洋葱造成短时局部遮挡。"
+      },
+      {
+        "name": "w_BV1ux411g7tW_0212.50s.jpg",
+        "seconds": 212.5,
+        "frame_index": 6368,
+        "board_visible": "yes",
+        "image_sha256": "8b3296cf316a76ae805e29bbd3019bd1d8e2a379f4ea33e804eea67eea20d1b7",
+        "reason": "宽景中见台面上完整木板，近景仍见木面纹理和与台面的分界，手和洋葱造成短时局部遮挡。"
+      },
+      {
+        "name": "w_BV1ux411g7tW_0213.00s.jpg",
+        "seconds": 213.0,
+        "frame_index": 6383,
+        "board_visible": "unclear",
+        "image_sha256": "1192deb23180dadc0b4f8423e00fe568cca5d0ae57dcc43f40fbf74395f4d1ca",
+        "reason": "宽景与近景溶解转场，保守排除。"
+      },
+      {
+        "name": "w_BV1ux411g7tW_0213.50s.jpg",
+        "seconds": 213.5,
+        "frame_index": 6398,
+        "board_visible": "yes",
+        "image_sha256": "b8dc8613cd1dcbd97359c384a528ba8911a84166719161a3a64d8e0101165206",
+        "reason": "宽景中见台面上完整木板，近景仍见木面纹理和与台面的分界，手和洋葱造成短时局部遮挡。"
+      },
+      {
+        "name": "w_BV1ux411g7tW_0214.00s.jpg",
+        "seconds": 214.0,
+        "frame_index": 6413,
+        "board_visible": "yes",
+        "image_sha256": "a6c014d84d4799a20eceec3e9954b0c9f0a0ca13995b0488977b02195db92dfe",
+        "reason": "宽景中见台面上完整木板，近景仍见木面纹理和与台面的分界，手和洋葱造成短时局部遮挡。"
+      },
+      {
+        "name": "w_BV1ux411g7tW_0214.50s.jpg",
+        "seconds": 214.5,
+        "frame_index": 6428,
+        "board_visible": "yes",
+        "image_sha256": "236a198fb0f55d9571e3af82a0cc3fe541fd37203a64a7289d3346b23f1b57c4",
+        "reason": "宽景中见台面上完整木板，近景仍见木面纹理和与台面的分界，手和洋葱造成短时局部遮挡。"
+      },
+      {
+        "name": "w_BV1ux411g7tW_0215.00s.jpg",
+        "seconds": 215.0,
+        "frame_index": 6443,
+        "board_visible": "yes",
+        "image_sha256": "068005292825c585f934b832b61b19d505880ee1ac930e010be2d9e5f9f1080e",
+        "reason": "宽景中见台面上完整木板，近景仍见木面纹理和与台面的分界，手和洋葱造成短时局部遮挡。"
+      },
+      {
+        "name": "w_BV1ux411g7tW_0215.50s.jpg",
+        "seconds": 215.5,
+        "frame_index": 6458,
+        "board_visible": "yes",
+        "image_sha256": "3a7bb666eab74e871b86007823de9e8ed5ae6cd379846c3c4315487b8dba46f4",
+        "reason": "宽景中见台面上完整木板，近景仍见木面纹理和与台面的分界，手和洋葱造成短时局部遮挡。"
+      },
+      {
+        "name": "w_BV1ux411g7tW_0216.00s.jpg",
+        "seconds": 216.0,
+        "frame_index": 6473,
+        "board_visible": "yes",
+        "image_sha256": "e8ed4433325b987042e67ccfce093bcc27e2f0028d8f94416c733f208869df91",
+        "reason": "宽景中见台面上完整木板，近景仍见木面纹理和与台面的分界，手和洋葱造成短时局部遮挡。"
+      },
+      {
+        "name": "w_BV1ux411g7tW_0216.50s.jpg",
+        "seconds": 216.5,
+        "frame_index": 6488,
+        "board_visible": "yes",
+        "image_sha256": "557f15eacb28769d52ab821e417dbf2b7bfb9cc554fd0f6cb71b577fed8f86d5",
+        "reason": "宽景中见台面上完整木板，近景仍见木面纹理和与台面的分界，手和洋葱造成短时局部遮挡。"
+      },
+      {
+        "name": "w_BV1ux411g7tW_0217.00s.jpg",
+        "seconds": 217.0,
+        "frame_index": 6503,
+        "board_visible": "yes",
+        "image_sha256": "d0f25c96b1ea8782cb650394423a9067f9c08c3c5a8af26772fedab9be587447",
+        "reason": "宽景中见台面上完整木板，近景仍见木面纹理和与台面的分界，手和洋葱造成短时局部遮挡。"
+      },
+      {
+        "name": "w_BV1ux411g7tW_0217.50s.jpg",
+        "seconds": 217.5,
+        "frame_index": 6518,
+        "board_visible": "yes",
+        "image_sha256": "f1abb9129bf98485ebc002fcc12f24e7a98ee70a2e258284c13fa15880715f5a",
+        "reason": "宽景中见台面上完整木板，近景仍见木面纹理和与台面的分界，手和洋葱造成短时局部遮挡。"
+      },
+      {
+        "name": "w_BV1ux411g7tW_0218.00s.jpg",
+        "seconds": 218.0,
+        "frame_index": 6533,
+        "board_visible": "yes",
+        "image_sha256": "531b24343069c8b4d3ca4c9de21c417b32c49d74c62f840f5de205acfb649d99",
+        "reason": "宽景中见台面上完整木板，近景仍见木面纹理和与台面的分界，手和洋葱造成短时局部遮挡。"
+      },
+      {
+        "name": "w_BV1ux411g7tW_0218.50s.jpg",
+        "seconds": 218.5,
+        "frame_index": 6548,
+        "board_visible": "yes",
+        "image_sha256": "d21f4b25e6d957b3682bb82606067d2d3e8945dcd620b4eca03aec16a64636b9",
+        "reason": "宽景中见台面上完整木板，近景仍见木面纹理和与台面的分界，手和洋葱造成短时局部遮挡。"
+      },
+      {
+        "name": "w_BV1ux411g7tW_0219.00s.jpg",
+        "seconds": 219.0,
+        "frame_index": 6563,
+        "board_visible": "yes",
+        "image_sha256": "5d4dc830ae1d66ad2e009b5735f9b22cc60fb60aa877a67a9f5ecb2493033790",
+        "reason": "宽景中见台面上完整木板，近景仍见木面纹理和与台面的分界，手和洋葱造成短时局部遮挡。"
+      },
+      {
+        "name": "w_BV1ux411g7tW_0219.50s.jpg",
+        "seconds": 219.5,
+        "frame_index": 6578,
+        "board_visible": "yes",
+        "image_sha256": "3dfd96eb977acf3636b72cb5861e250317b91c57ac7cc8b98709479b28da0630",
+        "reason": "宽景中见台面上完整木板，近景仍见木面纹理和与台面的分界，手和洋葱造成短时局部遮挡。"
+      },
+      {
+        "name": "w_BV1ux411g7tW_0220.00s.jpg",
+        "seconds": 220.0,
+        "frame_index": 6593,
+        "board_visible": "yes",
+        "image_sha256": "49e81bbedbbf0713a1b0561b3fc38f21c4499d18b3a24a5337c765aba8d377b0",
+        "reason": "宽景中见台面上完整木板，近景仍见木面纹理和与台面的分界，手和洋葱造成短时局部遮挡。"
+      },
+      {
+        "name": "w_BV1ux411g7tW_0220.50s.jpg",
+        "seconds": 220.5,
+        "frame_index": 6608,
+        "board_visible": "yes",
+        "image_sha256": "9fa0f17833885b71614faf3dbcace23ef1dd421c47df570b19b03c15928ded73",
+        "reason": "宽景中见台面上完整木板，近景仍见木面纹理和与台面的分界，手和洋葱造成短时局部遮挡。"
+      },
+      {
+        "name": "w_BV1ux411g7tW_0221.00s.jpg",
+        "seconds": 221.0,
+        "frame_index": 6623,
+        "board_visible": "yes",
+        "image_sha256": "626ffb1b170308c43c32c0aa6a6bc9f11f39d58000c3d30cbf71f68605301e3e",
+        "reason": "宽景中见台面上完整木板，近景仍见木面纹理和与台面的分界，手和洋葱造成短时局部遮挡。"
+      },
+      {
+        "name": "w_BV1ux411g7tW_0221.50s.jpg",
+        "seconds": 221.5,
+        "frame_index": 6638,
+        "board_visible": "yes",
+        "image_sha256": "b6502862ef59087966f8ce962a7692102f63278e70e18d1a4691c0a2a20e9dfa",
+        "reason": "宽景中见台面上完整木板，近景仍见木面纹理和与台面的分界，手和洋葱造成短时局部遮挡。"
+      },
+      {
+        "name": "w_BV1ux411g7tW_0222.00s.jpg",
+        "seconds": 222.0,
+        "frame_index": 6653,
+        "board_visible": "yes",
+        "image_sha256": "08ffdc8b3193cb92bd9f8c138bd57355f5c5610df0071339092b6129a70c3a72",
+        "reason": "宽景中见台面上完整木板，近景仍见木面纹理和与台面的分界，手和洋葱造成短时局部遮挡。"
+      },
+      {
+        "name": "w_BV1ux411g7tW_0222.50s.jpg",
+        "seconds": 222.5,
+        "frame_index": 6668,
+        "board_visible": "yes",
+        "image_sha256": "e0bcf75aed416cfeb623a568ebbb4d8494bd95b852d030c075fccdf6289e4ce9",
+        "reason": "宽景中见台面上完整木板，近景仍见木面纹理和与台面的分界，手和洋葱造成短时局部遮挡。"
+      },
+      {
+        "name": "w_BV1ux411g7tW_0223.00s.jpg",
+        "seconds": 223.0,
+        "frame_index": 6683,
+        "board_visible": "yes",
+        "image_sha256": "051fc624db57db2bb29bce37d3e67b52fafaab0f58b123fb903facf3e060eec8",
+        "reason": "宽景中见台面上完整木板，近景仍见木面纹理和与台面的分界，手和洋葱造成短时局部遮挡。"
+      },
+      {
+        "name": "w_BV1ux411g7tW_0223.50s.jpg",
+        "seconds": 223.5,
+        "frame_index": 6698,
+        "board_visible": "yes",
+        "image_sha256": "87c64256e0c1e38ae5e65ec9652de3e36dab7c1b47b79c94e3c53586e4c5ee14",
+        "reason": "宽景中见台面上完整木板，近景仍见木面纹理和与台面的分界，手和洋葱造成短时局部遮挡。"
+      },
+      {
+        "name": "w_BV1ux411g7tW_0224.00s.jpg",
+        "seconds": 224.0,
+        "frame_index": 6713,
+        "board_visible": "yes",
+        "image_sha256": "f341df4240570db78dce3812ce35095d023e5bbdd75afbfe134a85def91aae5e",
+        "reason": "宽景中见台面上完整木板，近景仍见木面纹理和与台面的分界，手和洋葱造成短时局部遮挡。"
+      },
+      {
+        "name": "w_BV1ux411g7tW_0224.50s.jpg",
+        "seconds": 224.5,
+        "frame_index": 6728,
+        "board_visible": "yes",
+        "image_sha256": "d6ad71cd057ca0d5c6a89b5619a46b59b8009f4b56333d3b62a8c863d1f53666",
+        "reason": "宽景中见台面上完整木板，近景仍见木面纹理和与台面的分界，手和洋葱造成短时局部遮挡。"
+      },
+      {
+        "name": "w_BV1ux411g7tW_0225.00s.jpg",
+        "seconds": 225.0,
+        "frame_index": 6743,
+        "board_visible": "yes",
+        "image_sha256": "5b009436c466f2e3c4f06cde991cf4327fef4d54cdfc95d2f1da7d51dde157df",
+        "reason": "宽景中见台面上完整木板，近景仍见木面纹理和与台面的分界，手和洋葱造成短时局部遮挡。"
+      },
+      {
+        "name": "w_BV1ux411g7tW_0225.50s.jpg",
+        "seconds": 225.5,
+        "frame_index": 6758,
+        "board_visible": "yes",
+        "image_sha256": "ab2dd88ab607845ce2b1f16666ee045198cfd7e9ae809e1d91a8d0ba51a21d74",
+        "reason": "宽景中见台面上完整木板，近景仍见木面纹理和与台面的分界，手和洋葱造成短时局部遮挡。"
+      },
+      {
+        "name": "w_BV1ux411g7tW_0226.00s.jpg",
+        "seconds": 226.0,
+        "frame_index": 6773,
+        "board_visible": "yes",
+        "image_sha256": "440d3c3214a5d6f41cbd72f50eb8ef604c159c99f9a4900cfc083340827b3311",
+        "reason": "宽景中见台面上完整木板，近景仍见木面纹理和与台面的分界，手和洋葱造成短时局部遮挡。"
+      },
+      {
+        "name": "w_BV1ux411g7tW_0226.50s.jpg",
+        "seconds": 226.5,
+        "frame_index": 6788,
+        "board_visible": "yes",
+        "image_sha256": "67d3531e82d4bddaf068b545578e939b8a85e446b363162b711b7b4d0df2b504",
+        "reason": "宽景中见台面上完整木板，近景仍见木面纹理和与台面的分界，手和洋葱造成短时局部遮挡。"
+      },
+      {
+        "name": "w_BV1ux411g7tW_0227.00s.jpg",
+        "seconds": 227.0,
+        "frame_index": 6803,
+        "board_visible": "yes",
+        "image_sha256": "a1b5f5c2ca60fbe88ca81ecdee070ecd450ee5530bb536de050dca214016d6dd",
+        "reason": "宽景中见台面上完整木板，近景仍见木面纹理和与台面的分界，手和洋葱造成短时局部遮挡。"
+      },
+      {
+        "name": "w_BV1ux411g7tW_0227.50s.jpg",
+        "seconds": 227.5,
+        "frame_index": 6818,
+        "board_visible": "yes",
+        "image_sha256": "347ab15852b1d7585240a38c366a346ec4c8eeb2b01fd342c73bbc3ee919c9e9",
+        "reason": "宽景中见台面上完整木板，近景仍见木面纹理和与台面的分界，手和洋葱造成短时局部遮挡。"
+      },
+      {
+        "name": "w_BV1ux411g7tW_0228.00s.jpg",
+        "seconds": 228.0,
+        "frame_index": 6833,
+        "board_visible": "yes",
+        "image_sha256": "ec3e77e166a512850791853b20035bd1abc7d10ff9059d49409a9b102161f662",
+        "reason": "宽景中见台面上完整木板，近景仍见木面纹理和与台面的分界，手和洋葱造成短时局部遮挡。"
+      },
+      {
+        "name": "w_BV1ux411g7tW_0228.50s.jpg",
+        "seconds": 228.5,
+        "frame_index": 6848,
+        "board_visible": "yes",
+        "image_sha256": "4d831a3ce8fbfd9e0cc8992087c51c87a56f36799bb79054e2f49dc93b1925fb",
+        "reason": "宽景中见台面上完整木板，近景仍见木面纹理和与台面的分界，手和洋葱造成短时局部遮挡。"
+      },
+      {
+        "name": "w_BV1ux411g7tW_0229.00s.jpg",
+        "seconds": 229.0,
+        "frame_index": 6863,
+        "board_visible": "yes",
+        "image_sha256": "acfb75b0dd846c0f8c6fad9253b41cec7080e30b983f859fe2eae150ea681d58",
+        "reason": "宽景中见台面上完整木板，近景仍见木面纹理和与台面的分界，手和洋葱造成短时局部遮挡。"
+      },
+      {
+        "name": "w_BV1ux411g7tW_0229.50s.jpg",
+        "seconds": 229.5,
+        "frame_index": 6878,
+        "board_visible": "yes",
+        "image_sha256": "c458ce82dc56517c3a761828f965b8a7357cc64a6b9288f5403567131a52167f",
+        "reason": "宽景中见台面上完整木板，近景仍见木面纹理和与台面的分界，手和洋葱造成短时局部遮挡。"
+      }
+    ]
+  },
+  {
+    "source": "BV1wS4y1T78o",
+    "fps": 30.0,
+    "video_sha256": "6097c02ad31d97bd72c1b689d354a361672d280be8ba826f8aa024c37a234940",
+    "rows": [
+      {
+        "name": "w_BV1wS4y1T78o_0074.00s.jpg",
+        "seconds": 74.0,
+        "frame_index": 2220,
+        "board_visible": "yes",
+        "image_sha256": "0daab6914544019ac190777e3259118b94021095dcfa96318cd7175f6538ff70",
+        "reason": "同一木圆墩可辨，收在左侧时只剩截断边，注意不用于估算完整框。"
+      },
+      {
+        "name": "w_BV1wS4y1T78o_0074.50s.jpg",
+        "seconds": 74.5,
+        "frame_index": 2235,
+        "board_visible": "yes",
+        "image_sha256": "95f4f1cbd67ef394f0363f046be55d7de15f902d81ab181cea784016e9af1c00",
+        "reason": "同一木圆墩可辨，收在左侧时只剩截断边，注意不用于估算完整框。"
+      },
+      {
+        "name": "w_BV1wS4y1T78o_0075.00s.jpg",
+        "seconds": 75.0,
+        "frame_index": 2250,
+        "board_visible": "yes",
+        "image_sha256": "5f5f2624faadbb84078335c44bec1f20e01f3fd5c646c3d530f3c3ad700ca55a",
+        "reason": "同一木圆墩可辨，收在左侧时只剩截断边，注意不用于估算完整框。"
+      },
+      {
+        "name": "w_BV1wS4y1T78o_0075.50s.jpg",
+        "seconds": 75.5,
+        "frame_index": 2265,
+        "board_visible": "unclear",
+        "image_sha256": "bf05c6195f1f7f5e0c4592fe43c9e8362e124a83afe195b9540269bd1ce7b248",
+        "reason": "溶解叠影混合两个构图，排除存在和位置重算。"
+      },
+      {
+        "name": "w_BV1wS4y1T78o_0076.00s.jpg",
+        "seconds": 76.0,
+        "frame_index": 2280,
+        "board_visible": "yes",
+        "image_sha256": "ab573a56b4cd6a3b049bc33e48335b2522e8b60abfb2d948c6812076b4aa887a",
+        "reason": "同一木圆墩可辨，收在左侧时只剩截断边，注意不用于估算完整框。"
+      },
+      {
+        "name": "w_BV1wS4y1T78o_0076.50s.jpg",
+        "seconds": 76.5,
+        "frame_index": 2295,
+        "board_visible": "yes",
+        "image_sha256": "b1296cf3215c8be8311f64872b7af859e77390fd2b94ddb93e3ba567037f76c0",
+        "reason": "同一木圆墩可辨，收在左侧时只剩截断边，注意不用于估算完整框。"
+      },
+      {
+        "name": "w_BV1wS4y1T78o_0077.00s.jpg",
+        "seconds": 77.0,
+        "frame_index": 2310,
+        "board_visible": "yes",
+        "image_sha256": "cc8d8cf318772b40e740bf6f6e630b41a492fc0fba0935a41e58caa77eb25149",
+        "reason": "同一木圆墩可辨，收在左侧时只剩截断边，注意不用于估算完整框。"
+      },
+      {
+        "name": "w_BV1wS4y1T78o_0077.50s.jpg",
+        "seconds": 77.5,
+        "frame_index": 2325,
+        "board_visible": "no",
+        "image_sha256": "6b63c8041e79eecb8dc21f18acecc3a14431608fe776a38bf317516d8d595162",
+        "reason": "钢盘与鱼片特写，案板在该采样画面中不可见，原位置不在视野。"
+      },
+      {
+        "name": "w_BV1wS4y1T78o_0078.00s.jpg",
+        "seconds": 78.0,
+        "frame_index": 2340,
+        "board_visible": "no",
+        "image_sha256": "9e8a8b9162bd4cffb407c4dc8120b8a00dcc2f23eb37fdde2d66912451d52f37",
+        "reason": "钢盘与鱼片特写，案板在该采样画面中不可见，原位置不在视野。"
+      },
+      {
+        "name": "w_BV1wS4y1T78o_0078.50s.jpg",
+        "seconds": 78.5,
+        "frame_index": 2355,
+        "board_visible": "no",
+        "image_sha256": "211d2f76c2ff557846706f420b0f197b8449482096fd96d109da1c03c5c750cc",
+        "reason": "钢盘与鱼片特写，案板在该采样画面中不可见，原位置不在视野。"
+      },
+      {
+        "name": "w_BV1wS4y1T78o_0079.00s.jpg",
+        "seconds": 79.0,
+        "frame_index": 2370,
+        "board_visible": "no",
+        "image_sha256": "1cd74f3cefc3370e533ac82a00cd8fd8da8ece0981414e53d3a36b8d91605a27",
+        "reason": "钢盘与鱼片特写，案板在该采样画面中不可见，原位置不在视野。"
+      },
+      {
+        "name": "w_BV1wS4y1T78o_0079.50s.jpg",
+        "seconds": 79.5,
+        "frame_index": 2385,
+        "board_visible": "no",
+        "image_sha256": "fa52a59a6c37e6e19b4e38ff531b5d3bff750c07cfa97daee3f69968de47b2f4",
+        "reason": "钢盘与鱼片特写，案板在该采样画面中不可见，原位置不在视野。"
+      },
+      {
+        "name": "w_BV1wS4y1T78o_0080.00s.jpg",
+        "seconds": 80.0,
+        "frame_index": 2400,
+        "board_visible": "no",
+        "image_sha256": "b2a3c1bf4c0f10e36f8b189a816d8769ffcbefe94c5e6de08536f3700c4e3a85",
+        "reason": "钢盘与鱼片特写，案板在该采样画面中不可见，原位置不在视野。"
+      },
+      {
+        "name": "w_BV1wS4y1T78o_0080.50s.jpg",
+        "seconds": 80.5,
+        "frame_index": 2415,
+        "board_visible": "yes",
+        "image_sha256": "19430069b3f7a50d15a9524e112b2eb3aacc86ead573de4c6b561bc9a434bdf2",
+        "reason": "同一木圆墩可辨，收在左侧时只剩截断边，注意不用于估算完整框。"
+      },
+      {
+        "name": "w_BV1wS4y1T78o_0081.00s.jpg",
+        "seconds": 81.0,
+        "frame_index": 2430,
+        "board_visible": "unclear",
+        "image_sha256": "41060249545ba9377bcd672b65632825d580b62ee381e6074990153ddce80cbd",
+        "reason": "盘边之外的暗区或末尾左上边缘不够清楚，排除。"
+      },
+      {
+        "name": "w_BV1wS4y1T78o_0081.50s.jpg",
+        "seconds": 81.5,
+        "frame_index": 2445,
+        "board_visible": "unclear",
+        "image_sha256": "4d97b474680c5278cbc17da8a32a168897111da4afd7fc97a9b988f357769955",
+        "reason": "盘边之外的暗区或末尾左上边缘不够清楚，排除。"
+      },
+      {
+        "name": "w_BV1wS4y1T78o_0082.00s.jpg",
+        "seconds": 82.0,
+        "frame_index": 2460,
+        "board_visible": "unclear",
+        "image_sha256": "2bf71fba1a85ea549d006982934bf0f9ae0404455b148116f754547ca6805370",
+        "reason": "盘边之外的暗区或末尾左上边缘不够清楚，排除。"
+      },
+      {
+        "name": "w_BV1wS4y1T78o_0082.50s.jpg",
+        "seconds": 82.5,
+        "frame_index": 2475,
+        "board_visible": "unclear",
+        "image_sha256": "98f89864b75325416dab5847f6e9bda2d2c63ca0264a8c93c2ee9bd06a533b2f",
+        "reason": "盘边之外的暗区或末尾左上边缘不够清楚，排除。"
+      },
+      {
+        "name": "w_BV1wS4y1T78o_0083.00s.jpg",
+        "seconds": 83.0,
+        "frame_index": 2490,
+        "board_visible": "unclear",
+        "image_sha256": "2c49f3498e5d89d3bd9a946851152a64a14a17f07250d743d34e812d197965b8",
+        "reason": "盘边之外的暗区或末尾左上边缘不够清楚，排除。"
+      },
+      {
+        "name": "w_BV1wS4y1T78o_0083.50s.jpg",
+        "seconds": 83.5,
+        "frame_index": 2505,
+        "board_visible": "unclear",
+        "image_sha256": "3c5ce11d1c5edf10a83c4eb601c345e48c999ff011829256fe15db85d88a29cd",
+        "reason": "盘边之外的暗区或末尾左上边缘不够清楚，排除。"
+      },
+      {
+        "name": "w_BV1wS4y1T78o_0084.00s.jpg",
+        "seconds": 84.0,
+        "frame_index": 2520,
+        "board_visible": "unclear",
+        "image_sha256": "4fe46cb8e1ca1c410b65819892f5f7e714dcf5b47663cc313a78d0259b2bedf4",
+        "reason": "盘边之外的暗区或末尾左上边缘不够清楚，排除。"
+      },
+      {
+        "name": "w_BV1wS4y1T78o_0084.50s.jpg",
+        "seconds": 84.5,
+        "frame_index": 2535,
+        "board_visible": "unclear",
+        "image_sha256": "eff2f85b73a56b06cfcd530f574bbbfd1562771aa04be125e27e26caae423a0d",
+        "reason": "盘边之外的暗区或末尾左上边缘不够清楚，排除。"
+      },
+      {
+        "name": "w_BV1wS4y1T78o_0085.00s.jpg",
+        "seconds": 85.0,
+        "frame_index": 2550,
+        "board_visible": "unclear",
+        "image_sha256": "e833a9b06c4f1ac10f45ab71130cd27d3f1997b34a0b9976e0f47bb103db7427",
+        "reason": "盘边之外的暗区或末尾左上边缘不够清楚，排除。"
+      },
+      {
+        "name": "w_BV1wS4y1T78o_0085.50s.jpg",
+        "seconds": 85.5,
+        "frame_index": 2565,
+        "board_visible": "unclear",
+        "image_sha256": "6de2ce4a09a81ff4500479f4b2c41536beeaecc7a282240945a9b76a520d1862",
+        "reason": "盘边之外的暗区或末尾左上边缘不够清楚，排除。"
+      },
+      {
+        "name": "w_BV1wS4y1T78o_0086.00s.jpg",
+        "seconds": 86.0,
+        "frame_index": 2580,
+        "board_visible": "unclear",
+        "image_sha256": "d7329706ead814cfe2ec0d60b709a5a042aea2b2b3be9d9efde1c942570f5439",
+        "reason": "盘边之外的暗区或末尾左上边缘不够清楚，排除。"
+      },
+      {
+        "name": "w_BV1wS4y1T78o_0086.50s.jpg",
+        "seconds": 86.5,
+        "frame_index": 2595,
+        "board_visible": "unclear",
+        "image_sha256": "54cd4bd2b71806e08a14961356fb0a696768e2b49481fe6ed3f179e1c3d9f0d0",
+        "reason": "盘边之外的暗区或末尾左上边缘不够清楚，排除。"
+      }
+    ],
+    "saved_predictions_rescore": {
+      "yes": {
+        "count": 7,
+        "A": 4,
+        "B": 0,
+        "C": 7
+      },
+      "no": {
+        "count": 6,
+        "A": 3,
+        "B": 0,
+        "C": 6
+      },
+      "unclear": {
+        "count": 13,
+        "A": 0,
+        "B": 0,
+        "C": 13
+      }
+    }
+  },
+  {
+    "source": "BV1dh41187N8",
+    "fps": 30.0,
+    "video_sha256": "62b850f31ba1cefe57e1643cc023e22b9a827c09e5826c4e6c66faafe60abb67",
+    "rows": [
+      {
+        "name": "w_BV1dh41187N8_0424.00s.jpg",
+        "seconds": 424.0,
+        "frame_index": 12720,
+        "board_visible": "yes",
+        "image_sha256": "cfd43e58c0d976426f7631cd797bf48d74cac7970e3f0f3362fd2b6927249996",
+        "reason": "白色圆板在画面下方，可沿持续可见的弧线和与金属台面的边界辨认；手和银针丝抬起后部分板出画，但仍可见。"
+      },
+      {
+        "name": "w_BV1dh41187N8_0424.50s.jpg",
+        "seconds": 424.5,
+        "frame_index": 12735,
+        "board_visible": "yes",
+        "image_sha256": "9d209340fb752d666c5ae25df51de998e01862ec3502c9820adb330f59441a02",
+        "reason": "白色圆板在画面下方，可沿持续可见的弧线和与金属台面的边界辨认；手和银针丝抬起后部分板出画，但仍可见。"
+      },
+      {
+        "name": "w_BV1dh41187N8_0425.00s.jpg",
+        "seconds": 425.0,
+        "frame_index": 12750,
+        "board_visible": "yes",
+        "image_sha256": "3872d010a059f3dc26c8776d1225c7b51b021b3c2d755fb9f8fc594775f12c3a",
+        "reason": "白色圆板在画面下方，可沿持续可见的弧线和与金属台面的边界辨认；手和银针丝抬起后部分板出画，但仍可见。"
+      },
+      {
+        "name": "w_BV1dh41187N8_0425.50s.jpg",
+        "seconds": 425.5,
+        "frame_index": 12765,
+        "board_visible": "yes",
+        "image_sha256": "a8d67d6e24e2e7890bec7ab549b0f299789ee6929d78c48d79ebd50de539a432",
+        "reason": "白色圆板在画面下方，可沿持续可见的弧线和与金属台面的边界辨认；手和银针丝抬起后部分板出画，但仍可见。"
+      },
+      {
+        "name": "w_BV1dh41187N8_0426.00s.jpg",
+        "seconds": 426.0,
+        "frame_index": 12780,
+        "board_visible": "yes",
+        "image_sha256": "5b112095f0ebe033352d7e81c7ad570d01ba4d2d7418348f323d112c0610f418",
+        "reason": "白色圆板在画面下方，可沿持续可见的弧线和与金属台面的边界辨认；手和银针丝抬起后部分板出画，但仍可见。"
+      },
+      {
+        "name": "w_BV1dh41187N8_0426.50s.jpg",
+        "seconds": 426.5,
+        "frame_index": 12795,
+        "board_visible": "yes",
+        "image_sha256": "56a88b96e88fafc834f66e23ed99fb7319a2c8aec1f3a70d3be584b4c40e3c9f",
+        "reason": "白色圆板在画面下方，可沿持续可见的弧线和与金属台面的边界辨认；手和银针丝抬起后部分板出画，但仍可见。"
+      },
+      {
+        "name": "w_BV1dh41187N8_0427.00s.jpg",
+        "seconds": 427.0,
+        "frame_index": 12810,
+        "board_visible": "yes",
+        "image_sha256": "0462daae939422ea4e2575949cf9cfa9c3afdcf5923d09bc22c19f4c38c0240f",
+        "reason": "白色圆板在画面下方，可沿持续可见的弧线和与金属台面的边界辨认；手和银针丝抬起后部分板出画，但仍可见。"
+      },
+      {
+        "name": "w_BV1dh41187N8_0427.50s.jpg",
+        "seconds": 427.5,
+        "frame_index": 12825,
+        "board_visible": "yes",
+        "image_sha256": "54cadac48d23752276d0b3d5d0ef7d74bd6c516e1a6256c86fbca22fc543e747",
+        "reason": "白色圆板在画面下方，可沿持续可见的弧线和与金属台面的边界辨认；手和银针丝抬起后部分板出画，但仍可见。"
+      },
+      {
+        "name": "w_BV1dh41187N8_0428.00s.jpg",
+        "seconds": 428.0,
+        "frame_index": 12840,
+        "board_visible": "yes",
+        "image_sha256": "c7d94ddd20c9571651faef19240797e739948173f5d4d21a84dc70c5a61fc147",
+        "reason": "白色圆板在画面下方，可沿持续可见的弧线和与金属台面的边界辨认；手和银针丝抬起后部分板出画，但仍可见。"
+      },
+      {
+        "name": "w_BV1dh41187N8_0428.50s.jpg",
+        "seconds": 428.5,
+        "frame_index": 12855,
+        "board_visible": "yes",
+        "image_sha256": "dfd4499f111f5f186f32e1976c5e95e05261de2ad10a7659c34d55d19109c196",
+        "reason": "白色圆板在画面下方，可沿持续可见的弧线和与金属台面的边界辨认；手和银针丝抬起后部分板出画，但仍可见。"
+      },
+      {
+        "name": "w_BV1dh41187N8_0429.00s.jpg",
+        "seconds": 429.0,
+        "frame_index": 12870,
+        "board_visible": "yes",
+        "image_sha256": "10957c5572686dd9927a7674cb678084a8b50b2e52e8873e84220c673aecda5a",
+        "reason": "白色圆板在画面下方，可沿持续可见的弧线和与金属台面的边界辨认；手和银针丝抬起后部分板出画，但仍可见。"
+      },
+      {
+        "name": "w_BV1dh41187N8_0429.50s.jpg",
+        "seconds": 429.5,
+        "frame_index": 12885,
+        "board_visible": "yes",
+        "image_sha256": "14f00ad3e05045dc8c8a429e4e0882138ff0734fbccad865dc87396937a50f09",
+        "reason": "白色圆板在画面下方，可沿持续可见的弧线和与金属台面的边界辨认；手和银针丝抬起后部分板出画，但仍可见。"
+      },
+      {
+        "name": "w_BV1dh41187N8_0430.00s.jpg",
+        "seconds": 430.0,
+        "frame_index": 12900,
+        "board_visible": "yes",
+        "image_sha256": "5017ecc264c44b0f899b77a72023eb6b59fcf68068de436d61d5850af655fe59",
+        "reason": "白色圆板在画面下方，可沿持续可见的弧线和与金属台面的边界辨认；手和银针丝抬起后部分板出画，但仍可见。"
+      },
+      {
+        "name": "w_BV1dh41187N8_0430.50s.jpg",
+        "seconds": 430.5,
+        "frame_index": 12915,
+        "board_visible": "yes",
+        "image_sha256": "08cd2d2d280af0f4e0ad095df87a79278ce5497ebc9983020c748c1260ff8a8e",
+        "reason": "白色圆板在画面下方，可沿持续可见的弧线和与金属台面的边界辨认；手和银针丝抬起后部分板出画，但仍可见。"
+      },
+      {
+        "name": "w_BV1dh41187N8_0431.00s.jpg",
+        "seconds": 431.0,
+        "frame_index": 12930,
+        "board_visible": "yes",
+        "image_sha256": "7ad0d4aa93b670715b6277565d585c9b76a2874ad6e4139c6649d3bcf563c310",
+        "reason": "白色圆板在画面下方，可沿持续可见的弧线和与金属台面的边界辨认；手和银针丝抬起后部分板出画，但仍可见。"
+      },
+      {
+        "name": "w_BV1dh41187N8_0431.50s.jpg",
+        "seconds": 431.5,
+        "frame_index": 12945,
+        "board_visible": "yes",
+        "image_sha256": "f5e8163e3f689d2f6189daf0dfd87e1bd2291059315f1f60324c5254dc4d78e7",
+        "reason": "白色圆板在画面下方，可沿持续可见的弧线和与金属台面的边界辨认；手和银针丝抬起后部分板出画，但仍可见。"
+      },
+      {
+        "name": "w_BV1dh41187N8_0432.00s.jpg",
+        "seconds": 432.0,
+        "frame_index": 12960,
+        "board_visible": "yes",
+        "image_sha256": "134a52d794ac8ec50660f6603016cefb4781d9dd75ab712626a5330de97de7f1",
+        "reason": "白色圆板在画面下方，可沿持续可见的弧线和与金属台面的边界辨认；手和银针丝抬起后部分板出画，但仍可见。"
+      },
+      {
+        "name": "w_BV1dh41187N8_0432.50s.jpg",
+        "seconds": 432.5,
+        "frame_index": 12975,
+        "board_visible": "yes",
+        "image_sha256": "268b28b749c004871110e3cb600343701aeae0e8271b0e35b8b35164366983cd",
+        "reason": "白色圆板在画面下方，可沿持续可见的弧线和与金属台面的边界辨认；手和银针丝抬起后部分板出画，但仍可见。"
+      },
+      {
+        "name": "w_BV1dh41187N8_0433.00s.jpg",
+        "seconds": 433.0,
+        "frame_index": 12990,
+        "board_visible": "yes",
+        "image_sha256": "70012928bae02a903b97e661deb5b5fc6e4760bd90ff69c04905da7380b2e076",
+        "reason": "白色圆板在画面下方，可沿持续可见的弧线和与金属台面的边界辨认；手和银针丝抬起后部分板出画，但仍可见。"
+      },
+      {
+        "name": "w_BV1dh41187N8_0433.50s.jpg",
+        "seconds": 433.5,
+        "frame_index": 13005,
+        "board_visible": "yes",
+        "image_sha256": "3a2e439f97d8868472b5b4cde6843a9ae8d6184a7afda699ab134166611b0ea2",
+        "reason": "白色圆板在画面下方，可沿持续可见的弧线和与金属台面的边界辨认；手和银针丝抬起后部分板出画，但仍可见。"
+      },
+      {
+        "name": "w_BV1dh41187N8_0434.00s.jpg",
+        "seconds": 434.0,
+        "frame_index": 13020,
+        "board_visible": "yes",
+        "image_sha256": "9f8cb628dfcc7aa1abc371c1a8c6d89efb2a7e251b348b35c031f7cdae7c5061",
+        "reason": "白色圆板在画面下方，可沿持续可见的弧线和与金属台面的边界辨认；手和银针丝抬起后部分板出画，但仍可见。"
+      },
+      {
+        "name": "w_BV1dh41187N8_0434.50s.jpg",
+        "seconds": 434.5,
+        "frame_index": 13035,
+        "board_visible": "yes",
+        "image_sha256": "a4575cea176ead3ea1be9becb527e0f64294dfeae8c6884db8ef122321119004",
+        "reason": "白色圆板在画面下方，可沿持续可见的弧线和与金属台面的边界辨认；手和银针丝抬起后部分板出画，但仍可见。"
+      },
+      {
+        "name": "w_BV1dh41187N8_0435.00s.jpg",
+        "seconds": 435.0,
+        "frame_index": 13050,
+        "board_visible": "yes",
+        "image_sha256": "60ac097165ee58ee66d097ba44c145fac811d19636ed27750a4bd8e47979cbe8",
+        "reason": "白色圆板在画面下方，可沿持续可见的弧线和与金属台面的边界辨认；手和银针丝抬起后部分板出画，但仍可见。"
+      },
+      {
+        "name": "w_BV1dh41187N8_0435.50s.jpg",
+        "seconds": 435.5,
+        "frame_index": 13065,
+        "board_visible": "yes",
+        "image_sha256": "70e95837985f8ba8af31f6e8303f1f7e519118a5994df53ec0da3adabfb75643",
+        "reason": "白色圆板在画面下方，可沿持续可见的弧线和与金属台面的边界辨认；手和银针丝抬起后部分板出画，但仍可见。"
+      },
+      {
+        "name": "w_BV1dh41187N8_0436.00s.jpg",
+        "seconds": 436.0,
+        "frame_index": 13080,
+        "board_visible": "yes",
+        "image_sha256": "807b347cbd0b71bc9043fb892ac7395eecdf8ff8c7421b1f3277e9894eacd90d",
+        "reason": "白色圆板在画面下方，可沿持续可见的弧线和与金属台面的边界辨认；手和银针丝抬起后部分板出画，但仍可见。"
+      },
+      {
+        "name": "w_BV1dh41187N8_0436.50s.jpg",
+        "seconds": 436.5,
+        "frame_index": 13095,
+        "board_visible": "yes",
+        "image_sha256": "76d7eec03c1e785ad682b416208ebe19b02f630bff5a83248c01571cb72ed0a4",
+        "reason": "白色圆板在画面下方，可沿持续可见的弧线和与金属台面的边界辨认；手和银针丝抬起后部分板出画，但仍可见。"
+      },
+      {
+        "name": "w_BV1dh41187N8_0437.00s.jpg",
+        "seconds": 437.0,
+        "frame_index": 13110,
+        "board_visible": "yes",
+        "image_sha256": "9f21e6eb679828b23eedb60384cf5e33ca31124ac3c19c22f6e8bd4c26181486",
+        "reason": "白色圆板在画面下方，可沿持续可见的弧线和与金属台面的边界辨认；手和银针丝抬起后部分板出画，但仍可见。"
+      },
+      {
+        "name": "w_BV1dh41187N8_0437.50s.jpg",
+        "seconds": 437.5,
+        "frame_index": 13125,
+        "board_visible": "yes",
+        "image_sha256": "34ecc83d715efd31b407a4d3aa21e19b341f212190d1586f3f0306b75ad7dbc6",
+        "reason": "白色圆板在画面下方，可沿持续可见的弧线和与金属台面的边界辨认；手和银针丝抬起后部分板出画，但仍可见。"
+      },
+      {
+        "name": "w_BV1dh41187N8_0438.00s.jpg",
+        "seconds": 438.0,
+        "frame_index": 13140,
+        "board_visible": "yes",
+        "image_sha256": "91e811b4b68dd4a389875dafc47bd239ab4881116a385141ef539655d54f7fc7",
+        "reason": "白色圆板在画面下方，可沿持续可见的弧线和与金属台面的边界辨认；手和银针丝抬起后部分板出画，但仍可见。"
+      },
+      {
+        "name": "w_BV1dh41187N8_0438.50s.jpg",
+        "seconds": 438.5,
+        "frame_index": 13155,
+        "board_visible": "yes",
+        "image_sha256": "22599a5e5df88204d11730239f729b998f852b501a8227a571935cd9b0c5d685",
+        "reason": "白色圆板在画面下方，可沿持续可见的弧线和与金属台面的边界辨认；手和银针丝抬起后部分板出画，但仍可见。"
+      },
+      {
+        "name": "w_BV1dh41187N8_0439.00s.jpg",
+        "seconds": 439.0,
+        "frame_index": 13170,
+        "board_visible": "yes",
+        "image_sha256": "bf09f52b6552f06e68e9285dd63571bf82eea643196ea26a6cbd043313514224",
+        "reason": "白色圆板在画面下方，可沿持续可见的弧线和与金属台面的边界辨认；手和银针丝抬起后部分板出画，但仍可见。"
+      },
+      {
+        "name": "w_BV1dh41187N8_0439.50s.jpg",
+        "seconds": 439.5,
+        "frame_index": 13185,
+        "board_visible": "yes",
+        "image_sha256": "6ccabf5b276b0a35ef0ac046301a0070ed902eba3e485f9ecdb0d3dd1fbb78d1",
+        "reason": "白色圆板在画面下方，可沿持续可见的弧线和与金属台面的边界辨认；手和银针丝抬起后部分板出画，但仍可见。"
+      },
+      {
+        "name": "w_BV1dh41187N8_0440.00s.jpg",
+        "seconds": 440.0,
+        "frame_index": 13200,
+        "board_visible": "yes",
+        "image_sha256": "4507708551fd2774e1654e4ffe98ee6b5bea70817b65f91652c9a875aba629cd",
+        "reason": "白色圆板在画面下方，可沿持续可见的弧线和与金属台面的边界辨认；手和银针丝抬起后部分板出画，但仍可见。"
+      },
+      {
+        "name": "w_BV1dh41187N8_0440.50s.jpg",
+        "seconds": 440.5,
+        "frame_index": 13215,
+        "board_visible": "yes",
+        "image_sha256": "6b84bf37dba4c966802205030923983bbc3b08fe05916ad363efdb30aee9ad06",
+        "reason": "白色圆板在画面下方，可沿持续可见的弧线和与金属台面的边界辨认；手和银针丝抬起后部分板出画，但仍可见。"
+      },
+      {
+        "name": "w_BV1dh41187N8_0441.00s.jpg",
+        "seconds": 441.0,
+        "frame_index": 13230,
+        "board_visible": "yes",
+        "image_sha256": "7b44bca500399587bded48d3bd27cb7368ad686068571e6b1bb26a42bc0dca3e",
+        "reason": "白色圆板在画面下方，可沿持续可见的弧线和与金属台面的边界辨认；手和银针丝抬起后部分板出画，但仍可见。"
+      },
+      {
+        "name": "w_BV1dh41187N8_0441.50s.jpg",
+        "seconds": 441.5,
+        "frame_index": 13245,
+        "board_visible": "yes",
+        "image_sha256": "60de3be238065c86952c43dcae2c4feb9c6d647cf123984e19be56eaa5d4802d",
+        "reason": "白色圆板在画面下方，可沿持续可见的弧线和与金属台面的边界辨认；手和银针丝抬起后部分板出画，但仍可见。"
+      },
+      {
+        "name": "w_BV1dh41187N8_0442.00s.jpg",
+        "seconds": 442.0,
+        "frame_index": 13260,
+        "board_visible": "yes",
+        "image_sha256": "3e290fb57ac9873834c987bd8ca3a06829513d227e06252431e38fbf7bb37f8b",
+        "reason": "白色圆板在画面下方，可沿持续可见的弧线和与金属台面的边界辨认；手和银针丝抬起后部分板出画，但仍可见。"
+      },
+      {
+        "name": "w_BV1dh41187N8_0442.50s.jpg",
+        "seconds": 442.5,
+        "frame_index": 13275,
+        "board_visible": "yes",
+        "image_sha256": "01d37504b257f894a8b6bf20755233f6d0a2541b1c7014e29571f3725cb43976",
+        "reason": "白色圆板在画面下方，可沿持续可见的弧线和与金属台面的边界辨认；手和银针丝抬起后部分板出画，但仍可见。"
+      },
+      {
+        "name": "w_BV1dh41187N8_0443.00s.jpg",
+        "seconds": 443.0,
+        "frame_index": 13290,
+        "board_visible": "yes",
+        "image_sha256": "997d05f73d32e038ce36240f2b45692a7c80fa7665a2e6a26be4fd17daa3a242",
+        "reason": "白色圆板在画面下方，可沿持续可见的弧线和与金属台面的边界辨认；手和银针丝抬起后部分板出画，但仍可见。"
+      },
+      {
+        "name": "w_BV1dh41187N8_0443.50s.jpg",
+        "seconds": 443.5,
+        "frame_index": 13305,
+        "board_visible": "yes",
+        "image_sha256": "4ffbb131f02e58251cb3bc343cad641d5a695bf6b717f192325f8595e2e483e2",
+        "reason": "白色圆板在画面下方，可沿持续可见的弧线和与金属台面的边界辨认；手和银针丝抬起后部分板出画，但仍可见。"
+      }
+    ],
+    "saved_predictions_rescore": {
+      "yes": {
+        "count": 40,
+        "A": 9,
+        "B": 0,
+        "C": 39
+      },
+      "no": {
+        "count": 0,
+        "A": 0,
+        "B": 0,
+        "C": 0
+      },
+      "unclear": {
+        "count": 0,
+        "A": 0,
+        "B": 0,
+        "C": 0
+      }
+    }
+  }
+]

@@ -1,0 +1,287 @@
+{
+  "stage": "complete",
+  "GPU": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "torch": "2.11.0+cu128",
+  "transformers": "4.57.6",
+  "model": "Qwen3-VL-4B-Instruct",
+  "config_sha256": "edac7703329133edfc53e46ac0081835144c99d7eebf28b71c732694d435224d",
+  "files": [
+    {
+      "name": "model-00001-of-00002.safetensors",
+      "bytes": 4967229296
+    },
+    {
+      "name": "model-00002-of-00002.safetensors",
+      "bytes": 3908490048
+    }
+  ],
+  "protocol_sha256": "e03ca3269e38b9ba9001ba32b421137c0801c3266ac39dcd65d771a5711a327d",
+  "prompt_sha256": "3410ae9f2898a1a9ccd313d4b3134ffe180c74ad763178804ddd492c225cd960",
+  "manifest_sha256": {
+    "qwen_exit_keyframes.json": "01f4995e0836a780ac416bf1d09a8e95f7f56a4018aa3de6d2ded6d7807b6309",
+    "supplement_qwen_keyframes.json": "8739a44a55440d83e22dd90886abc83cb882508cc38f79597a6c45eef2774bda",
+    "white_return_keyframes.json": "5748edeb79cc98d28751e7184362c9b0d5528980c8b1809c4e368f47f71eabcf"
+  },
+  "rows": [
+    {
+      "case": "green_pan",
+      "frame": 2562,
+      "mode": "compact",
+      "elapsed_s": 3.1881,
+      "generated_tokens": 25,
+      "answer": "{\"boards\":[[348, 276, 888, 997]]}",
+      "boards": [
+        [
+          222.72,
+          99.36,
+          568.32,
+          358.92
+        ]
+      ]
+    },
+    {
+      "case": "green_pan",
+      "frame": 2586,
+      "mode": "compact",
+      "elapsed_s": 1.3443,
+      "generated_tokens": 25,
+      "answer": "{\"boards\":[[398, 286, 885, 997]]}",
+      "boards": [
+        [
+          254.72,
+          102.96,
+          566.4,
+          358.92
+        ]
+      ]
+    },
+    {
+      "case": "green_pan",
+      "frame": 2604,
+      "mode": "compact",
+      "elapsed_s": 1.2309,
+      "generated_tokens": 20,
+      "answer": "{\"boards\":[[231,0,920,997]]}",
+      "boards": [
+        [
+          147.84,
+          0.0,
+          588.8,
+          358.92
+        ]
+      ]
+    },
+    {
+      "case": "green_pan",
+      "frame": 2622,
+      "mode": "compact",
+      "elapsed_s": 0.3056,
+      "generated_tokens": 5,
+      "answer": "{\"boards\":[]}",
+      "boards": []
+    },
+    {
+      "case": "green_pan",
+      "frame": 2652,
+      "mode": "compact",
+      "elapsed_s": 0.2984,
+      "generated_tokens": 5,
+      "answer": "{\"boards\":[]}",
+      "boards": []
+    },
+    {
+      "case": "green_pan",
+      "frame": 2670,
+      "mode": "compact",
+      "elapsed_s": 0.3164,
+      "generated_tokens": 5,
+      "answer": "{\"boards\":[]}",
+      "boards": []
+    },
+    {
+      "case": "wood_hold_cut",
+      "frame": 4086,
+      "mode": "compact",
+      "elapsed_s": 1.5054,
+      "generated_tokens": 22,
+      "answer": "{\"boards\":[[250,150,720,800]]}",
+      "boards": [
+        [
+          213.0,
+          72.0,
+          613.44,
+          384.0
+        ]
+      ]
+    },
+    {
+      "case": "wood_hold_cut",
+      "frame": 4098,
+      "mode": "compact",
+      "elapsed_s": 0.3017,
+      "generated_tokens": 5,
+      "answer": "{\"boards\":[]}",
+      "boards": []
+    },
+    {
+      "case": "wood_hold_cut",
+      "frame": 4116,
+      "mode": "compact",
+      "elapsed_s": 0.4974,
+      "generated_tokens": 5,
+      "answer": "{\"boards\":[]}",
+      "boards": []
+    },
+    {
+      "case": "wood_hold_cut",
+      "frame": 4134,
+      "mode": "compact",
+      "elapsed_s": 0.3091,
+      "generated_tokens": 5,
+      "answer": "{\"boards\":[]}",
+      "boards": []
+    },
+    {
+      "case": "wood_hold_cut",
+      "frame": 4146,
+      "mode": "compact",
+      "elapsed_s": 0.4165,
+      "generated_tokens": 5,
+      "answer": "{\"boards\":[]}",
+      "boards": []
+    },
+    {
+      "case": "wood_hold_cut",
+      "frame": 4170,
+      "mode": "compact",
+      "elapsed_s": 0.3113,
+      "generated_tokens": 5,
+      "answer": "{\"boards\":[]}",
+      "boards": []
+    },
+    {
+      "case": "white_return",
+      "frame": 4242,
+      "mode": "compact",
+      "elapsed_s": 0.4246,
+      "generated_tokens": 5,
+      "answer": "{\"boards\":[]}",
+      "boards": []
+    },
+    {
+      "case": "white_return",
+      "frame": 4266,
+      "mode": "compact",
+      "elapsed_s": 0.3253,
+      "generated_tokens": 5,
+      "answer": "{\"boards\":[]}",
+      "boards": []
+    },
+    {
+      "case": "white_return",
+      "frame": 4284,
+      "mode": "compact",
+      "elapsed_s": 0.3029,
+      "generated_tokens": 5,
+      "answer": "{\"boards\":[]}",
+      "boards": []
+    },
+    {
+      "case": "white_return",
+      "frame": 4296,
+      "mode": "compact",
+      "elapsed_s": 0.3089,
+      "generated_tokens": 5,
+      "answer": "{\"boards\":[]}",
+      "boards": []
+    },
+    {
+      "case": "white_return",
+      "frame": 4314,
+      "mode": "compact",
+      "elapsed_s": 0.3052,
+      "generated_tokens": 5,
+      "answer": "{\"boards\":[]}",
+      "boards": []
+    },
+    {
+      "case": "white_return",
+      "frame": 4332,
+      "mode": "compact",
+      "elapsed_s": 0.3035,
+      "generated_tokens": 5,
+      "answer": "{\"boards\":[]}",
+      "boards": []
+    },
+    {
+      "case": "fish_return_review",
+      "frame": 2280,
+      "mode": "compact",
+      "elapsed_s": 0.9124,
+      "generated_tokens": 19,
+      "answer": "{\"boards\":[[0,36,328,997]]}",
+      "boards": [
+        [
+          0.0,
+          12.96,
+          209.92,
+          358.92
+        ]
+      ]
+    },
+    {
+      "case": "fish_return_review",
+      "frame": 2322,
+      "mode": "compact",
+      "elapsed_s": 0.4687,
+      "generated_tokens": 5,
+      "answer": "{\"boards\":[]}",
+      "boards": []
+    },
+    {
+      "case": "fish_return_review",
+      "frame": 2412,
+      "mode": "compact",
+      "elapsed_s": 0.3279,
+      "generated_tokens": 5,
+      "answer": "{\"boards\":[]}",
+      "boards": []
+    },
+    {
+      "case": "fish_return_review",
+      "frame": 2418,
+      "mode": "compact",
+      "elapsed_s": 0.3154,
+      "generated_tokens": 5,
+      "answer": "{\"boards\":[]}",
+      "boards": []
+    },
+    {
+      "case": "real_steel_occluder_review",
+      "frame": 10140,
+      "mode": "compact",
+      "elapsed_s": 0.3132,
+      "generated_tokens": 5,
+      "answer": "{\"boards\":[]}",
+      "boards": []
+    },
+    {
+      "case": "real_steel_occluder_review",
+      "frame": 10176,
+      "mode": "compact",
+      "elapsed_s": 0.3784,
+      "generated_tokens": 5,
+      "answer": "{\"boards\":[]}",
+      "boards": []
+    },
+    {
+      "case": "real_steel_occluder_review",
+      "frame": 10464,
+      "mode": "compact",
+      "elapsed_s": 0.3217,
+      "generated_tokens": 5,
+      "answer": "{\"boards\":[]}",
+      "boards": []
+    }
+  ]
+}

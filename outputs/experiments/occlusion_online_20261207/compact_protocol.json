@@ -1,0 +1,18 @@
+{
+  "note": "Fixed subset of model-independent event keyframes reused from the 2026-12-06 exit probe. 4B full results already existed, so this is exploratory development, never blind. The two prompts for 2B use the same frame list. Full vs compact changes both target schema and output budget.",
+  "manifests": ["qwen_exit_keyframes.json", "supplement_qwen_keyframes.json", "white_return_keyframes.json"],
+  "cases": {
+    "green_pan": [2562,2586,2604,2622,2652,2670],
+    "wood_hold_cut": [4086,4098,4116,4134,4146,4170],
+    "white_return": [4242,4266,4284,4296,4314,4332],
+    "fish_return_review": [2280,2322,2412,2418],
+    "real_steel_occluder_review": [10140,10176,10464]
+  },
+  "modes": {
+    "full": {"max_new_tokens": 300},
+    "compact": {
+      "max_new_tokens": 96,
+      "prompt": "Locate only visible cutting boards. Ignore bowls, trays, plates and countertops. Return JSON only: {\"boards\":[[x1,y1,x2,y2]]}. Use integer coordinates from 0 to 1000 relative to the whole image. Return {\"boards\":[]} if no cutting board is visibly identifiable. Give at most two boxes."
+    }
+  }
+}

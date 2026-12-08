@@ -1,0 +1,294 @@
+{
+  "manifest_sha256": "8739a44a55440d83e22dd90886abc83cb882508cc38f79597a6c45eef2774bda",
+  "prompt": "Ignore subtitles. Locate visible cutting boards, food containers (bowls, plates, jars, processor bowls), and visible food groups. Return JSON only with keys boards, containers, food; each value is a list of bounding boxes [x1,y1,x2,y2]. Coordinates must be normalized integers 0 to 1000 relative to the whole image. Do not include hands or knives as food. Empty lists if absent. Use separate boxes for separate groups; food in containers still needs a food box. Maximum 6 boxes per category.",
+  "synthetic_or_training": false,
+  "thumbnail": 512,
+  "max_new_tokens": 300,
+  "do_sample": false,
+  "dtype": "bfloat16",
+  "torch": "2.11.0+cu128",
+  "transformers": "4.57.6",
+  "model_download_recorded_revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+  "model_configuration_sha256": "edac7703329133edfc53e46ac0081835144c99d7eebf28b71c732694d435224d",
+  "stage": "complete",
+  "rows": [
+    {
+      "case": "fish_return_review",
+      "frame": 2280,
+      "answer": "{\n  \"boards\": [\n    [0, 0, 333, 1000]\n  ],\n  \"containers\": [\n    [333, 148, 947, 997]\n  ],\n  \"food\": [\n    [400, 357, 797, 807]\n  ]\n}",
+      "elapsed_s": 5.315,
+      "pixel_boxes": {
+        "boards": [
+          [
+            0.0,
+            0.0,
+            213.12,
+            360.0
+          ]
+        ],
+        "containers": [
+          [
+            213.12,
+            53.28,
+            606.08,
+            358.92
+          ]
+        ],
+        "food": [
+          [
+            256.0,
+            128.52,
+            510.08,
+            290.52
+          ]
+        ]
+      }
+    },
+    {
+      "case": "fish_return_review",
+      "frame": 2298,
+      "answer": "{\n  \"boards\": [\n    [0, 0, 199, 999]\n  ],\n  \"containers\": [\n    [210, 14, 972, 999]\n  ],\n  \"food\": [\n    [305, 227, 784, 812]\n  ]\n}",
+      "elapsed_s": 6.744,
+      "pixel_boxes": {
+        "boards": [
+          [
+            0.0,
+            0.0,
+            127.36,
+            359.64
+          ]
+        ],
+        "containers": [
+          [
+            134.4,
+            5.04,
+            622.08,
+            359.64
+          ]
+        ],
+        "food": [
+          [
+            195.2,
+            81.72,
+            501.76,
+            292.32
+          ]
+        ]
+      }
+    },
+    {
+      "case": "fish_return_review",
+      "frame": 2322,
+      "answer": "{\n  \"boards\": [],\n  \"containers\": [\n    [\n      0,\n      0,\n      1000,\n      1000\n    ]\n  ],\n  \"food\": [\n    [\n      130,\n      30,\n      880,\n      910\n    ]\n  ]\n}",
+      "elapsed_s": 3.525,
+      "pixel_boxes": {
+        "boards": [],
+        "containers": [
+          [
+            0.0,
+            0.0,
+            640.0,
+            360.0
+          ]
+        ],
+        "food": [
+          [
+            83.2,
+            10.8,
+            563.2,
+            327.6
+          ]
+        ]
+      }
+    },
+    {
+      "case": "fish_return_review",
+      "frame": 2400,
+      "answer": "{\n  \"boards\": [],\n  \"containers\": [\n    [\n      0,\n      0,\n      1000,\n      1000\n    ]\n  ],\n  \"food\": [\n    [\n      141,\n      100,\n      807,\n      920\n    ]\n  ]\n}",
+      "elapsed_s": 5.302,
+      "pixel_boxes": {
+        "boards": [],
+        "containers": [
+          [
+            0.0,
+            0.0,
+            640.0,
+            360.0
+          ]
+        ],
+        "food": [
+          [
+            90.24,
+            36.0,
+            516.48,
+            331.2
+          ]
+        ]
+      }
+    },
+    {
+      "case": "fish_return_review",
+      "frame": 2412,
+      "answer": "{\n  \"boards\": [],\n  \"containers\": [\n    [\n      71,\n      0,\n      938,\n      1000\n    ]\n  ],\n  \"food\": [\n    [\n      200,\n      150,\n      728,\n      812\n    ]\n  ]\n}",
+      "elapsed_s": 3.414,
+      "pixel_boxes": {
+        "boards": [],
+        "containers": [
+          [
+            45.44,
+            0.0,
+            600.32,
+            360.0
+          ]
+        ],
+        "food": [
+          [
+            128.0,
+            54.0,
+            465.92,
+            292.32
+          ]
+        ]
+      }
+    },
+    {
+      "case": "fish_return_review",
+      "frame": 2418,
+      "answer": "{\n  \"boards\": [],\n  \"containers\": [\n    [101, 0, 890, 1000]\n  ],\n  \"food\": [\n    [207, 187, 700, 777]\n  ]\n}",
+      "elapsed_s": 3.467,
+      "pixel_boxes": {
+        "boards": [],
+        "containers": [
+          [
+            64.64,
+            0.0,
+            569.6,
+            360.0
+          ]
+        ],
+        "food": [
+          [
+            132.48,
+            67.32,
+            448.0,
+            279.72
+          ]
+        ]
+      }
+    },
+    {
+      "case": "real_steel_occluder_review",
+      "frame": 10140,
+      "answer": "{\n  \"boards\": [\n    [\n      0,\n      0,\n      1000,\n      1000\n    ]\n  ],\n  \"containers\": [],\n  \"food\": []\n}",
+      "elapsed_s": 2.77,
+      "pixel_boxes": {
+        "boards": [
+          [
+            0.0,
+            0.0,
+            1278.0,
+            720.0
+          ]
+        ],
+        "containers": [],
+        "food": []
+      }
+    },
+    {
+      "case": "real_steel_occluder_review",
+      "frame": 10176,
+      "answer": "{\n  \"boards\": [\n    [0, 0, 1000, 1000]\n  ],\n  \"containers\": [\n    [210, 0, 857, 800]\n  ],\n  \"food\": [\n    [253, 0, 797, 750]\n  ]\n}",
+      "elapsed_s": 3.972,
+      "pixel_boxes": {
+        "boards": [
+          [
+            0.0,
+            0.0,
+            1278.0,
+            720.0
+          ]
+        ],
+        "containers": [
+          [
+            268.38,
+            0.0,
+            1095.246,
+            576.0
+          ]
+        ],
+        "food": [
+          [
+            323.334,
+            0.0,
+            1018.566,
+            540.0
+          ]
+        ]
+      }
+    },
+    {
+      "case": "real_steel_occluder_review",
+      "frame": 10380,
+      "answer": "{\n  \"boards\": [\n    [\n      0,\n      0,\n      1000,\n      1000\n    ]\n  ],\n  \"containers\": [\n    [\n      166,\n      0,\n      833,\n      1000\n    ]\n  ],\n  \"food\": [\n    [\n      240,\n      0,\n      750,\n      800\n    ]\n  ]\n}",
+      "elapsed_s": 4.789,
+      "pixel_boxes": {
+        "boards": [
+          [
+            0.0,
+            0.0,
+            1278.0,
+            720.0
+          ]
+        ],
+        "containers": [
+          [
+            212.148,
+            0.0,
+            1064.574,
+            720.0
+          ]
+        ],
+        "food": [
+          [
+            306.72,
+            0.0,
+            958.5,
+            576.0
+          ]
+        ]
+      }
+    },
+    {
+      "case": "real_steel_occluder_review",
+      "frame": 10464,
+      "answer": "{\n  \"boards\": [\n    [0, 0, 1000, 1000]\n  ],\n  \"containers\": [\n    [148, 0, 880, 1000]\n  ],\n  \"food\": [\n    [230, 0, 800, 960]\n  ]\n}",
+      "elapsed_s": 3.732,
+      "pixel_boxes": {
+        "boards": [
+          [
+            0.0,
+            0.0,
+            1278.0,
+            720.0
+          ]
+        ],
+        "containers": [
+          [
+            189.144,
+            0.0,
+            1124.64,
+            720.0
+          ]
+        ],
+        "food": [
+          [
+            293.94,
+            0.0,
+            1022.4,
+            691.2
+          ]
+        ]
+      }
+    }
+  ]
+}

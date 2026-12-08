@@ -1,0 +1,5808 @@
+{
+  "kind": "development_only",
+  "thresholds": {
+    "ratio": 0.75,
+    "ransac_px": 3.0,
+    "min_inliers": 12,
+    "min_inlier_fraction": 0.55,
+    "min_source_x_span_fraction": 0.2,
+    "min_source_y_span_fraction": 0.13,
+    "min_source_hull_fraction": 0.01,
+    "max_median_error_px": 2.0,
+    "min_scale": 0.65,
+    "max_scale": 1.55,
+    "max_rotation_deg": 35.0,
+    "area_guard": 0.6,
+    "iou_threshold": 0.5
+  },
+  "model_sha256": "7ed915eba3e87862b879af80889048bc3dbe37cb37921a35d52d073c1323520b",
+  "inputs_sha256": {
+    "frozen_yolo_replay.json": "4b79648d4fa0d027125b729e07c03e0204e8e3e491b7da55e9991c34aac1f344",
+    "source_anchors.json": "4901930af48cceab2068d13f230e08909052b3554691bd3adf7a18cf4e78dfb3",
+    "supplemental_review_labels.json": "45a605e7e3d4fcd18b36e1cab1e8307d957fe9efe186e06f8cd5a7125b8ae538"
+  },
+  "labels_sha256": "d20ce61ddd9978c381aaeae206b73bcf93ec2030bfcfaf29437b223f758b15c5",
+  "sources_sha256": {
+    "mobile_partial": "7441ceef49b2b058771c2316aba15ebf4f318bd1ef650e9df36e13bbd0345298",
+    "mobile_pan": "88157b0758390eef4ef224274ff01d03ed9b6c8a5b3347dfb5b2b530e9a3e1b1"
+  },
+  "manual_regions_xyxy": {
+    "mobile_partial": [
+      [
+        4,
+        40,
+        165,
+        245
+      ],
+      [
+        180,
+        7,
+        300,
+        45
+      ],
+      [
+        585,
+        7,
+        810,
+        65
+      ]
+    ],
+    "mobile_pan": [
+      [
+        10,
+        4,
+        167,
+        92
+      ],
+      [
+        182,
+        4,
+        288,
+        45
+      ],
+      [
+        590,
+        60,
+        630,
+        260
+      ]
+    ]
+  },
+  "manual_anchor_boxes_xyxy": {
+    "4026": [
+      188,
+      39,
+      583,
+      371
+    ],
+    "4086": [
+      203,
+      69,
+      617,
+      457
+    ]
+  },
+  "natural_mobile_partial": [
+    {
+      "case": "mobile_partial",
+      "anchor": 3990,
+      "target": 3996,
+      "reference_box": [
+        238,
+        50,
+        628,
+        381
+      ],
+      "raw_hold": {
+        "box": [
+          126.413,
+          43.107,
+          848.499,
+          434.251
+        ],
+        "iou": 0.45705346234087113,
+        "area_fraction": 0.6906289279733959,
+        "locatable_by_area_rule": false
+      },
+      "transforms": {
+        "whole_image": {
+          "registration": {
+            "source_keypoints": 1229,
+            "dest_keypoints": 1222,
+            "n_matches": 644,
+            "accepted": true,
+            "inliers": 599,
+            "inlier_fraction": 0.9301242236024845,
+            "source_x_span_fraction": 0.9667080640792847,
+            "source_y_span_fraction": 0.8042482137680054,
+            "source_hull_fraction": 0.6450741584829359,
+            "median_error_px": 0.20789751410484314,
+            "scale": 1.0086014920926132,
+            "rotation_deg": 0.2068082717366965,
+            "matrix": [
+              [
+                1.0085949218760473,
+                -0.003640524316068676,
+                0.965652936704283
+              ],
+              [
+                0.003640524316068676,
+                1.0085949218760473,
+                -3.9847317428317517
+              ]
+            ],
+            "reject": []
+          },
+          "projected": {
+            "box": [
+              126.8842544555664,
+              39.952972412109375,
+              852.0,
+              437.08758544921875
+            ],
+            "iou": 0.4482781021146516,
+            "area_fraction": 0.7041484766576284,
+            "locatable_by_area_rule": false
+          }
+        },
+        "outside_history_box": {
+          "registration": {
+            "source_keypoints": 309,
+            "dest_keypoints": 1222,
+            "n_matches": 161,
+            "accepted": true,
+            "inliers": 152,
+            "inlier_fraction": 0.9440993788819876,
+            "source_x_span_fraction": 0.9282662272453308,
+            "source_y_span_fraction": 0.8042482137680054,
+            "source_hull_fraction": 0.38503787142002993,
+            "median_error_px": 0.5296441912651062,
+            "scale": 1.0041360944542097,
+            "rotation_deg": 0.16754421891532317,
+            "matrix": [
+              [
+                1.0041318013057905,
+                -0.0029362888382985647,
+                0.9206572592432375
+              ],
+              [
+                0.0029362888382985647,
+                1.0041318013057905,
+                -2.5871801148826097
+              ]
+            ],
+            "reject": []
+          },
+          "projected": {
+            "box": [
+              126.58088684082031,
+              41.06911087036133,
+              852.0,
+              435.9494934082031
+            ],
+            "iou": 0.4506486225978806,
+            "area_fraction": 0.7004444857799267,
+            "locatable_by_area_rule": false
+          }
+        },
+        "static_regions": {
+          "registration": {
+            "source_keypoints": 373,
+            "dest_keypoints": 1222,
+            "n_matches": 182,
+            "accepted": true,
+            "inliers": 167,
+            "inlier_fraction": 0.9175824175824175,
+            "source_x_span_fraction": 0.9212952256202698,
+            "source_y_span_fraction": 0.4773692786693573,
+            "source_hull_fraction": 0.2540975943299747,
+            "median_error_px": 0.22630064189434052,
+            "scale": 1.0055724153081982,
+            "rotation_deg": 0.2317591626150836,
+            "matrix": [
+              [
+                1.005564188879748,
+                -0.004067489567017293,
+                1.3189780493120005
+              ],
+              [
+                0.004067489567017293,
+                1.005564188879748,
+                -3.5136977683079906
+              ]
+            ],
+            "reject": []
+          },
+          "projected": {
+            "box": [
+              126.66905975341797,
+              40.34733963012695,
+              852.0,
+              436.6048278808594
+            ],
+            "iou": 0.44913708397521857,
+            "area_fraction": 0.7028017814276524,
+            "locatable_by_area_rule": false
+          }
+        }
+      }
+    },
+    {
+      "case": "mobile_partial",
+      "anchor": 3990,
+      "target": 4002,
+      "reference_box": [
+        247,
+        47,
+        629,
+        368
+      ],
+      "raw_hold": {
+        "box": [
+          126.413,
+          43.107,
+          848.499,
+          434.251
+        ],
+        "iou": 0.43415299139485863,
+        "area_fraction": 0.6906289279733959,
+        "locatable_by_area_rule": false
+      },
+      "transforms": {
+        "whole_image": {
+          "registration": {
+            "source_keypoints": 1229,
+            "dest_keypoints": 1223,
+            "n_matches": 487,
+            "accepted": true,
+            "inliers": 426,
+            "inlier_fraction": 0.8747433264887063,
+            "source_x_span_fraction": 0.9685438871383667,
+            "source_y_span_fraction": 0.8042482137680054,
+            "source_hull_fraction": 0.6473249178492321,
+            "median_error_px": 0.7442725300788879,
+            "scale": 0.9985804890550795,
+            "rotation_deg": 0.41868838722760027,
+            "matrix": [
+              [
+                0.9985538273626511,
+                -0.00729705289020458,
+                8.565237312435206
+              ],
+              [
+                0.00729705289020458,
+                0.9985538273626511,
+                -2.2109805667165165
+              ]
+            ],
+            "reject": []
+          },
+          "projected": {
+            "box": [
+              131.6266632080078,
+              41.75612258911133,
+              852.0,
+              437.6035461425781
+            ],
+            "iou": 0.43001434423635987,
+            "area_fraction": 0.6972758444975643,
+            "locatable_by_area_rule": false
+          }
+        },
+        "outside_history_box": {
+          "registration": {
+            "source_keypoints": 309,
+            "dest_keypoints": 1223,
+            "n_matches": 115,
+            "accepted": false,
+            "inliers": 74,
+            "inlier_fraction": 0.6434782608695652,
+            "source_x_span_fraction": 0.11899296939373016,
+            "source_y_span_fraction": 0.7435978055000305,
+            "source_hull_fraction": 0.07415821096024867,
+            "median_error_px": 1.2059402465820312,
+            "scale": 0.99433774273729,
+            "rotation_deg": -1.3412227350403287,
+            "matrix": [
+              [
+                0.9940653216980578,
+                0.023274080631163294,
+                0.4482495710315235
+              ],
+              [
+                -0.023274080631163294,
+                0.9940653216980578,
+                1.445462183288148
+              ]
+            ],
+            "reject": [
+              "min_source_x_span_fraction"
+            ]
+          }
+        },
+        "static_regions": {
+          "registration": {
+            "source_keypoints": 373,
+            "dest_keypoints": 1223,
+            "n_matches": 123,
+            "accepted": true,
+            "inliers": 99,
+            "inlier_fraction": 0.8048780487804879,
+            "source_x_span_fraction": 0.9212952256202698,
+            "source_y_span_fraction": 0.4860728979110718,
+            "source_hull_fraction": 0.25192999830805013,
+            "median_error_px": 0.5872662663459778,
+            "scale": 0.9963908794417592,
+            "rotation_deg": 0.35747457538943955,
+            "matrix": [
+              [
+                0.9963714865134404,
+                -0.006216550306986497,
+                8.172213902379568
+              ],
+              [
+                0.006216550306986497,
+                0.9963714865134404,
+                -1.9135441647585456
+              ]
+            ],
+            "reject": []
+          },
+          "projected": {
+            "box": [
+              131.42698669433594,
+              41.82289505004883,
+              852.0,
+              436.0365295410156
+            ],
+            "iou": 0.43167685242870263,
+            "area_fraction": 0.6945904403641765,
+            "locatable_by_area_rule": false
+          }
+        }
+      }
+    },
+    {
+      "case": "mobile_partial",
+      "anchor": 3990,
+      "target": 4008,
+      "reference_box": [
+        232,
+        44,
+        624,
+        374
+      ],
+      "raw_hold": {
+        "box": [
+          126.413,
+          43.107,
+          848.499,
+          434.251
+        ],
+        "iou": 0.4580094189202501,
+        "area_fraction": 0.6906289279733959,
+        "locatable_by_area_rule": false
+      },
+      "transforms": {
+        "whole_image": {
+          "registration": {
+            "source_keypoints": 1229,
+            "dest_keypoints": 1225,
+            "n_matches": 391,
+            "accepted": true,
+            "inliers": 341,
+            "inlier_fraction": 0.8721227621483376,
+            "source_x_span_fraction": 0.9770026206970215,
+            "source_y_span_fraction": 0.8055594563484192,
+            "source_hull_fraction": 0.6067596512358223,
+            "median_error_px": 0.9103025197982788,
+            "scale": 1.0002668841512188,
+            "rotation_deg": 0.36582063647717233,
+            "matrix": [
+              [
+                1.0002464961074593,
+                -0.006386435182331844,
+                1.4031934666121424
+              ],
+              [
+                0.006386435182331844,
+                1.0002464961074593,
+                -4.1854095489277405
+              ]
+            ],
+            "reject": []
+          },
+          "projected": {
+            "box": [
+              125.07404327392578,
+              39.73954391479492,
+              849.8360595703125,
+              435.591552734375
+            ],
+            "iou": 0.4508911687226178,
+            "area_fraction": 0.7015319348274989,
+            "locatable_by_area_rule": false
+          }
+        },
+        "outside_history_box": {
+          "registration": {
+            "source_keypoints": 309,
+            "dest_keypoints": 1225,
+            "n_matches": 85,
+            "accepted": true,
+            "inliers": 59,
+            "inlier_fraction": 0.6941176470588235,
+            "source_x_span_fraction": 0.9269626140594482,
+            "source_y_span_fraction": 0.8055594563484192,
+            "source_hull_fraction": 0.3587357494659916,
+            "median_error_px": 0.5851293206214905,
+            "scale": 1.0011380142514215,
+            "rotation_deg": 0.26199918975931097,
+            "matrix": [
+              [
+                1.0011275473572878,
+                -0.004577936397647986,
+                0.5304274695383839
+              ],
+              [
+                0.004577936397647986,
+                1.0011275473572878,
+                -3.6516429936434363
+              ]
+            ],
+            "reject": []
+          },
+          "projected": {
+            "box": [
+              125.09799194335938,
+              40.08267593383789,
+              849.7889404296875,
+              434.973388671875
+            ],
+            "iou": 0.45203311354497294,
+            "area_fraction": 0.6997596957222473,
+            "locatable_by_area_rule": false
+          }
+        },
+        "static_regions": {
+          "registration": {
+            "source_keypoints": 373,
+            "dest_keypoints": 1225,
+            "n_matches": 89,
+            "accepted": true,
+            "inliers": 79,
+            "inlier_fraction": 0.8876404494382022,
+            "source_x_span_fraction": 0.9212952256202698,
+            "source_y_span_fraction": 0.4859819710254669,
+            "source_hull_fraction": 0.2575132356476147,
+            "median_error_px": 0.7043823599815369,
+            "scale": 0.998902829485293,
+            "rotation_deg": 0.37864283609192795,
+            "matrix": [
+              [
+                0.998881016962855,
+                -0.006601265407243636,
+                1.074476420253566
+              ],
+              [
+                0.006601265407243636,
+                0.998881016962855,
+                -3.9672794183853983
+              ]
+            ],
+            "reject": []
+          },
+          "projected": {
+            "box": [
+              124.47942352294922,
+              39.92597198486328,
+              848.3394775390625,
+              435.39898681640625
+            ],
+            "iou": 0.4518856407922692,
+            "area_fraction": 0.6999880621035697,
+            "locatable_by_area_rule": false
+          }
+        }
+      }
+    },
+    {
+      "case": "mobile_partial",
+      "anchor": 3990,
+      "target": 4014,
+      "reference_box": [
+        218,
+        46,
+        601,
+        378
+      ],
+      "raw_hold": {
+        "box": [
+          126.413,
+          43.107,
+          848.499,
+          434.251
+        ],
+        "iou": 0.4502059807685786,
+        "area_fraction": 0.6906289279733959,
+        "locatable_by_area_rule": false
+      },
+      "transforms": {
+        "whole_image": {
+          "registration": {
+            "source_keypoints": 1229,
+            "dest_keypoints": 1221,
+            "n_matches": 312,
+            "accepted": true,
+            "inliers": 250,
+            "inlier_fraction": 0.8012820512820513,
+            "source_x_span_fraction": 0.9306257367134094,
+            "source_y_span_fraction": 0.5794249773025513,
+            "source_hull_fraction": 0.4522136619830833,
+            "median_error_px": 1.3269215822219849,
+            "scale": 1.0092175991069772,
+            "rotation_deg": 0.21045362015689859,
+            "matrix": [
+              [
+                1.0092107910705939,
+                -0.003706957501423623,
+                -17.987488565417664
+              ],
+              [
+                0.003706957501423623,
+                1.0092107910705939,
+                -7.387788917019651
+              ]
+            ],
+            "reject": []
+          },
+          "projected": {
+            "box": [
+              107.98013305664062,
+              36.584869384765625,
+              838.1671142578125,
+              434.0083923339844
+            ],
+            "iou": 0.43817662241428806,
+            "area_fraction": 0.7095889145163945,
+            "locatable_by_area_rule": false
+          }
+        },
+        "outside_history_box": {
+          "registration": {
+            "source_keypoints": 309,
+            "dest_keypoints": 1221,
+            "n_matches": 76,
+            "accepted": true,
+            "inliers": 45,
+            "inlier_fraction": 0.5921052631578947,
+            "source_x_span_fraction": 0.27114245295524597,
+            "source_y_span_fraction": 0.7698194980621338,
+            "source_hull_fraction": 0.0998112581801546,
+            "median_error_px": 0.3407309055328369,
+            "scale": 1.0246397059001473,
+            "rotation_deg": -0.2286141440962715,
+            "matrix": [
+              [
+                1.0246315494434104,
+                0.004088372822594092,
+                -21.447881611191644
+              ],
+              [
+                -0.004088372822594092,
+                1.0246315494434104,
+                -8.607868033837574
+              ]
+            ],
+            "reject": []
+          },
+          "projected": {
+            "box": [
+              108.2551040649414,
+              32.091941833496094,
+              849.726318359375,
+              435.82257080078125
+            ],
+            "iou": 0.4247670927163013,
+            "area_fraction": 0.7319900227607306,
+            "locatable_by_area_rule": false
+          }
+        },
+        "static_regions": {
+          "registration": {
+            "source_keypoints": 373,
+            "dest_keypoints": 1221,
+            "n_matches": 77,
+            "accepted": true,
+            "inliers": 58,
+            "inlier_fraction": 0.7532467532467533,
+            "source_x_span_fraction": 0.8845059275627136,
+            "source_y_span_fraction": 0.48449140787124634,
+            "source_hull_fraction": 0.22778426575622623,
+            "median_error_px": 0.8504625558853149,
+            "scale": 1.0097226276992015,
+            "rotation_deg": 0.26911891782250263,
+            "matrix": [
+              [
+                1.0097114895127053,
+                -0.004742661047816926,
+                -18.526392869846145
+              ],
+              [
+                0.004742661047816926,
+                1.0097114895127053,
+                -7.536864546579909
+              ]
+            ],
+            "reject": []
+          },
+          "projected": {
+            "box": [
+              107.05477142333984,
+              36.58829879760742,
+              838.0083618164062,
+              434.95550537109375
+            ],
+            "iou": 0.4366801730398301,
+            "area_fraction": 0.7120205886633073,
+            "locatable_by_area_rule": false
+          }
+        }
+      }
+    },
+    {
+      "case": "mobile_partial",
+      "anchor": 3990,
+      "target": 4020,
+      "reference_box": [
+        196,
+        41,
+        592,
+        390
+      ],
+      "raw_hold": {
+        "box": [
+          126.413,
+          43.107,
+          848.499,
+          434.251
+        ],
+        "iou": 0.48493556938641497,
+        "area_fraction": 0.6906289279733959,
+        "locatable_by_area_rule": false
+      },
+      "transforms": {
+        "whole_image": {
+          "registration": {
+            "source_keypoints": 1229,
+            "dest_keypoints": 1227,
+            "n_matches": 229,
+            "accepted": true,
+            "inliers": 134,
+            "inlier_fraction": 0.5851528384279476,
+            "source_x_span_fraction": 0.8596915006637573,
+            "source_y_span_fraction": 0.43413102626800537,
+            "source_hull_fraction": 0.26014108420690873,
+            "median_error_px": 1.2998590469360352,
+            "scale": 1.0205218129316114,
+            "rotation_deg": 0.3028407466413008,
+            "matrix": [
+              [
+                1.0205075576882183,
+                -0.00539401246294565,
+                -40.969971000529
+              ],
+              [
+                0.00539401246294565,
+                1.0205075576882183,
+                -13.692314816631225
+              ]
+            ],
+            "reject": []
+          },
+          "projected": {
+            "box": [
+              85.69310760498047,
+              30.980579376220703,
+              824.6971435546875,
+              434.0409240722656
+            ],
+            "iou": 0.4639847757027983,
+            "area_fraction": 0.7283431667196237,
+            "locatable_by_area_rule": false
+          }
+        },
+        "outside_history_box": {
+          "registration": {
+            "source_keypoints": 309,
+            "dest_keypoints": 1227,
+            "n_matches": 47,
+            "accepted": true,
+            "inliers": 29,
+            "inlier_fraction": 0.6170212765957447,
+            "source_x_span_fraction": 0.6009114384651184,
+            "source_y_span_fraction": 0.5755783319473267,
+            "source_hull_fraction": 0.14338638996761485,
+            "median_error_px": 0.7118166089057922,
+            "scale": 1.0356257801116746,
+            "rotation_deg": 0.12051636615413795,
+            "matrix": [
+              [
+                1.0356234891412182,
+                -0.002178341314877254,
+                -42.96361386699535
+              ],
+              [
+                0.002178341314877254,
+                1.0356234891412182,
+                -13.855040624339402
+              ]
+            ],
+            "reject": []
+          },
+          "projected": {
+            "box": [
+              87.0066909790039,
+              31.062946319580078,
+              835.66796875,
+              437.71380615234375
+            ],
+            "iou": 0.4539557765357467,
+            "area_fraction": 0.7444340579251542,
+            "locatable_by_area_rule": false
+          }
+        },
+        "static_regions": {
+          "registration": {
+            "source_keypoints": 373,
+            "dest_keypoints": 1227,
+            "n_matches": 66,
+            "accepted": true,
+            "inliers": 48,
+            "inlier_fraction": 0.7272727272727273,
+            "source_x_span_fraction": 0.8745758533477783,
+            "source_y_span_fraction": 0.4787152111530304,
+            "source_hull_fraction": 0.16650026076845048,
+            "median_error_px": 0.6435795426368713,
+            "scale": 1.0229883040742667,
+            "rotation_deg": 0.3209689314931389,
+            "matrix": [
+              [
+                1.0229722524026974,
+                -0.005730714344314034,
+                -41.24587393946933
+              ],
+              [
+                0.005730714344314034,
+                1.0229722524026974,
+                -12.636972462705048
+              ]
+            ],
+            "reject": []
+          },
+          "projected": {
+            "box": [
+              85.5825424194336,
+              32.184730529785156,
+              826.498046875,
+              436.4522705078125
+            ],
+            "iou": 0.4614058093054396,
+            "area_fraction": 0.7324141439696572,
+            "locatable_by_area_rule": false
+          }
+        }
+      }
+    },
+    {
+      "case": "mobile_partial",
+      "anchor": 4026,
+      "target": 4032,
+      "reference_box": [
+        183,
+        34,
+        582,
+        371
+      ],
+      "raw_hold": {
+        "box": [
+          49.984,
+          30.247,
+          845.018,
+          388.689
+        ],
+        "iou": 0.4718437456634387,
+        "area_fraction": 0.6968250611991393,
+        "locatable_by_area_rule": false
+      },
+      "transforms": {
+        "whole_image": {
+          "registration": {
+            "source_keypoints": 1214,
+            "dest_keypoints": 1217,
+            "n_matches": 566,
+            "accepted": true,
+            "inliers": 532,
+            "inlier_fraction": 0.9399293286219081,
+            "source_x_span_fraction": 0.9732911586761475,
+            "source_y_span_fraction": 0.7618999481201172,
+            "source_hull_fraction": 0.6251487105506964,
+            "median_error_px": 0.5181381702423096,
+            "scale": 1.0102681578988746,
+            "rotation_deg": 0.43673629364087335,
+            "matrix": [
+              [
+                1.0102388085906016,
+                -0.007700680608055793,
+                -3.080807693503081
+              ],
+              [
+                0.007700680608055793,
+                1.0102388085906016,
+                -9.11769554462126
+              ]
+            ],
+            "reject": []
+          },
+          "projected": {
+            "box": [
+              44.42180252075195,
+              21.82390594482422,
+              850.356201171875,
+              390.0581970214844
+            ],
+            "iou": 0.45308415559106047,
+            "area_fraction": 0.7256765501310415,
+            "locatable_by_area_rule": false
+          },
+          "manual_anchor_projected": {
+            "box": [
+              183.98712158203125,
+              31.72934341430664,
+              585.5880126953125,
+              370.1703796386719
+            ],
+            "iou": 0.9796389014285344,
+            "area_fraction": 0.332350894309975,
+            "locatable_by_area_rule": true
+          }
+        },
+        "outside_history_box": {
+          "registration": {
+            "source_keypoints": 106,
+            "dest_keypoints": 1217,
+            "n_matches": 38,
+            "accepted": true,
+            "inliers": 29,
+            "inlier_fraction": 0.7631578947368421,
+            "source_x_span_fraction": 0.7467563152313232,
+            "source_y_span_fraction": 0.7618999481201172,
+            "source_hull_fraction": 0.23629204710040208,
+            "median_error_px": 0.26007843017578125,
+            "scale": 1.009634942320185,
+            "rotation_deg": 0.4884429558220104,
+            "matrix": [
+              [
+                1.0095982551526153,
+                -0.00860697081893785,
+                -2.9139459779462444
+              ],
+              [
+                0.00860697081893785,
+                1.0095982551526153,
+                -8.46500848204273
+              ]
+            ],
+            "reject": []
+          },
+          "projected": {
+            "box": [
+              44.20438003540039,
+              22.502517700195312,
+              849.9544677734375,
+              391.227783203125
+            ],
+            "iou": 0.4525843559872659,
+            "area_fraction": 0.7264779319009601,
+            "locatable_by_area_rule": false
+          },
+          "manual_anchor_projected": {
+            "box": [
+              183.6973419189453,
+              32.527435302734375,
+              585.3461303710938,
+              371.1138000488281
+            ],
+            "iou": 0.9853200922922684,
+            "area_fraction": 0.3325332628782418,
+            "locatable_by_area_rule": true
+          }
+        },
+        "static_regions": {
+          "registration": {
+            "source_keypoints": 655,
+            "dest_keypoints": 1217,
+            "n_matches": 286,
+            "accepted": true,
+            "inliers": 270,
+            "inlier_fraction": 0.9440559440559441,
+            "source_x_span_fraction": 0.9373613595962524,
+            "source_y_span_fraction": 0.4857194721698761,
+            "source_hull_fraction": 0.263347403270763,
+            "median_error_px": 0.6017603874206543,
+            "scale": 1.0062495285682158,
+            "rotation_deg": 0.5386871426275837,
+            "matrix": [
+              [
+                1.006205055156177,
+                -0.00946048211833332,
+                -2.5739704716524066
+              ],
+              [
+                0.00946048211833332,
+                1.006205055156177,
+                -8.685094915618256
+              ]
+            ],
+            "reject": []
+          },
+          "projected": {
+            "box": [
+              44.042999267578125,
+              22.222463607788086,
+              847.4013061523438,
+              390.4100036621094
+            ],
+            "iou": 0.45459475485290174,
+            "area_fraction": 0.7232651574582022,
+            "locatable_by_area_rule": false
+          },
+          "manual_anchor_projected": {
+            "box": [
+              183.08273315429688,
+              32.335472106933594,
+              583.6746215820312,
+              370.1324768066406
+            ],
+            "iou": 0.9881818091036887,
+            "area_fraction": 0.3308850254740999,
+            "locatable_by_area_rule": true
+          }
+        }
+      },
+      "manual_anchor_raw_hold": {
+        "box": [
+          188,
+          39,
+          583,
+          371
+        ],
+        "iou": 0.970421751548648,
+        "area_fraction": 0.3206670579029734,
+        "locatable_by_area_rule": true
+      }
+    },
+    {
+      "case": "mobile_partial",
+      "anchor": 4026,
+      "target": 4038,
+      "reference_box": [
+        145,
+        31,
+        558,
+        382
+      ],
+      "raw_hold": {
+        "box": [
+          49.984,
+          30.247,
+          845.018,
+          388.689
+        ],
+        "iou": 0.5086892669552893,
+        "area_fraction": 0.6968250611991393,
+        "locatable_by_area_rule": false
+      },
+      "transforms": {
+        "whole_image": {
+          "registration": {
+            "source_keypoints": 1214,
+            "dest_keypoints": 1215,
+            "n_matches": 261,
+            "accepted": true,
+            "inliers": 178,
+            "inlier_fraction": 0.6819923371647509,
+            "source_x_span_fraction": 0.9361124634742737,
+            "source_y_span_fraction": 0.5871997475624084,
+            "source_hull_fraction": 0.5004784520087181,
+            "median_error_px": 1.173458456993103,
+            "scale": 1.0142907952414992,
+            "rotation_deg": -0.9884861317162461,
+            "matrix": [
+              [
+                1.0141398506303638,
+                0.017498019175211817,
+                -39.12468132613146
+              ],
+              [
+                -0.017498019175211817,
+                1.0141398506303638,
+                3.082049411898312
+              ]
+            ],
+            "reject": []
+          },
+          "projected": {
+            "box": [
+              12.095352172851562,
+              18.970596313476562,
+              824.64306640625,
+              396.3924560546875
+            ],
+            "iou": 0.4726952572923551,
+            "area_fraction": 0.7498857331632415,
+            "locatable_by_area_rule": false
+          },
+          "manual_anchor_projected": {
+            "box": [
+              152.21603393554688,
+              32.432159423828125,
+              558.610595703125,
+              376.038330078125
+            ],
+            "iou": 0.9604407328166435,
+            "area_fraction": 0.34145070213147655,
+            "locatable_by_area_rule": true
+          }
+        },
+        "outside_history_box": {
+          "registration": {
+            "source_keypoints": 106,
+            "dest_keypoints": 1215,
+            "n_matches": 9,
+            "accepted": false,
+            "reject": [
+              "insufficient_matches"
+            ]
+          }
+        },
+        "static_regions": {
+          "registration": {
+            "source_keypoints": 655,
+            "dest_keypoints": 1215,
+            "n_matches": 108,
+            "accepted": true,
+            "inliers": 84,
+            "inlier_fraction": 0.7777777777777778,
+            "source_x_span_fraction": 0.863795816898346,
+            "source_y_span_fraction": 0.42288264632225037,
+            "source_hull_fraction": 0.20840894520052766,
+            "median_error_px": 0.9493523836135864,
+            "scale": 1.0171164142364946,
+            "rotation_deg": -0.7297262061026113,
+            "matrix": [
+              [
+                1.0170339226952234,
+                0.012953771515306483,
+                -38.81866804431693
+              ],
+              [
+                -0.012953771515306483,
+                1.0170339226952234,
+                2.279140408495721
+              ]
+            ],
+            "reject": []
+          },
+          "projected": {
+            "box": [
+              12.4085693359375,
+              22.095195770263672,
+              825.6282958984375,
+              396.9415588378906
+            ],
+            "iou": 0.47554975439700703,
+            "area_fraction": 0.7453845287480516,
+            "locatable_by_area_rule": false
+          },
+          "manual_anchor_projected": {
+            "box": [
+              152.888916015625,
+              34.391414642333984,
+              558.91796875,
+              377.1634216308594
+            ],
+            "iou": 0.9558299951582659,
+            "area_fraction": 0.3403154178927316,
+            "locatable_by_area_rule": true
+          }
+        }
+      },
+      "manual_anchor_raw_hold": {
+        "box": [
+          188,
+          39,
+          583,
+          371
+        ],
+        "iou": 0.801498078466427,
+        "area_fraction": 0.3206670579029734,
+        "locatable_by_area_rule": true
+      }
+    },
+    {
+      "case": "mobile_partial",
+      "anchor": 4026,
+      "target": 4044,
+      "reference_box": [
+        53,
+        46,
+        458,
+        410
+      ],
+      "raw_hold": {
+        "box": [
+          49.984,
+          30.247,
+          845.018,
+          388.689
+        ],
+        "iou": 0.4727074341848518,
+        "area_fraction": 0.6968250611991393,
+        "locatable_by_area_rule": false
+      },
+      "transforms": {
+        "whole_image": {
+          "registration": {
+            "source_keypoints": 1214,
+            "dest_keypoints": 868,
+            "n_matches": 24,
+            "accepted": false,
+            "inliers": 10,
+            "inlier_fraction": 0.4166666666666667,
+            "source_x_span_fraction": 0.07854916900396347,
+            "source_y_span_fraction": 0.15379108488559723,
+            "source_hull_fraction": 0.006624097095843235,
+            "median_error_px": 0.8695576190948486,
+            "scale": 0.9868320680507923,
+            "rotation_deg": -5.118167417810475,
+            "matrix": [
+              [
+                0.9828973994767067,
+                0.0880354055782719,
+                -86.94250804188384
+              ],
+              [
+                -0.0880354055782719,
+                0.9828973994767067,
+                57.04347715015871
+              ]
+            ],
+            "reject": [
+              "min_inliers",
+              "min_inlier_fraction",
+              "min_source_x_span_fraction",
+              "min_source_hull_fraction"
+            ]
+          }
+        },
+        "outside_history_box": {
+          "registration": {
+            "source_keypoints": 106,
+            "dest_keypoints": 868,
+            "n_matches": 1,
+            "accepted": false,
+            "reject": [
+              "insufficient_matches"
+            ]
+          }
+        },
+        "static_regions": {
+          "registration": {
+            "source_keypoints": 655,
+            "dest_keypoints": 868,
+            "n_matches": 11,
+            "accepted": false,
+            "reject": [
+              "insufficient_matches"
+            ]
+          }
+        }
+      },
+      "manual_anchor_raw_hold": {
+        "box": [
+          188,
+          39,
+          583,
+          371
+        ],
+        "iou": 0.4598815575703579,
+        "area_fraction": 0.3206670579029734,
+        "locatable_by_area_rule": true
+      }
+    },
+    {
+      "case": "mobile_partial",
+      "anchor": 4026,
+      "target": 4050,
+      "reference_box": [
+        0,
+        79,
+        383,
+        423
+      ],
+      "raw_hold": {
+        "box": [
+          49.984,
+          30.247,
+          845.018,
+          388.689
+        ],
+        "iou": 0.32886895534330307,
+        "area_fraction": 0.6968250611991393,
+        "locatable_by_area_rule": false
+      },
+      "transforms": {
+        "whole_image": {
+          "registration": {
+            "source_keypoints": 1214,
+            "dest_keypoints": 908,
+            "n_matches": 20,
+            "accepted": false,
+            "inliers": 8,
+            "inlier_fraction": 0.4,
+            "source_x_span_fraction": 0.02996496669948101,
+            "source_y_span_fraction": 0.06363946944475174,
+            "source_hull_fraction": 0.0011179709479941882,
+            "median_error_px": 0.7084617614746094,
+            "scale": 1.032459710441201,
+            "rotation_deg": -4.953336087344815,
+            "matrix": [
+              [
+                1.0286038355263372,
+                0.08914708758471315,
+                -175.22201339017306
+              ],
+              [
+                -0.08914708758471315,
+                1.0286038355263372,
+                62.51401909865223
+              ]
+            ],
+            "reject": [
+              "min_inliers",
+              "min_inlier_fraction",
+              "min_source_x_span_fraction",
+              "min_source_y_span_fraction",
+              "min_source_hull_fraction"
+            ]
+          }
+        },
+        "outside_history_box": {
+          "registration": {
+            "source_keypoints": 106,
+            "dest_keypoints": 908,
+            "n_matches": 4,
+            "accepted": false,
+            "reject": [
+              "insufficient_matches"
+            ]
+          }
+        },
+        "static_regions": {
+          "registration": {
+            "source_keypoints": 655,
+            "dest_keypoints": 908,
+            "n_matches": 10,
+            "accepted": false,
+            "reject": [
+              "insufficient_matches"
+            ]
+          }
+        }
+      },
+      "manual_anchor_raw_hold": {
+        "box": [
+          188,
+          39,
+          583,
+          371
+        ],
+        "iou": 0.27647218769422,
+        "area_fraction": 0.3206670579029734,
+        "locatable_by_area_rule": true
+      }
+    },
+    {
+      "case": "mobile_partial",
+      "anchor": 4026,
+      "target": 4056,
+      "reference_box": [
+        12,
+        91,
+        406,
+        425
+      ],
+      "raw_hold": {
+        "box": [
+          49.984,
+          30.247,
+          845.018,
+          388.689
+        ],
+        "iou": 0.3412308505194497,
+        "area_fraction": 0.6968250611991393,
+        "locatable_by_area_rule": false
+      },
+      "transforms": {
+        "whole_image": {
+          "registration": {
+            "source_keypoints": 1214,
+            "dest_keypoints": 898,
+            "n_matches": 12,
+            "accepted": false,
+            "inliers": 5,
+            "inlier_fraction": 0.4166666666666667,
+            "source_x_span_fraction": 0.8986040353775024,
+            "source_y_span_fraction": 0.06320155411958694,
+            "source_hull_fraction": 0.003705242774694364,
+            "median_error_px": 0.628690779209137,
+            "scale": 0.8469420728629056,
+            "rotation_deg": -0.2160001852321011,
+            "matrix": [
+              [
+                0.8469360543918002,
+                0.0031928915679902805,
+                3.2582157807636074
+              ],
+              [
+                -0.0031928915679902805,
+                0.8469360543918002,
+                5.662906301471621
+              ]
+            ],
+            "reject": [
+              "min_inliers",
+              "min_inlier_fraction",
+              "min_source_y_span_fraction",
+              "min_source_hull_fraction"
+            ]
+          }
+        },
+        "outside_history_box": {
+          "registration": {
+            "source_keypoints": 106,
+            "dest_keypoints": 898,
+            "n_matches": 5,
+            "accepted": false,
+            "reject": [
+              "insufficient_matches"
+            ]
+          }
+        },
+        "static_regions": {
+          "registration": {
+            "source_keypoints": 655,
+            "dest_keypoints": 898,
+            "n_matches": 6,
+            "accepted": false,
+            "reject": [
+              "insufficient_matches"
+            ]
+          }
+        }
+      },
+      "manual_anchor_raw_hold": {
+        "box": [
+          188,
+          39,
+          583,
+          371
+        ],
+        "iou": 0.30263366650801204,
+        "area_fraction": 0.3206670579029734,
+        "locatable_by_area_rule": true
+      }
+    },
+    {
+      "case": "mobile_partial",
+      "anchor": 4086,
+      "target": 4092,
+      "reference_box": [
+        91,
+        78,
+        498,
+        445
+      ],
+      "raw_hold": {
+        "box": [
+          83.811,
+          68.173,
+          852.0,
+          480.0
+        ],
+        "iou": 0.4721473681939715,
+        "area_fraction": 0.7735743625366784,
+        "locatable_by_area_rule": false
+      },
+      "transforms": {
+        "whole_image": {
+          "registration": {
+            "source_keypoints": 971,
+            "dest_keypoints": 953,
+            "n_matches": 47,
+            "accepted": false,
+            "inliers": 11,
+            "inlier_fraction": 0.23404255319148937,
+            "source_x_span_fraction": 0.18007241189479828,
+            "source_y_span_fraction": 0.1928052306175232,
+            "source_hull_fraction": 0.011114993378847509,
+            "median_error_px": 1.3595837354660034,
+            "scale": 1.2027464145318452,
+            "rotation_deg": 1.1575123074480247,
+            "matrix": [
+              [
+                1.2025009802216777,
+                -0.024296712434264033,
+                -205.48122351855395
+              ],
+              [
+                0.024296712434264033,
+                1.2025009802216777,
+                -57.873952850400485
+              ]
+            ],
+            "reject": [
+              "min_inliers",
+              "min_inlier_fraction",
+              "min_source_x_span_fraction"
+            ]
+          }
+        },
+        "outside_history_box": {
+          "registration": {
+            "source_keypoints": 253,
+            "dest_keypoints": 953,
+            "n_matches": 19,
+            "accepted": false,
+            "inliers": 9,
+            "inlier_fraction": 0.47368421052631576,
+            "source_x_span_fraction": 0.2631625235080719,
+            "source_y_span_fraction": 0.03462439030408859,
+            "source_hull_fraction": 0.0028188244485826543,
+            "median_error_px": 0.5613130927085876,
+            "scale": 0.8657642888034407,
+            "rotation_deg": -4.850497396259468,
+            "matrix": [
+              [
+                0.8626637471705256,
+                0.07320562194964923,
+                17.883986089156263
+              ],
+              [
+                -0.07320562194964923,
+                0.8626637471705256,
+                39.06356394174225
+              ]
+            ],
+            "reject": [
+              "min_inliers",
+              "min_inlier_fraction",
+              "min_source_y_span_fraction",
+              "min_source_hull_fraction"
+            ]
+          }
+        },
+        "static_regions": {
+          "registration": {
+            "source_keypoints": 379,
+            "dest_keypoints": 953,
+            "n_matches": 13,
+            "accepted": false,
+            "inliers": 6,
+            "inlier_fraction": 0.46153846153846156,
+            "source_x_span_fraction": 0.6750562191009521,
+            "source_y_span_fraction": 0.22570489346981049,
+            "source_hull_fraction": 0.014218073946568852,
+            "median_error_px": 1.046823501586914,
+            "scale": 1.001162325506297,
+            "rotation_deg": -4.063848404477764,
+            "matrix": [
+              [
+                0.9986450997868765,
+                0.07095045232298379,
+                -68.22001549253831
+              ],
+              [
+                -0.07095045232298379,
+                0.9986450997868765,
+                31.6305584865301
+              ]
+            ],
+            "reject": [
+              "min_inliers",
+              "min_inlier_fraction"
+            ]
+          }
+        }
+      },
+      "manual_anchor_raw_hold": {
+        "box": [
+          203,
+          69,
+          617,
+          457
+        ],
+        "iou": 0.5366667327596463,
+        "area_fraction": 0.3927816901408451,
+        "locatable_by_area_rule": true
+      }
+    },
+    {
+      "case": "mobile_partial",
+      "anchor": 4086,
+      "target": 4098,
+      "reference_box": [
+        0,
+        103,
+        369,
+        410
+      ],
+      "raw_hold": {
+        "box": [
+          83.811,
+          68.173,
+          852.0,
+          480.0
+        ],
+        "iou": 0.25593493027021486,
+        "area_fraction": 0.7735743625366784,
+        "locatable_by_area_rule": false
+      },
+      "transforms": {
+        "whole_image": {
+          "registration": {
+            "source_keypoints": 971,
+            "dest_keypoints": 899,
+            "n_matches": 8,
+            "accepted": false,
+            "reject": [
+              "insufficient_matches"
+            ]
+          }
+        },
+        "outside_history_box": {
+          "registration": {
+            "source_keypoints": 253,
+            "dest_keypoints": 899,
+            "n_matches": 4,
+            "accepted": false,
+            "reject": [
+              "insufficient_matches"
+            ]
+          }
+        },
+        "static_regions": {
+          "registration": {
+            "source_keypoints": 379,
+            "dest_keypoints": 899,
+            "n_matches": 0,
+            "accepted": false,
+            "reject": [
+              "insufficient_matches"
+            ]
+          }
+        }
+      },
+      "manual_anchor_raw_hold": {
+        "box": [
+          203,
+          69,
+          617,
+          457
+        ],
+        "iou": 0.2285773234717631,
+        "area_fraction": 0.3927816901408451,
+        "locatable_by_area_rule": true
+      }
+    },
+    {
+      "case": "mobile_partial",
+      "anchor": 4086,
+      "target": 4104,
+      "reference_box": [
+        0,
+        145,
+        301,
+        424
+      ],
+      "raw_hold": {
+        "box": [
+          83.811,
+          68.173,
+          852.0,
+          480.0
+        ],
+        "iou": 0.17835690443481209,
+        "area_fraction": 0.7735743625366784,
+        "locatable_by_area_rule": false
+      },
+      "transforms": {
+        "whole_image": {
+          "registration": {
+            "source_keypoints": 971,
+            "dest_keypoints": 920,
+            "n_matches": 6,
+            "accepted": false,
+            "reject": [
+              "insufficient_matches"
+            ]
+          }
+        },
+        "outside_history_box": {
+          "registration": {
+            "source_keypoints": 253,
+            "dest_keypoints": 920,
+            "n_matches": 6,
+            "accepted": false,
+            "reject": [
+              "insufficient_matches"
+            ]
+          }
+        },
+        "static_regions": {
+          "registration": {
+            "source_keypoints": 379,
+            "dest_keypoints": 920,
+            "n_matches": 4,
+            "accepted": false,
+            "reject": [
+              "insufficient_matches"
+            ]
+          }
+        }
+      },
+      "manual_anchor_raw_hold": {
+        "box": [
+          203,
+          69,
+          617,
+          457
+        ],
+        "iou": 0.12584399983430677,
+        "area_fraction": 0.3927816901408451,
+        "locatable_by_area_rule": true
+      }
+    },
+    {
+      "case": "mobile_partial",
+      "anchor": 4086,
+      "target": 4110,
+      "reference_box": [
+        0,
+        169,
+        285,
+        445
+      ],
+      "raw_hold": {
+        "box": [
+          83.811,
+          68.173,
+          852.0,
+          480.0
+        ],
+        "iou": 0.1635621220995138,
+        "area_fraction": 0.7735743625366784,
+        "locatable_by_area_rule": false
+      },
+      "transforms": {
+        "whole_image": {
+          "registration": {
+            "source_keypoints": 971,
+            "dest_keypoints": 926,
+            "n_matches": 10,
+            "accepted": false,
+            "reject": [
+              "insufficient_matches"
+            ]
+          }
+        },
+        "outside_history_box": {
+          "registration": {
+            "source_keypoints": 253,
+            "dest_keypoints": 926,
+            "n_matches": 8,
+            "accepted": false,
+            "reject": [
+              "insufficient_matches"
+            ]
+          }
+        },
+        "static_regions": {
+          "registration": {
+            "source_keypoints": 379,
+            "dest_keypoints": 926,
+            "n_matches": 1,
+            "accepted": false,
+            "reject": [
+              "insufficient_matches"
+            ]
+          }
+        }
+      },
+      "manual_anchor_raw_hold": {
+        "box": [
+          203,
+          69,
+          617,
+          457
+        ],
+        "iou": 0.10445859872611465,
+        "area_fraction": 0.3927816901408451,
+        "locatable_by_area_rule": true
+      }
+    },
+    {
+      "case": "mobile_partial",
+      "anchor": 4086,
+      "target": 4116,
+      "reference_box": [
+        0,
+        151,
+        307,
+        437
+      ],
+      "raw_hold": {
+        "box": [
+          83.811,
+          68.173,
+          852.0,
+          480.0
+        ],
+        "iou": 0.18755878691787994,
+        "area_fraction": 0.7735743625366784,
+        "locatable_by_area_rule": false
+      },
+      "transforms": {
+        "whole_image": {
+          "registration": {
+            "source_keypoints": 971,
+            "dest_keypoints": 1170,
+            "n_matches": 12,
+            "accepted": false,
+            "inliers": 7,
+            "inlier_fraction": 0.5833333333333334,
+            "source_x_span_fraction": 0.06438583135604858,
+            "source_y_span_fraction": 0.01317607145756483,
+            "source_hull_fraction": 0.0004076656585530166,
+            "median_error_px": 0.24357475340366364,
+            "scale": 0.9981477021730392,
+            "rotation_deg": 0.30493716422455897,
+            "matrix": [
+              [
+                0.9981335657595363,
+                -0.005312274227826921,
+                0.24017347445293577
+              ],
+              [
+                0.005312274227826921,
+                0.9981335657595363,
+                -0.3583303677979222
+              ]
+            ],
+            "reject": [
+              "min_inliers",
+              "min_source_x_span_fraction",
+              "min_source_y_span_fraction",
+              "min_source_hull_fraction"
+            ]
+          }
+        },
+        "outside_history_box": {
+          "registration": {
+            "source_keypoints": 253,
+            "dest_keypoints": 1170,
+            "n_matches": 10,
+            "accepted": false,
+            "reject": [
+              "insufficient_matches"
+            ]
+          }
+        },
+        "static_regions": {
+          "registration": {
+            "source_keypoints": 379,
+            "dest_keypoints": 1170,
+            "n_matches": 1,
+            "accepted": false,
+            "reject": [
+              "insufficient_matches"
+            ]
+          }
+        }
+      },
+      "manual_anchor_raw_hold": {
+        "box": [
+          203,
+          69,
+          617,
+          457
+        ],
+        "iou": 0.13600987699483286,
+        "area_fraction": 0.3927816901408451,
+        "locatable_by_area_rule": true
+      }
+    }
+  ],
+  "summary_natural_mobile_geometry": {
+    "n_pairs": 15,
+    "n_geometry_reference": 15,
+    "raw_hold": {
+      "emits_box": 15,
+      "locatable_after_input_and_output_area_guard": 0,
+      "passes_iou_alone": 1,
+      "passes_output_area_and_iou": 0,
+      "passes_input_output_area_and_iou": 0
+    },
+    "whole_image": {
+      "emits_box": 7,
+      "locatable_after_input_and_output_area_guard": 0,
+      "passes_iou_alone": 0,
+      "passes_output_area_and_iou": 0,
+      "passes_input_output_area_and_iou": 0
+    },
+    "outside_history_box": {
+      "emits_box": 5,
+      "locatable_after_input_and_output_area_guard": 0,
+      "passes_iou_alone": 0,
+      "passes_output_area_and_iou": 0,
+      "passes_input_output_area_and_iou": 0
+    },
+    "static_regions": {
+      "emits_box": 7,
+      "locatable_after_input_and_output_area_guard": 0,
+      "passes_iou_alone": 0,
+      "passes_output_area_and_iou": 0,
+      "passes_input_output_area_and_iou": 0
+    }
+  },
+  "prior_two_matched_labels": {
+    "n_pairs": 2,
+    "n_geometry_reference": 2,
+    "raw_hold": {
+      "emits_box": 2,
+      "locatable_after_input_and_output_area_guard": 0,
+      "passes_iou_alone": 1,
+      "passes_output_area_and_iou": 0,
+      "passes_input_output_area_and_iou": 0
+    },
+    "whole_image": {
+      "emits_box": 1,
+      "locatable_after_input_and_output_area_guard": 0,
+      "passes_iou_alone": 0,
+      "passes_output_area_and_iou": 0,
+      "passes_input_output_area_and_iou": 0
+    },
+    "outside_history_box": {
+      "emits_box": 0,
+      "locatable_after_input_and_output_area_guard": 0,
+      "passes_iou_alone": 0,
+      "passes_output_area_and_iou": 0,
+      "passes_input_output_area_and_iou": 0
+    },
+    "static_regions": {
+      "emits_box": 1,
+      "locatable_after_input_and_output_area_guard": 0,
+      "passes_iou_alone": 0,
+      "passes_output_area_and_iou": 0,
+      "passes_input_output_area_and_iou": 0
+    }
+  },
+  "prior_two_details": [
+    {
+      "case": "mobile_partial",
+      "anchor": 4026,
+      "target": 4038,
+      "reference_box": [
+        146,
+        28,
+        560,
+        384
+      ],
+      "raw_hold": {
+        "box": [
+          49.984,
+          30.247,
+          845.018,
+          388.689
+        ],
+        "iou": 0.5122482599285771,
+        "area_fraction": 0.6968250611991393,
+        "locatable_by_area_rule": false
+      },
+      "transforms": {
+        "whole_image": {
+          "registration": {
+            "source_keypoints": 1214,
+            "dest_keypoints": 1215,
+            "n_matches": 261,
+            "accepted": true,
+            "inliers": 178,
+            "inlier_fraction": 0.6819923371647509,
+            "source_x_span_fraction": 0.9361124634742737,
+            "source_y_span_fraction": 0.5871997475624084,
+            "source_hull_fraction": 0.5004784520087181,
+            "median_error_px": 1.173458456993103,
+            "scale": 1.0142907952414992,
+            "rotation_deg": -0.9884861317162461,
+            "matrix": [
+              [
+                1.0141398506303638,
+                0.017498019175211817,
+                -39.12468132613146
+              ],
+              [
+                -0.017498019175211817,
+                1.0141398506303638,
+                3.082049411898312
+              ]
+            ],
+            "reject": []
+          },
+          "projected": {
+            "box": [
+              12.095352172851562,
+              18.970596313476562,
+              824.64306640625,
+              396.3924560546875
+            ],
+            "iou": 0.48058965253738173,
+            "area_fraction": 0.7498857331632415,
+            "locatable_by_area_rule": false
+          },
+          "manual_anchor_projected": {
+            "box": [
+              152.21603393554688,
+              32.432159423828125,
+              558.610595703125,
+              376.038330078125
+            ],
+            "iou": 0.9474548061098127,
+            "area_fraction": 0.34145070213147655,
+            "locatable_by_area_rule": true
+          }
+        },
+        "outside_history_box": {
+          "registration": {
+            "source_keypoints": 106,
+            "dest_keypoints": 1215,
+            "n_matches": 9,
+            "accepted": false,
+            "reject": [
+              "insufficient_matches"
+            ]
+          }
+        },
+        "static_regions": {
+          "registration": {
+            "source_keypoints": 655,
+            "dest_keypoints": 1215,
+            "n_matches": 108,
+            "accepted": true,
+            "inliers": 84,
+            "inlier_fraction": 0.7777777777777778,
+            "source_x_span_fraction": 0.863795816898346,
+            "source_y_span_fraction": 0.42288264632225037,
+            "source_hull_fraction": 0.20840894520052766,
+            "median_error_px": 0.9493523836135864,
+            "scale": 1.0171164142364946,
+            "rotation_deg": -0.7297262061026113,
+            "matrix": [
+              [
+                1.0170339226952234,
+                0.012953771515306483,
+                -38.81866804431693
+              ],
+              [
+                -0.012953771515306483,
+                1.0170339226952234,
+                2.279140408495721
+              ]
+            ],
+            "reject": []
+          },
+          "projected": {
+            "box": [
+              12.4085693359375,
+              22.095195770263672,
+              825.6282958984375,
+              396.9415588378906
+            ],
+            "iou": 0.4834918220652752,
+            "area_fraction": 0.7453845287480516,
+            "locatable_by_area_rule": false
+          },
+          "manual_anchor_projected": {
+            "box": [
+              152.888916015625,
+              34.391414642333984,
+              558.91796875,
+              377.1634216308594
+            ],
+            "iou": 0.9443046280560409,
+            "area_fraction": 0.3403154178927316,
+            "locatable_by_area_rule": true
+          }
+        }
+      },
+      "manual_anchor_raw_hold": {
+        "box": [
+          188,
+          39,
+          583,
+          371
+        ],
+        "iou": 0.7966972003612437,
+        "area_fraction": 0.3206670579029734,
+        "locatable_by_area_rule": true
+      }
+    },
+    {
+      "case": "mobile_partial",
+      "anchor": 4086,
+      "target": 4098,
+      "reference_box": [
+        0,
+        104,
+        369,
+        409
+      ],
+      "raw_hold": {
+        "box": [
+          83.811,
+          68.173,
+          852.0,
+          480.0
+        ],
+        "iou": 0.25439225203055943,
+        "area_fraction": 0.7735743625366784,
+        "locatable_by_area_rule": false
+      },
+      "transforms": {
+        "whole_image": {
+          "registration": {
+            "source_keypoints": 971,
+            "dest_keypoints": 899,
+            "n_matches": 8,
+            "accepted": false,
+            "reject": [
+              "insufficient_matches"
+            ]
+          }
+        },
+        "outside_history_box": {
+          "registration": {
+            "source_keypoints": 253,
+            "dest_keypoints": 899,
+            "n_matches": 4,
+            "accepted": false,
+            "reject": [
+              "insufficient_matches"
+            ]
+          }
+        },
+        "static_regions": {
+          "registration": {
+            "source_keypoints": 379,
+            "dest_keypoints": 899,
+            "n_matches": 0,
+            "accepted": false,
+            "reject": [
+              "insufficient_matches"
+            ]
+          }
+        }
+      },
+      "manual_anchor_raw_hold": {
+        "box": [
+          203,
+          69,
+          617,
+          457
+        ],
+        "iou": 0.2275025050888127,
+        "area_fraction": 0.3927816901408451,
+        "locatable_by_area_rule": true
+      }
+    }
+  ],
+  "default_natural_mobile_partial": [
+    {
+      "case": "mobile_partial",
+      "anchor": 3996,
+      "target": 4002,
+      "reference_box": [
+        247,
+        47,
+        629,
+        368
+      ],
+      "raw_hold": {
+        "box": [
+          0.0,
+          38.13957977294922,
+          852.0,
+          471.855712890625
+        ],
+        "iou": 0.3318357889449747,
+        "area_fraction": 0.9035752773284912,
+        "locatable_by_area_rule": false
+      },
+      "transforms": {
+        "whole_image": {
+          "registration": {
+            "source_keypoints": 1222,
+            "dest_keypoints": 1223,
+            "n_matches": 611,
+            "accepted": true,
+            "inliers": 558,
+            "inlier_fraction": 0.9132569558101473,
+            "source_x_span_fraction": 0.9745672345161438,
+            "source_y_span_fraction": 0.8021858334541321,
+            "source_hull_fraction": 0.6608967148736079,
+            "median_error_px": 0.59300297498703,
+            "scale": 0.9904514199213821,
+            "rotation_deg": 0.20895433760909238,
+            "matrix": [
+              [
+                0.9904448333376226,
+                -0.003612110060761404,
+                7.517341331608774
+              ],
+              [
+                0.003612110060761404,
+                0.9904448333376226,
+                1.637859664955896
+              ]
+            ],
+            "reject": []
+          },
+          "projected": {
+            "box": [
+              5.812946319580078,
+              39.41300964355469,
+              851.2385864257812,
+              472.0624084472656
+            ],
+            "iou": 0.3352408057056257,
+            "area_fraction": 0.8943977282012676,
+            "locatable_by_area_rule": false
+          }
+        },
+        "outside_history_box": {
+          "registration": {
+            "source_keypoints": 21,
+            "dest_keypoints": 1223,
+            "n_matches": 15,
+            "accepted": false,
+            "inliers": 15,
+            "inlier_fraction": 1.0,
+            "source_x_span_fraction": 0.6544044017791748,
+            "source_y_span_fraction": 0.027846865355968475,
+            "source_hull_fraction": 0.011380755083791348,
+            "median_error_px": 0.6420938372612,
+            "scale": 0.9940862404515994,
+            "rotation_deg": 0.11541891456014265,
+            "matrix": [
+              [
+                0.9940842234667931,
+                -0.002002525809540463,
+                5.185179687556407
+              ],
+              [
+                0.002002525809540463,
+                0.9940842234667931,
+                0.9726062926642954
+              ]
+            ],
+            "reject": [
+              "min_source_y_span_fraction"
+            ]
+          }
+        },
+        "static_regions": {
+          "registration": {
+            "source_keypoints": 378,
+            "dest_keypoints": 1223,
+            "n_matches": 181,
+            "accepted": true,
+            "inliers": 145,
+            "inlier_fraction": 0.8011049723756906,
+            "source_x_span_fraction": 0.28421705961227417,
+            "source_y_span_fraction": 0.45995765924453735,
+            "source_hull_fraction": 0.07648996117846524,
+            "median_error_px": 0.26333799958229065,
+            "scale": 0.9943545183750344,
+            "rotation_deg": -0.24592901510789858,
+            "matrix": [
+              [
+                0.9943453585987791,
+                0.004268025997112868,
+                5.304161607903671
+              ],
+              [
+                -0.004268025997112868,
+                0.9943453585987791,
+                1.752706527973918
+              ]
+            ],
+            "reject": []
+          },
+          "projected": {
+            "box": [
+              5.466942310333252,
+              36.04026794433594,
+              852.0,
+              470.94024658203125
+            ],
+            "iou": 0.333069669968469,
+            "area_fraction": 0.900227916435199,
+            "locatable_by_area_rule": false
+          }
+        }
+      }
+    },
+    {
+      "case": "mobile_partial",
+      "anchor": 3996,
+      "target": 4008,
+      "reference_box": [
+        232,
+        44,
+        624,
+        374
+      ],
+      "raw_hold": {
+        "box": [
+          0.0,
+          38.13957977294922,
+          852.0,
+          471.855712890625
+        ],
+        "iou": 0.35006995203080954,
+        "area_fraction": 0.9035752773284912,
+        "locatable_by_area_rule": false
+      },
+      "transforms": {
+        "whole_image": {
+          "registration": {
+            "source_keypoints": 1222,
+            "dest_keypoints": 1225,
+            "n_matches": 493,
+            "accepted": true,
+            "inliers": 482,
+            "inlier_fraction": 0.9776876267748479,
+            "source_x_span_fraction": 0.983201801776886,
+            "source_y_span_fraction": 0.8021858334541321,
+            "source_hull_fraction": 0.6947011365191713,
+            "median_error_px": 0.7480098009109497,
+            "scale": 0.9920922866037772,
+            "rotation_deg": 0.14875863202258618,
+            "matrix": [
+              [
+                0.9920889427989491,
+                -0.0025757940086144067,
+                0.37769536841919366
+              ],
+              [
+                0.0025757940086144067,
+                0.9920889427989491,
+                -0.26902528975738504
+              ]
+            ],
+            "reject": []
+          },
+          "projected": {
+            "box": [
+              0.0,
+              37.56882858276367,
+              845.5391845703125,
+              470.04840087890625
+            ],
+            "iou": 0.3537534379679532,
+            "area_fraction": 0.8941667275591694,
+            "locatable_by_area_rule": false
+          }
+        },
+        "outside_history_box": {
+          "registration": {
+            "source_keypoints": 21,
+            "dest_keypoints": 1225,
+            "n_matches": 14,
+            "accepted": false,
+            "inliers": 14,
+            "inlier_fraction": 1.0,
+            "source_x_span_fraction": 0.6544044017791748,
+            "source_y_span_fraction": 0.027846865355968475,
+            "source_hull_fraction": 0.011380755083791348,
+            "median_error_px": 0.4928913414478302,
+            "scale": 0.9939914566170265,
+            "rotation_deg": 0.15821022419798902,
+            "matrix": [
+              [
+                0.9939876671667994,
+                -0.002744694507961987,
+                0.24532112798349598
+              ],
+              [
+                0.002744694507961987,
+                0.9939876671667994,
+                -1.1058356081847862
+              ]
+            ],
+            "reject": [
+              "min_source_y_span_fraction"
+            ]
+          }
+        },
+        "static_regions": {
+          "registration": {
+            "source_keypoints": 378,
+            "dest_keypoints": 1225,
+            "n_matches": 132,
+            "accepted": true,
+            "inliers": 127,
+            "inlier_fraction": 0.9621212121212122,
+            "source_x_span_fraction": 0.927257239818573,
+            "source_y_span_fraction": 0.481560617685318,
+            "source_hull_fraction": 0.26544722924698194,
+            "median_error_px": 0.5404731035232544,
+            "scale": 0.9939749863715263,
+            "rotation_deg": 0.14948782247333825,
+            "matrix": [
+              [
+                0.9939716032968828,
+                -0.002593332161499375,
+                -0.29783385469767276
+              ],
+              [
+                0.002593332161499375,
+                0.9939716032968828,
+                -0.6672487940924071
+              ]
+            ],
+            "reject": []
+          },
+          "projected": {
+            "box": [
+              0.0,
+              37.24241256713867,
+              846.4669799804688,
+              470.553466796875
+            ],
+            "iou": 0.3526876214124569,
+            "area_fraction": 0.8968688856269513,
+            "locatable_by_area_rule": false
+          }
+        }
+      }
+    },
+    {
+      "case": "mobile_partial",
+      "anchor": 3996,
+      "target": 4014,
+      "reference_box": [
+        218,
+        46,
+        601,
+        378
+      ],
+      "raw_hold": {
+        "box": [
+          0.0,
+          38.13957977294922,
+          852.0,
+          471.855712890625
+        ],
+        "iou": 0.34410555674419924,
+        "area_fraction": 0.9035752773284912,
+        "locatable_by_area_rule": false
+      },
+      "transforms": {
+        "whole_image": {
+          "registration": {
+            "source_keypoints": 1222,
+            "dest_keypoints": 1221,
+            "n_matches": 336,
+            "accepted": true,
+            "inliers": 267,
+            "inlier_fraction": 0.7946428571428571,
+            "source_x_span_fraction": 0.9599811434745789,
+            "source_y_span_fraction": 0.5910350680351257,
+            "source_hull_fraction": 0.41507644412365713,
+            "median_error_px": 1.2144191265106201,
+            "scale": 1.0027956912253386,
+            "rotation_deg": -0.035104781102998237,
+            "matrix": [
+              [
+                1.0027955030036246,
+                0.0006144068782756224,
+                -19.555877438322536
+              ],
+              [
+                -0.0006144068782756224,
+                1.0027955030036246,
+                -3.3127844719377246
+              ]
+            ],
+            "reject": []
+          },
+          "projected": {
+            "box": [
+              0.0,
+              34.409934997558594,
+              835.11572265625,
+              469.86199951171875
+            ],
+            "iou": 0.34966313220594847,
+            "area_fraction": 0.8892137752809538,
+            "locatable_by_area_rule": false
+          }
+        },
+        "outside_history_box": {
+          "registration": {
+            "source_keypoints": 21,
+            "dest_keypoints": 1221,
+            "n_matches": 12,
+            "accepted": false,
+            "inliers": 11,
+            "inlier_fraction": 0.9166666666666666,
+            "source_x_span_fraction": 0.5087620615959167,
+            "source_y_span_fraction": 0.01812339574098587,
+            "source_hull_fraction": 0.0047410444140437045,
+            "median_error_px": 0.44669264554977417,
+            "scale": 0.9958000848426888,
+            "rotation_deg": 0.3602901403986634,
+            "matrix": [
+              [
+                0.995780396905172,
+                -0.006261797831642158,
+                -12.132144200165818
+              ],
+              [
+                0.006261797831642158,
+                0.995780396905172,
+                -7.858083348847222
+              ]
+            ],
+            "reject": [
+              "min_inliers",
+              "min_source_y_span_fraction",
+              "min_source_hull_fraction"
+            ]
+          }
+        },
+        "static_regions": {
+          "registration": {
+            "source_keypoints": 378,
+            "dest_keypoints": 1221,
+            "n_matches": 95,
+            "accepted": true,
+            "inliers": 78,
+            "inlier_fraction": 0.8210526315789474,
+            "source_x_span_fraction": 0.9169808030128479,
+            "source_y_span_fraction": 0.48577913641929626,
+            "source_hull_fraction": 0.2594255927477138,
+            "median_error_px": 0.8821818232536316,
+            "scale": 1.0048917835785796,
+            "rotation_deg": 0.037517887057760824,
+            "matrix": [
+              [
+                1.0048915681413466,
+                -0.0006580138025474402,
+                -19.927758825085117
+              ],
+              [
+                0.0006580138025474402,
+                1.0048915681413466,
+                -3.87661266912435
+              ]
+            ],
+            "reject": []
+          },
+          "projected": {
+            "box": [
+              0.0,
+              34.449527740478516,
+              836.2147216796875,
+              470.8478088378906
+            ],
+            "iou": 0.3484464283524072,
+            "area_fraction": 0.8923187284070973,
+            "locatable_by_area_rule": false
+          }
+        }
+      }
+    },
+    {
+      "case": "mobile_partial",
+      "anchor": 4038,
+      "target": 4044,
+      "reference_box": [
+        53,
+        46,
+        458,
+        410
+      ],
+      "raw_hold": {
+        "box": [
+          71.759765625,
+          15.887914657592773,
+          850.02099609375,
+          470.8525695800781
+        ],
+        "iou": 0.3895472045659251,
+        "area_fraction": 0.8658092531293126,
+        "locatable_by_area_rule": false
+      },
+      "transforms": {
+        "whole_image": {
+          "registration": {
+            "source_keypoints": 1215,
+            "dest_keypoints": 868,
+            "n_matches": 33,
+            "accepted": false,
+            "inliers": 15,
+            "inlier_fraction": 0.45454545454545453,
+            "source_x_span_fraction": 0.7591442465782166,
+            "source_y_span_fraction": 0.24174214899539948,
+            "source_hull_fraction": 0.08449799119251777,
+            "median_error_px": 1.5249111652374268,
+            "scale": 1.067450388630909,
+            "rotation_deg": -3.7820970104566136,
+            "matrix": [
+              [
+                1.065125618242959,
+                0.07041128851848492,
+                -120.20051502978113
+              ],
+              [
+                -0.07041128851848492,
+                1.065125618242959,
+                44.52341770965118
+              ]
+            ],
+            "reject": [
+              "min_inlier_fraction"
+            ]
+          }
+        },
+        "outside_history_box": {
+          "registration": {
+            "source_keypoints": 279,
+            "dest_keypoints": 868,
+            "n_matches": 1,
+            "accepted": false,
+            "reject": [
+              "insufficient_matches"
+            ]
+          }
+        },
+        "static_regions": {
+          "registration": {
+            "source_keypoints": 641,
+            "dest_keypoints": 868,
+            "n_matches": 16,
+            "accepted": false,
+            "inliers": 12,
+            "inlier_fraction": 0.75,
+            "source_x_span_fraction": 0.07074081897735596,
+            "source_y_span_fraction": 0.09030064195394516,
+            "source_hull_fraction": 0.0031556184776431358,
+            "median_error_px": 0.9009009599685669,
+            "scale": 0.9611333479703015,
+            "rotation_deg": -3.8978006573803667,
+            "matrix": [
+              [
+                0.9589101397736455,
+                0.06533495557424239,
+                -41.49454321047028
+              ],
+              [
+                -0.06533495557424239,
+                0.9589101397736455,
+                46.15988961601844
+              ]
+            ],
+            "reject": [
+              "min_source_x_span_fraction",
+              "min_source_y_span_fraction",
+              "min_source_hull_fraction"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "case": "mobile_partial",
+      "anchor": 4050,
+      "target": 4056,
+      "reference_box": [
+        12,
+        91,
+        406,
+        425
+      ],
+      "raw_hold": {
+        "box": [
+          0.0,
+          46.68753433227539,
+          741.75732421875,
+          464.59967041015625
+        ],
+        "iou": 0.42451775826032767,
+        "area_fraction": 0.75799439508918,
+        "locatable_by_area_rule": false
+      },
+      "transforms": {
+        "whole_image": {
+          "registration": {
+            "source_keypoints": 908,
+            "dest_keypoints": 898,
+            "n_matches": 229,
+            "accepted": true,
+            "inliers": 132,
+            "inlier_fraction": 0.5764192139737991,
+            "source_x_span_fraction": 0.6739093065261841,
+            "source_y_span_fraction": 0.6139705181121826,
+            "source_hull_fraction": 0.22742456385220822,
+            "median_error_px": 0.9051865339279175,
+            "scale": 1.012808488939881,
+            "rotation_deg": 0.3038163313098001,
+            "matrix": [
+              [
+                1.0127942501433198,
+                -0.005370488368424224,
+                12.079207124155756
+              ],
+              [
+                0.005370488368424224,
+                1.0127942501433198,
+                9.482582289585444
+              ]
+            ],
+            "reject": []
+          },
+          "projected": {
+            "box": [
+              9.58407974243164,
+              56.76744842529297,
+              763.0760498046875,
+              480.0
+            ],
+            "iou": 0.41265299121343474,
+            "area_fraction": 0.7797885589800991,
+            "locatable_by_area_rule": false
+          }
+        },
+        "outside_history_box": {
+          "registration": {
+            "source_keypoints": 150,
+            "dest_keypoints": 898,
+            "n_matches": 43,
+            "accepted": true,
+            "inliers": 36,
+            "inlier_fraction": 0.8372093023255814,
+            "source_x_span_fraction": 0.43659499287605286,
+            "source_y_span_fraction": 0.4642098546028137,
+            "source_hull_fraction": 0.09859710703494126,
+            "median_error_px": 1.246724247932434,
+            "scale": 0.9983652505985408,
+            "rotation_deg": -0.63091967697028,
+            "matrix": [
+              [
+                0.998304722371622,
+                0.010993402257972396,
+                8.090448395871135
+              ],
+              [
+                -0.010993402257972396,
+                0.998304722371622,
+                16.19492595011321
+              ]
+            ],
+            "reject": []
+          },
+          "projected": {
+            "box": [
+              8.603703498840332,
+              54.64887237548828,
+              753.6978149414062,
+              480.0
+            ],
+            "iou": 0.41522545438805697,
+            "area_fraction": 0.7749575031506236,
+            "locatable_by_area_rule": false
+          }
+        },
+        "static_regions": {
+          "registration": {
+            "source_keypoints": 284,
+            "dest_keypoints": 898,
+            "n_matches": 104,
+            "accepted": true,
+            "inliers": 75,
+            "inlier_fraction": 0.7211538461538461,
+            "source_x_span_fraction": 0.929932713508606,
+            "source_y_span_fraction": 0.3840506970882416,
+            "source_hull_fraction": 0.1839609169263265,
+            "median_error_px": 0.8217847943305969,
+            "scale": 0.9955980603627197,
+            "rotation_deg": -0.23838199959479528,
+            "matrix": [
+              [
+                0.9955894433829829,
+                0.0041422243266002945,
+                11.258478440749254
+              ],
+              [
+                -0.0041422243266002945,
+                0.9955894433829829,
+                11.510909783039207
+              ]
+            ],
+            "reject": []
+          },
+          "projected": {
+            "box": [
+              11.451868057250977,
+              54.92000198364258,
+              751.6687622070312,
+              474.06146240234375
+            ],
+            "iou": 0.42415351801657253,
+            "area_fraction": 0.7586453199347957,
+            "locatable_by_area_rule": false
+          }
+        }
+      }
+    },
+    {
+      "case": "mobile_partial",
+      "anchor": 4050,
+      "target": 4062,
+      "reference_box": [
+        85,
+        89,
+        475,
+        450
+      ],
+      "raw_hold": {
+        "box": [
+          0.0,
+          46.68753433227539,
+          741.75732421875,
+          464.59967041015625
+        ],
+        "iou": 0.454176838091367,
+        "area_fraction": 0.75799439508918,
+        "locatable_by_area_rule": false
+      },
+      "transforms": {
+        "whole_image": {
+          "registration": {
+            "source_keypoints": 908,
+            "dest_keypoints": 924,
+            "n_matches": 50,
+            "accepted": false,
+            "inliers": 17,
+            "inlier_fraction": 0.34,
+            "source_x_span_fraction": 0.191155806183815,
+            "source_y_span_fraction": 0.11461559683084488,
+            "source_hull_fraction": 0.015772556205770477,
+            "median_error_px": 1.0289802551269531,
+            "scale": 0.9274112066703167,
+            "rotation_deg": 1.389633732246841,
+            "matrix": [
+              [
+                0.9271384493059627,
+                -0.022490933200465392,
+                114.99769569720702
+              ],
+              [
+                0.022490933200465392,
+                0.9271384493059627,
+                14.476437590011127
+              ]
+            ],
+            "reject": [
+              "min_inlier_fraction",
+              "min_source_x_span_fraction",
+              "min_source_y_span_fraction"
+            ]
+          }
+        },
+        "outside_history_box": {
+          "registration": {
+            "source_keypoints": 150,
+            "dest_keypoints": 924,
+            "n_matches": 15,
+            "accepted": false,
+            "inliers": 7,
+            "inlier_fraction": 0.4666666666666667,
+            "source_x_span_fraction": 0.35739415884017944,
+            "source_y_span_fraction": 0.15546412765979767,
+            "source_hull_fraction": 0.026390058724198685,
+            "median_error_px": 0.6291239857673645,
+            "scale": 1.0353270943487822,
+            "rotation_deg": 1.781906209272908,
+            "matrix": [
+              [
+                1.0348264411487427,
+                -0.032193617257463024,
+                32.46951384968368
+              ],
+              [
+                0.032193617257463024,
+                1.0348264411487427,
+                2.0173885947662673
+              ]
+            ],
+            "reject": [
+              "min_inliers",
+              "min_inlier_fraction"
+            ]
+          }
+        },
+        "static_regions": {
+          "registration": {
+            "source_keypoints": 284,
+            "dest_keypoints": 924,
+            "n_matches": 31,
+            "accepted": true,
+            "inliers": 18,
+            "inlier_fraction": 0.5806451612903226,
+            "source_x_span_fraction": 0.7866860032081604,
+            "source_y_span_fraction": 0.3280494511127472,
+            "source_hull_fraction": 0.06888415384519912,
+            "median_error_px": 1.285623550415039,
+            "scale": 0.9283470047201146,
+            "rotation_deg": 1.1032999575881763,
+            "matrix": [
+              [
+                0.9281748936268881,
+                -0.017875346528761004,
+                114.03696828654996
+              ],
+              [
+                0.017875346528761004,
+                0.9281748936268881,
+                17.380305623773452
+              ]
+            ],
+            "reject": []
+          },
+          "projected": {
+            "box": [
+              105.73209381103516,
+              60.71450424194336,
+              801.6829833984375,
+              461.8692321777344
+            ],
+            "iou": 0.4650173230329779,
+            "area_fraction": 0.6826682065950366,
+            "locatable_by_area_rule": false
+          }
+        }
+      }
+    },
+    {
+      "case": "mobile_partial",
+      "anchor": 4050,
+      "target": 4068,
+      "reference_box": [
+        173,
+        89,
+        571,
+        437
+      ],
+      "raw_hold": {
+        "box": [
+          0.0,
+          46.68753433227539,
+          741.75732421875,
+          464.59967041015625
+        ],
+        "iou": 0.44680239209465655,
+        "area_fraction": 0.75799439508918,
+        "locatable_by_area_rule": false
+      },
+      "transforms": {
+        "whole_image": {
+          "registration": {
+            "source_keypoints": 908,
+            "dest_keypoints": 964,
+            "n_matches": 27,
+            "accepted": false,
+            "inliers": 9,
+            "inlier_fraction": 0.3333333333333333,
+            "source_x_span_fraction": 0.11221943795681,
+            "source_y_span_fraction": 0.018330371007323265,
+            "source_hull_fraction": 0.0013533423634936321,
+            "median_error_px": 0.05176565423607826,
+            "scale": 0.9983892370105533,
+            "rotation_deg": -0.03667188406649805,
+            "matrix": [
+              [
+                0.9983890325116133,
+                0.0006390141152498587,
+                0.10336885901451884
+              ],
+              [
+                -0.0006390141152498587,
+                0.9983890325116133,
+                0.07851009794329628
+              ]
+            ],
+            "reject": [
+              "min_inliers",
+              "min_inlier_fraction",
+              "min_source_x_span_fraction",
+              "min_source_y_span_fraction",
+              "min_source_hull_fraction"
+            ]
+          }
+        },
+        "outside_history_box": {
+          "registration": {
+            "source_keypoints": 150,
+            "dest_keypoints": 964,
+            "n_matches": 7,
+            "accepted": false,
+            "reject": [
+              "insufficient_matches"
+            ]
+          }
+        },
+        "static_regions": {
+          "registration": {
+            "source_keypoints": 284,
+            "dest_keypoints": 964,
+            "n_matches": 15,
+            "accepted": false,
+            "inliers": 7,
+            "inlier_fraction": 0.4666666666666667,
+            "source_x_span_fraction": 0.55714350938797,
+            "source_y_span_fraction": 0.0629403293132782,
+            "source_hull_fraction": 0.017772371910294075,
+            "median_error_px": 0.965246319770813,
+            "scale": 1.0900923365626172,
+            "rotation_deg": 6.966468080792458,
+            "matrix": [
+              [
+                1.0820445170646407,
+                -0.13221560166219032,
+                81.31596862064593
+              ],
+              [
+                0.13221560166219032,
+                1.0820445170646407,
+                -46.7252833476079
+              ]
+            ],
+            "reject": [
+              "min_inliers",
+              "min_inlier_fraction",
+              "min_source_y_span_fraction"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "case": "mobile_partial",
+      "anchor": 4050,
+      "target": 4074,
+      "reference_box": [
+        219,
+        75,
+        628,
+        441
+      ],
+      "raw_hold": {
+        "box": [
+          0.0,
+          46.68753433227539,
+          741.75732421875,
+          464.59967041015625
+        ],
+        "iou": 0.4829004020260607,
+        "area_fraction": 0.75799439508918,
+        "locatable_by_area_rule": false
+      },
+      "transforms": {
+        "whole_image": {
+          "registration": {
+            "source_keypoints": 908,
+            "dest_keypoints": 955,
+            "n_matches": 25,
+            "accepted": false,
+            "inliers": 8,
+            "inlier_fraction": 0.32,
+            "source_x_span_fraction": 0.11221943795681,
+            "source_y_span_fraction": 0.011596660129725933,
+            "source_hull_fraction": 0.0005190287799586225,
+            "median_error_px": 0.13530579209327698,
+            "scale": 0.9995287710948072,
+            "rotation_deg": -5.7598374041249965e-05,
+            "matrix": [
+              [
+                0.9995287710943022,
+                1.004807553222218e-06,
+                0.008115576304968793
+              ],
+              [
+                -1.004807553222218e-06,
+                0.9995287710943022,
+                0.005966641049286256
+              ]
+            ],
+            "reject": [
+              "min_inliers",
+              "min_inlier_fraction",
+              "min_source_x_span_fraction",
+              "min_source_y_span_fraction",
+              "min_source_hull_fraction"
+            ]
+          }
+        },
+        "outside_history_box": {
+          "registration": {
+            "source_keypoints": 150,
+            "dest_keypoints": 955,
+            "n_matches": 8,
+            "accepted": false,
+            "reject": [
+              "insufficient_matches"
+            ]
+          }
+        },
+        "static_regions": {
+          "registration": {
+            "source_keypoints": 284,
+            "dest_keypoints": 955,
+            "n_matches": 12,
+            "accepted": false,
+            "inliers": 5,
+            "inlier_fraction": 0.4166666666666667,
+            "source_x_span_fraction": 0.4637078642845154,
+            "source_y_span_fraction": 0.04515600576996803,
+            "source_hull_fraction": 0.01012895585599647,
+            "median_error_px": 1.6535547971725464,
+            "scale": 1.1341678419791914,
+            "rotation_deg": 6.837984417231905,
+            "matrix": [
+              [
+                1.1261002720513644,
+                -0.13503655455312527,
+                79.30329432084933
+              ],
+              [
+                0.13503655455312527,
+                1.1261002720513644,
+                -42.413113309369
+              ]
+            ],
+            "reject": [
+              "min_inliers",
+              "min_inlier_fraction",
+              "min_source_y_span_fraction"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "case": "mobile_partial",
+      "anchor": 4050,
+      "target": 4080,
+      "reference_box": [
+        231,
+        65,
+        641,
+        441
+      ],
+      "raw_hold": {
+        "box": [
+          0.0,
+          46.68753433227539,
+          741.75732421875,
+          464.59967041015625
+        ],
+        "iou": 0.4973073468297829,
+        "area_fraction": 0.75799439508918,
+        "locatable_by_area_rule": false
+      },
+      "transforms": {
+        "whole_image": {
+          "registration": {
+            "source_keypoints": 908,
+            "dest_keypoints": 961,
+            "n_matches": 20,
+            "accepted": false,
+            "inliers": 9,
+            "inlier_fraction": 0.45,
+            "source_x_span_fraction": 0.10085868090391159,
+            "source_y_span_fraction": 0.012726906687021255,
+            "source_hull_fraction": 0.0005773558104836554,
+            "median_error_px": 0.1259452849626541,
+            "scale": 1.0009509082268537,
+            "rotation_deg": -0.0027732678759155825,
+            "matrix": [
+              [
+                1.0009509070543312,
+                4.844868193889102e-05,
+                -0.028418207659781286
+              ],
+              [
+                -4.844868193889102e-05,
+                1.0009509070543312,
+                0.013554082014119371
+              ]
+            ],
+            "reject": [
+              "min_inliers",
+              "min_inlier_fraction",
+              "min_source_x_span_fraction",
+              "min_source_y_span_fraction",
+              "min_source_hull_fraction"
+            ]
+          }
+        },
+        "outside_history_box": {
+          "registration": {
+            "source_keypoints": 150,
+            "dest_keypoints": 961,
+            "n_matches": 6,
+            "accepted": false,
+            "reject": [
+              "insufficient_matches"
+            ]
+          }
+        },
+        "static_regions": {
+          "registration": {
+            "source_keypoints": 284,
+            "dest_keypoints": 961,
+            "n_matches": 9,
+            "accepted": false,
+            "reject": [
+              "insufficient_matches"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "case": "mobile_partial",
+      "anchor": 4098,
+      "target": 4104,
+      "reference_box": [
+        0,
+        145,
+        301,
+        424
+      ],
+      "raw_hold": {
+        "box": [
+          0.0,
+          107.65441131591797,
+          777.9014892578125,
+          480.0
+        ],
+        "iou": 0.2899344911930851,
+        "area_fraction": 0.7082555456668729,
+        "locatable_by_area_rule": false
+      },
+      "transforms": {
+        "whole_image": {
+          "registration": {
+            "source_keypoints": 899,
+            "dest_keypoints": 920,
+            "n_matches": 86,
+            "accepted": false,
+            "inliers": 21,
+            "inlier_fraction": 0.2441860465116279,
+            "source_x_span_fraction": 0.7371484041213989,
+            "source_y_span_fraction": 0.14722581207752228,
+            "source_hull_fraction": 0.05908829703983543,
+            "median_error_px": 1.1874202489852905,
+            "scale": 0.986523805165886,
+            "rotation_deg": -5.343208211877138,
+            "matrix": [
+              [
+                0.9822371185533038,
+                0.09186653958369285,
+                -26.053892170221726
+              ],
+              [
+                -0.09186653958369285,
+                0.9822371185533038,
+                50.77033677797557
+              ]
+            ],
+            "reject": [
+              "min_inlier_fraction"
+            ]
+          }
+        },
+        "outside_history_box": {
+          "registration": {
+            "source_keypoints": 361,
+            "dest_keypoints": 920,
+            "n_matches": 48,
+            "accepted": false,
+            "inliers": 22,
+            "inlier_fraction": 0.4583333333333333,
+            "source_x_span_fraction": 0.7371484041213989,
+            "source_y_span_fraction": 0.14722581207752228,
+            "source_hull_fraction": 0.05908829703983543,
+            "median_error_px": 1.1583774089813232,
+            "scale": 0.985889563139809,
+            "rotation_deg": -5.354199304313544,
+            "matrix": [
+              [
+                0.9815880029051042,
+                0.09199577849430175,
+                -25.55495695411531
+              ],
+              [
+                -0.09199577849430175,
+                0.9815880029051042,
+                50.8996076574388
+              ]
+            ],
+            "reject": [
+              "min_inlier_fraction"
+            ]
+          }
+        },
+        "static_regions": {
+          "registration": {
+            "source_keypoints": 216,
+            "dest_keypoints": 920,
+            "n_matches": 26,
+            "accepted": false,
+            "inliers": 16,
+            "inlier_fraction": 0.6153846153846154,
+            "source_x_span_fraction": 0.2100815773010254,
+            "source_y_span_fraction": 0.07792328298091888,
+            "source_hull_fraction": 0.010412775336934998,
+            "median_error_px": 1.0973730087280273,
+            "scale": 1.0969197434768485,
+            "rotation_deg": -6.225088851905205,
+            "matrix": [
+              [
+                1.090451841302124,
+                0.11894412734608827,
+                -110.46465273303232
+              ],
+              [
+                -0.11894412734608827,
+                1.090451841302124,
+                66.71680829881802
+              ]
+            ],
+            "reject": [
+              "min_source_y_span_fraction"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "case": "mobile_partial",
+      "anchor": 4098,
+      "target": 4110,
+      "reference_box": [
+        0,
+        169,
+        285,
+        445
+      ],
+      "raw_hold": {
+        "box": [
+          0.0,
+          107.65441131591797,
+          777.9014892578125,
+          480.0
+        ],
+        "iou": 0.2715708341043365,
+        "area_fraction": 0.7082555456668729,
+        "locatable_by_area_rule": false
+      },
+      "transforms": {
+        "whole_image": {
+          "registration": {
+            "source_keypoints": 899,
+            "dest_keypoints": 926,
+            "n_matches": 60,
+            "accepted": false,
+            "inliers": 11,
+            "inlier_fraction": 0.18333333333333332,
+            "source_x_span_fraction": 0.2105722874403,
+            "source_y_span_fraction": 0.07792328298091888,
+            "source_hull_fraction": 0.009650947566671009,
+            "median_error_px": 1.229370355606079,
+            "scale": 1.1398472493612486,
+            "rotation_deg": -8.511666433056147,
+            "matrix": [
+              [
+                1.1272926825228575,
+                0.16870969090963447,
+                -139.42640705844377
+              ],
+              [
+                -0.16870969090963447,
+                1.1272926825228575,
+                94.96280322905291
+              ]
+            ],
+            "reject": [
+              "min_inliers",
+              "min_inlier_fraction",
+              "min_source_y_span_fraction",
+              "min_source_hull_fraction"
+            ]
+          }
+        },
+        "outside_history_box": {
+          "registration": {
+            "source_keypoints": 361,
+            "dest_keypoints": 926,
+            "n_matches": 40,
+            "accepted": false,
+            "inliers": 13,
+            "inlier_fraction": 0.325,
+            "source_x_span_fraction": 0.4072166085243225,
+            "source_y_span_fraction": 0.12478838115930557,
+            "source_hull_fraction": 0.026406855834701815,
+            "median_error_px": 1.080897569656372,
+            "scale": 1.0234745403286505,
+            "rotation_deg": -8.014061152814481,
+            "matrix": [
+              [
+                1.0134791692195462,
+                0.14268885120779748,
+                -68.69437400194255
+              ],
+              [
+                -0.14268885120779748,
+                1.0134791692195462,
+                83.81552815407163
+              ]
+            ],
+            "reject": [
+              "min_inlier_fraction",
+              "min_source_y_span_fraction"
+            ]
+          }
+        },
+        "static_regions": {
+          "registration": {
+            "source_keypoints": 216,
+            "dest_keypoints": 926,
+            "n_matches": 24,
+            "accepted": false,
+            "inliers": 10,
+            "inlier_fraction": 0.4166666666666667,
+            "source_x_span_fraction": 0.2105722874403,
+            "source_y_span_fraction": 0.06753069907426834,
+            "source_hull_fraction": 0.008730858622855206,
+            "median_error_px": 1.254875659942627,
+            "scale": 1.1425737773013247,
+            "rotation_deg": -8.48548502724973,
+            "matrix": [
+              [
+                1.1300663384072656,
+                0.16859687830862288,
+                -141.53465976644975
+              ],
+              [
+                -0.16859687830862288,
+                1.1300663384072656,
+                94.70275755801192
+              ]
+            ],
+            "reject": [
+              "min_inliers",
+              "min_inlier_fraction",
+              "min_source_y_span_fraction",
+              "min_source_hull_fraction"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "case": "mobile_partial",
+      "anchor": 4098,
+      "target": 4116,
+      "reference_box": [
+        0,
+        151,
+        307,
+        437
+      ],
+      "raw_hold": {
+        "box": [
+          0.0,
+          107.65441131591797,
+          777.9014892578125,
+          480.0
+        ],
+        "iou": 0.3031332618361169,
+        "area_fraction": 0.7082555456668729,
+        "locatable_by_area_rule": false
+      },
+      "transforms": {
+        "whole_image": {
+          "registration": {
+            "source_keypoints": 899,
+            "dest_keypoints": 1170,
+            "n_matches": 66,
+            "accepted": false,
+            "inliers": 21,
+            "inlier_fraction": 0.3181818181818182,
+            "source_x_span_fraction": 0.8566296100616455,
+            "source_y_span_fraction": 0.06554723531007767,
+            "source_hull_fraction": 0.038775978590844605,
+            "median_error_px": 0.9005638957023621,
+            "scale": 1.005072719093526,
+            "rotation_deg": -1.5350621456038165,
+            "matrix": [
+              [
+                1.0047120174090323,
+                0.02692457501848898,
+                -1.4705450653075747
+              ],
+              [
+                -0.02692457501848898,
+                1.0047120174090323,
+                2.078060151082577
+              ]
+            ],
+            "reject": [
+              "min_inlier_fraction",
+              "min_source_y_span_fraction"
+            ]
+          }
+        },
+        "outside_history_box": {
+          "registration": {
+            "source_keypoints": 361,
+            "dest_keypoints": 1170,
+            "n_matches": 52,
+            "accepted": false,
+            "inliers": 23,
+            "inlier_fraction": 0.4423076923076923,
+            "source_x_span_fraction": 0.8834437131881714,
+            "source_y_span_fraction": 0.07269100844860077,
+            "source_hull_fraction": 0.04197685801312648,
+            "median_error_px": 0.8758562803268433,
+            "scale": 1.005587447294037,
+            "rotation_deg": -1.5251477296261624,
+            "matrix": [
+              [
+                1.0052312072267244,
+                0.026764419904785914,
+                -1.5016165163766688
+              ],
+              [
+                -0.026764419904785914,
+                1.0052312072267244,
+                1.933449896800479
+              ]
+            ],
+            "reject": [
+              "min_inlier_fraction",
+              "min_source_y_span_fraction"
+            ]
+          }
+        },
+        "static_regions": {
+          "registration": {
+            "source_keypoints": 216,
+            "dest_keypoints": 1170,
+            "n_matches": 31,
+            "accepted": false,
+            "inliers": 14,
+            "inlier_fraction": 0.45161290322580644,
+            "source_x_span_fraction": 0.2105722874403,
+            "source_y_span_fraction": 0.07792328298091888,
+            "source_hull_fraction": 0.01272413093667811,
+            "median_error_px": 1.4394248723983765,
+            "scale": 1.1572659397330962,
+            "rotation_deg": -6.124428066376723,
+            "matrix": [
+              [
+                1.1506608999946415,
+                0.1234663860726792,
+                -117.3276481072647
+              ],
+              [
+                -0.1234663860726792,
+                1.1506608999946415,
+                69.8294713238778
+              ]
+            ],
+            "reject": [
+              "min_inlier_fraction",
+              "min_source_y_span_fraction"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "case": "mobile_partial",
+      "anchor": 4098,
+      "target": 4122,
+      "reference_box": [
+        40,
+        115,
+        382,
+        450
+      ],
+      "raw_hold": {
+        "box": [
+          0.0,
+          107.65441131591797,
+          777.9014892578125,
+          480.0
+        ],
+        "iou": 0.395548823586751,
+        "area_fraction": 0.7082555456668729,
+        "locatable_by_area_rule": false
+      },
+      "transforms": {
+        "whole_image": {
+          "registration": {
+            "source_keypoints": 899,
+            "dest_keypoints": 1188,
+            "n_matches": 55,
+            "accepted": false,
+            "inliers": 18,
+            "inlier_fraction": 0.32727272727272727,
+            "source_x_span_fraction": 0.8373806476593018,
+            "source_y_span_fraction": 0.2596360743045807,
+            "source_hull_fraction": 0.1415215125880561,
+            "median_error_px": 1.10302734375,
+            "scale": 1.096889561361028,
+            "rotation_deg": 1.0826110430718898,
+            "matrix": [
+              [
+                1.096693758232205,
+                -0.02072463455191331,
+                -3.7472497368856645
+              ],
+              [
+                0.02072463455191331,
+                1.096693758232205,
+                -4.316523165585865
+              ]
+            ],
+            "reject": [
+              "min_inlier_fraction"
+            ]
+          }
+        },
+        "outside_history_box": {
+          "registration": {
+            "source_keypoints": 361,
+            "dest_keypoints": 1188,
+            "n_matches": 34,
+            "accepted": false,
+            "inliers": 13,
+            "inlier_fraction": 0.38235294117647056,
+            "source_x_span_fraction": 0.5491241812705994,
+            "source_y_span_fraction": 0.1616658717393875,
+            "source_hull_fraction": 0.04824747566895166,
+            "median_error_px": 0.5845039486885071,
+            "scale": 1.0561220449665116,
+            "rotation_deg": 0.6706647829211948,
+            "matrix": [
+              [
+                1.056049693907483,
+                -0.012361952198492974,
+                27.121249359046313
+              ],
+              [
+                0.012361952198492974,
+                1.056049693907483,
+                2.828608468334429
+              ]
+            ],
+            "reject": [
+              "min_inlier_fraction"
+            ]
+          }
+        },
+        "static_regions": {
+          "registration": {
+            "source_keypoints": 216,
+            "dest_keypoints": 1188,
+            "n_matches": 17,
+            "accepted": false,
+            "inliers": 9,
+            "inlier_fraction": 0.5294117647058824,
+            "source_x_span_fraction": 0.8485521674156189,
+            "source_y_span_fraction": 0.3256227374076843,
+            "source_hull_fraction": 0.08395461959724156,
+            "median_error_px": 1.1597445011138916,
+            "scale": 1.0063905360541396,
+            "rotation_deg": 1.1936127072782146,
+            "matrix": [
+              [
+                1.0061721612923684,
+                -0.020964085946749908,
+                64.490458214451
+              ],
+              [
+                0.020964085946749908,
+                1.0061721612923684,
+                -2.282810333646356
+              ]
+            ],
+            "reject": [
+              "min_inliers",
+              "min_inlier_fraction"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "case": "mobile_partial",
+      "anchor": 4098,
+      "target": 4128,
+      "reference_box": [
+        129,
+        84,
+        514,
+        412
+      ],
+      "raw_hold": {
+        "box": [
+          0.0,
+          107.65441131591797,
+          777.9014892578125,
+          480.0
+        ],
+        "iou": 0.3922043084835437,
+        "area_fraction": 0.7082555456668729,
+        "locatable_by_area_rule": false
+      },
+      "transforms": {
+        "whole_image": {
+          "registration": {
+            "source_keypoints": 899,
+            "dest_keypoints": 1196,
+            "n_matches": 45,
+            "accepted": false,
+            "inliers": 10,
+            "inlier_fraction": 0.2222222222222222,
+            "source_x_span_fraction": 0.12325803190469742,
+            "source_y_span_fraction": 0.018394073471426964,
+            "source_hull_fraction": 0.0016193413395694661,
+            "median_error_px": 0.19634318351745605,
+            "scale": 1.0022184904142155,
+            "rotation_deg": 0.27106489577354087,
+            "matrix": [
+              [
+                1.002207274546035,
+                -0.004741452852985091,
+                -0.07476927780179506
+              ],
+              [
+                0.004741452852985091,
+                1.002207274546035,
+                -0.6004850200108444
+              ]
+            ],
+            "reject": [
+              "min_inliers",
+              "min_inlier_fraction",
+              "min_source_x_span_fraction",
+              "min_source_y_span_fraction",
+              "min_source_hull_fraction"
+            ]
+          }
+        },
+        "outside_history_box": {
+          "registration": {
+            "source_keypoints": 361,
+            "dest_keypoints": 1196,
+            "n_matches": 30,
+            "accepted": false,
+            "inliers": 11,
+            "inlier_fraction": 0.36666666666666664,
+            "source_x_span_fraction": 0.12325803190469742,
+            "source_y_span_fraction": 0.018394073471426964,
+            "source_hull_fraction": 0.0016193413395694661,
+            "median_error_px": 0.19205689430236816,
+            "scale": 1.0020834560727123,
+            "rotation_deg": 0.2792172110384112,
+            "matrix": [
+              [
+                1.0020715570267553,
+                -0.004883393554228255,
+                -0.05417399390018435
+              ],
+              [
+                0.004883393554228255,
+                1.0020715570267553,
+                -0.6117728056122853
+              ]
+            ],
+            "reject": [
+              "min_inliers",
+              "min_inlier_fraction",
+              "min_source_x_span_fraction",
+              "min_source_y_span_fraction",
+              "min_source_hull_fraction"
+            ]
+          }
+        },
+        "static_regions": {
+          "registration": {
+            "source_keypoints": 216,
+            "dest_keypoints": 1196,
+            "n_matches": 14,
+            "accepted": false,
+            "inliers": 9,
+            "inlier_fraction": 0.6428571428571429,
+            "source_x_span_fraction": 0.7241311073303223,
+            "source_y_span_fraction": 0.21467213332653046,
+            "source_hull_fraction": 0.03830849262778646,
+            "median_error_px": 0.8759658932685852,
+            "scale": 0.9862374062926459,
+            "rotation_deg": 8.384265673468171,
+            "matrix": [
+              [
+                0.9756969075872797,
+                -0.14380461082825166,
+                170.60326099426234
+              ],
+              [
+                0.14380461082825166,
+                0.9756969075872797,
+                -46.135039415304064
+              ]
+            ],
+            "reject": [
+              "min_inliers"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "default_held_summary": {
+    "n_pairs": 14,
+    "n_geometry_reference": 14,
+    "raw_hold": {
+      "emits_box": 14,
+      "locatable_after_input_and_output_area_guard": 0,
+      "passes_iou_alone": 0,
+      "passes_output_area_and_iou": 0,
+      "passes_input_output_area_and_iou": 0
+    },
+    "whole_image": {
+      "emits_box": 4,
+      "locatable_after_input_and_output_area_guard": 0,
+      "passes_iou_alone": 0,
+      "passes_output_area_and_iou": 0,
+      "passes_input_output_area_and_iou": 0
+    },
+    "outside_history_box": {
+      "emits_box": 1,
+      "locatable_after_input_and_output_area_guard": 0,
+      "passes_iou_alone": 0,
+      "passes_output_area_and_iou": 0,
+      "passes_input_output_area_and_iou": 0
+    },
+    "static_regions": {
+      "emits_box": 5,
+      "locatable_after_input_and_output_area_guard": 0,
+      "passes_iou_alone": 0,
+      "passes_output_area_and_iou": 0,
+      "passes_input_output_area_and_iou": 0
+    }
+  },
+  "dense_method_summary": {
+    "candidate": {
+      "n_labels": 31,
+      "emits_current": 3,
+      "correct_locatable_current": 0,
+      "correct_locatable_current_plus_held": {
+        "raw_hold": 0,
+        "whole_image": 0,
+        "outside_history_box": 0,
+        "static_regions": 0
+      }
+    },
+    "default": {
+      "n_labels": 31,
+      "emits_current": 14,
+      "correct_locatable_current": 0,
+      "correct_locatable_current_plus_held": {
+        "raw_hold": 0,
+        "whole_image": 0,
+        "outside_history_box": 0,
+        "static_regions": 0
+      }
+    }
+  },
+  "forced_extended_pan_hold": [
+    {
+      "case": "mobile_pan",
+      "anchor": 2604,
+      "target": 2652,
+      "reference_box": null,
+      "raw_hold": {
+        "box": [
+          147.609,
+          0.016,
+          587.925,
+          349.432
+        ],
+        "iou": null,
+        "area_fraction": 0.6677667337499998,
+        "locatable_by_area_rule": false
+      },
+      "transforms": {
+        "whole_image": {
+          "registration": {
+            "source_keypoints": 925,
+            "dest_keypoints": 307,
+            "n_matches": 2,
+            "accepted": false,
+            "reject": [
+              "insufficient_matches"
+            ]
+          }
+        },
+        "outside_history_box": {
+          "registration": {
+            "source_keypoints": 96,
+            "dest_keypoints": 307,
+            "n_matches": 2,
+            "accepted": false,
+            "reject": [
+              "insufficient_matches"
+            ]
+          }
+        },
+        "static_regions": {
+          "registration": {
+            "source_keypoints": 70,
+            "dest_keypoints": 307,
+            "n_matches": 0,
+            "accepted": false,
+            "reject": [
+              "insufficient_matches"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "case": "mobile_pan",
+      "anchor": 2604,
+      "target": 2658,
+      "reference_box": null,
+      "raw_hold": {
+        "box": [
+          147.609,
+          0.016,
+          587.925,
+          349.432
+        ],
+        "iou": null,
+        "area_fraction": 0.6677667337499998,
+        "locatable_by_area_rule": false
+      },
+      "transforms": {
+        "whole_image": {
+          "registration": {
+            "source_keypoints": 925,
+            "dest_keypoints": 476,
+            "n_matches": 0,
+            "accepted": false,
+            "reject": [
+              "insufficient_matches"
+            ]
+          }
+        },
+        "outside_history_box": {
+          "registration": {
+            "source_keypoints": 96,
+            "dest_keypoints": 476,
+            "n_matches": 0,
+            "accepted": false,
+            "reject": [
+              "insufficient_matches"
+            ]
+          }
+        },
+        "static_regions": {
+          "registration": {
+            "source_keypoints": 70,
+            "dest_keypoints": 476,
+            "n_matches": 0,
+            "accepted": false,
+            "reject": [
+              "insufficient_matches"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "case": "mobile_pan",
+      "anchor": 2604,
+      "target": 2664,
+      "reference_box": null,
+      "raw_hold": {
+        "box": [
+          147.609,
+          0.016,
+          587.925,
+          349.432
+        ],
+        "iou": null,
+        "area_fraction": 0.6677667337499998,
+        "locatable_by_area_rule": false
+      },
+      "transforms": {
+        "whole_image": {
+          "registration": {
+            "source_keypoints": 925,
+            "dest_keypoints": 270,
+            "n_matches": 0,
+            "accepted": false,
+            "reject": [
+              "insufficient_matches"
+            ]
+          }
+        },
+        "outside_history_box": {
+          "registration": {
+            "source_keypoints": 96,
+            "dest_keypoints": 270,
+            "n_matches": 0,
+            "accepted": false,
+            "reject": [
+              "insufficient_matches"
+            ]
+          }
+        },
+        "static_regions": {
+          "registration": {
+            "source_keypoints": 70,
+            "dest_keypoints": 270,
+            "n_matches": 0,
+            "accepted": false,
+            "reject": [
+              "insufficient_matches"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "case": "mobile_pan",
+      "anchor": 2604,
+      "target": 2670,
+      "reference_box": null,
+      "raw_hold": {
+        "box": [
+          147.609,
+          0.016,
+          587.925,
+          349.432
+        ],
+        "iou": null,
+        "area_fraction": 0.6677667337499998,
+        "locatable_by_area_rule": false
+      },
+      "transforms": {
+        "whole_image": {
+          "registration": {
+            "source_keypoints": 925,
+            "dest_keypoints": 203,
+            "n_matches": 4,
+            "accepted": false,
+            "reject": [
+              "insufficient_matches"
+            ]
+          }
+        },
+        "outside_history_box": {
+          "registration": {
+            "source_keypoints": 96,
+            "dest_keypoints": 203,
+            "n_matches": 0,
+            "accepted": false,
+            "reject": [
+              "insufficient_matches"
+            ]
+          }
+        },
+        "static_regions": {
+          "registration": {
+            "source_keypoints": 70,
+            "dest_keypoints": 203,
+            "n_matches": 1,
+            "accepted": false,
+            "reject": [
+              "insufficient_matches"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "case": "mobile_pan",
+      "anchor": 2604,
+      "target": 2676,
+      "reference_box": null,
+      "raw_hold": {
+        "box": [
+          147.609,
+          0.016,
+          587.925,
+          349.432
+        ],
+        "iou": null,
+        "area_fraction": 0.6677667337499998,
+        "locatable_by_area_rule": false
+      },
+      "transforms": {
+        "whole_image": {
+          "registration": {
+            "source_keypoints": 925,
+            "dest_keypoints": 324,
+            "n_matches": 2,
+            "accepted": false,
+            "reject": [
+              "insufficient_matches"
+            ]
+          }
+        },
+        "outside_history_box": {
+          "registration": {
+            "source_keypoints": 96,
+            "dest_keypoints": 324,
+            "n_matches": 1,
+            "accepted": false,
+            "reject": [
+              "insufficient_matches"
+            ]
+          }
+        },
+        "static_regions": {
+          "registration": {
+            "source_keypoints": 70,
+            "dest_keypoints": 324,
+            "n_matches": 1,
+            "accepted": false,
+            "reject": [
+              "insufficient_matches"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "summary_forced_extended_pan": {
+    "n_pairs": 5,
+    "n_geometry_reference": 0,
+    "raw_hold": {
+      "emits_box": 5,
+      "locatable_after_input_and_output_area_guard": 0
+    },
+    "whole_image": {
+      "emits_box": 0,
+      "locatable_after_input_and_output_area_guard": 0
+    },
+    "outside_history_box": {
+      "emits_box": 0,
+      "locatable_after_input_and_output_area_guard": 0
+    },
+    "static_regions": {
+      "emits_box": 0,
+      "locatable_after_input_and_output_area_guard": 0
+    }
+  },
+  "pan_adjacent_sample_registration": [
+    {
+      "case": "mobile_pan",
+      "anchor": 2598,
+      "target": 2604,
+      "reference_box": null,
+      "raw_hold": {
+        "box": [
+          147.609,
+          0.016,
+          587.925,
+          349.432
+        ],
+        "iou": null,
+        "area_fraction": 0.6677667337499998,
+        "locatable_by_area_rule": false
+      },
+      "transforms": {
+        "whole_image": {
+          "registration": {
+            "source_keypoints": 833,
+            "dest_keypoints": 925,
+            "n_matches": 103,
+            "accepted": false,
+            "inliers": 43,
+            "inlier_fraction": 0.4174757281553398,
+            "source_x_span_fraction": 0.5243409872055054,
+            "source_y_span_fraction": 0.29796552658081055,
+            "source_hull_fraction": 0.09135399140270768,
+            "median_error_px": 1.8317039012908936,
+            "scale": 1.201629784027609,
+            "rotation_deg": -0.6856641406679176,
+            "matrix": [
+              [
+                1.201543741508897,
+                0.014379676736242865,
+                -89.76706263108017
+              ],
+              [
+                -0.014379676736242865,
+                1.201543741508897,
+                -72.04130476279764
+              ]
+            ],
+            "reject": [
+              "min_inlier_fraction"
+            ]
+          }
+        },
+        "outside_history_box": {
+          "registration": {
+            "source_keypoints": 171,
+            "dest_keypoints": 925,
+            "n_matches": 6,
+            "accepted": false,
+            "reject": [
+              "insufficient_matches"
+            ]
+          }
+        },
+        "static_regions": {
+          "registration": {
+            "source_keypoints": 74,
+            "dest_keypoints": 925,
+            "n_matches": 0,
+            "accepted": false,
+            "reject": [
+              "insufficient_matches"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "case": "mobile_pan",
+      "anchor": 2604,
+      "target": 2610,
+      "reference_box": null,
+      "raw_hold": {
+        "box": [
+          147.609,
+          0.016,
+          587.925,
+          349.432
+        ],
+        "iou": null,
+        "area_fraction": 0.6677667337499998,
+        "locatable_by_area_rule": false
+      },
+      "transforms": {
+        "whole_image": {
+          "registration": {
+            "source_keypoints": 925,
+            "dest_keypoints": 937,
+            "n_matches": 118,
+            "accepted": false,
+            "inliers": 35,
+            "inlier_fraction": 0.2966101694915254,
+            "source_x_span_fraction": 0.4371050000190735,
+            "source_y_span_fraction": 0.34502533078193665,
+            "source_hull_fraction": 0.05355131718243658,
+            "median_error_px": 1.5004931688308716,
+            "scale": 1.3143227736817933,
+            "rotation_deg": 0.29880337196340384,
+            "matrix": [
+              [
+                1.314304900709727,
+                -0.006854297119127643,
+                -93.62946298580069
+              ],
+              [
+                0.006854297119127643,
+                1.314304900709727,
+                -11.474154267883062
+              ]
+            ],
+            "reject": [
+              "min_inlier_fraction"
+            ]
+          }
+        },
+        "outside_history_box": {
+          "registration": {
+            "source_keypoints": 96,
+            "dest_keypoints": 937,
+            "n_matches": 1,
+            "accepted": false,
+            "reject": [
+              "insufficient_matches"
+            ]
+          }
+        },
+        "static_regions": {
+          "registration": {
+            "source_keypoints": 70,
+            "dest_keypoints": 937,
+            "n_matches": 3,
+            "accepted": false,
+            "reject": [
+              "insufficient_matches"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "case": "mobile_pan",
+      "anchor": 2634,
+      "target": 2640,
+      "reference_box": null,
+      "raw_hold": {
+        "box": [
+          147.609,
+          0.016,
+          587.925,
+          349.432
+        ],
+        "iou": null,
+        "area_fraction": 0.6677667337499998,
+        "locatable_by_area_rule": false
+      },
+      "transforms": {
+        "whole_image": {
+          "registration": {
+            "source_keypoints": 99,
+            "dest_keypoints": 60,
+            "n_matches": 3,
+            "accepted": false,
+            "reject": [
+              "insufficient_matches"
+            ]
+          }
+        },
+        "outside_history_box": {
+          "registration": {
+            "source_keypoints": 24,
+            "dest_keypoints": 60,
+            "n_matches": 2,
+            "accepted": false,
+            "reject": [
+              "insufficient_matches"
+            ]
+          }
+        },
+        "static_regions": {
+          "registration": {
+            "source_keypoints": 6,
+            "dest_keypoints": 60,
+            "n_matches": 0,
+            "accepted": false,
+            "reject": [
+              "insufficient_matches"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "case": "mobile_pan",
+      "anchor": 2640,
+      "target": 2646,
+      "reference_box": null,
+      "raw_hold": {
+        "box": [
+          147.609,
+          0.016,
+          587.925,
+          349.432
+        ],
+        "iou": null,
+        "area_fraction": 0.6677667337499998,
+        "locatable_by_area_rule": false
+      },
+      "transforms": {
+        "whole_image": {
+          "registration": {
+            "source_keypoints": 60,
+            "dest_keypoints": 187,
+            "n_matches": 1,
+            "accepted": false,
+            "reject": [
+              "insufficient_matches"
+            ]
+          }
+        },
+        "outside_history_box": {
+          "registration": {
+            "source_keypoints": 29,
+            "dest_keypoints": 187,
+            "n_matches": 1,
+            "accepted": false,
+            "reject": [
+              "insufficient_matches"
+            ]
+          }
+        },
+        "static_regions": {
+          "registration": {
+            "source_keypoints": 2,
+            "dest_keypoints": 187,
+            "n_matches": 0,
+            "accepted": false,
+            "reject": [
+              "insufficient_matches"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "case": "mobile_pan",
+      "anchor": 2646,
+      "target": 2652,
+      "reference_box": null,
+      "raw_hold": {
+        "box": [
+          147.609,
+          0.016,
+          587.925,
+          349.432
+        ],
+        "iou": null,
+        "area_fraction": 0.6677667337499998,
+        "locatable_by_area_rule": false
+      },
+      "transforms": {
+        "whole_image": {
+          "registration": {
+            "source_keypoints": 187,
+            "dest_keypoints": 307,
+            "n_matches": 6,
+            "accepted": false,
+            "reject": [
+              "insufficient_matches"
+            ]
+          }
+        },
+        "outside_history_box": {
+          "registration": {
+            "source_keypoints": 93,
+            "dest_keypoints": 307,
+            "n_matches": 5,
+            "accepted": false,
+            "reject": [
+              "insufficient_matches"
+            ]
+          }
+        },
+        "static_regions": {
+          "registration": {
+            "source_keypoints": 18,
+            "dest_keypoints": 307,
+            "n_matches": 1,
+            "accepted": false,
+            "reject": [
+              "insufficient_matches"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "synthetic_control": {
+    "moderate_warp_static_regions": {
+      "feature_mode": "static_regions",
+      "known_affine": [
+        [
+          0.9329933825428426,
+          0.11455718280083863,
+          -13.948904835452211
+        ],
+        [
+          -0.11455718280083863,
+          0.9329933825428426,
+          82.88294806287503
+        ]
+      ],
+      "occluder": [
+        250,
+        125,
+        480,
+        280
+      ],
+      "registration": {
+        "source_keypoints": 655,
+        "dest_keypoints": 1235,
+        "n_matches": 260,
+        "accepted": true,
+        "inliers": 255,
+        "inlier_fraction": 0.9807692307692307,
+        "source_x_span_fraction": 0.9186341166496277,
+        "source_y_span_fraction": 0.48408469557762146,
+        "source_hull_fraction": 0.2608372897495804,
+        "median_error_px": 0.07978561520576477,
+        "scale": 0.9398831637820102,
+        "rotation_deg": -6.995689252685847,
+        "matrix": [
+          [
+            0.9328860324009854,
+            0.11447275707358741,
+            -13.94945833027129
+          ],
+          [
+            -0.11447275707358741,
+            0.9328860324009854,
+            82.93192694017903
+          ]
+        ],
+        "reject": []
+      },
+      "raw_hold": {
+        "box": [
+          188,
+          39,
+          583,
+          371
+        ],
+        "iou": 0.8003948556868773,
+        "area_fraction": 0.3206670579029734,
+        "locatable_by_area_rule": true
+      },
+      "corner_error_px": [
+        0.06526117026805878,
+        0.11513325572013855,
+        0.11109969764947891,
+        0.05777858570218086
+      ],
+      "corrected": {
+        "box": [
+          165.8975372314453,
+          52.576866149902344,
+          572.3924560546875,
+          407.51177978515625
+        ],
+        "iou": 0.999373177277345,
+        "area_fraction": 0.35279547854483817,
+        "locatable_by_area_rule": true
+      }
+    },
+    "stronger_warp_static_regions": {
+      "feature_mode": "static_regions",
+      "known_affine": [
+        [
+          0.9329933825428426,
+          0.11455718280083863,
+          -50.94890483545221
+        ],
+        [
+          -0.11455718280083863,
+          0.9329933825428426,
+          82.88294806287503
+        ]
+      ],
+      "occluder": [
+        250,
+        125,
+        480,
+        280
+      ],
+      "registration": {
+        "source_keypoints": 655,
+        "dest_keypoints": 1232,
+        "n_matches": 260,
+        "accepted": false,
+        "inliers": 230,
+        "inlier_fraction": 0.8846153846153846,
+        "source_x_span_fraction": 0.19627195596694946,
+        "source_y_span_fraction": 0.4697017967700958,
+        "source_hull_fraction": 0.0542625705343883,
+        "median_error_px": 0.08052053302526474,
+        "scale": 0.939871035009818,
+        "rotation_deg": -6.984440732624568,
+        "matrix": [
+          [
+            0.9328964493720905,
+            0.11428813236453349,
+            -50.92553137038882
+          ],
+          [
+            -0.11428813236453349,
+            0.9328964493720905,
+            82.9111025988489
+          ]
+        ],
+        "reject": [
+          "min_source_x_span_fraction"
+        ]
+      },
+      "raw_hold": {
+        "box": [
+          188,
+          39,
+          583,
+          371
+        ],
+        "iou": 0.6716390169090819,
+        "area_fraction": 0.3206670579029734,
+        "locatable_by_area_rule": true
+      }
+    },
+    "stronger_warp_full_image": {
+      "feature_mode": "whole_image",
+      "known_affine": [
+        [
+          0.9329933825428426,
+          0.11455718280083863,
+          -50.94890483545221
+        ],
+        [
+          -0.11455718280083863,
+          0.9329933825428426,
+          82.88294806287503
+        ]
+      ],
+      "occluder": [
+        250,
+        125,
+        480,
+        280
+      ],
+      "registration": {
+        "source_keypoints": 1214,
+        "dest_keypoints": 1232,
+        "n_matches": 562,
+        "accepted": true,
+        "inliers": 559,
+        "inlier_fraction": 0.994661921708185,
+        "source_x_span_fraction": 0.9127224683761597,
+        "source_y_span_fraction": 0.822985827922821,
+        "source_hull_fraction": 0.6333090409759443,
+        "median_error_px": 0.0904882550239563,
+        "scale": 0.940010133897628,
+        "rotation_deg": -6.997497145824062,
+        "matrix": [
+          [
+            0.9330084442743931,
+            0.11451766127071093,
+            -50.96574103352768
+          ],
+          [
+            -0.11451766127071093,
+            0.9330084442743931,
+            82.9205010336136
+          ]
+        ],
+        "reject": []
+      },
+      "raw_hold": {
+        "box": [
+          188,
+          39,
+          583,
+          371
+        ],
+        "iou": 0.6716390169090819,
+        "area_fraction": 0.3206670579029734,
+        "locatable_by_area_rule": true
+      },
+      "corner_error_px": [
+        0.04814998432993889,
+        0.06193074211478233,
+        0.06996046006679535,
+        0.05810370668768883
+      ],
+      "corrected": {
+        "box": [
+          128.90602111816406,
+          52.544036865234375,
+          535.4641723632812,
+          407.53729248046875
+        ],
+        "iou": 0.9995910093724203,
+        "area_fraction": 0.35290835707016577,
+        "locatable_by_area_rule": true
+      }
+    }
+  },
+  "sequential_flow": {
+    "candidate_partial": {
+      "n": 15,
+      "accepted": 7,
+      "usable_both_area_and_iou": 0,
+      "rows": [
+        {
+          "anchor": 3990,
+          "target": 3996,
+          "quality": {
+            "accepted": true,
+            "initial_points": 313,
+            "surviving_tracks": 303,
+            "inliers": 291,
+            "inlier_fraction": 0.9603960396039604,
+            "source_x_span_fraction": 0.9436619877815247,
+            "source_y_span_fraction": 0.4937500059604645,
+            "source_hull_fraction": 0.28605487089201875,
+            "median_error_px": 0.1885405033826828,
+            "scale": 1.0058699080136744,
+            "rotation_deg": 0.2425909455243441,
+            "matrix": [
+              [
+                1.0058608919892205,
+                -0.00425885126381322,
+                1.276341213790787
+              ],
+              [
+                0.00425885126381322,
+                1.0058608919892205,
+                -3.61306949907945
+              ]
+            ],
+            "reject": []
+          },
+          "projected": {
+            "box": [
+              126.5808334350586,
+              40.284950256347656,
+              852.0,
+              436.7966613769531
+            ],
+            "iou": 0.4487945308796399,
+            "area_fraction": 0.703338211596118,
+            "locatable_by_area_rule": false
+          }
+        },
+        {
+          "anchor": 3990,
+          "target": 4002,
+          "quality": {
+            "accepted": true,
+            "initial_points": 313,
+            "surviving_tracks": 301,
+            "inliers": 292,
+            "inlier_fraction": 0.9700996677740864,
+            "source_x_span_fraction": 0.9436619877815247,
+            "source_y_span_fraction": 0.4937500059604645,
+            "source_hull_fraction": 0.27425787363067294,
+            "median_error_px": 0.47517308592796326,
+            "scale": 0.9968200752602447,
+            "rotation_deg": 0.36131532391994925,
+            "matrix": [
+              [
+                0.9968002548409257,
+                -0.006286047319711467,
+                8.001908909729982
+              ],
+              [
+                0.006286047319711467,
+                0.9968002548409257,
+                -2.0453299918487655
+              ]
+            ],
+            "reject": []
+          },
+          "projected": {
+            "box": [
+              131.28070068359375,
+              41.71837615966797,
+              852.0,
+              436.14990234375
+            ],
+            "iou": 0.43135081567291655,
+            "area_fraction": 0.6951154469378236,
+            "locatable_by_area_rule": false
+          }
+        },
+        {
+          "anchor": 3990,
+          "target": 4008,
+          "quality": {
+            "accepted": true,
+            "initial_points": 313,
+            "surviving_tracks": 300,
+            "inliers": 297,
+            "inlier_fraction": 0.99,
+            "source_x_span_fraction": 0.9436619877815247,
+            "source_y_span_fraction": 0.4937500059604645,
+            "source_hull_fraction": 0.2804186228482003,
+            "median_error_px": 0.6608982086181641,
+            "scale": 0.9995611447887364,
+            "rotation_deg": 0.38226252707439856,
+            "matrix": [
+              [
+                0.9995388985830993,
+                -0.0066687623030001865,
+                0.8784023182474809
+              ],
+              [
+                0.0066687623030001865,
+                0.9995388985830993,
+                -4.348005762834503
+              ]
+            ],
+            "reject": []
+          },
+          "projected": {
+            "box": [
+              124.33719635009766,
+              39.582130432128906,
+              848.69873046875,
+              435.3612365722656
+            ],
+            "iou": 0.45122355593565167,
+            "area_fraction": 0.7010151616191764,
+            "locatable_by_area_rule": false
+          }
+        },
+        {
+          "anchor": 3990,
+          "target": 4014,
+          "quality": {
+            "accepted": true,
+            "initial_points": 313,
+            "surviving_tracks": 260,
+            "inliers": 219,
+            "inlier_fraction": 0.8423076923076923,
+            "source_x_span_fraction": 0.31220656633377075,
+            "source_y_span_fraction": 0.47708332538604736,
+            "source_hull_fraction": 0.08823845852895149,
+            "median_error_px": 0.25019678473472595,
+            "scale": 1.024730865178797,
+            "rotation_deg": -0.10087592625651726,
+            "matrix": [
+              [
+                1.0247292769629837,
+                0.0018041576999698254,
+                -21.270816082277324
+              ],
+              [
+                -0.0018041576999698254,
+                1.0247292769629837,
+                -8.842206573679453
+              ]
+            ],
+            "reject": []
+          },
+          "projected": {
+            "box": [
+              108.3460693359375,
+              33.79997253417969,
+              848.994384765625,
+              435.9194641113281
+            ],
+            "iou": 0.42694279953545333,
+            "area_fraction": 0.7282597907816348,
+            "locatable_by_area_rule": false
+          }
+        },
+        {
+          "anchor": 3990,
+          "target": 4020,
+          "quality": {
+            "accepted": true,
+            "initial_points": 313,
+            "surviving_tracks": 237,
+            "inliers": 198,
+            "inlier_fraction": 0.8354430379746836,
+            "source_x_span_fraction": 0.2840375602245331,
+            "source_y_span_fraction": 0.46666666865348816,
+            "source_hull_fraction": 0.07485695422535212,
+            "median_error_px": 0.5655004978179932,
+            "scale": 1.040969972768818,
+            "rotation_deg": -0.17966172471241457,
+            "matrix": [
+              [
+                1.0409648550818862,
+                0.0032641523649141447,
+                -44.96439702001382
+              ],
+              [
+                -0.0032641523649141447,
+                1.0409648550818862,
+                -14.612503777618421
+              ]
+            ],
+            "reject": []
+          },
+          "projected": {
+            "box": [
+              86.76779174804688,
+              27.490737915039062,
+              839.710693359375,
+              437.014892578125
+            ],
+            "iou": 0.44820742526587176,
+            "area_fraction": 0.7539815759290646,
+            "locatable_by_area_rule": false
+          }
+        },
+        {
+          "anchor": 4026,
+          "target": 4032,
+          "quality": {
+            "accepted": true,
+            "initial_points": 420,
+            "surviving_tracks": 402,
+            "inliers": 383,
+            "inlier_fraction": 0.9527363184079602,
+            "source_x_span_fraction": 0.9260563254356384,
+            "source_y_span_fraction": 0.4937500059604645,
+            "source_hull_fraction": 0.27387397300469485,
+            "median_error_px": 0.4803568124771118,
+            "scale": 1.008317117234036,
+            "rotation_deg": 0.5055927918155178,
+            "matrix": [
+              [
+                1.0082778598995337,
+                -0.008897535814641306,
+                -2.8234424142576953
+              ],
+              [
+                0.008897535814641306,
+                1.0082778598995337,
+                -8.863053261153528
+              ]
+            ],
+            "reject": []
+          },
+          "projected": {
+            "box": [
+              44.115943908691406,
+              22.079063415527344,
+              848.9204711914062,
+              390.5620422363281
+            ],
+            "iou": 0.45341402993331725,
+            "area_fraction": 0.7251485954166697,
+            "locatable_by_area_rule": false
+          },
+          "manual_projected": {
+            "box": [
+              183.43182373046875,
+              32.13252258300781,
+              584.6555786132812,
+              370.3952941894531
+            ],
+            "iou": 0.98509141774617,
+            "area_fraction": 0.3318638971073093,
+            "locatable_by_area_rule": true
+          }
+        },
+        {
+          "anchor": 4026,
+          "target": 4038,
+          "quality": {
+            "accepted": true,
+            "initial_points": 420,
+            "surviving_tracks": 308,
+            "inliers": 235,
+            "inlier_fraction": 0.762987012987013,
+            "source_x_span_fraction": 0.9014084339141846,
+            "source_y_span_fraction": 0.4833333194255829,
+            "source_hull_fraction": 0.2501711658841941,
+            "median_error_px": 0.8662785291671753,
+            "scale": 1.0168352413183146,
+            "rotation_deg": -0.769244797289576,
+            "matrix": [
+              [
+                1.0167435986046667,
+                0.013651471836678518,
+                -39.020414277275805
+              ],
+              [
+                -0.013651471836678518,
+                1.0167435986046667,
+                2.361821512228511
+              ]
+            ],
+            "reject": []
+          },
+          "projected": {
+            "box": [
+              12.21341323852539,
+              21.57952308654785,
+              825.452392578125,
+              396.8764953613281
+            ],
+            "iou": 0.4749675295707517,
+            "area_fraction": 0.7462982362137723,
+            "locatable_by_area_rule": false
+          },
+          "manual_projected": {
+            "box": [
+              152.65977478027344,
+              34.05601119995117,
+              558.8057861328125,
+              377.0072021484375
+            ],
+            "iou": 0.9571229660805347,
+            "area_fraction": 0.34059139840652075,
+            "locatable_by_area_rule": true
+          }
+        },
+        {
+          "anchor": 4026,
+          "target": 4044,
+          "quality": {
+            "accepted": false,
+            "initial_points": 420,
+            "surviving_tracks": 148,
+            "inliers": 76,
+            "inlier_fraction": 0.5135135135135135,
+            "source_x_span_fraction": 0.815727710723877,
+            "source_y_span_fraction": 0.33125001192092896,
+            "source_hull_fraction": 0.15085705203442878,
+            "median_error_px": 1.1916680335998535,
+            "scale": 1.0290366311824461,
+            "rotation_deg": -4.298982613950322,
+            "matrix": [
+              [
+                1.0261414003423306,
+                0.077137635553591,
+                -119.6190970381729
+              ],
+              [
+                -0.077137635553591,
+                1.0261414003423306,
+                46.868514944834835
+              ]
+            ],
+            "reject": [
+              "min_inlier_fraction"
+            ]
+          }
+        },
+        {
+          "anchor": 4026,
+          "target": 4050,
+          "quality": {
+            "accepted": false,
+            "initial_points": 420,
+            "surviving_tracks": 36,
+            "inliers": 21,
+            "inlier_fraction": 0.5833333333333334,
+            "source_x_span_fraction": 0.658450722694397,
+            "source_y_span_fraction": 0.09166666865348816,
+            "source_hull_fraction": 0.03642776799687011,
+            "median_error_px": 0.9222476482391357,
+            "scale": 1.0318113796524657,
+            "rotation_deg": -6.910503782300566,
+            "matrix": [
+              [
+                1.0243155806482807,
+                0.12414634276328913,
+                -173.91353971150195
+              ],
+              [
+                -0.12414634276328913,
+                1.0243155806482807,
+                89.85230711314559
+              ]
+            ],
+            "reject": [
+              "min_source_y_span_fraction"
+            ]
+          }
+        },
+        {
+          "anchor": 4026,
+          "target": 4056,
+          "quality": {
+            "accepted": false,
+            "initial_points": 420,
+            "surviving_tracks": 13,
+            "inliers": 8,
+            "inlier_fraction": 0.6153846153846154,
+            "source_x_span_fraction": 0.07981220632791519,
+            "source_y_span_fraction": 0.05000000074505806,
+            "source_hull_fraction": 0.0011932707355242567,
+            "median_error_px": 1.039318561553955,
+            "scale": 1.0331092453566713,
+            "rotation_deg": -7.972151523203228,
+            "matrix": [
+              [
+                1.0231248607713075,
+                0.143283746856101,
+                -162.37066899321383
+              ],
+              [
+                -0.143283746856101,
+                1.0231248607713075,
+                105.63944446470222
+              ]
+            ],
+            "reject": [
+              "min_inliers",
+              "min_source_x_span_fraction",
+              "min_source_y_span_fraction",
+              "min_source_hull_fraction"
+            ]
+          }
+        },
+        {
+          "anchor": 4086,
+          "target": 4092,
+          "quality": {
+            "accepted": false,
+            "initial_points": 378,
+            "surviving_tracks": 183,
+            "inliers": 57,
+            "inlier_fraction": 0.3114754098360656,
+            "source_x_span_fraction": 0.2558685541152954,
+            "source_y_span_fraction": 0.4104166626930237,
+            "source_hull_fraction": 0.0424283548513302,
+            "median_error_px": 1.0273330211639404,
+            "scale": 0.9742312193727407,
+            "rotation_deg": -3.143782099162028,
+            "matrix": [
+              [
+                0.9727650548928722,
+                0.0534286138671453,
+                -66.78006826506402
+              ],
+              [
+                -0.0534286138671453,
+                0.9727650548928722,
+                33.25612914288693
+              ]
+            ],
+            "reject": [
+              "min_inlier_fraction"
+            ]
+          }
+        },
+        {
+          "anchor": 4086,
+          "target": 4098,
+          "quality": {
+            "accepted": false,
+            "initial_points": 378,
+            "surviving_tracks": 21,
+            "inliers": 11,
+            "inlier_fraction": 0.5238095238095238,
+            "source_x_span_fraction": 0.6643192768096924,
+            "source_y_span_fraction": 0.06458333134651184,
+            "source_hull_fraction": 0.01619351525821596,
+            "median_error_px": 1.1204026937484741,
+            "scale": 1.034196230240108,
+            "rotation_deg": -11.022877029908638,
+            "matrix": [
+              [
+                1.0151162603042017,
+                0.19773927457352286,
+                -164.9742107405103
+              ],
+              [
+                -0.19773927457352286,
+                1.0151162603042017,
+                109.5951234632029
+              ]
+            ],
+            "reject": [
+              "min_inliers",
+              "min_inlier_fraction",
+              "min_source_y_span_fraction"
+            ]
+          }
+        },
+        {
+          "anchor": 4086,
+          "target": 4104,
+          "quality": {
+            "accepted": false,
+            "initial_points": 378,
+            "surviving_tracks": 17,
+            "inliers": 9,
+            "inlier_fraction": 0.5294117647058824,
+            "source_x_span_fraction": 0.658450722694397,
+            "source_y_span_fraction": 0.06458333134651184,
+            "source_hull_fraction": 0.015782717136150235,
+            "median_error_px": 1.4179751873016357,
+            "scale": 1.0260045278325882,
+            "rotation_deg": -16.81036324003665,
+            "matrix": [
+              [
+                0.9821604855707968,
+                0.29672558318471465,
+                -196.60309121883293
+              ],
+              [
+                -0.29672558318471465,
+                0.9821604855707968,
+                182.94928904617615
+              ]
+            ],
+            "reject": [
+              "min_inliers",
+              "min_inlier_fraction",
+              "min_source_y_span_fraction"
+            ]
+          }
+        },
+        {
+          "anchor": 4086,
+          "target": 4110,
+          "quality": {
+            "accepted": false,
+            "initial_points": 378,
+            "surviving_tracks": 16,
+            "inliers": 9,
+            "inlier_fraction": 0.5625,
+            "source_x_span_fraction": 0.6478873491287231,
+            "source_y_span_fraction": 0.0625,
+            "source_hull_fraction": 0.016402582159624413,
+            "median_error_px": 1.4333405494689941,
+            "scale": 1.0312285287407805,
+            "rotation_deg": -18.96043393974095,
+            "matrix": [
+              [
+                0.9752773417234227,
+                0.33506176327621884,
+                -198.64556708459253
+              ],
+              [
+                -0.33506176327621884,
+                0.9752773417234227,
+                210.83557344705875
+              ]
+            ],
+            "reject": [
+              "min_inliers",
+              "min_source_y_span_fraction"
+            ]
+          }
+        },
+        {
+          "anchor": 4086,
+          "target": 4116,
+          "quality": {
+            "accepted": false,
+            "initial_points": 378,
+            "surviving_tracks": 16,
+            "inliers": 9,
+            "inlier_fraction": 0.5625,
+            "source_x_span_fraction": 0.6478873491287231,
+            "source_y_span_fraction": 0.06458333134651184,
+            "source_hull_fraction": 0.016847613458528952,
+            "median_error_px": 1.497329831123352,
+            "scale": 1.023353322061944,
+            "rotation_deg": -16.56223346863847,
+            "matrix": [
+              [
+                0.9808950864040341,
+                0.2917136459674783,
+                -165.26701835737705
+              ],
+              [
+                -0.2917136459674783,
+                0.9808950864040341,
+                181.0935429467469
+              ]
+            ],
+            "reject": [
+              "min_inliers",
+              "min_source_y_span_fraction"
+            ]
+          }
+        }
+      ]
+    },
+    "default_partial": {
+      "n": 14,
+      "accepted": 4,
+      "usable_both_area_and_iou": 0,
+      "rows": [
+        {
+          "anchor": 3996,
+          "target": 4002,
+          "quality": {
+            "accepted": true,
+            "initial_points": 323,
+            "surviving_tracks": 317,
+            "inliers": 307,
+            "inlier_fraction": 0.9684542586750788,
+            "source_x_span_fraction": 0.9366196990013123,
+            "source_y_span_fraction": 0.4937500059604645,
+            "source_hull_fraction": 0.2764316803599374,
+            "median_error_px": 0.3588278889656067,
+            "scale": 0.9916288833807295,
+            "rotation_deg": 0.11581329314290296,
+            "matrix": [
+              [
+                0.991626857608648,
+                -0.0020044011850808394,
+                6.672314308134317
+              ],
+              [
+                0.0020044011850808394,
+                0.991626857608648,
+                1.4673796311202607
+              ]
+            ],
+            "reject": []
+          },
+          "projected": {
+            "box": [
+              5.726525783538818,
+              39.28761291503906,
+              851.4619140625,
+              471.0799255371094
+            ],
+            "iou": 0.33578321726409244,
+            "area_fraction": 0.8929529518077495,
+            "locatable_by_area_rule": false
+          }
+        },
+        {
+          "anchor": 3996,
+          "target": 4008,
+          "quality": {
+            "accepted": true,
+            "initial_points": 323,
+            "surviving_tracks": 314,
+            "inliers": 277,
+            "inlier_fraction": 0.8821656050955414,
+            "source_x_span_fraction": 0.7218309640884399,
+            "source_y_span_fraction": 0.49166667461395264,
+            "source_hull_fraction": 0.19437231025039123,
+            "median_error_px": 0.2849942743778229,
+            "scale": 0.9968902617617179,
+            "rotation_deg": 0.03046117000139485,
+            "matrix": [
+              [
+                0.9968901208765598,
+                -0.000529994400352232,
+                -1.0013604444453639
+              ],
+              [
+                0.000529994400352232,
+                0.9968901208765598,
+                -1.0186525102921526
+              ]
+            ],
+            "reject": []
+          },
+          "projected": {
+            "box": [
+              0.0,
+              37.002315521240234,
+              848.328857421875,
+              469.82122802734375
+            ],
+            "iou": 0.3523137044202775,
+            "area_fraction": 0.8978207490142832,
+            "locatable_by_area_rule": false
+          }
+        },
+        {
+          "anchor": 3996,
+          "target": 4014,
+          "quality": {
+            "accepted": true,
+            "initial_points": 323,
+            "surviving_tracks": 270,
+            "inliers": 229,
+            "inlier_fraction": 0.8481481481481481,
+            "source_x_span_fraction": 0.31455397605895996,
+            "source_y_span_fraction": 0.48750001192092896,
+            "source_hull_fraction": 0.09122285798122065,
+            "median_error_px": 0.2584439516067505,
+            "scale": 1.0169301991349609,
+            "rotation_deg": -0.3187186015300308,
+            "matrix": [
+              [
+                1.016914465481283,
+                0.005656837242439286,
+                -22.29143515586029
+              ],
+              [
+                -0.005656837242439286,
+                1.016914465481283,
+                -4.892730794147182
+              ]
+            ],
+            "reject": []
+          },
+          "projected": {
+            "box": [
+              0.0,
+              29.07233428955078,
+              846.7888793945312,
+              474.9441833496094
+            ],
+            "iou": 0.3367841610915329,
+            "area_fraction": 0.9232182204106382,
+            "locatable_by_area_rule": false
+          }
+        },
+        {
+          "anchor": 4038,
+          "target": 4044,
+          "quality": {
+            "accepted": false,
+            "initial_points": 391,
+            "surviving_tracks": 213,
+            "inliers": 92,
+            "inlier_fraction": 0.431924882629108,
+            "source_x_span_fraction": 0.8615023493766785,
+            "source_y_span_fraction": 0.37291666865348816,
+            "source_hull_fraction": 0.1803672730829421,
+            "median_error_px": 1.1730732917785645,
+            "scale": 1.0130479600479834,
+            "rotation_deg": -3.644996662262633,
+            "matrix": [
+              [
+                1.0109986742055233,
+                0.06440380510540271,
+                -81.32490316281891
+              ],
+              [
+                -0.06440380510540271,
+                1.0109986742055233,
+                43.02851243577429
+              ]
+            ],
+            "reject": [
+              "min_inlier_fraction"
+            ]
+          }
+        },
+        {
+          "anchor": 4050,
+          "target": 4056,
+          "quality": {
+            "accepted": true,
+            "initial_points": 263,
+            "surviving_tracks": 219,
+            "inliers": 162,
+            "inlier_fraction": 0.7397260273972602,
+            "source_x_span_fraction": 0.9413145780563354,
+            "source_y_span_fraction": 0.4791666567325592,
+            "source_hull_fraction": 0.24577831572769954,
+            "median_error_px": 0.9200581908226013,
+            "scale": 0.9954124812310403,
+            "rotation_deg": -0.2927775826227505,
+            "matrix": [
+              [
+                0.9953994854460441,
+                0.005086468744319747,
+                11.285418457801606
+              ],
+              [
+                -0.005086468744319747,
+                0.9953994854460441,
+                12.159501704455803
+              ]
+            ],
+            "reject": []
+          },
+          "projected": {
+            "box": [
+              11.522892951965332,
+              54.85932159423828,
+              751.993408203125,
+              474.6217956542969
+            ],
+            "iou": 0.423380944737758,
+            "area_fraction": 0.7600296739298541,
+            "locatable_by_area_rule": false
+          }
+        },
+        {
+          "anchor": 4050,
+          "target": 4062,
+          "quality": {
+            "accepted": false,
+            "initial_points": 263,
+            "surviving_tracks": 165,
+            "inliers": 63,
+            "inlier_fraction": 0.38181818181818183,
+            "source_x_span_fraction": 0.8967136144638062,
+            "source_y_span_fraction": 0.41458332538604736,
+            "source_hull_fraction": 0.1534074237089202,
+            "median_error_px": 1.1180634498596191,
+            "scale": 0.9594095224253373,
+            "rotation_deg": 1.771737647564705,
+            "matrix": [
+              [
+                0.9589508601885999,
+                -0.029662762244237337,
+                90.24327432955315
+              ],
+              [
+                0.029662762244237337,
+                0.9589508601885999,
+                6.11982912781408
+              ]
+            ],
+            "reject": [
+              "min_inlier_fraction"
+            ]
+          }
+        },
+        {
+          "anchor": 4050,
+          "target": 4068,
+          "quality": {
+            "accepted": false,
+            "initial_points": 263,
+            "surviving_tracks": 108,
+            "inliers": 24,
+            "inlier_fraction": 0.2222222222222222,
+            "source_x_span_fraction": 0.8638497591018677,
+            "source_y_span_fraction": 0.23541666567325592,
+            "source_hull_fraction": 0.06701511150234742,
+            "median_error_px": 1.4955549240112305,
+            "scale": 0.9239515858534488,
+            "rotation_deg": 4.2770532832961905,
+            "matrix": [
+              [
+                0.921378456648367,
+                -0.06890771092828736,
+                163.80921426197568
+              ],
+              [
+                0.06890771092828736,
+                0.921378456648367,
+                -3.714475972217584
+              ]
+            ],
+            "reject": [
+              "min_inlier_fraction"
+            ]
+          }
+        },
+        {
+          "anchor": 4050,
+          "target": 4074,
+          "quality": {
+            "accepted": false,
+            "initial_points": 263,
+            "surviving_tracks": 85,
+            "inliers": 15,
+            "inlier_fraction": 0.17647058823529413,
+            "source_x_span_fraction": 0.8016431927680969,
+            "source_y_span_fraction": 0.27291667461395264,
+            "source_hull_fraction": 0.036364192097026606,
+            "median_error_px": 1.481208086013794,
+            "scale": 0.9464457008775774,
+            "rotation_deg": 6.221748251282557,
+            "matrix": [
+              [
+                0.9408710392673781,
+                -0.10257266779007172,
+                197.64513862102305
+              ],
+              [
+                0.10257266779007172,
+                0.9408710392673781,
+                -15.113979903519574
+              ]
+            ],
+            "reject": [
+              "min_inlier_fraction"
+            ]
+          }
+        },
+        {
+          "anchor": 4050,
+          "target": 4080,
+          "quality": {
+            "accepted": false,
+            "initial_points": 263,
+            "surviving_tracks": 77,
+            "inliers": 11,
+            "inlier_fraction": 0.14285714285714285,
+            "source_x_span_fraction": 0.7734741568565369,
+            "source_y_span_fraction": 0.15416666865348816,
+            "source_hull_fraction": 0.03594972613458529,
+            "median_error_px": 1.429924726486206,
+            "scale": 0.9743760614234513,
+            "rotation_deg": 7.852558653242002,
+            "matrix": [
+              [
+                0.9652392677423903,
+                -0.13312349560919604,
+                186.5433593697747
+              ],
+              [
+                0.13312349560919604,
+                0.9652392677423903,
+                -34.51342619193993
+              ]
+            ],
+            "reject": [
+              "min_inliers",
+              "min_inlier_fraction"
+            ]
+          }
+        },
+        {
+          "anchor": 4098,
+          "target": 4104,
+          "quality": {
+            "accepted": false,
+            "initial_points": 173,
+            "surviving_tracks": 105,
+            "inliers": 42,
+            "inlier_fraction": 0.4,
+            "source_x_span_fraction": 0.75,
+            "source_y_span_fraction": 0.36666667461395264,
+            "source_hull_fraction": 0.10076657863849765,
+            "median_error_px": 1.0338823795318604,
+            "scale": 0.9968216569144628,
+            "rotation_deg": -5.427596024354824,
+            "matrix": [
+              [
+                0.9923524296061763,
+                0.0942871738276945,
+                -50.011447534173264
+              ],
+              [
+                -0.0942871738276945,
+                0.9923524296061763,
+                56.209738567933094
+              ]
+            ],
+            "reject": [
+              "min_inlier_fraction"
+            ]
+          }
+        },
+        {
+          "anchor": 4098,
+          "target": 4110,
+          "quality": {
+            "accepted": false,
+            "initial_points": 173,
+            "surviving_tracks": 88,
+            "inliers": 34,
+            "inlier_fraction": 0.38636363636363635,
+            "source_x_span_fraction": 0.7230046987533569,
+            "source_y_span_fraction": 0.3270833194255829,
+            "source_hull_fraction": 0.08336512128325509,
+            "median_error_px": 1.3221490383148193,
+            "scale": 1.0017666412574127,
+            "rotation_deg": -7.363991116464396,
+            "matrix": [
+              [
+                0.9935039810058535,
+                0.1283987665893975,
+                -56.39236686779902
+              ],
+              [
+                -0.1283987665893975,
+                0.9935039810058535,
+                76.42893933556512
+              ]
+            ],
+            "reject": [
+              "min_inlier_fraction"
+            ]
+          }
+        },
+        {
+          "anchor": 4098,
+          "target": 4116,
+          "quality": {
+            "accepted": false,
+            "initial_points": 173,
+            "surviving_tracks": 86,
+            "inliers": 31,
+            "inlier_fraction": 0.36046511627906974,
+            "source_x_span_fraction": 0.7429577708244324,
+            "source_y_span_fraction": 0.22291666269302368,
+            "source_hull_fraction": 0.05802645735524257,
+            "median_error_px": 1.6727522611618042,
+            "scale": 0.9795444324562197,
+            "rotation_deg": -5.308867725466618,
+            "matrix": [
+              [
+                0.9753425688339417,
+                0.09063205049200489,
+                -8.33603488679379
+              ],
+              [
+                -0.09063205049200489,
+                0.9753425688339417,
+                56.26491785866232
+              ]
+            ],
+            "reject": [
+              "min_inlier_fraction"
+            ]
+          }
+        },
+        {
+          "anchor": 4098,
+          "target": 4122,
+          "quality": {
+            "accepted": false,
+            "initial_points": 173,
+            "surviving_tracks": 68,
+            "inliers": 32,
+            "inlier_fraction": 0.47058823529411764,
+            "source_x_span_fraction": 0.10798121988773346,
+            "source_y_span_fraction": 0.23749999701976776,
+            "source_hull_fraction": 0.015661678403755867,
+            "median_error_px": 0.7530961632728577,
+            "scale": 0.9090867070374266,
+            "rotation_deg": 1.764123684369572,
+            "matrix": [
+              [
+                0.9086558295551739,
+                -0.027986145278525193,
+                70.35681373643423
+              ],
+              [
+                0.027986145278525193,
+                0.9086558295551739,
+                11.799027368365822
+              ]
+            ],
+            "reject": [
+              "min_inlier_fraction",
+              "min_source_x_span_fraction"
+            ]
+          }
+        },
+        {
+          "anchor": 4098,
+          "target": 4128,
+          "quality": {
+            "accepted": false,
+            "initial_points": 173,
+            "surviving_tracks": 47,
+            "inliers": 18,
+            "inlier_fraction": 0.3829787234042553,
+            "source_x_span_fraction": 0.6737089157104492,
+            "source_y_span_fraction": 0.21041665971279144,
+            "source_hull_fraction": 0.043751222613458526,
+            "median_error_px": 1.2021851539611816,
+            "scale": 0.9950902423934479,
+            "rotation_deg": 8.069918779829013,
+            "matrix": [
+              [
+                0.9852363579996988,
+                -0.13969219513680933,
+                164.42336184239102
+              ],
+              [
+                0.13969219513680933,
+                0.9852363579996988,
+                -44.336279449034194
+              ]
+            ],
+            "reject": [
+              "min_inlier_fraction"
+            ]
+          }
+        }
+      ]
+    },
+    "forced_pan": {
+      "n": 5,
+      "accepted": 0,
+      "usable_both_area_and_iou": 0,
+      "rows": [
+        {
+          "anchor": 2604,
+          "target": 2652,
+          "quality": {
+            "accepted": false,
+            "initial_points": 51,
+            "reject": [
+              "too_few_surviving_tracks"
+            ],
+            "failed_frame": 2610,
+            "surviving_tracks": 9
+          }
+        },
+        {
+          "anchor": 2604,
+          "target": 2658,
+          "quality": {
+            "accepted": false,
+            "initial_points": 51,
+            "reject": [
+              "too_few_surviving_tracks"
+            ],
+            "failed_frame": 2610,
+            "surviving_tracks": 9
+          }
+        },
+        {
+          "anchor": 2604,
+          "target": 2664,
+          "quality": {
+            "accepted": false,
+            "initial_points": 51,
+            "reject": [
+              "too_few_surviving_tracks"
+            ],
+            "failed_frame": 2610,
+            "surviving_tracks": 9
+          }
+        },
+        {
+          "anchor": 2604,
+          "target": 2670,
+          "quality": {
+            "accepted": false,
+            "initial_points": 51,
+            "reject": [
+              "too_few_surviving_tracks"
+            ],
+            "failed_frame": 2610,
+            "surviving_tracks": 9
+          }
+        },
+        {
+          "anchor": 2604,
+          "target": 2676,
+          "quality": {
+            "accepted": false,
+            "initial_points": 51,
+            "reject": [
+              "too_few_surviving_tracks"
+            ],
+            "failed_frame": 2610,
+            "surviving_tracks": 9
+          }
+        }
+      ]
+    }
+  },
+  "sequential_flow_options": {
+    "features": "goodFeaturesToTrack, max corners 450, quality .01, spacing 5 px, block 7",
+    "pyramid": "PyrLK, 21x21 window, maxLevel=3, 25 steps, epsilon=0.01",
+    "step_validation": "tracking must survive every frame, forward-backward <=1.3 px, 3 px within border",
+    "geometry": "same feature mask and cumulative similarity threshold as static SIFT"
+  },
+  "default_replay_sha256": "58d00cf69f81b5bc8bc65321c82e07a668d688b5e56622a10f15f982e7e28c1a",
+  "notes": [
+    "No YOLO executed. These forecasts reuse cached detections at 5 Hz, threshold .25.",
+    "Reference boxes are approximate visible-board boxes, not full amodal masks.",
+    "Natural mobile pan has no eligible candidate-model history at the confirmed out-of-view samples. Extended hold is counterfactual.",
+    "Whole-image features and case-specific masks are ablations. Stable fixtures are imperfect proxies for the counter plane.",
+    "Synthetic control applies a whole-frame affine + a rectangular overlay; natural results are evaluated separately."
+  ]
+}

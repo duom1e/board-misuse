@@ -1,0 +1,167 @@
+{
+  "manifest_sha256": "5748edeb79cc98d28751e7184362c9b0d5528980c8b1809c4e368f47f71eabcf",
+  "prompt": "Ignore subtitles. Locate visible cutting boards, food containers (bowls, plates, jars, processor bowls), and visible food groups. Return JSON only with keys boards, containers, food; each value is a list of bounding boxes [x1,y1,x2,y2]. Coordinates must be normalized integers 0 to 1000 relative to the whole image. Do not include hands or knives as food. Empty lists if absent. Use separate boxes for separate groups; food in containers still needs a food box. Maximum 6 boxes per category.",
+  "synthetic_or_training": false,
+  "thumbnail": 512,
+  "max_new_tokens": 300,
+  "do_sample": false,
+  "dtype": "bfloat16",
+  "torch": "2.11.0+cu128",
+  "transformers": "4.57.6",
+  "model_download_recorded_revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+  "model_configuration_sha256": "edac7703329133edfc53e46ac0081835144c99d7eebf28b71c732694d435224d",
+  "stage": "complete",
+  "rows": [
+    {
+      "case": "white_return",
+      "frame": 4242,
+      "answer": "{\n  \"boards\": [],\n  \"containers\": [\n    [530, 54, 750, 328]\n  ],\n  \"food\": [\n    [530, 54, 750, 328]\n  ]\n}",
+      "elapsed_s": 5.385,
+      "pixel_boxes": {
+        "boards": [],
+        "containers": [
+          [
+            339.2,
+            19.44,
+            480.0,
+            118.08
+          ]
+        ],
+        "food": [
+          [
+            339.2,
+            19.44,
+            480.0,
+            118.08
+          ]
+        ]
+      }
+    },
+    {
+      "case": "white_return",
+      "frame": 4254,
+      "answer": "{\n  \"boards\": [],\n  \"containers\": [],\n  \"food\": []\n}",
+      "elapsed_s": 0.861,
+      "pixel_boxes": {
+        "boards": [],
+        "containers": [],
+        "food": []
+      }
+    },
+    {
+      "case": "white_return",
+      "frame": 4260,
+      "answer": "{\n  \"boards\": [],\n  \"containers\": [],\n  \"food\": []\n}",
+      "elapsed_s": 0.912,
+      "pixel_boxes": {
+        "boards": [],
+        "containers": [],
+        "food": []
+      }
+    },
+    {
+      "case": "white_return",
+      "frame": 4266,
+      "answer": "{\n  \"boards\": [],\n  \"containers\": [],\n  \"food\": []\n}",
+      "elapsed_s": 0.862,
+      "pixel_boxes": {
+        "boards": [],
+        "containers": [],
+        "food": []
+      }
+    },
+    {
+      "case": "white_return",
+      "frame": 4284,
+      "answer": "{\n  \"boards\": [],\n  \"containers\": [\n    [343, 0, 620, 600]\n  ],\n  \"food\": []\n}",
+      "elapsed_s": 1.737,
+      "pixel_boxes": {
+        "boards": [],
+        "containers": [
+          [
+            219.52,
+            0.0,
+            396.8,
+            216.0
+          ]
+        ],
+        "food": []
+      }
+    },
+    {
+      "case": "white_return",
+      "frame": 4296,
+      "answer": "{\n  \"boards\": [],\n  \"containers\": [\n    [67, 148, 600, 877]\n  ],\n  \"food\": [\n    [835, 3, 998, 174]\n  ]\n}",
+      "elapsed_s": 2.662,
+      "pixel_boxes": {
+        "boards": [],
+        "containers": [
+          [
+            42.88,
+            53.28,
+            384.0,
+            315.72
+          ]
+        ],
+        "food": [
+          [
+            534.4,
+            1.08,
+            638.72,
+            62.64
+          ]
+        ]
+      }
+    },
+    {
+      "case": "white_return",
+      "frame": 4314,
+      "answer": "{\n  \"boards\": [],\n  \"containers\": [\n    [156, 0, 587, 500]\n  ],\n  \"food\": []\n}",
+      "elapsed_s": 1.897,
+      "pixel_boxes": {
+        "boards": [],
+        "containers": [
+          [
+            99.84,
+            0.0,
+            375.68,
+            180.0
+          ]
+        ],
+        "food": []
+      }
+    },
+    {
+      "case": "white_return",
+      "frame": 4332,
+      "answer": "{\n  \"boards\": [\n    [0, 100, 398, 850]\n  ],\n  \"containers\": [\n    [567, 280, 800, 600]\n  ],\n  \"food\": [\n    [575, 280, 800, 600]\n  ]\n}",
+      "elapsed_s": 3.676,
+      "pixel_boxes": {
+        "boards": [
+          [
+            0.0,
+            36.0,
+            254.72,
+            306.0
+          ]
+        ],
+        "containers": [
+          [
+            362.88,
+            100.8,
+            512.0,
+            216.0
+          ]
+        ],
+        "food": [
+          [
+            368.0,
+            100.8,
+            512.0,
+            216.0
+          ]
+        ]
+      }
+    }
+  ]
+}

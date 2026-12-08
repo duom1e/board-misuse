@@ -1,0 +1,425 @@
+{
+  "results_sha256": "add43ded79966269a31954f190662c6b09e880a0bc69879c097e2bdfb09fae77",
+  "labels_sha256": "ec96261839749da58118f702ca2fd54e2324fa97d38f363cad77239186afc3f7",
+  "samples": {
+    "fixed": {
+      "source_id": "BV14W4y1T7LC",
+      "anchors": [
+        {
+          "frame": 1200,
+          "state": "present",
+          "reference_xyxy": [
+            366,
+            299,
+            853,
+            547
+          ],
+          "current_boxes": [],
+          "qwen_source_boxes": [
+            [
+              448.0,
+              316.8,
+              1075.2,
+              633.6
+            ]
+          ],
+          "qwen_source_status": "valid_box",
+          "qwen_source_age": 1.3394313999451697,
+          "current_best_iou": 0,
+          "qwen_best_iou": 0.4120853620610429
+        },
+        {
+          "frame": 1440,
+          "state": "present",
+          "reference_xyxy": [
+            383,
+            286,
+            853,
+            543
+          ],
+          "current_boxes": [],
+          "qwen_source_boxes": [
+            [
+              384.0,
+              244.8,
+              1024.0,
+              561.6
+            ]
+          ],
+          "qwen_source_status": "valid_box",
+          "qwen_source_age": 1.3747846998739988,
+          "current_best_iou": 0,
+          "qwen_best_iou": 0.5937322975828658
+        },
+        {
+          "frame": 1680,
+          "state": "present",
+          "reference_xyxy": [
+            385,
+            286,
+            857,
+            543
+          ],
+          "current_boxes": [],
+          "qwen_source_boxes": [
+            [
+              435.2,
+              316.8,
+              768.0,
+              432.0
+            ]
+          ],
+          "qwen_source_status": "valid_box",
+          "qwen_source_age": 1.471776599995792,
+          "current_best_iou": 0,
+          "qwen_best_iou": 0.3160535514080327
+        },
+        {
+          "frame": 1740,
+          "state": "present",
+          "reference_xyxy": [
+            385,
+            286,
+            855,
+            543
+          ],
+          "current_boxes": [],
+          "qwen_source_boxes": [
+            [
+              448.0,
+              324.0,
+              768.0,
+              468.0
+            ]
+          ],
+          "qwen_source_status": "valid_box",
+          "qwen_source_age": 1.935530399903655,
+          "current_best_iou": 0,
+          "qwen_best_iou": 0.38148853381902476
+        },
+        {
+          "frame": 1800,
+          "state": "present",
+          "reference_xyxy": [
+            382,
+            289,
+            855,
+            545
+          ],
+          "current_boxes": [],
+          "qwen_source_boxes": [
+            [
+              403.2,
+              248.4,
+              1024.0,
+              504.0
+            ]
+          ],
+          "qwen_source_status": "valid_box",
+          "qwen_source_age": 2.0884581999853253,
+          "current_best_iou": 0,
+          "qwen_best_iou": 0.5318860009457503
+        },
+        {
+          "frame": 2040,
+          "state": "present",
+          "reference_xyxy": [
+            383,
+            291,
+            858,
+            545
+          ],
+          "current_boxes": [],
+          "qwen_source_boxes": [
+            [
+              512.0,
+              244.8,
+              1024.0,
+              432.0
+            ]
+          ],
+          "qwen_source_status": "valid_box",
+          "qwen_source_age": 1.356154799927026,
+          "current_best_iou": 0,
+          "qwen_best_iou": 0.29089430351367596
+        },
+        {
+          "frame": 2280,
+          "state": "present",
+          "reference_xyxy": [
+            382,
+            290,
+            880,
+            547
+          ],
+          "current_boxes": [],
+          "qwen_source_boxes": [
+            [
+              435.2,
+              279.36,
+              1024.0,
+              567.36
+            ]
+          ],
+          "qwen_source_status": "valid_box",
+          "qwen_source_age": 1.4059657000470906,
+          "current_best_iou": 0,
+          "qwen_best_iou": 0.6238231718098215
+        },
+        {
+          "frame": 2520,
+          "state": "present",
+          "reference_xyxy": [
+            384,
+            294,
+            845,
+            548
+          ],
+          "current_boxes": [],
+          "qwen_source_boxes": [
+            [
+              448.0,
+              279.36,
+              1024.0,
+              567.36
+            ]
+          ],
+          "qwen_source_status": "valid_box",
+          "qwen_source_age": 1.2356912998948246,
+          "current_best_iou": 0,
+          "qwen_best_iou": 0.5536169184820802
+        },
+        {
+          "frame": 2760,
+          "state": "present",
+          "reference_xyxy": [
+            378,
+            292,
+            873,
+            548
+          ],
+          "current_boxes": [
+            [
+              853.9172973632812,
+              339.9329833984375,
+              1280.0,
+              718.3045654296875
+            ]
+          ],
+          "qwen_source_boxes": [
+            [
+              409.6,
+              244.8,
+              1088.0,
+              612.0
+            ]
+          ],
+          "qwen_source_status": "valid_box",
+          "qwen_source_age": 1.36281570000574,
+          "current_best_iou": 0.013982186431737369,
+          "qwen_best_iou": 0.46124139029342676
+        },
+        {
+          "frame": 2940,
+          "state": "present",
+          "reference_xyxy": [
+            378,
+            288,
+            862,
+            545
+          ],
+          "current_boxes": [],
+          "qwen_source_boxes": [
+            [
+              435.2,
+              279.36,
+              1136.64,
+              567.36
+            ]
+          ],
+          "qwen_source_status": "valid_box",
+          "qwen_source_age": 1.145090299891308,
+          "current_best_iou": 0,
+          "qwen_best_iou": 0.5061372736706142
+        }
+      ]
+    },
+    "mobile": {
+      "source_id": "BV1UALG6XEPE",
+      "anchors": [
+        {
+          "frame": 3000,
+          "state": "absent",
+          "reference_xyxy": null,
+          "current_boxes": [],
+          "qwen_source_boxes": [],
+          "qwen_source_status": "explicit_empty",
+          "qwen_source_age": 0.5127928999718279,
+          "current_best_iou": null,
+          "qwen_best_iou": null
+        },
+        {
+          "frame": 3240,
+          "state": "absent",
+          "reference_xyxy": null,
+          "current_boxes": [],
+          "qwen_source_boxes": [],
+          "qwen_source_status": "explicit_empty",
+          "qwen_source_age": 0.5024655000306666,
+          "current_best_iou": null,
+          "qwen_best_iou": null
+        },
+        {
+          "frame": 3480,
+          "state": "absent",
+          "reference_xyxy": null,
+          "current_boxes": [],
+          "qwen_source_boxes": [],
+          "qwen_source_status": "explicit_empty",
+          "qwen_source_age": 0.47841269988566637,
+          "current_best_iou": null,
+          "qwen_best_iou": null
+        },
+        {
+          "frame": 3720,
+          "state": "present",
+          "reference_xyxy": [
+            75,
+            113,
+            471,
+            422
+          ],
+          "current_boxes": [],
+          "qwen_source_boxes": [
+            [
+              127.8,
+              96.0,
+              681.6,
+              384.0
+            ]
+          ],
+          "qwen_source_status": "valid_box",
+          "qwen_source_age": 1.3518647998571396,
+          "current_best_iou": 0,
+          "qwen_best_iou": 0.4924893249288328
+        },
+        {
+          "frame": 3840,
+          "state": "present",
+          "reference_xyxy": [
+            242,
+            92,
+            613,
+            424
+          ],
+          "current_boxes": [],
+          "qwen_source_boxes": [
+            [
+              230.04,
+              96.0,
+              749.76,
+              422.4
+            ]
+          ],
+          "qwen_source_status": "valid_box",
+          "qwen_source_age": 1.5878971000202,
+          "current_best_iou": 0,
+          "qwen_best_iou": 0.7052089714090518
+        },
+        {
+          "frame": 3960,
+          "state": "present",
+          "reference_xyxy": [
+            225,
+            46,
+            612,
+            373
+          ],
+          "current_boxes": [],
+          "qwen_source_boxes": [
+            [
+              289.68,
+              72.0,
+              664.56,
+              384.0
+            ]
+          ],
+          "qwen_source_status": "valid_box",
+          "qwen_source_age": 1.2358547998592257,
+          "current_best_iou": 0,
+          "qwen_best_iou": 0.662271651579281
+        },
+        {
+          "frame": 4080,
+          "state": "present",
+          "reference_xyxy": [
+            237,
+            74,
+            654,
+            427
+          ],
+          "current_boxes": [],
+          "qwen_source_boxes": [
+            [
+              230.04,
+              72.0,
+              749.76,
+              422.4
+            ]
+          ],
+          "qwen_source_status": "valid_box",
+          "qwen_source_age": 1.4274987999815494,
+          "current_best_iou": 0,
+          "qwen_best_iou": 0.7894599220092965
+        },
+        {
+          "frame": 4140,
+          "state": "absent",
+          "reference_xyxy": null,
+          "current_boxes": [],
+          "qwen_source_boxes": [],
+          "qwen_source_status": "explicit_empty",
+          "qwen_source_age": 0.4529832999687642,
+          "current_best_iou": null,
+          "qwen_best_iou": null
+        },
+        {
+          "frame": 4380,
+          "state": "absent",
+          "reference_xyxy": null,
+          "current_boxes": [],
+          "qwen_source_boxes": [],
+          "qwen_source_status": "explicit_empty",
+          "qwen_source_age": 0.6879118999931961,
+          "current_best_iou": null,
+          "qwen_best_iou": null
+        },
+        {
+          "frame": 4620,
+          "state": "absent",
+          "reference_xyxy": null,
+          "current_boxes": [],
+          "qwen_source_boxes": [],
+          "qwen_source_status": "explicit_empty",
+          "qwen_source_age": 0.5293393000029027,
+          "current_best_iou": null,
+          "qwen_best_iou": null
+        }
+      ]
+    }
+  },
+  "output_parity": {
+    "fixed": {
+      "matched_frames": 300,
+      "changed_board_presence": 0,
+      "changed_cut_epoch": 0,
+      "exact_usable_box_lists_match": 300
+    },
+    "mobile": {
+      "matched_frames": 300,
+      "changed_board_presence": 0,
+      "changed_cut_epoch": 0,
+      "exact_usable_box_lists_match": 300
+    }
+  }
+}

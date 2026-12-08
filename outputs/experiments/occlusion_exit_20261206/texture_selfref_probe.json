@@ -1,0 +1,626 @@
+{
+  "note": "z 分数 =（当前特征 - 该机位基线均值）/ 基线标准差；基线取自板被看见的帧",
+  "cases": {
+    "cam1_BV1T5411K76L": {
+      "baseline_frames": "710–760（板在）",
+      "rows": [
+        {
+          "frame": 710,
+          "state": "present",
+          "variant": "real",
+          "max_abs_z": 1.37,
+          "mean_abs_z": 1.16,
+          "z": {
+            "sat_mean": -1.21,
+            "luma_mean": 1.37,
+            "luma_std": 1.32,
+            "grad_ratio": -1.05,
+            "hf_energy": 0.87
+          }
+        },
+        {
+          "frame": 715,
+          "state": "present",
+          "variant": "real",
+          "max_abs_z": 1.35,
+          "mean_abs_z": 1.12,
+          "z": {
+            "sat_mean": -1.12,
+            "luma_mean": 1.35,
+            "luma_std": 1.33,
+            "grad_ratio": -0.93,
+            "hf_energy": 0.88
+          }
+        },
+        {
+          "frame": 720,
+          "state": "present",
+          "variant": "real",
+          "max_abs_z": 1.34,
+          "mean_abs_z": 1.11,
+          "z": {
+            "sat_mean": -1.14,
+            "luma_mean": 1.34,
+            "luma_std": 1.32,
+            "grad_ratio": -0.93,
+            "hf_energy": 0.85
+          }
+        },
+        {
+          "frame": 725,
+          "state": "present",
+          "variant": "real",
+          "max_abs_z": 0.7,
+          "mean_abs_z": 0.6,
+          "z": {
+            "sat_mean": -0.64,
+            "luma_mean": 0.58,
+            "luma_std": 0.62,
+            "grad_ratio": 0.46,
+            "hf_energy": 0.7
+          }
+        },
+        {
+          "frame": 730,
+          "state": "present",
+          "variant": "real",
+          "max_abs_z": 0.67,
+          "mean_abs_z": 0.56,
+          "z": {
+            "sat_mean": -0.27,
+            "luma_mean": 0.58,
+            "luma_std": 0.6,
+            "grad_ratio": -0.67,
+            "hf_energy": 0.65
+          }
+        },
+        {
+          "frame": 735,
+          "state": "present",
+          "variant": "real",
+          "max_abs_z": 0.55,
+          "mean_abs_z": 0.38,
+          "z": {
+            "sat_mean": 0.15,
+            "luma_mean": -0.41,
+            "luma_std": -0.36,
+            "grad_ratio": -0.55,
+            "hf_energy": 0.4
+          }
+        },
+        {
+          "frame": 740,
+          "state": "present",
+          "variant": "real",
+          "max_abs_z": 1.04,
+          "mean_abs_z": 0.67,
+          "z": {
+            "sat_mean": 0.52,
+            "luma_mean": -1.03,
+            "luma_std": -1.04,
+            "grad_ratio": -0.67,
+            "hf_energy": 0.09
+          }
+        },
+        {
+          "frame": 745,
+          "state": "present",
+          "variant": "real",
+          "max_abs_z": 1.21,
+          "mean_abs_z": 0.94,
+          "z": {
+            "sat_mean": 1.21,
+            "luma_mean": -1.14,
+            "luma_std": -1.15,
+            "grad_ratio": 0.21,
+            "hf_energy": -1.0
+          }
+        },
+        {
+          "frame": 750,
+          "state": "present",
+          "variant": "real",
+          "max_abs_z": 1.67,
+          "mean_abs_z": 1.02,
+          "z": {
+            "sat_mean": 1.67,
+            "luma_mean": -0.9,
+            "luma_std": -0.72,
+            "grad_ratio": 1.59,
+            "hf_energy": -0.24
+          }
+        },
+        {
+          "frame": 755,
+          "state": "present",
+          "variant": "real",
+          "max_abs_z": 1.96,
+          "mean_abs_z": 1.12,
+          "z": {
+            "sat_mean": 1.32,
+            "luma_mean": -0.84,
+            "luma_std": -0.71,
+            "grad_ratio": 1.96,
+            "hf_energy": -0.74
+          }
+        },
+        {
+          "frame": 760,
+          "state": "present",
+          "variant": "real",
+          "max_abs_z": 2.46,
+          "mean_abs_z": 1.13,
+          "z": {
+            "sat_mean": -0.5,
+            "luma_mean": -0.9,
+            "luma_std": -1.2,
+            "grad_ratio": 0.58,
+            "hf_energy": -2.46
+          }
+        },
+        {
+          "frame": 775,
+          "state": "absent",
+          "variant": "real",
+          "max_abs_z": 17.93,
+          "mean_abs_z": 8.5,
+          "z": {
+            "sat_mean": -17.93,
+            "luma_mean": 3.27,
+            "luma_std": -1.82,
+            "grad_ratio": 15.66,
+            "hf_energy": -3.79
+          }
+        },
+        {
+          "frame": 780,
+          "state": "absent",
+          "variant": "real",
+          "max_abs_z": 17.93,
+          "mean_abs_z": 8.42,
+          "z": {
+            "sat_mean": -17.93,
+            "luma_mean": 3.33,
+            "luma_std": -1.8,
+            "grad_ratio": 15.28,
+            "hf_energy": -3.76
+          }
+        },
+        {
+          "frame": 785,
+          "state": "absent",
+          "variant": "real",
+          "max_abs_z": 17.95,
+          "mean_abs_z": 8.47,
+          "z": {
+            "sat_mean": -17.95,
+            "luma_mean": 3.33,
+            "luma_std": -1.8,
+            "grad_ratio": 15.54,
+            "hf_energy": -3.76
+          }
+        },
+        {
+          "frame": 790,
+          "state": "absent",
+          "variant": "real",
+          "max_abs_z": 17.93,
+          "mean_abs_z": 8.52,
+          "z": {
+            "sat_mean": -17.93,
+            "luma_mean": 3.31,
+            "luma_std": -1.8,
+            "grad_ratio": 15.79,
+            "hf_energy": -3.75
+          }
+        },
+        {
+          "frame": 795,
+          "state": "absent",
+          "variant": "real",
+          "max_abs_z": 17.9,
+          "mean_abs_z": 8.49,
+          "z": {
+            "sat_mean": -17.9,
+            "luma_mean": 3.32,
+            "luma_std": -1.81,
+            "grad_ratio": 15.66,
+            "hf_energy": -3.76
+          }
+        },
+        {
+          "frame": 800,
+          "state": "absent",
+          "variant": "real",
+          "max_abs_z": 17.91,
+          "mean_abs_z": 8.49,
+          "z": {
+            "sat_mean": -17.91,
+            "luma_mean": 3.32,
+            "luma_std": -1.8,
+            "grad_ratio": 15.66,
+            "hf_energy": -3.76
+          }
+        },
+        {
+          "frame": 805,
+          "state": "absent",
+          "variant": "real",
+          "max_abs_z": 17.9,
+          "mean_abs_z": 8.49,
+          "z": {
+            "sat_mean": -17.9,
+            "luma_mean": 3.31,
+            "luma_std": -1.81,
+            "grad_ratio": 15.66,
+            "hf_energy": -3.77
+          }
+        },
+        {
+          "frame": 810,
+          "state": "absent",
+          "variant": "real",
+          "max_abs_z": 17.92,
+          "mean_abs_z": 8.99,
+          "z": {
+            "sat_mean": -17.83,
+            "luma_mean": 3.39,
+            "luma_std": -1.85,
+            "grad_ratio": 17.92,
+            "hf_energy": -3.98
+          }
+        },
+        {
+          "frame": 815,
+          "state": "absent",
+          "variant": "real",
+          "max_abs_z": 18.05,
+          "mean_abs_z": 9.02,
+          "z": {
+            "sat_mean": -17.82,
+            "luma_mean": 3.39,
+            "luma_std": -1.85,
+            "grad_ratio": 18.05,
+            "hf_energy": -3.97
+          }
+        },
+        {
+          "frame": 820,
+          "state": "absent",
+          "variant": "real",
+          "max_abs_z": 18.3,
+          "mean_abs_z": 9.08,
+          "z": {
+            "sat_mean": -17.86,
+            "luma_mean": 3.39,
+            "luma_std": -1.85,
+            "grad_ratio": 18.3,
+            "hf_energy": -3.98
+          }
+        },
+        {
+          "frame": 825,
+          "state": "absent",
+          "variant": "real",
+          "max_abs_z": 18.17,
+          "mean_abs_z": 9.06,
+          "z": {
+            "sat_mean": -17.91,
+            "luma_mean": 3.37,
+            "luma_std": -1.86,
+            "grad_ratio": 18.17,
+            "hf_energy": -3.97
+          }
+        },
+        {
+          "frame": 830,
+          "state": "absent",
+          "variant": "real",
+          "max_abs_z": 18.17,
+          "mean_abs_z": 9.05,
+          "z": {
+            "sat_mean": -17.88,
+            "luma_mean": 3.38,
+            "luma_std": -1.85,
+            "grad_ratio": 18.17,
+            "hf_energy": -3.98
+          }
+        },
+        {
+          "frame": 835,
+          "state": "absent",
+          "variant": "real",
+          "max_abs_z": 17.87,
+          "mean_abs_z": 8.95,
+          "z": {
+            "sat_mean": -17.87,
+            "luma_mean": 3.38,
+            "luma_std": -1.85,
+            "grad_ratio": 17.67,
+            "hf_energy": -3.98
+          }
+        },
+        {
+          "frame": 840,
+          "state": "absent",
+          "variant": "real",
+          "max_abs_z": 17.88,
+          "mean_abs_z": 8.95,
+          "z": {
+            "sat_mean": -17.88,
+            "luma_mean": 3.38,
+            "luma_std": -1.86,
+            "grad_ratio": 17.67,
+            "hf_energy": -3.98
+          }
+        },
+        {
+          "frame": 750,
+          "state": "present",
+          "variant": "forged",
+          "max_abs_z": 1.67,
+          "mean_abs_z": 1.02,
+          "z": {
+            "sat_mean": 1.67,
+            "luma_mean": -0.9,
+            "luma_std": -0.72,
+            "grad_ratio": 1.59,
+            "hf_energy": -0.24
+          }
+        }
+      ]
+    },
+    "cam2_BV14W4y1T7LC": {
+      "baseline_frames": "1530/1554/1614（板可见）",
+      "rows": [
+        {
+          "frame": 1530,
+          "state": "board_visible_calib",
+          "max_abs_z": 1.4,
+          "mean_abs_z": 1.23,
+          "z": {
+            "sat_mean": 1.19,
+            "luma_mean": 1.4,
+            "luma_std": -1.38,
+            "grad_ratio": 1.17,
+            "hf_energy": 1.03
+          }
+        },
+        {
+          "frame": 1554,
+          "state": "board_visible_calib",
+          "max_abs_z": 1.35,
+          "mean_abs_z": 0.91,
+          "z": {
+            "sat_mean": -1.26,
+            "luma_mean": -0.89,
+            "luma_std": 0.97,
+            "grad_ratio": 0.11,
+            "hf_energy": -1.35
+          }
+        },
+        {
+          "frame": 1614,
+          "state": "board_visible_calib",
+          "max_abs_z": 1.27,
+          "mean_abs_z": 0.52,
+          "z": {
+            "sat_mean": 0.07,
+            "luma_mean": -0.51,
+            "luma_std": 0.41,
+            "grad_ratio": -1.27,
+            "hf_energy": 0.32
+          }
+        },
+        {
+          "frame": 1680,
+          "state": "board_behind_basket",
+          "max_abs_z": 3.28,
+          "mean_abs_z": 1.16,
+          "z": {
+            "sat_mean": -1.29,
+            "luma_mean": 0.33,
+            "luma_std": 3.28,
+            "grad_ratio": -0.72,
+            "hf_energy": 0.2
+          }
+        },
+        {
+          "frame": 1685,
+          "state": "board_behind_basket",
+          "max_abs_z": 3.28,
+          "mean_abs_z": 1.17,
+          "z": {
+            "sat_mean": -1.23,
+            "luma_mean": 0.33,
+            "luma_std": 3.28,
+            "grad_ratio": -0.8,
+            "hf_energy": 0.21
+          }
+        },
+        {
+          "frame": 1690,
+          "state": "board_behind_basket",
+          "max_abs_z": 3.27,
+          "mean_abs_z": 1.19,
+          "z": {
+            "sat_mean": -1.32,
+            "luma_mean": 0.35,
+            "luma_std": 3.27,
+            "grad_ratio": -0.8,
+            "hf_energy": 0.21
+          }
+        },
+        {
+          "frame": 1695,
+          "state": "board_behind_basket",
+          "max_abs_z": 3.25,
+          "mean_abs_z": 1.19,
+          "z": {
+            "sat_mean": -1.36,
+            "luma_mean": 0.37,
+            "luma_std": 3.25,
+            "grad_ratio": -0.76,
+            "hf_energy": 0.22
+          }
+        },
+        {
+          "frame": 1700,
+          "state": "board_behind_basket",
+          "max_abs_z": 3.23,
+          "mean_abs_z": 1.2,
+          "z": {
+            "sat_mean": -1.37,
+            "luma_mean": 0.38,
+            "luma_std": 3.23,
+            "grad_ratio": -0.8,
+            "hf_energy": 0.21
+          }
+        },
+        {
+          "frame": 1705,
+          "state": "board_behind_basket",
+          "max_abs_z": 3.22,
+          "mean_abs_z": 1.2,
+          "z": {
+            "sat_mean": -1.37,
+            "luma_mean": 0.38,
+            "luma_std": 3.22,
+            "grad_ratio": -0.8,
+            "hf_energy": 0.2
+          }
+        },
+        {
+          "frame": 1710,
+          "state": "board_behind_basket",
+          "max_abs_z": 3.23,
+          "mean_abs_z": 1.18,
+          "z": {
+            "sat_mean": -1.27,
+            "luma_mean": 0.35,
+            "luma_std": 3.23,
+            "grad_ratio": -0.84,
+            "hf_energy": 0.22
+          }
+        },
+        {
+          "frame": 1715,
+          "state": "board_behind_basket",
+          "max_abs_z": 3.24,
+          "mean_abs_z": 1.19,
+          "z": {
+            "sat_mean": -1.32,
+            "luma_mean": 0.36,
+            "luma_std": 3.24,
+            "grad_ratio": -0.84,
+            "hf_energy": 0.2
+          }
+        },
+        {
+          "frame": 1720,
+          "state": "board_behind_basket",
+          "max_abs_z": 3.24,
+          "mean_abs_z": 1.18,
+          "z": {
+            "sat_mean": -1.29,
+            "luma_mean": 0.35,
+            "luma_std": 3.24,
+            "grad_ratio": -0.84,
+            "hf_energy": 0.2
+          }
+        },
+        {
+          "frame": 1725,
+          "state": "board_behind_basket",
+          "max_abs_z": 3.25,
+          "mean_abs_z": 1.1,
+          "z": {
+            "sat_mean": -1.2,
+            "luma_mean": 0.13,
+            "luma_std": 3.25,
+            "grad_ratio": -0.84,
+            "hf_energy": 0.08
+          }
+        },
+        {
+          "frame": 1730,
+          "state": "board_behind_basket",
+          "max_abs_z": 1.63,
+          "mean_abs_z": 0.7,
+          "z": {
+            "sat_mean": -0.92,
+            "luma_mean": 0.03,
+            "luma_std": 1.63,
+            "grad_ratio": -0.88,
+            "hf_energy": 0.05
+          }
+        },
+        {
+          "frame": 1770,
+          "state": "board_reexposed",
+          "max_abs_z": 8.19,
+          "mean_abs_z": 2.6,
+          "z": {
+            "sat_mean": -8.19,
+            "luma_mean": 1.67,
+            "luma_std": 0.38,
+            "grad_ratio": -1.71,
+            "hf_energy": -1.06
+          }
+        },
+        {
+          "frame": 1773,
+          "state": "board_reexposed",
+          "max_abs_z": 8.16,
+          "mean_abs_z": 2.59,
+          "z": {
+            "sat_mean": -8.16,
+            "luma_mean": 1.64,
+            "luma_std": 0.42,
+            "grad_ratio": -1.67,
+            "hf_energy": -1.05
+          }
+        },
+        {
+          "frame": 1776,
+          "state": "board_reexposed",
+          "max_abs_z": 8.08,
+          "mean_abs_z": 2.57,
+          "z": {
+            "sat_mean": -8.08,
+            "luma_mean": 1.6,
+            "luma_std": 0.48,
+            "grad_ratio": -1.67,
+            "hf_energy": -1.03
+          }
+        },
+        {
+          "frame": 1779,
+          "state": "board_reexposed",
+          "max_abs_z": 8.1,
+          "mean_abs_z": 2.58,
+          "z": {
+            "sat_mean": -8.1,
+            "luma_mean": 1.58,
+            "luma_std": 0.51,
+            "grad_ratio": -1.67,
+            "hf_energy": -1.05
+          }
+        },
+        {
+          "frame": 1782,
+          "state": "board_reexposed",
+          "max_abs_z": 8.1,
+          "mean_abs_z": 2.57,
+          "z": {
+            "sat_mean": -8.1,
+            "luma_mean": 1.57,
+            "luma_std": 0.52,
+            "grad_ratio": -1.59,
+            "hf_energy": -1.04
+          }
+        }
+      ]
+    }
+  }
+}

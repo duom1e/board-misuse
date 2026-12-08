@@ -1,0 +1,57 @@
+{
+  "synthetic": true,
+  "script_sha256": "75eb0ee7401af7c4e6b03e9a85f3beed3b4e471ad136f916ac4081a76d69941e",
+  "width": 1200,
+  "height": 640,
+  "board_box_xyxy": [
+    200,
+    40,
+    880,
+    600
+  ],
+  "food_box_xyxy": [
+    290,
+    150,
+    360,
+    250
+  ],
+  "board_area_fraction": 0.49583333333333335,
+  "cli_error": {
+    "type": "KeyError",
+    "text": "'max_area'"
+  },
+  "cli_outputs_created": [
+    "raw_vlm_response.txt",
+    "result.json"
+  ],
+  "report_guard": {
+    "applied": true,
+    "reason": "only_frame_filling_boxes",
+    "max_short_side_ratio": 0.875,
+    "metric": "short_side_ratio",
+    "threshold": 0.85
+  },
+  "presence": "uncertain_frame_filling",
+  "position_usable": true,
+  "food_regions": [
+    {
+      "category": "vegetable",
+      "confidence": 0.91,
+      "box": [
+        290.0,
+        150.0,
+        360.0,
+        250.0
+      ],
+      "location": "board_candidate",
+      "container_fraction": 0,
+      "board_fraction": 1.0,
+      "location_reason": "mostly_inside_board_box",
+      "board_position_usable": true,
+      "geometry_only": true,
+      "status": "needs_review",
+      "physical_contact_verified": false,
+      "compliance_determined": false
+    }
+  ]
+}

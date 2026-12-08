@@ -1,0 +1,272 @@
+{
+  "roi": [
+    680,
+    164,
+    830,
+    364
+  ],
+  "definition": "纹理/颜色判据取自板原位置 ROI",
+  "feature_note": "不对阈值做搜索；先看 present 与 absent 的分布是否重叠",
+  "rows": [
+    {
+      "frame": 710,
+      "state": "present",
+      "variant": "real",
+      "sat_mean": 99.29,
+      "luma_mean": 125.53,
+      "luma_std": 53.38,
+      "grad_ratio": 0.026,
+      "hf_energy": 73.17
+    },
+    {
+      "frame": 715,
+      "state": "present",
+      "variant": "real",
+      "sat_mean": 99.68,
+      "luma_mean": 125.29,
+      "luma_std": 53.48,
+      "grad_ratio": 0.027,
+      "hf_energy": 73.29
+    },
+    {
+      "frame": 720,
+      "state": "present",
+      "variant": "real",
+      "sat_mean": 99.6,
+      "luma_mean": 125.14,
+      "luma_std": 53.37,
+      "grad_ratio": 0.027,
+      "hf_energy": 72.86
+    },
+    {
+      "frame": 725,
+      "state": "present",
+      "variant": "real",
+      "sat_mean": 101.8,
+      "luma_mean": 113.77,
+      "luma_std": 44.27,
+      "grad_ratio": 0.038,
+      "hf_energy": 70.8
+    },
+    {
+      "frame": 730,
+      "state": "present",
+      "variant": "real",
+      "sat_mean": 103.39,
+      "luma_mean": 113.72,
+      "luma_std": 44.06,
+      "grad_ratio": 0.029,
+      "hf_energy": 70.15
+    },
+    {
+      "frame": 735,
+      "state": "present",
+      "variant": "real",
+      "sat_mean": 105.27,
+      "luma_mean": 98.91,
+      "luma_std": 31.59,
+      "grad_ratio": 0.03,
+      "hf_energy": 66.68
+    },
+    {
+      "frame": 740,
+      "state": "present",
+      "variant": "real",
+      "sat_mean": 106.89,
+      "luma_mean": 89.7,
+      "luma_std": 22.88,
+      "grad_ratio": 0.029,
+      "hf_energy": 62.3
+    },
+    {
+      "frame": 745,
+      "state": "present",
+      "variant": "real",
+      "sat_mean": 109.93,
+      "luma_mean": 88.11,
+      "luma_std": 21.46,
+      "grad_ratio": 0.036,
+      "hf_energy": 47.17
+    },
+    {
+      "frame": 750,
+      "state": "present",
+      "variant": "real",
+      "sat_mean": 111.94,
+      "luma_mean": 91.69,
+      "luma_std": 27.02,
+      "grad_ratio": 0.047,
+      "hf_energy": 57.79
+    },
+    {
+      "frame": 755,
+      "state": "present",
+      "variant": "real",
+      "sat_mean": 110.39,
+      "luma_mean": 92.51,
+      "luma_std": 27.07,
+      "grad_ratio": 0.05,
+      "hf_energy": 50.76
+    },
+    {
+      "frame": 760,
+      "state": "present",
+      "variant": "real",
+      "sat_mean": 102.38,
+      "luma_mean": 91.65,
+      "luma_std": 20.76,
+      "grad_ratio": 0.039,
+      "hf_energy": 26.88
+    },
+    {
+      "frame": 775,
+      "state": "absent",
+      "variant": "real",
+      "sat_mean": 25.67,
+      "luma_mean": 154.04,
+      "luma_std": 12.73,
+      "grad_ratio": 0.159,
+      "hf_energy": 8.39
+    },
+    {
+      "frame": 780,
+      "state": "absent",
+      "variant": "real",
+      "sat_mean": 25.67,
+      "luma_mean": 154.82,
+      "luma_std": 13.07,
+      "grad_ratio": 0.156,
+      "hf_energy": 8.83
+    },
+    {
+      "frame": 785,
+      "state": "absent",
+      "variant": "real",
+      "sat_mean": 25.6,
+      "luma_mean": 154.82,
+      "luma_std": 13.09,
+      "grad_ratio": 0.158,
+      "hf_energy": 8.82
+    },
+    {
+      "frame": 790,
+      "state": "absent",
+      "variant": "real",
+      "sat_mean": 25.68,
+      "luma_mean": 154.64,
+      "luma_std": 12.99,
+      "grad_ratio": 0.16,
+      "hf_energy": 8.93
+    },
+    {
+      "frame": 795,
+      "state": "absent",
+      "variant": "real",
+      "sat_mean": 25.79,
+      "luma_mean": 154.71,
+      "luma_std": 12.96,
+      "grad_ratio": 0.159,
+      "hf_energy": 8.86
+    },
+    {
+      "frame": 800,
+      "state": "absent",
+      "variant": "real",
+      "sat_mean": 25.77,
+      "luma_mean": 154.72,
+      "luma_std": 12.98,
+      "grad_ratio": 0.159,
+      "hf_energy": 8.83
+    },
+    {
+      "frame": 805,
+      "state": "absent",
+      "variant": "real",
+      "sat_mean": 25.79,
+      "luma_mean": 154.62,
+      "luma_std": 12.96,
+      "grad_ratio": 0.159,
+      "hf_energy": 8.66
+    },
+    {
+      "frame": 810,
+      "state": "absent",
+      "variant": "real",
+      "sat_mean": 26.13,
+      "luma_mean": 155.75,
+      "luma_std": 12.45,
+      "grad_ratio": 0.177,
+      "hf_energy": 5.83
+    },
+    {
+      "frame": 815,
+      "state": "absent",
+      "variant": "real",
+      "sat_mean": 26.15,
+      "luma_mean": 155.71,
+      "luma_std": 12.39,
+      "grad_ratio": 0.178,
+      "hf_energy": 5.87
+    },
+    {
+      "frame": 820,
+      "state": "absent",
+      "variant": "real",
+      "sat_mean": 25.99,
+      "luma_mean": 155.76,
+      "luma_std": 12.35,
+      "grad_ratio": 0.18,
+      "hf_energy": 5.81
+    },
+    {
+      "frame": 825,
+      "state": "absent",
+      "variant": "real",
+      "sat_mean": 25.74,
+      "luma_mean": 155.48,
+      "luma_std": 12.32,
+      "grad_ratio": 0.179,
+      "hf_energy": 5.92
+    },
+    {
+      "frame": 830,
+      "state": "absent",
+      "variant": "real",
+      "sat_mean": 25.87,
+      "luma_mean": 155.68,
+      "luma_std": 12.38,
+      "grad_ratio": 0.179,
+      "hf_energy": 5.79
+    },
+    {
+      "frame": 835,
+      "state": "absent",
+      "variant": "real",
+      "sat_mean": 25.94,
+      "luma_mean": 155.67,
+      "luma_std": 12.36,
+      "grad_ratio": 0.175,
+      "hf_energy": 5.73
+    },
+    {
+      "frame": 840,
+      "state": "absent",
+      "variant": "real",
+      "sat_mean": 25.9,
+      "luma_mean": 155.64,
+      "luma_std": 12.32,
+      "grad_ratio": 0.175,
+      "hf_energy": 5.73
+    },
+    {
+      "frame": 750,
+      "state": "present",
+      "variant": "forged_edge",
+      "sat_mean": 111.94,
+      "luma_mean": 91.69,
+      "luma_std": 27.02,
+      "grad_ratio": 0.047,
+      "hf_energy": 57.79
+    }
+  ]
+}

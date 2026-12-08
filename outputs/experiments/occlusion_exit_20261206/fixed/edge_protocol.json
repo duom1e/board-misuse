@@ -1,0 +1,22 @@
+{
+  "method": "Cross-region table-edge witness, ANDed with the existing two-of-three appearance observations. All pixel evidence uses current or past frames.",
+  "case": "fixed_shift",
+  "calibration_segment_x": [28, 372],
+  "calibration_y_search_band": [140, 164],
+  "target_segment_x": [688, 825],
+  "x_sample_step": 4,
+  "upper_lower_offset_px": 4,
+  "calibration_max_fit_residual_px": 2.0,
+  "calibration_minimum_inlier_fraction": 0.65,
+  "minimum_absolute_signed_luma_step": 8.0,
+  "minimum_relative_luma_step": 0.35,
+  "minimum_target_edge_column_fraction": 0.6,
+  "edge_search_tolerance_px": 2,
+  "guard_confirmation_samples": 2,
+  "synthetic_edge_forgery_source_x": [50, 186],
+  "synthetic_edge_forgery_target_x": [690, 826],
+  "synthetic_edge_forgery_half_height_px": 9,
+  "uncalibrated_scene_policy": "Abstain from visually clearing history when there is no pre-recorded geometric correspondence. The regular one-second expiry still applies.",
+  "selection_note": "Reference path and scoring corridor chosen by observing same-shot image geometry before numeric evaluation. Parameters are engineering defaults, realistic video outcomes are exploratory. Synthetic original challenges do not cover the expected table edge."
+}
+

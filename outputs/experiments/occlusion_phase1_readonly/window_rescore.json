@@ -1,0 +1,694 @@
+{
+  "cache_sha256": "a868c0decbc285ebd26215ad83c96ebfa9fe7d6153872d187201ffdc35c23785",
+  "scope": "Existing yes/no outputs re-scored on corrected in-frame visibility. No localization, physical-removal or timed stop score.",
+  "windows": [
+    {
+      "source": "BV1wS4y1T78o",
+      "result": {
+        "all": {
+          "labels": {
+            "yes": 7,
+            "unclear": 13,
+            "no": 6
+          },
+          "strategies": {
+            "A": {
+              "yes_hits": 4,
+              "no_alerts": 3
+            },
+            "B": {
+              "yes_hits": 0,
+              "no_alerts": 0
+            },
+            "C": {
+              "yes_hits": 7,
+              "no_alerts": 6
+            }
+          }
+        },
+        "after_old_cut": {
+          "labels": {
+            "yes": 3,
+            "no": 6,
+            "unclear": 12
+          },
+          "strategies": {
+            "A": {
+              "yes_hits": 1,
+              "no_alerts": 3
+            },
+            "B": {
+              "yes_hits": 0,
+              "no_alerts": 0
+            },
+            "C": {
+              "yes_hits": 3,
+              "no_alerts": 6
+            }
+          }
+        }
+      },
+      "frames": [
+        {
+          "seconds": 74.0,
+          "gt": true,
+          "A": true,
+          "B": false,
+          "C": true,
+          "score": 0.861,
+          "reviewed_board_visible": "yes"
+        },
+        {
+          "seconds": 74.5,
+          "gt": true,
+          "A": true,
+          "B": false,
+          "C": true,
+          "score": 0.856,
+          "reviewed_board_visible": "yes"
+        },
+        {
+          "seconds": 75.0,
+          "gt": true,
+          "A": true,
+          "B": false,
+          "C": true,
+          "score": 0.842,
+          "reviewed_board_visible": "yes"
+        },
+        {
+          "seconds": 75.5,
+          "gt": true,
+          "A": false,
+          "B": false,
+          "C": true,
+          "score": 0.0,
+          "reviewed_board_visible": "unclear"
+        },
+        {
+          "seconds": 76.0,
+          "gt": true,
+          "A": false,
+          "B": false,
+          "C": true,
+          "score": 0.0,
+          "reviewed_board_visible": "yes"
+        },
+        {
+          "seconds": 76.5,
+          "gt": false,
+          "A": false,
+          "B": false,
+          "C": true,
+          "score": 0.0,
+          "reviewed_board_visible": "yes"
+        },
+        {
+          "seconds": 77.0,
+          "gt": false,
+          "A": false,
+          "B": false,
+          "C": true,
+          "score": 0.0,
+          "reviewed_board_visible": "yes"
+        },
+        {
+          "seconds": 77.5,
+          "gt": false,
+          "A": false,
+          "B": false,
+          "C": true,
+          "score": 0.0,
+          "reviewed_board_visible": "no"
+        },
+        {
+          "seconds": 78.0,
+          "gt": false,
+          "A": true,
+          "B": false,
+          "C": true,
+          "score": 0.434,
+          "reviewed_board_visible": "no"
+        },
+        {
+          "seconds": 78.5,
+          "gt": false,
+          "A": true,
+          "B": false,
+          "C": true,
+          "score": 0.317,
+          "reviewed_board_visible": "no"
+        },
+        {
+          "seconds": 79.0,
+          "gt": false,
+          "A": false,
+          "B": false,
+          "C": true,
+          "score": 0.0,
+          "reviewed_board_visible": "no"
+        },
+        {
+          "seconds": 79.5,
+          "gt": false,
+          "A": true,
+          "B": false,
+          "C": true,
+          "score": 0.34,
+          "reviewed_board_visible": "no"
+        },
+        {
+          "seconds": 80.0,
+          "gt": false,
+          "A": false,
+          "B": false,
+          "C": true,
+          "score": 0.0,
+          "reviewed_board_visible": "no"
+        },
+        {
+          "seconds": 80.5,
+          "gt": false,
+          "A": true,
+          "B": false,
+          "C": true,
+          "score": 0.255,
+          "reviewed_board_visible": "yes"
+        },
+        {
+          "seconds": 81.0,
+          "gt": false,
+          "A": false,
+          "B": false,
+          "C": true,
+          "score": 0.0,
+          "reviewed_board_visible": "unclear"
+        },
+        {
+          "seconds": 81.5,
+          "gt": false,
+          "A": false,
+          "B": false,
+          "C": true,
+          "score": 0.0,
+          "reviewed_board_visible": "unclear"
+        },
+        {
+          "seconds": 82.0,
+          "gt": false,
+          "A": false,
+          "B": false,
+          "C": true,
+          "score": 0.0,
+          "reviewed_board_visible": "unclear"
+        },
+        {
+          "seconds": 82.5,
+          "gt": false,
+          "A": false,
+          "B": false,
+          "C": true,
+          "score": 0.0,
+          "reviewed_board_visible": "unclear"
+        },
+        {
+          "seconds": 83.0,
+          "gt": false,
+          "A": false,
+          "B": false,
+          "C": true,
+          "score": 0.0,
+          "reviewed_board_visible": "unclear"
+        },
+        {
+          "seconds": 83.5,
+          "gt": false,
+          "A": false,
+          "B": false,
+          "C": true,
+          "score": 0.0,
+          "reviewed_board_visible": "unclear"
+        },
+        {
+          "seconds": 84.0,
+          "gt": false,
+          "A": false,
+          "B": false,
+          "C": true,
+          "score": 0.0,
+          "reviewed_board_visible": "unclear"
+        },
+        {
+          "seconds": 84.5,
+          "gt": false,
+          "A": false,
+          "B": false,
+          "C": true,
+          "score": 0.0,
+          "reviewed_board_visible": "unclear"
+        },
+        {
+          "seconds": 85.0,
+          "gt": false,
+          "A": false,
+          "B": false,
+          "C": true,
+          "score": 0.0,
+          "reviewed_board_visible": "unclear"
+        },
+        {
+          "seconds": 85.5,
+          "gt": false,
+          "A": false,
+          "B": false,
+          "C": true,
+          "score": 0.0,
+          "reviewed_board_visible": "unclear"
+        },
+        {
+          "seconds": 86.0,
+          "gt": false,
+          "A": false,
+          "B": false,
+          "C": true,
+          "score": 0.0,
+          "reviewed_board_visible": "unclear"
+        },
+        {
+          "seconds": 86.5,
+          "gt": false,
+          "A": false,
+          "B": false,
+          "C": true,
+          "score": 0.0,
+          "reviewed_board_visible": "unclear"
+        }
+      ]
+    },
+    {
+      "source": "BV1dh41187N8",
+      "result": {
+        "all": {
+          "labels": {
+            "yes": 40
+          },
+          "strategies": {
+            "A": {
+              "yes_hits": 9,
+              "no_alerts": 0
+            },
+            "B": {
+              "yes_hits": 0,
+              "no_alerts": 0
+            },
+            "C": {
+              "yes_hits": 39,
+              "no_alerts": 0
+            }
+          }
+        },
+        "after_old_cut": {
+          "labels": {
+            "yes": 32
+          },
+          "strategies": {
+            "A": {
+              "yes_hits": 6,
+              "no_alerts": 0
+            },
+            "B": {
+              "yes_hits": 0,
+              "no_alerts": 0
+            },
+            "C": {
+              "yes_hits": 32,
+              "no_alerts": 0
+            }
+          }
+        }
+      },
+      "frames": [
+        {
+          "seconds": 424.0,
+          "gt": true,
+          "A": false,
+          "B": false,
+          "C": false,
+          "score": 0.0,
+          "reviewed_board_visible": "yes"
+        },
+        {
+          "seconds": 424.5,
+          "gt": true,
+          "A": true,
+          "B": false,
+          "C": true,
+          "score": 0.428,
+          "reviewed_board_visible": "yes"
+        },
+        {
+          "seconds": 425.0,
+          "gt": true,
+          "A": false,
+          "B": false,
+          "C": true,
+          "score": 0.0,
+          "reviewed_board_visible": "yes"
+        },
+        {
+          "seconds": 425.5,
+          "gt": true,
+          "A": true,
+          "B": false,
+          "C": true,
+          "score": 0.622,
+          "reviewed_board_visible": "yes"
+        },
+        {
+          "seconds": 426.0,
+          "gt": true,
+          "A": false,
+          "B": false,
+          "C": true,
+          "score": 0.0,
+          "reviewed_board_visible": "yes"
+        },
+        {
+          "seconds": 426.5,
+          "gt": true,
+          "A": false,
+          "B": false,
+          "C": true,
+          "score": 0.0,
+          "reviewed_board_visible": "yes"
+        },
+        {
+          "seconds": 427.0,
+          "gt": true,
+          "A": false,
+          "B": false,
+          "C": true,
+          "score": 0.0,
+          "reviewed_board_visible": "yes"
+        },
+        {
+          "seconds": 427.5,
+          "gt": true,
+          "A": true,
+          "B": false,
+          "C": true,
+          "score": 0.339,
+          "reviewed_board_visible": "yes"
+        },
+        {
+          "seconds": 428.0,
+          "gt": false,
+          "A": false,
+          "B": false,
+          "C": true,
+          "score": 0.0,
+          "reviewed_board_visible": "yes"
+        },
+        {
+          "seconds": 428.5,
+          "gt": false,
+          "A": false,
+          "B": false,
+          "C": true,
+          "score": 0.0,
+          "reviewed_board_visible": "yes"
+        },
+        {
+          "seconds": 429.0,
+          "gt": false,
+          "A": true,
+          "B": false,
+          "C": true,
+          "score": 0.513,
+          "reviewed_board_visible": "yes"
+        },
+        {
+          "seconds": 429.5,
+          "gt": false,
+          "A": false,
+          "B": false,
+          "C": true,
+          "score": 0.0,
+          "reviewed_board_visible": "yes"
+        },
+        {
+          "seconds": 430.0,
+          "gt": false,
+          "A": false,
+          "B": false,
+          "C": true,
+          "score": 0.0,
+          "reviewed_board_visible": "yes"
+        },
+        {
+          "seconds": 430.5,
+          "gt": false,
+          "A": false,
+          "B": false,
+          "C": true,
+          "score": 0.0,
+          "reviewed_board_visible": "yes"
+        },
+        {
+          "seconds": 431.0,
+          "gt": false,
+          "A": true,
+          "B": false,
+          "C": true,
+          "score": 0.494,
+          "reviewed_board_visible": "yes"
+        },
+        {
+          "seconds": 431.5,
+          "gt": false,
+          "A": false,
+          "B": false,
+          "C": true,
+          "score": 0.0,
+          "reviewed_board_visible": "yes"
+        },
+        {
+          "seconds": 432.0,
+          "gt": false,
+          "A": false,
+          "B": false,
+          "C": true,
+          "score": 0.0,
+          "reviewed_board_visible": "yes"
+        },
+        {
+          "seconds": 432.5,
+          "gt": false,
+          "A": true,
+          "B": false,
+          "C": true,
+          "score": 0.253,
+          "reviewed_board_visible": "yes"
+        },
+        {
+          "seconds": 433.0,
+          "gt": false,
+          "A": true,
+          "B": false,
+          "C": true,
+          "score": 0.483,
+          "reviewed_board_visible": "yes"
+        },
+        {
+          "seconds": 433.5,
+          "gt": false,
+          "A": false,
+          "B": false,
+          "C": true,
+          "score": 0.0,
+          "reviewed_board_visible": "yes"
+        },
+        {
+          "seconds": 434.0,
+          "gt": false,
+          "A": false,
+          "B": false,
+          "C": true,
+          "score": 0.0,
+          "reviewed_board_visible": "yes"
+        },
+        {
+          "seconds": 434.5,
+          "gt": false,
+          "A": false,
+          "B": false,
+          "C": true,
+          "score": 0.0,
+          "reviewed_board_visible": "yes"
+        },
+        {
+          "seconds": 435.0,
+          "gt": false,
+          "A": false,
+          "B": false,
+          "C": true,
+          "score": 0.0,
+          "reviewed_board_visible": "yes"
+        },
+        {
+          "seconds": 435.5,
+          "gt": false,
+          "A": false,
+          "B": false,
+          "C": true,
+          "score": 0.0,
+          "reviewed_board_visible": "yes"
+        },
+        {
+          "seconds": 436.0,
+          "gt": false,
+          "A": false,
+          "B": false,
+          "C": true,
+          "score": 0.0,
+          "reviewed_board_visible": "yes"
+        },
+        {
+          "seconds": 436.5,
+          "gt": false,
+          "A": false,
+          "B": false,
+          "C": true,
+          "score": 0.0,
+          "reviewed_board_visible": "yes"
+        },
+        {
+          "seconds": 437.0,
+          "gt": false,
+          "A": true,
+          "B": false,
+          "C": true,
+          "score": 0.492,
+          "reviewed_board_visible": "yes"
+        },
+        {
+          "seconds": 437.5,
+          "gt": false,
+          "A": false,
+          "B": false,
+          "C": true,
+          "score": 0.0,
+          "reviewed_board_visible": "yes"
+        },
+        {
+          "seconds": 438.0,
+          "gt": false,
+          "A": false,
+          "B": false,
+          "C": true,
+          "score": 0.0,
+          "reviewed_board_visible": "yes"
+        },
+        {
+          "seconds": 438.5,
+          "gt": false,
+          "A": true,
+          "B": false,
+          "C": true,
+          "score": 0.557,
+          "reviewed_board_visible": "yes"
+        },
+        {
+          "seconds": 439.0,
+          "gt": false,
+          "A": false,
+          "B": false,
+          "C": true,
+          "score": 0.0,
+          "reviewed_board_visible": "yes"
+        },
+        {
+          "seconds": 439.5,
+          "gt": false,
+          "A": false,
+          "B": false,
+          "C": true,
+          "score": 0.0,
+          "reviewed_board_visible": "yes"
+        },
+        {
+          "seconds": 440.0,
+          "gt": false,
+          "A": false,
+          "B": false,
+          "C": true,
+          "score": 0.0,
+          "reviewed_board_visible": "yes"
+        },
+        {
+          "seconds": 440.5,
+          "gt": false,
+          "A": false,
+          "B": false,
+          "C": true,
+          "score": 0.0,
+          "reviewed_board_visible": "yes"
+        },
+        {
+          "seconds": 441.0,
+          "gt": false,
+          "A": false,
+          "B": false,
+          "C": true,
+          "score": 0.0,
+          "reviewed_board_visible": "yes"
+        },
+        {
+          "seconds": 441.5,
+          "gt": false,
+          "A": false,
+          "B": false,
+          "C": true,
+          "score": 0.0,
+          "reviewed_board_visible": "yes"
+        },
+        {
+          "seconds": 442.0,
+          "gt": false,
+          "A": false,
+          "B": false,
+          "C": true,
+          "score": 0.0,
+          "reviewed_board_visible": "yes"
+        },
+        {
+          "seconds": 442.5,
+          "gt": false,
+          "A": false,
+          "B": false,
+          "C": true,
+          "score": 0.0,
+          "reviewed_board_visible": "yes"
+        },
+        {
+          "seconds": 443.0,
+          "gt": false,
+          "A": false,
+          "B": false,
+          "C": true,
+          "score": 0.0,
+          "reviewed_board_visible": "yes"
+        },
+        {
+          "seconds": 443.5,
+          "gt": false,
+          "A": false,
+          "B": false,
+          "C": true,
+          "score": 0.0,
+          "reviewed_board_visible": "yes"
+        }
+      ]
+    }
+  ]
+}

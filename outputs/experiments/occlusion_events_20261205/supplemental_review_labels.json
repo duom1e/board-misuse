@@ -1,0 +1,32 @@
+{
+  "fixed_partial_presence_frames": {
+    "partially_occluded": [
+      1680,
+      1692,
+      1710,
+      1722,
+      1734
+    ],
+    "reexposed": [
+      1770,
+      1776,
+      1782
+    ]
+  },
+  "mobile_reference_visible_box_xyxy": {
+    "4038": [
+      146,
+      28,
+      560,
+      384
+    ],
+    "4098": [
+      0,
+      104,
+      369,
+      409
+    ]
+  },
+  "mobile_pan_first_certain_out_frame": 2649,
+  "mobile_pan_uncertain_frame": 2648
+}

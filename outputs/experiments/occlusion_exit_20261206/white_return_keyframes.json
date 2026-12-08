@@ -1,0 +1,51 @@
+{
+  "status": "Additional event landmarks selected by manual review before Qwen inference; previously used source.",
+  "sets": {
+    "white_return": {
+      "keyframes": [
+        {
+          "frame": 4242,
+          "image": "frames/white_return/f4242.jpg",
+          "image_sha256": "75ddb559b22c6f854cb7cd4007dae207f3d81143a7d2452e5fd8e171d62f8e85"
+        },
+        {
+          "frame": 4254,
+          "image": "frames/white_return/f4254.jpg",
+          "image_sha256": "c9db312e876a5ce61e86cee1b0e39a9bb44259d70c02140583fa569430ca9c32"
+        },
+        {
+          "frame": 4260,
+          "image": "frames/white_return/f4260.jpg",
+          "image_sha256": "c998dacdc95ddca534d6c47293d45bf3c287a74ce076be6eff8491b14a0714dc"
+        },
+        {
+          "frame": 4266,
+          "image": "frames/white_return/f4266.jpg",
+          "image_sha256": "0a425cd9e17b162764a9e7c5af031858fc66561500dc56ca3031edf4f6d8b567"
+        },
+        {
+          "frame": 4284,
+          "image": "frames/white_return/f4284.jpg",
+          "image_sha256": "7d9476040071aad576da191fa1eaed2ad501be43dd9e558e5ecdfa78d99f2f3e"
+        },
+        {
+          "frame": 4296,
+          "image": "frames/white_return/f4296.jpg",
+          "image_sha256": "cc302ee645e323c31ac147b10df628290b689846446f2bab7fe00e85bea63c55"
+        },
+        {
+          "frame": 4314,
+          "image": "frames/white_return/f4314.jpg",
+          "image_sha256": "936f3e696c2acca7fa98ad1945e5897045ee848e579ea0464cd5546e38d2a9e3"
+        },
+        {
+          "frame": 4332,
+          "image": "frames/white_return/f4332.jpg",
+          "image_sha256": "44f5bc24409bbf0606d41201e738a1b2fd95e190be0f0a0a9e8f248c32d64c6e"
+        }
+      ],
+      "source_sha256": "325b3279fac3c0280d5ffc04416ff11e70fff61b047adbc026f22182652a44cf",
+      "video_id": "BV1dHckzwEBA"
+    }
+  }
+}

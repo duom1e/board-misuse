@@ -1,0 +1,413 @@
+{
+  "labels": {
+    "source_id": "BV14W4y1T7LC",
+    "source_sha256": "76c6af89db7183998d2ab52edcf6f798bfe0bd7b235ef10ce40a874f7a11dd85",
+    "note": "Approximate visible wood-board box from original frames, manually reviewed after the detection replay. Red plastic basket, blade and countertop excluded. All eight frames are in fixed camera geometry. Tighter/wider boxes quantify +/-12 pixel label sensitivity.",
+    "reference_by_frame": {
+      "1680": [
+        386,
+        291,
+        855,
+        533
+      ],
+      "1692": [
+        386,
+        291,
+        855,
+        533
+      ],
+      "1710": [
+        386,
+        291,
+        855,
+        533
+      ],
+      "1722": [
+        386,
+        291,
+        855,
+        533
+      ],
+      "1734": [
+        386,
+        291,
+        855,
+        533
+      ],
+      "1770": [
+        386,
+        291,
+        855,
+        533
+      ],
+      "1776": [
+        386,
+        291,
+        855,
+        533
+      ],
+      "1782": [
+        386,
+        291,
+        855,
+        533
+      ]
+    },
+    "pixel_uncertainty": 12
+  },
+  "low_confidence_ablation_sha256": "dfe1be40f4b1400320773ac079add329015a5facc655fd46af9b7a237169556c",
+  "checks": {
+    "default": {
+      "high_area_limited": {
+        "1680": {
+          "nominal_iou": 0.0,
+          "iou_range": [
+            0.0,
+            0.0
+          ]
+        },
+        "1692": {
+          "nominal_iou": 0.0,
+          "iou_range": [
+            0.0,
+            0.0
+          ]
+        },
+        "1710": {
+          "nominal_iou": 0.0,
+          "iou_range": [
+            0.0,
+            0.0
+          ]
+        },
+        "1722": {
+          "nominal_iou": 0.0,
+          "iou_range": [
+            0.0,
+            0.0
+          ]
+        },
+        "1734": {
+          "nominal_iou": 0.0,
+          "iou_range": [
+            0.0,
+            0.0
+          ]
+        },
+        "1770": {
+          "nominal_iou": 0.0,
+          "iou_range": [
+            0.0,
+            0.0
+          ]
+        },
+        "1776": {
+          "nominal_iou": 0.0,
+          "iou_range": [
+            0.0,
+            0.0
+          ]
+        },
+        "1782": {
+          "nominal_iou": 0.0,
+          "iou_range": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "ungated_low_area_limited": {
+        "1680": {
+          "nominal_iou": 0.0,
+          "iou_range": [
+            0.0,
+            0.0
+          ]
+        },
+        "1692": {
+          "nominal_iou": 0.0,
+          "iou_range": [
+            0.0,
+            0.0
+          ]
+        },
+        "1710": {
+          "nominal_iou": 0.0,
+          "iou_range": [
+            0.0,
+            0.0
+          ]
+        },
+        "1722": {
+          "nominal_iou": 0.0,
+          "iou_range": [
+            0.0,
+            0.0
+          ]
+        },
+        "1734": {
+          "nominal_iou": 0.0,
+          "iou_range": [
+            0.0,
+            0.0
+          ]
+        },
+        "1770": {
+          "nominal_iou": 0.0,
+          "iou_range": [
+            0.0,
+            0.0
+          ]
+        },
+        "1776": {
+          "nominal_iou": 0.0,
+          "iou_range": [
+            0.0,
+            0.0
+          ]
+        },
+        "1782": {
+          "nominal_iou": 0.0,
+          "iou_range": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "low_with_recent_anchor_and_area": {
+        "1680": {
+          "nominal_iou": 0.0,
+          "iou_range": [
+            0.0,
+            0.0
+          ]
+        },
+        "1692": {
+          "nominal_iou": 0.0,
+          "iou_range": [
+            0.0,
+            0.0
+          ]
+        },
+        "1710": {
+          "nominal_iou": 0.0,
+          "iou_range": [
+            0.0,
+            0.0
+          ]
+        },
+        "1722": {
+          "nominal_iou": 0.0,
+          "iou_range": [
+            0.0,
+            0.0
+          ]
+        },
+        "1734": {
+          "nominal_iou": 0.0,
+          "iou_range": [
+            0.0,
+            0.0
+          ]
+        },
+        "1770": {
+          "nominal_iou": 0.0,
+          "iou_range": [
+            0.0,
+            0.0
+          ]
+        },
+        "1776": {
+          "nominal_iou": 0.0,
+          "iou_range": [
+            0.0,
+            0.0
+          ]
+        },
+        "1782": {
+          "nominal_iou": 0.0,
+          "iou_range": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "candidate": {
+      "high_area_limited": {
+        "1680": {
+          "nominal_iou": 0.0,
+          "iou_range": [
+            0.0,
+            0.0
+          ]
+        },
+        "1692": {
+          "nominal_iou": 0.0,
+          "iou_range": [
+            0.0,
+            0.0
+          ]
+        },
+        "1710": {
+          "nominal_iou": 0.0,
+          "iou_range": [
+            0.0,
+            0.0
+          ]
+        },
+        "1722": {
+          "nominal_iou": 0.0,
+          "iou_range": [
+            0.0,
+            0.0
+          ]
+        },
+        "1734": {
+          "nominal_iou": 0.0,
+          "iou_range": [
+            0.0,
+            0.0
+          ]
+        },
+        "1770": {
+          "nominal_iou": 0.8978193278351697,
+          "iou_range": [
+            0.8007537684130955,
+            0.9177051609792076
+          ]
+        },
+        "1776": {
+          "nominal_iou": 0.0,
+          "iou_range": [
+            0.0,
+            0.0
+          ]
+        },
+        "1782": {
+          "nominal_iou": 0.0,
+          "iou_range": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "ungated_low_area_limited": {
+        "1680": {
+          "nominal_iou": 0.449390738181175,
+          "iou_range": [
+            0.4312072296933783,
+            0.4636687576303664
+          ]
+        },
+        "1692": {
+          "nominal_iou": 0.0,
+          "iou_range": [
+            0.0,
+            0.0
+          ]
+        },
+        "1710": {
+          "nominal_iou": 0.4326922256525355,
+          "iou_range": [
+            0.4148580785931233,
+            0.4503453474733497
+          ]
+        },
+        "1722": {
+          "nominal_iou": 0.43638089013029874,
+          "iou_range": [
+            0.41890658489837,
+            0.4535291138690456
+          ]
+        },
+        "1734": {
+          "nominal_iou": 0.4475440441279024,
+          "iou_range": [
+            0.4291804932359771,
+            0.46568156682529566
+          ]
+        },
+        "1770": {
+          "nominal_iou": 0.8978193278351697,
+          "iou_range": [
+            0.8007537684130955,
+            0.9177051609792076
+          ]
+        },
+        "1776": {
+          "nominal_iou": 0.9084375514880448,
+          "iou_range": [
+            0.8030778040201547,
+            0.9211499352590401
+          ]
+        },
+        "1782": {
+          "nominal_iou": 0.8999364792840708,
+          "iou_range": [
+            0.7949550314384981,
+            0.930562154997026
+          ]
+        }
+      },
+      "low_with_recent_anchor_and_area": {
+        "1680": {
+          "nominal_iou": 0.0,
+          "iou_range": [
+            0.0,
+            0.0
+          ]
+        },
+        "1692": {
+          "nominal_iou": 0.0,
+          "iou_range": [
+            0.0,
+            0.0
+          ]
+        },
+        "1710": {
+          "nominal_iou": 0.0,
+          "iou_range": [
+            0.0,
+            0.0
+          ]
+        },
+        "1722": {
+          "nominal_iou": 0.0,
+          "iou_range": [
+            0.0,
+            0.0
+          ]
+        },
+        "1734": {
+          "nominal_iou": 0.0,
+          "iou_range": [
+            0.0,
+            0.0
+          ]
+        },
+        "1770": {
+          "nominal_iou": 0.8978193278351697,
+          "iou_range": [
+            0.8007537684130955,
+            0.9177051609792076
+          ]
+        },
+        "1776": {
+          "nominal_iou": 0.9084375514880448,
+          "iou_range": [
+            0.8030778040201547,
+            0.9211499352590401
+          ]
+        },
+        "1782": {
+          "nominal_iou": 0.8999364792840708,
+          "iou_range": [
+            0.7949550314384981,
+            0.930562154997026
+          ]
+        }
+      }
+    }
+  }
+}

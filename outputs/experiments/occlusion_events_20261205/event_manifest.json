@@ -1,0 +1,253 @@
+{
+  "frame_number_origin": 0,
+  "source_count": 7,
+  "number_of_independent_test_sources": 0,
+  "events": [
+    {
+      "id": "fixed_shift",
+      "source_video_id": "BV1T5411K76L",
+      "camera": "fixed",
+      "event": "physical_relocation",
+      "development_only": true,
+      "use": "old_roi_stale_and_new_location",
+      "entire_scene_physical_board_absence_verified": false,
+      "severe_occlusion_valid_clear_same_shot_anchor": false,
+      "labels": [
+        {
+          "frame": 744,
+          "time_s": 29.76,
+          "state": "visible_right"
+        },
+        {
+          "frame": 769,
+          "time_s": 30.76,
+          "state": "in_motion"
+        },
+        {
+          "frame": 775,
+          "time_s": 31.0,
+          "state": "visible_left_old_roi_clear"
+        },
+        {
+          "frame": 826,
+          "time_s": 33.04,
+          "state": "visible_left_old_roi_clear"
+        }
+      ],
+      "source_manifest": "source_anchors.json"
+    },
+    {
+      "id": "mobile_pan",
+      "source_video_id": "BV1nm4y1Z7qs",
+      "camera": "mobile",
+      "event": "pan_out_of_view",
+      "development_only": true,
+      "use": "frame_view_exit_only",
+      "entire_scene_physical_board_absence_verified": false,
+      "severe_occlusion_valid_clear_same_shot_anchor": false,
+      "labels": [
+        {
+          "frame": 2598,
+          "time_s": 86.6,
+          "state": "visible"
+        },
+        {
+          "frame": 2647,
+          "time_s": 88.233333,
+          "state": "edge_visible"
+        },
+        {
+          "frame": 2648,
+          "time_s": 88.266667,
+          "state": "uncertain_blur"
+        },
+        {
+          "frame": 2649,
+          "time_s": 88.3,
+          "state": "first_certain_out_of_view"
+        },
+        {
+          "frame": 2658,
+          "time_s": 88.6,
+          "state": "out_of_view"
+        }
+      ],
+      "source_manifest": "source_anchors.json"
+    },
+    {
+      "id": "mobile_partial",
+      "source_video_id": "BV1UALG6XEPE",
+      "camera": "mobile",
+      "event": "partial_occlusion_and_reveal",
+      "development_only": true,
+      "use": "presence_and_two_provisional_geometry_checks",
+      "entire_scene_physical_board_absence_verified": false,
+      "severe_occlusion_valid_clear_same_shot_anchor": false,
+      "labels": [
+        {
+          "frame": 3960,
+          "time_s": 132.0,
+          "state": "partially_occluded"
+        },
+        {
+          "frame": 4035,
+          "time_s": 134.5,
+          "state": "partially_occluded"
+        },
+        {
+          "frame": 4095,
+          "time_s": 136.5,
+          "state": "largely_visible"
+        },
+        {
+          "frame": 4125,
+          "time_s": 137.5,
+          "state": "largely_visible"
+        }
+      ],
+      "source_manifest": "source_anchors.json"
+    },
+    {
+      "id": "top_board_exit",
+      "source_video_id": "BV1KM4y1M7rb",
+      "camera": "minor_camera_motion",
+      "event": "physical_upper_board_exit",
+      "development_only": true,
+      "use": "upper_instance_exit_candidate_for_future_tracking_evaluation",
+      "entire_scene_physical_board_absence_verified": false,
+      "severe_occlusion_valid_clear_same_shot_anchor": false,
+      "labels": [
+        {
+          "frame": 2985,
+          "time_s": 99.5,
+          "state": "upper_board_in_view"
+        },
+        {
+          "frame": 2995,
+          "time_s": 99.833333,
+          "state": "upper_board_moving_left_lower_board_exposed"
+        },
+        {
+          "frame": 3008,
+          "time_s": 100.266667,
+          "state": "upper_board_out_lower_board_visible"
+        },
+        {
+          "frame": 3012,
+          "time_s": 100.4,
+          "state": "lower_board_visible"
+        }
+      ],
+      "source_manifest": "source_anchors.json"
+    },
+    {
+      "id": "edited_cover",
+      "source_video_id": "BV1pu411U7Zh",
+      "camera": "mixed_cut_then_small_shift",
+      "event": "cover_entry_discontinuity",
+      "development_only": true,
+      "use": "exclude_from_same_shot_severe_occlusion_evaluation",
+      "entire_scene_physical_board_absence_verified": false,
+      "severe_occlusion_valid_clear_same_shot_anchor": false,
+      "labels": [
+        {
+          "frame": 3589,
+          "time_s": 119.633333,
+          "state": "clear_board_before_cut"
+        },
+        {
+          "frame": 3590,
+          "time_s": 119.666667,
+          "state": "discontinuity"
+        },
+        {
+          "frame": 3630,
+          "time_s": 121.0,
+          "state": "mostly_covered"
+        },
+        {
+          "frame": 3675,
+          "time_s": 122.5,
+          "state": "revealed_as_container_lifts"
+        }
+      ],
+      "source_manifest": "source_anchors.json"
+    },
+    {
+      "id": "fixed_lift",
+      "source_video_id": "BV1j441157px",
+      "camera": "fixed",
+      "event": "physical_lift_and_return",
+      "development_only": true,
+      "use": "manual_old_roi_evidence_only",
+      "entire_scene_physical_board_absence_verified": false,
+      "severe_occlusion_valid_clear_same_shot_anchor": false,
+      "labels": [
+        {
+          "frame": 3630,
+          "time_s": 145.2,
+          "state": "resting_on_old_roi"
+        },
+        {
+          "frame": 3675,
+          "time_s": 147.0,
+          "state": "being_lifted"
+        },
+        {
+          "frame": 3700,
+          "time_s": 148.0,
+          "state": "elevated_old_roi_partially_clear"
+        },
+        {
+          "frame": 4450,
+          "time_s": 178.0,
+          "state": "old_interior_visible_board_at_upper_right"
+        },
+        {
+          "frame": 4479,
+          "time_s": 179.16,
+          "state": "board_again_on_working_region"
+        }
+      ],
+      "source_manifest": "source_anchors.json"
+    },
+    {
+      "id": "fixed_partial",
+      "source_video_id": "BV14W4y1T7LC",
+      "camera": "fixed",
+      "event": "partial_occlusion_and_reveal",
+      "development_only": true,
+      "use": "presence_replay_no_clean_pre_occlusion_anchor",
+      "entire_scene_physical_board_absence_verified": false,
+      "severe_occlusion_valid_clear_same_shot_anchor": false,
+      "labels": [
+        {
+          "frame": 1530,
+          "time_s": 51.0,
+          "state": "basket_already_on_board"
+        },
+        {
+          "frame": 1680,
+          "time_s": 56.0,
+          "state": "partially_occluded"
+        },
+        {
+          "frame": 1737,
+          "time_s": 57.9,
+          "state": "partially_occluded"
+        },
+        {
+          "frame": 1755,
+          "time_s": 58.5,
+          "state": "basket_lifted"
+        },
+        {
+          "frame": 1770,
+          "time_s": 59.0,
+          "state": "largely_visible_same_position"
+        }
+      ],
+      "source_manifest": "fixed_partial_source.json"
+    }
+  ]
+}

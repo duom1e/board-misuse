@@ -1,0 +1,73 @@
+{
+  "fixed_shift": {
+    "old_position_clear_frames": [
+      775,
+      780,
+      785,
+      790,
+      795,
+      800,
+      805,
+      810,
+      815,
+      820,
+      825,
+      830,
+      835,
+      840
+    ],
+    "old_only_center_x_min": 660,
+    "new_board_xyxy": {
+      "775": [
+        178,
+        133,
+        546,
+        416
+      ],
+      "790": [
+        161,
+        128,
+        563,
+        411
+      ],
+      "800": [
+        193,
+        137,
+        562,
+        426
+      ],
+      "810": [
+        214,
+        132,
+        589,
+        427
+      ],
+      "835": [
+        216,
+        130,
+        604,
+        415
+      ]
+    }
+  },
+  "mobile_pan": {
+    "no_board_frames": [
+      2652,
+      2658,
+      2664,
+      2670,
+      2676
+    ],
+    "last_visible_edge_frame": 2647,
+    "motion_blur_uncertain_frame": 2648,
+    "first_certain_out_of_view_frame": 2649
+  },
+  "mobile_partial": {
+    "visible_same_board_frames": [
+      3960,
+      4038,
+      4098,
+      4128
+    ]
+  }
+}

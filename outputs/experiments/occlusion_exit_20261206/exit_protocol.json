@@ -1,0 +1,26 @@
+{
+  "decision_sample_step": 6,
+  "default_fps": 30,
+  "history_seconds": 1.0,
+  "schedule_names": ["one_second_a", "one_second_b", "fast_0p6"],
+  "max_anchor_image_fraction_exclusive": 0.60,
+  "cut": {"hs_distance_min": 0.55, "gray_mad_min": 0.18},
+  "motion": {"consecutive_registration_rejections": 2},
+  "visual_review": {
+    "green_pan": {
+      "first_confirmed_exit_original_frame": 2649,
+      "confirmed_present_sample_span": [2550, 2640],
+      "ambiguous_samples": [2646],
+      "confirmed_absent_sample_span": [2652, 2712],
+      "event": "out_of_view_without_visible_physical_removal"
+    },
+    "wood_hold_cut": {
+      "first_confirmed_exit_original_frame": 4139,
+      "confirmed_present_sample_span": [3954, 4134],
+      "ambiguous_samples": [],
+      "confirmed_absent_sample_span": [4140, 4182],
+      "event": "shot_change_to_stove"
+    }
+  },
+  "availability": "A parsed response without an admissible board box is recorded as no usable box. It is not a direct absence label. Parse errors never count as empty evidence. Ground truth is evaluation only."
+}
