@@ -1,0 +1,306 @@
+{
+  "parts_sha256": {
+    "prelabel_mobile/source_contact_truth.json": "24a667f3f6adbc957a812b01920468c47d093274b8004752cc884e85aeb8a991"
+  },
+  "sources": {
+    "BV1Vc411b7ov": {
+      "source_id": "BV1Vc411b7ov",
+      "source_url": "https://www.bilibili.com/video/BV1Vc411b7ov/",
+      "project_relative_path": "待导入视频/一位行政大厨如何管理米其林餐厅的后厨 [BV1Vc411b7ov].mp4",
+      "source_sha256": "1d59318a5d3fea3b7c9dee32b57498ca1ab5d9266043184b92671227cdeb7466",
+      "camera_in_reviewed_interval": "moving",
+      "camera_evidence": "操作台段内镜头推进或横移。F13840–13884 钢台反射边线与橱柜接缝连续移动。F13900 附近切到低机位后，钢台背景水平线相对禽类连续缓慢横移。F15699–15744 背景不锈钢挡边与左侧托盘边在连续镜头中平移。",
+      "fps": 30.0,
+      "native_wh": [
+        852,
+        480
+      ]
+    },
+    "BV1Zq4y1j7mm": {
+      "source_id": "BV1Zq4y1j7mm",
+      "source_url": "https://www.bilibili.com/video/BV1Zq4y1j7mm/",
+      "project_relative_path": "待导入视频/真实的餐厅厨房长什么模样，做好不舒服的心理准备 [BV1Zq4y1j7mm].mp4",
+      "source_sha256": "9d95e5e92fb630658658d9d09c1c63a38acd660d1c7155880619688d2cb2b291",
+      "camera_in_reviewed_interval": "moving",
+      "camera_evidence": "厨房切配段 F748–761 有明显手持运动，人员躯干、绿板边、钢台和后方白墙共同移动。F734 是前一汉堡组装特写，F777 已切到端餐托盘的近景。F777 与相邻镜头内画面存在视角和局部位移。",
+      "fps": 25.0,
+      "native_wh": [
+        1280,
+        720
+      ]
+    }
+  },
+  "labels": [
+    {
+      "label_id": "BV1Vc411b7ov-f13860-t1",
+      "source_id": "BV1Vc411b7ov",
+      "source_frame": 13860,
+      "seconds_from_frame_over_nominal_fps": 462.0,
+      "decoded_bgr_sha256": "f85d17f347ac788984c0db33bb3e22b65bdc59a0a1704997a1f44dcd73083d81",
+      "target_food_group": "板上浅碟里的棕色调料",
+      "relation": "container_over_board",
+      "visible_board_roi_xyxy": [
+        0,
+        285,
+        838,
+        480
+      ],
+      "target_food_roi_xyxy": [
+        420,
+        286,
+        539,
+        327
+      ],
+      "manual_support_roi_xyxy": null,
+      "case_type": "盘与案板重叠",
+      "history": {
+        "source_frame": 13840,
+        "same_shot": true,
+        "same_board_support": true,
+        "observation": "同镜头内橱柜接缝与钢台反射连续移动；同一浅黄案板从左至右延伸，后排调料碟在板上。",
+        "visible_board_roi_xyxy": [
+          0,
+          349,
+          852,
+          480
+        ],
+        "decoded_bgr_sha256": "afbbee3811ccee9169ce206e2b705a1ecb2340ad5eb3f801e751413c5fef74c6"
+      },
+      "evidence": "review_BV1Vc411b7ov_F13860.jpg",
+      "observation": "棕色碎状调料在略有深度的碟内，碟沿与板面可分辨。碟底贴在浅黄色案板上，厨师手指只挡住部分调料。"
+    },
+    {
+      "label_id": "BV1Vc411b7ov-f13860-t2",
+      "source_id": "BV1Vc411b7ov",
+      "source_frame": 13860,
+      "seconds_from_frame_over_nominal_fps": 462.0,
+      "decoded_bgr_sha256": "f85d17f347ac788984c0db33bb3e22b65bdc59a0a1704997a1f44dcd73083d81",
+      "target_food_group": "右手上托起的带腿禽类",
+      "relation": "off_board",
+      "visible_board_roi_xyxy": [
+        0,
+        285,
+        838,
+        480
+      ],
+      "target_food_roi_xyxy": [
+        393,
+        103,
+        649,
+        266
+      ],
+      "manual_support_roi_xyxy": null,
+      "case_type": "手持悬空负例",
+      "history": {
+        "source_frame": 13840,
+        "same_shot": true,
+        "same_board_support": true,
+        "observation": "同镜头内橱柜接缝与钢台反射连续移动；同一浅黄案板从左至右延伸，后排调料碟在板上。",
+        "visible_board_roi_xyxy": [
+          0,
+          349,
+          852,
+          480
+        ],
+        "decoded_bgr_sha256": "afbbee3811ccee9169ce206e2b705a1ecb2340ad5eb3f801e751413c5fef74c6"
+      },
+      "evidence": "review_BV1Vc411b7ov_F13860.jpg",
+      "observation": "同镜头前后帧清楚显示禽类由戴手套的手托举，腿部悬在碟和钢台上方，约到 F13884 才接近碟缘。当前 F13860 距案板无接触。"
+    },
+    {
+      "label_id": "BV1Vc411b7ov-f13928-t1",
+      "source_id": "BV1Vc411b7ov",
+      "source_frame": 13928,
+      "seconds_from_frame_over_nominal_fps": 464.2667,
+      "decoded_bgr_sha256": "cbaa8b94ae8e53a26ebfbddc5a71161e757aacba06e5382eb193244970079993",
+      "target_food_group": "后排相邻的一组带腿禽类",
+      "relation": "direct",
+      "visible_board_roi_xyxy": [
+        69,
+        187,
+        852,
+        480
+      ],
+      "target_food_roi_xyxy": [
+        167,
+        122,
+        756,
+        326
+      ],
+      "manual_support_roi_xyxy": [
+        186,
+        252,
+        279,
+        270
+      ],
+      "case_type": "切镜后的触板组",
+      "history": {
+        "source_frame": 13895,
+        "same_shot": false,
+        "same_board_support": null,
+        "observation": "前帧是手托禽类调味的较高视角。两帧之间直接切换低视角，浅黄板可能是同一工作台上的实体，但不能将前镜头像素位置继承。",
+        "visible_board_roi_xyxy": [
+          0,
+          276,
+          852,
+          480
+        ],
+        "decoded_bgr_sha256": "407535d89c899a8178496b61973f1ce547804f154659ecb7ffedf68c7f3a5eb1"
+      },
+      "evidence": "review_BV1Vc411b7ov_F13928.jpg",
+      "observation": "禽类胴体沿浅黄案板排成一行，最低可见部位贴于板。前景另有内脏与整碟调料，都排除在选中食材组外。"
+    },
+    {
+      "label_id": "BV1Vc411b7ov-f15720-t1",
+      "source_id": "BV1Vc411b7ov",
+      "source_frame": 15720,
+      "seconds_from_frame_over_nominal_fps": 524.0,
+      "decoded_bgr_sha256": "524017373a6b23343f462060c453966af5896f581463ec278b66d0300ef6c278",
+      "target_food_group": "竖立的浅绿菜芯",
+      "relation": "direct",
+      "visible_board_roi_xyxy": [
+        73,
+        291,
+        581,
+        480
+      ],
+      "target_food_roi_xyxy": [
+        300,
+        76,
+        513,
+        381
+      ],
+      "manual_support_roi_xyxy": [
+        358,
+        353,
+        493,
+        381
+      ],
+      "case_type": "直立外伸且手遮挡",
+      "history": {
+        "source_frame": 15699,
+        "same_shot": true,
+        "same_board_support": true,
+        "observation": "同镜头持续轻推，台面挡板和托盘边同步位移。浅黄色案板始终和钢台连接。前帧同一菜芯已立在板面。",
+        "visible_board_roi_xyxy": [
+          67,
+          307,
+          565,
+          480
+        ],
+        "decoded_bgr_sha256": "4a9ad41e0071ec58f2201e23d26185bcfdbaff9fd8041d3f0e8d0f4158585497"
+      },
+      "evidence": "review_BV1Vc411b7ov_F15720.jpg",
+      "observation": "手从上方抓稳菜芯，厨师白袖和身体遮挡后方及右侧。菜芯底部平切部位清楚压在案板上，大部分菜叶投影高于板框。"
+    },
+    {
+      "label_id": "BV1Vc411b7ov-f15744-t1",
+      "source_id": "BV1Vc411b7ov",
+      "source_frame": 15744,
+      "seconds_from_frame_over_nominal_fps": 524.8,
+      "decoded_bgr_sha256": "04a641f5c2c1e9f6d551481fe9fc65a97910597958050456d836555a32f522bf",
+      "target_food_group": "左缘钢托盘内可见的片状绿菜叶",
+      "relation": "container_beside_board",
+      "visible_board_roi_xyxy": [
+        273,
+        232,
+        654,
+        428
+      ],
+      "target_food_roi_xyxy": [
+        0,
+        266,
+        120,
+        339
+      ],
+      "manual_support_roi_xyxy": null,
+      "case_type": "前景钢托盘与案板相邻",
+      "history": {
+        "source_frame": 15720,
+        "same_shot": true,
+        "same_board_support": true,
+        "observation": "同镜头画面往左下方移，露出浅黄板厚度和托盘壁。钢托盘与案板分别放在相邻钢台上。",
+        "visible_board_roi_xyxy": [
+          73,
+          291,
+          581,
+          480
+        ],
+        "decoded_bgr_sha256": "524017373a6b23343f462060c453966af5896f581463ec278b66d0300ef6c278"
+      },
+      "evidence": "review_BV1Vc411b7ov_F15744.jpg",
+      "observation": "左下绿菜叶沿浅金属托盘内侧贴置，同段视角变化使盘沿、盘壁与黄案板前缘分开。案板右侧另有厨师正在切的菜芯。"
+    },
+    {
+      "label_id": "BV1Zq4y1j7mm-f755-t1",
+      "source_id": "BV1Zq4y1j7mm",
+      "source_frame": 755,
+      "seconds_from_frame_over_nominal_fps": 30.2,
+      "decoded_bgr_sha256": "0aa945205bbe82291933f468f9cbeced7df40595d434cf43db69e4ee3c1aae75",
+      "target_food_group": "右下方板上的同一堆紫色洋葱碎和切片",
+      "relation": "direct",
+      "visible_board_roi_xyxy": [
+        893,
+        322,
+        1280,
+        720
+      ],
+      "target_food_roi_xyxy": [
+        1026,
+        384,
+        1280,
+        661
+      ],
+      "manual_support_roi_xyxy": [
+        1188,
+        607,
+        1251,
+        657
+      ],
+      "case_type": "切镜后板边裁切及手遮挡",
+      "history": {
+        "source_frame": 734,
+        "same_shot": false,
+        "same_board_support": false,
+        "observation": "F734 是铁铲将肉饼移到金属盘的近景，画面在 F744 之前切到另一个角度的洋葱切配。叠加的侧边文字仍在。",
+        "visible_board_roi_xyxy": null,
+        "decoded_bgr_sha256": "30a5bdbc062eea49a2a623f885059782470d27b449e86bc6aa6f948365d9d38d"
+      },
+      "evidence": "review_BV1Zq4y1j7mm_F755.jpg",
+      "observation": "当前移动镜头拖影较重，F749–761 可确认右下洋葱在绿板表面。目标取可见主体，排除右上另一半洋葱和离散小碎屑。"
+    },
+    {
+      "label_id": "BV1Zq4y1j7mm-f777-t1",
+      "source_id": "BV1Zq4y1j7mm",
+      "source_frame": 777,
+      "seconds_from_frame_over_nominal_fps": 31.08,
+      "decoded_bgr_sha256": "0929ee4931e5c61d4919b8a1900425a33133b86b22e8d12788846f99237c56cc",
+      "target_food_group": "方形金属托盘中的芝士汉堡",
+      "relation": "container_board_out_of_view",
+      "visible_board_roi_xyxy": null,
+      "target_food_roi_xyxy": [
+        382,
+        212,
+        850,
+        544
+      ],
+      "manual_support_roi_xyxy": null,
+      "case_type": "切镜后金属盘假板负例",
+      "history": {
+        "source_frame": 755,
+        "same_shot": false,
+        "same_board_support": false,
+        "observation": "F755 绿板切洋葱，F773 起已切至红桌前端着金属托盘的汉堡。原案板无当前支持证据。",
+        "visible_board_roi_xyxy": [
+          893,
+          322,
+          1280,
+          720
+        ],
+        "decoded_bgr_sha256": "0aa945205bbe82291933f468f9cbeced7df40595d434cf43db69e4ee3c1aae75"
+      },
+      "evidence": "review_BV1Zq4y1j7mm_F777.jpg",
+      "observation": "肉饼、奶酪和上下两片面包在带卷边的钢盘，盘底承托汉堡。画面主要是托盘和红桌，绿板不入镜。"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "experiment": "Causal visual support classification around hand/board/container transitions",
+  "sample_policy": "Visual selection and food identity annotation locked before any inference. Prefer same-shot mixed support states. Previously known project source is allowed and explicitly marked. Distinct frame queries within an episode are correlated.",
+  "states": [
+    "held",
+    "board",
+    "container",
+    "unknown"
+  ],
+  "frozen_box_baseline": {
+    "runner": "../occlusion_localize_20261208/contact_qwen.py",
+    "matching_IoU_ge": 0.5,
+    "local_support": "../occlusion_support_20261208/protocol.json"
+  },
+  "semantic": {
+    "runner_model": "Qwen3-VL-4B-Instruct",
+    "max_image_side": 512,
+    "max_new_tokens": 100,
+    "history_lags_seconds": [
+      0.25,
+      0.5
+    ],
+    "roi_source": "Only a matched Qwen food box; a matched box is selected using truth for diagnostic alignment, and no manual geometry enters inference. Other proposals in a frame are not evaluated by this targeted head.",
+    "input": "Current frame with a thin target rectangle, and in history arm earlier native frames without overlays. RGB inputs only. Earlier frames must lie inside the human verified same-shot range (offline assumption).",
+    "cue_consistency": "Board/container/held class requires board_contact/container_support/visible_air_gap respectively; mismatched or ambiguous state abstains. The raw result is archived."
+  },
+  "arms": [
+    "whole_geometry",
+    "local_geometry",
+    "semantic_current",
+    "semantic_history"
+  ],
+  "primary": "Known support state accuracy, end-to-end from strict current food-box match. Report common-matched slice and coverage. Geometric held maps to unknown. Count false board on held/container and false container on board/held.",
+  "transition": "Score only ordered adjacent preannotated anchors with different known states, as exact before-and-after classification. Human frame selection means this is not scored onset time nor continuous stream tracking.",
+  "caveats": "No threshold tuning on selected episodes, no chronological comparison across cuts, offline evidence availability, not independent safety/misuse validation, ambiguous frames retained separately."
+}

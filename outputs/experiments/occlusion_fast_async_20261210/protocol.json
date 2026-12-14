@@ -1,0 +1,28 @@
+{
+  "scope": "Known windows previously scored for food support. Frozen detector. A two-stage pipeline in real wall-clock video replay and independent queue analysis.",
+  "detector": {
+    "key": "foodseg",
+    "imgsz": 640,
+    "rect": true,
+    "cache_confidence": 0.01,
+    "operating_confidence": 0.05,
+    "comparison_thresholds": [
+      0.05,
+      0.1,
+      0.25
+    ]
+  },
+  "async": {
+    "query_frame_policy": "Only 5 Hz grid frames. Submit highest confidence FoodSeg candidate, at most one candidate per input frame. One active and one latest pending. No human-selected box at inference.",
+    "freshness_seconds": 0.75,
+    "source_only": true,
+    "grid_cut_reset": true,
+    "warmup": "Detector warmup with 3 calls. Qwen model loaded and one forward warmup may use synthetic colored image. Disable queue carry between windows."
+  },
+  "evaluation": {
+    "matching": "strict native IoU >= .50. Evaluate all proposals for detector, and actual highest-confidence candidate for contextual semantic reply. Current frame past completion is valid only when candidate is from the frame being described, same shot at arrival and TTL passes. No old boxes may change current localization.",
+    "known": "board, held and container. Report selected non-matching proposals and control residuals separately from confirmed false positives. No exhaustive labeling. Use owned manually annotated distractor boxes only for targeted FP checks.",
+    "preload": "Prefetch decoded windows before starting simulated live clock, decode time excluded. Replay the timestamps of the prior windows. Report grid and additional anchor/control evaluations separately where appropriate."
+  },
+  "network_or_training": false
+}

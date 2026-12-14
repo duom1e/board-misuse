@@ -1,0 +1,228 @@
+{
+  "format": "board-misuse/source-contact-temporal-review-v1",
+  "source_truth_relative_path": "outputs/experiments/occlusion_localize_20261208/contact/source_contact_truth.json",
+  "source_truth_sha256": "2a5274b0ac308e9f70250f51025f475a5f78dce7e2abf59350857f8259060a7f",
+  "protocol": {
+    "sampling": "Reviewed all 25 native frames per target (target frame plus 12 past and 12 future frames). Zero-based decoded frame numbers. Full-frame overview generated every third frame; the two crop sheets together cover all 25.",
+    "anchoring": "Follow only the food group in the anchor's manually annotated region. Boxes on evidence sheets mark the anchor ROI. Original source SHA-256 and raw decoded BGR SHA-256 for each anchor were verified.",
+    "causality": "Keep previous, anchor and subsequent evidence separate. Subsequent evidence is retrospective and must not be used as online causal input.",
+    "limitations": "Targeted visual review by one reviewer on three ambiguous anchors from two existing videos. No random or independent evaluation sample. Retained unknown anchors are neither positive nor negative."
+  },
+  "summary": {
+    "videos_reviewed": 2,
+    "targets_reviewed": 3,
+    "native_frames_reviewed": 75,
+    "anchor_relations_changed": 0,
+    "anchor_relations_retained_unknown": 3
+  },
+  "targets": [
+    {
+      "label_id": "BV1UALG6XEPE-f3840-t1",
+      "source_id": "BV1UALG6XEPE",
+      "source_sha256": "7441ceef49b2b058771c2316aba15ebf4f318bd1ef650e9df36e13bbd0345298",
+      "anchor_decoded_bgr_sha256": "31b75bc4d342c1619ebc4fb08cc5365db9bea4c8176fd8805cd3967b3887c78b",
+      "fps": 30,
+      "anchor_frame": 3840,
+      "reviewed_frame_interval_inclusive": [
+        3828,
+        3852
+      ],
+      "target_food_roi_xyxy": [
+        303,
+        173,
+        527,
+        308
+      ],
+      "visible_board_roi_xyxy": [
+        230,
+        95,
+        651,
+        451
+      ],
+      "target_identity": "以明显的紫色斑纹跟踪左手托住的同一大肉块。",
+      "original_relation": "unknown",
+      "reviewed_anchor_relation": "unknown",
+      "previous_evidence": [
+        {
+          "frame_interval_inclusive": [
+            3828,
+            3834
+          ],
+          "observation": "同一块肉已在左手中，手挡住下缘，未见完整的板面接触界面。"
+        },
+        {
+          "frame_interval_inclusive": [
+            3835,
+            3839
+          ],
+          "observation": "肉块随左手改变角度及位置，刀停在肉块右侧。"
+        }
+      ],
+      "anchor_evidence": "同一肉块在左手中，靠近板面。肉块底部与手重叠，可见边缘未显示可判定的接触点或完整间隙。",
+      "subsequent_evidence": [
+        {
+          "frame_interval_inclusive": [
+            3841,
+            3846
+          ],
+          "observation": "同一肉块和左手一起继续转动。"
+        },
+        {
+          "frame_interval_inclusive": [
+            3847,
+            3852
+          ],
+          "observation": "肉块随手回落至靠近原画面位置，底部仍部分遮挡。"
+        }
+      ],
+      "causal_cue": "锚点前已见手持与随手运动。该线索不足以区分手中倾转与肉块一角同时触板。",
+      "reason_retained": "缺少可判定肉块与板面接触或者分离的界面。",
+      "evidence": [
+        "BV1UALG6XEPE-f3840-t1_overview.jpg",
+        "BV1UALG6XEPE-f3840-t1_detail.jpg",
+        "BV1UALG6XEPE-f3840-t1_odd_detail.jpg"
+      ]
+    },
+    {
+      "label_id": "BV1UALG6XEPE-f4080-t1",
+      "source_id": "BV1UALG6XEPE",
+      "source_sha256": "7441ceef49b2b058771c2316aba15ebf4f318bd1ef650e9df36e13bbd0345298",
+      "anchor_decoded_bgr_sha256": "e51f9ae6a8f0f77bf14d98aa7afb9809352596e458a1c0aeda5983bf33613bc0",
+      "fps": 30,
+      "anchor_frame": 4080,
+      "reviewed_frame_interval_inclusive": [
+        4068,
+        4092
+      ],
+      "target_food_roi_xyxy": [
+        345,
+        127,
+        434,
+        241
+      ],
+      "visible_board_roi_xyxy": [
+        219,
+        70,
+        649,
+        449
+      ],
+      "target_identity": "以靠刀一侧的浅色肉块为主要连续识别线索，夹持过程遮住了紧邻碎块。",
+      "original_relation": "unknown",
+      "reviewed_anchor_relation": "unknown",
+      "previous_evidence": [
+        {
+          "frame_interval_inclusive": [
+            4068,
+            4072
+          ],
+          "observation": "可追踪的浅色块仍在板面，右手所持刀离开目标主体。"
+        },
+        {
+          "frame_interval_inclusive": [
+            4074,
+            4079
+          ],
+          "observation": "左手并拢，刀贴到目标一侧，肉块下缘逐渐被手和刀挡住。"
+        }
+      ],
+      "anchor_evidence": "左手抓住浅色肉块，肉块紧贴刀面，二者挡住目标的下方接触界面。",
+      "subsequent_evidence": [
+        {
+          "frame_interval_inclusive": [
+            4081,
+            4090
+          ],
+          "observation": "浅色肉块保持夹在手与刀之间并随二者移动。"
+        },
+        {
+          "frame_interval_inclusive": [
+            4091,
+            4092
+          ],
+          "observation": "肉块随手刀朝右侧篮筐方向移到案板边缘附近。"
+        }
+      ],
+      "causal_cue": "从靠板到被手和刀收拢的过渡在锚点前可见。过去的板面接触不足以确认锚点仍接触。",
+      "reason_retained": "手和刀遮挡了锚点的接触面，无法定位肉块脱离板面的确切时刻。",
+      "evidence": [
+        "BV1UALG6XEPE-f4080-t1_overview.jpg",
+        "BV1UALG6XEPE-f4080-t1_detail.jpg",
+        "BV1UALG6XEPE-f4080-t1_odd_detail.jpg"
+      ]
+    },
+    {
+      "label_id": "BV1nm4y1Z7qs-f2622-t1",
+      "source_id": "BV1nm4y1Z7qs",
+      "source_sha256": "88157b0758390eef4ef224274ff01d03ed9b6c8a5b3347dfb5b2b530e9a3e1b1",
+      "anchor_decoded_bgr_sha256": "e1259068cea7eb6fcd2b460238102026cfb20640b4bbeab3d7d4a43fc21a90e4",
+      "fps": 30,
+      "anchor_frame": 2622,
+      "reviewed_frame_interval_inclusive": [
+        2610,
+        2634
+      ],
+      "target_food_roi_xyxy": [
+        196,
+        27,
+        454,
+        285
+      ],
+      "visible_board_roi_xyxy": [
+        98,
+        0,
+        640,
+        360
+      ],
+      "target_identity": "追踪 ROI 内被并拢并最终随手刀移动的中央土豆丝主体，排除右上堆及转移时留在板面的散丝。",
+      "original_relation": "unknown",
+      "reviewed_anchor_relation": "unknown",
+      "previous_evidence": [
+        {
+          "frame_interval_inclusive": [
+            2610,
+            2617
+          ],
+          "observation": "手和刀将画面中央的两团土豆丝往一起拨；单根土豆丝在合并中无法逐根对应。"
+        },
+        {
+          "frame_interval_inclusive": [
+            2618,
+            2620
+          ],
+          "observation": "收拢成形的中央主体位于绿色板面；刀已离开其下沿区域。"
+        },
+        {
+          "frame_interval_inclusive": [
+            2621,
+            2621
+          ],
+          "observation": "手从左侧再次合拢抓向同一束，遮住其一侧。"
+        }
+      ],
+      "anchor_evidence": "手正在包拢中央丝束，右下可见模糊刀面。无法确认刀是否已经在目标主体下方承托，也未见主体底部与板面的清晰接触界面。",
+      "subsequent_evidence": [
+        {
+          "frame_interval_inclusive": [
+            2623,
+            2625
+          ],
+          "observation": "刀面从右下进入丝束下方，丝束与手同步移动。"
+        },
+        {
+          "frame_interval_inclusive": [
+            2626,
+            2634
+          ],
+          "observation": "手和刀将同一束铲起，板上余丝留在原处。"
+        }
+      ],
+      "causal_cue": "此前同一束位于板面，锚点前最后一帧已有抓取动作。其后的抬离只用于事后识别动作。",
+      "reason_retained": "锚点处于铲取过渡，手和运动模糊遮住主体底面。",
+      "evidence": [
+        "BV1nm4y1Z7qs-f2622-t1_overview.jpg",
+        "BV1nm4y1Z7qs-f2622-t1_detail.jpg",
+        "BV1nm4y1Z7qs-f2622-t1_odd_detail.jpg"
+      ]
+    }
+  ]
+}

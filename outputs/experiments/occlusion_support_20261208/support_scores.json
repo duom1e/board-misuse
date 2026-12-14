@@ -1,0 +1,4686 @@
+{
+  "protocol_sha256": "1c45f1817249d42be6264caf6f71acdd665f6e72026a02c39a3c05a6e01e8446",
+  "truth_sha256": "48d6dff2f7c76ef946d2e212febfeb04a4c6e0eda46995076ad299ab2248029a",
+  "prediction_sha256": "e517016268c0ce5223b17597737bfd2cb1d776d4169bed4ce35374f44c64693a",
+  "motion_source_sha256": "266ad6e76f305bcca1a4caf550948ded354f7d3d9ccc9477d232f73b703cdc6e",
+  "rule_source_sha256": "5a6c5fe8855ea7bfe34cd0475ba5b9e455e799a1e3112faf039bdfb6ba9426ea",
+  "parse_failures": [],
+  "median_qwen_seconds": 6.404,
+  "summary": {
+    "all": {
+      "current_whole": {
+        "known_in_view": {
+          "n": 10,
+          "outcomes": {
+            "missing_food": 4,
+            "abstained": 4,
+            "correct": 2
+          }
+        },
+        "known_all": {
+          "n": 11,
+          "outcomes": {
+            "missing_food": 4,
+            "abstained": 4,
+            "correct": 3
+          }
+        },
+        "container_beside_board": {
+          "n": 2,
+          "outcomes": {
+            "missing_food": 2
+          }
+        },
+        "container_board_out_of_view": {
+          "n": 1,
+          "outcomes": {
+            "correct": 1
+          }
+        },
+        "container_over_board": {
+          "n": 2,
+          "outcomes": {
+            "missing_food": 1,
+            "correct": 1
+          }
+        },
+        "direct": {
+          "n": 6,
+          "outcomes": {
+            "abstained": 4,
+            "correct": 1,
+            "missing_food": 1
+          }
+        },
+        "no_board": {
+          "n": 0,
+          "outcomes": {}
+        },
+        "no_target": {
+          "n": 0,
+          "outcomes": {}
+        },
+        "off_board": {
+          "n": 2,
+          "outcomes": {
+            "control_uncertain": 2
+          }
+        },
+        "unknown": {
+          "n": 0,
+          "outcomes": {}
+        },
+        "control_frames": {
+          "n": 0,
+          "board_candidates": 0,
+          "container_candidates": 0,
+          "food_boxes": 0
+        }
+      },
+      "current_local": {
+        "known_in_view": {
+          "n": 10,
+          "outcomes": {
+            "missing_food": 4,
+            "correct": 3,
+            "abstained": 3
+          }
+        },
+        "known_all": {
+          "n": 11,
+          "outcomes": {
+            "missing_food": 4,
+            "correct": 4,
+            "abstained": 3
+          }
+        },
+        "container_beside_board": {
+          "n": 2,
+          "outcomes": {
+            "missing_food": 2
+          }
+        },
+        "container_board_out_of_view": {
+          "n": 1,
+          "outcomes": {
+            "correct": 1
+          }
+        },
+        "container_over_board": {
+          "n": 2,
+          "outcomes": {
+            "missing_food": 1,
+            "correct": 1
+          }
+        },
+        "direct": {
+          "n": 6,
+          "outcomes": {
+            "correct": 2,
+            "abstained": 3,
+            "missing_food": 1
+          }
+        },
+        "no_board": {
+          "n": 0,
+          "outcomes": {}
+        },
+        "no_target": {
+          "n": 0,
+          "outcomes": {}
+        },
+        "off_board": {
+          "n": 2,
+          "outcomes": {
+            "control_uncertain": 2
+          }
+        },
+        "unknown": {
+          "n": 0,
+          "outcomes": {}
+        },
+        "control_frames": {
+          "n": 0,
+          "board_candidates": 0,
+          "container_candidates": 0,
+          "food_boxes": 0
+        }
+      },
+      "history_raw_whole": {
+        "known_in_view": {
+          "n": 10,
+          "outcomes": {
+            "missing_food": 4,
+            "abstained": 4,
+            "correct": 2
+          }
+        },
+        "known_all": {
+          "n": 11,
+          "outcomes": {
+            "missing_food": 4,
+            "abstained": 4,
+            "correct": 3
+          }
+        },
+        "container_beside_board": {
+          "n": 2,
+          "outcomes": {
+            "missing_food": 2
+          }
+        },
+        "container_board_out_of_view": {
+          "n": 1,
+          "outcomes": {
+            "correct": 1
+          }
+        },
+        "container_over_board": {
+          "n": 2,
+          "outcomes": {
+            "missing_food": 1,
+            "correct": 1
+          }
+        },
+        "direct": {
+          "n": 6,
+          "outcomes": {
+            "abstained": 4,
+            "correct": 1,
+            "missing_food": 1
+          }
+        },
+        "no_board": {
+          "n": 0,
+          "outcomes": {}
+        },
+        "no_target": {
+          "n": 0,
+          "outcomes": {}
+        },
+        "off_board": {
+          "n": 2,
+          "outcomes": {
+            "control_uncertain": 2
+          }
+        },
+        "unknown": {
+          "n": 0,
+          "outcomes": {}
+        },
+        "control_frames": {
+          "n": 0,
+          "board_candidates": 0,
+          "container_candidates": 0,
+          "food_boxes": 0
+        }
+      },
+      "history_aligned_whole": {
+        "known_in_view": {
+          "n": 10,
+          "outcomes": {
+            "missing_food": 4,
+            "abstained": 4,
+            "correct": 2
+          }
+        },
+        "known_all": {
+          "n": 11,
+          "outcomes": {
+            "missing_food": 4,
+            "abstained": 4,
+            "correct": 3
+          }
+        },
+        "container_beside_board": {
+          "n": 2,
+          "outcomes": {
+            "missing_food": 2
+          }
+        },
+        "container_board_out_of_view": {
+          "n": 1,
+          "outcomes": {
+            "correct": 1
+          }
+        },
+        "container_over_board": {
+          "n": 2,
+          "outcomes": {
+            "missing_food": 1,
+            "correct": 1
+          }
+        },
+        "direct": {
+          "n": 6,
+          "outcomes": {
+            "abstained": 4,
+            "correct": 1,
+            "missing_food": 1
+          }
+        },
+        "no_board": {
+          "n": 0,
+          "outcomes": {}
+        },
+        "no_target": {
+          "n": 0,
+          "outcomes": {}
+        },
+        "off_board": {
+          "n": 2,
+          "outcomes": {
+            "control_uncertain": 2
+          }
+        },
+        "unknown": {
+          "n": 0,
+          "outcomes": {}
+        },
+        "control_frames": {
+          "n": 0,
+          "board_candidates": 0,
+          "container_candidates": 0,
+          "food_boxes": 0
+        }
+      },
+      "history_gated_whole": {
+        "known_in_view": {
+          "n": 10,
+          "outcomes": {
+            "missing_food": 4,
+            "abstained": 4,
+            "correct": 2
+          }
+        },
+        "known_all": {
+          "n": 11,
+          "outcomes": {
+            "missing_food": 4,
+            "abstained": 4,
+            "correct": 3
+          }
+        },
+        "container_beside_board": {
+          "n": 2,
+          "outcomes": {
+            "missing_food": 2
+          }
+        },
+        "container_board_out_of_view": {
+          "n": 1,
+          "outcomes": {
+            "correct": 1
+          }
+        },
+        "container_over_board": {
+          "n": 2,
+          "outcomes": {
+            "missing_food": 1,
+            "correct": 1
+          }
+        },
+        "direct": {
+          "n": 6,
+          "outcomes": {
+            "abstained": 4,
+            "correct": 1,
+            "missing_food": 1
+          }
+        },
+        "no_board": {
+          "n": 0,
+          "outcomes": {}
+        },
+        "no_target": {
+          "n": 0,
+          "outcomes": {}
+        },
+        "off_board": {
+          "n": 2,
+          "outcomes": {
+            "control_uncertain": 2
+          }
+        },
+        "unknown": {
+          "n": 0,
+          "outcomes": {}
+        },
+        "control_frames": {
+          "n": 0,
+          "board_candidates": 0,
+          "container_candidates": 0,
+          "food_boxes": 0
+        }
+      },
+      "history_gated_local": {
+        "known_in_view": {
+          "n": 10,
+          "outcomes": {
+            "missing_food": 4,
+            "correct": 3,
+            "abstained": 3
+          }
+        },
+        "known_all": {
+          "n": 11,
+          "outcomes": {
+            "missing_food": 4,
+            "correct": 4,
+            "abstained": 3
+          }
+        },
+        "container_beside_board": {
+          "n": 2,
+          "outcomes": {
+            "missing_food": 2
+          }
+        },
+        "container_board_out_of_view": {
+          "n": 1,
+          "outcomes": {
+            "correct": 1
+          }
+        },
+        "container_over_board": {
+          "n": 2,
+          "outcomes": {
+            "missing_food": 1,
+            "correct": 1
+          }
+        },
+        "direct": {
+          "n": 6,
+          "outcomes": {
+            "correct": 2,
+            "abstained": 3,
+            "missing_food": 1
+          }
+        },
+        "no_board": {
+          "n": 0,
+          "outcomes": {}
+        },
+        "no_target": {
+          "n": 0,
+          "outcomes": {}
+        },
+        "off_board": {
+          "n": 2,
+          "outcomes": {
+            "control_uncertain": 2
+          }
+        },
+        "unknown": {
+          "n": 0,
+          "outcomes": {}
+        },
+        "control_frames": {
+          "n": 0,
+          "board_candidates": 0,
+          "container_candidates": 0,
+          "food_boxes": 0
+        }
+      }
+    },
+    "fixed": {
+      "current_whole": {
+        "known_in_view": {
+          "n": 5,
+          "outcomes": {
+            "abstained": 2,
+            "missing_food": 2,
+            "correct": 1
+          }
+        },
+        "known_all": {
+          "n": 5,
+          "outcomes": {
+            "abstained": 2,
+            "missing_food": 2,
+            "correct": 1
+          }
+        },
+        "container_beside_board": {
+          "n": 1,
+          "outcomes": {
+            "missing_food": 1
+          }
+        },
+        "container_board_out_of_view": {
+          "n": 0,
+          "outcomes": {}
+        },
+        "container_over_board": {
+          "n": 1,
+          "outcomes": {
+            "correct": 1
+          }
+        },
+        "direct": {
+          "n": 3,
+          "outcomes": {
+            "abstained": 2,
+            "missing_food": 1
+          }
+        },
+        "no_board": {
+          "n": 0,
+          "outcomes": {}
+        },
+        "no_target": {
+          "n": 0,
+          "outcomes": {}
+        },
+        "off_board": {
+          "n": 1,
+          "outcomes": {
+            "control_uncertain": 1
+          }
+        },
+        "unknown": {
+          "n": 0,
+          "outcomes": {}
+        },
+        "control_frames": {
+          "n": 0,
+          "board_candidates": 0,
+          "container_candidates": 0,
+          "food_boxes": 0
+        }
+      },
+      "current_local": {
+        "known_in_view": {
+          "n": 5,
+          "outcomes": {
+            "abstained": 2,
+            "missing_food": 2,
+            "correct": 1
+          }
+        },
+        "known_all": {
+          "n": 5,
+          "outcomes": {
+            "abstained": 2,
+            "missing_food": 2,
+            "correct": 1
+          }
+        },
+        "container_beside_board": {
+          "n": 1,
+          "outcomes": {
+            "missing_food": 1
+          }
+        },
+        "container_board_out_of_view": {
+          "n": 0,
+          "outcomes": {}
+        },
+        "container_over_board": {
+          "n": 1,
+          "outcomes": {
+            "correct": 1
+          }
+        },
+        "direct": {
+          "n": 3,
+          "outcomes": {
+            "abstained": 2,
+            "missing_food": 1
+          }
+        },
+        "no_board": {
+          "n": 0,
+          "outcomes": {}
+        },
+        "no_target": {
+          "n": 0,
+          "outcomes": {}
+        },
+        "off_board": {
+          "n": 1,
+          "outcomes": {
+            "control_uncertain": 1
+          }
+        },
+        "unknown": {
+          "n": 0,
+          "outcomes": {}
+        },
+        "control_frames": {
+          "n": 0,
+          "board_candidates": 0,
+          "container_candidates": 0,
+          "food_boxes": 0
+        }
+      },
+      "history_raw_whole": {
+        "known_in_view": {
+          "n": 5,
+          "outcomes": {
+            "abstained": 2,
+            "missing_food": 2,
+            "correct": 1
+          }
+        },
+        "known_all": {
+          "n": 5,
+          "outcomes": {
+            "abstained": 2,
+            "missing_food": 2,
+            "correct": 1
+          }
+        },
+        "container_beside_board": {
+          "n": 1,
+          "outcomes": {
+            "missing_food": 1
+          }
+        },
+        "container_board_out_of_view": {
+          "n": 0,
+          "outcomes": {}
+        },
+        "container_over_board": {
+          "n": 1,
+          "outcomes": {
+            "correct": 1
+          }
+        },
+        "direct": {
+          "n": 3,
+          "outcomes": {
+            "abstained": 2,
+            "missing_food": 1
+          }
+        },
+        "no_board": {
+          "n": 0,
+          "outcomes": {}
+        },
+        "no_target": {
+          "n": 0,
+          "outcomes": {}
+        },
+        "off_board": {
+          "n": 1,
+          "outcomes": {
+            "control_uncertain": 1
+          }
+        },
+        "unknown": {
+          "n": 0,
+          "outcomes": {}
+        },
+        "control_frames": {
+          "n": 0,
+          "board_candidates": 0,
+          "container_candidates": 0,
+          "food_boxes": 0
+        }
+      },
+      "history_aligned_whole": {
+        "known_in_view": {
+          "n": 5,
+          "outcomes": {
+            "abstained": 2,
+            "missing_food": 2,
+            "correct": 1
+          }
+        },
+        "known_all": {
+          "n": 5,
+          "outcomes": {
+            "abstained": 2,
+            "missing_food": 2,
+            "correct": 1
+          }
+        },
+        "container_beside_board": {
+          "n": 1,
+          "outcomes": {
+            "missing_food": 1
+          }
+        },
+        "container_board_out_of_view": {
+          "n": 0,
+          "outcomes": {}
+        },
+        "container_over_board": {
+          "n": 1,
+          "outcomes": {
+            "correct": 1
+          }
+        },
+        "direct": {
+          "n": 3,
+          "outcomes": {
+            "abstained": 2,
+            "missing_food": 1
+          }
+        },
+        "no_board": {
+          "n": 0,
+          "outcomes": {}
+        },
+        "no_target": {
+          "n": 0,
+          "outcomes": {}
+        },
+        "off_board": {
+          "n": 1,
+          "outcomes": {
+            "control_uncertain": 1
+          }
+        },
+        "unknown": {
+          "n": 0,
+          "outcomes": {}
+        },
+        "control_frames": {
+          "n": 0,
+          "board_candidates": 0,
+          "container_candidates": 0,
+          "food_boxes": 0
+        }
+      },
+      "history_gated_whole": {
+        "known_in_view": {
+          "n": 5,
+          "outcomes": {
+            "abstained": 2,
+            "missing_food": 2,
+            "correct": 1
+          }
+        },
+        "known_all": {
+          "n": 5,
+          "outcomes": {
+            "abstained": 2,
+            "missing_food": 2,
+            "correct": 1
+          }
+        },
+        "container_beside_board": {
+          "n": 1,
+          "outcomes": {
+            "missing_food": 1
+          }
+        },
+        "container_board_out_of_view": {
+          "n": 0,
+          "outcomes": {}
+        },
+        "container_over_board": {
+          "n": 1,
+          "outcomes": {
+            "correct": 1
+          }
+        },
+        "direct": {
+          "n": 3,
+          "outcomes": {
+            "abstained": 2,
+            "missing_food": 1
+          }
+        },
+        "no_board": {
+          "n": 0,
+          "outcomes": {}
+        },
+        "no_target": {
+          "n": 0,
+          "outcomes": {}
+        },
+        "off_board": {
+          "n": 1,
+          "outcomes": {
+            "control_uncertain": 1
+          }
+        },
+        "unknown": {
+          "n": 0,
+          "outcomes": {}
+        },
+        "control_frames": {
+          "n": 0,
+          "board_candidates": 0,
+          "container_candidates": 0,
+          "food_boxes": 0
+        }
+      },
+      "history_gated_local": {
+        "known_in_view": {
+          "n": 5,
+          "outcomes": {
+            "abstained": 2,
+            "missing_food": 2,
+            "correct": 1
+          }
+        },
+        "known_all": {
+          "n": 5,
+          "outcomes": {
+            "abstained": 2,
+            "missing_food": 2,
+            "correct": 1
+          }
+        },
+        "container_beside_board": {
+          "n": 1,
+          "outcomes": {
+            "missing_food": 1
+          }
+        },
+        "container_board_out_of_view": {
+          "n": 0,
+          "outcomes": {}
+        },
+        "container_over_board": {
+          "n": 1,
+          "outcomes": {
+            "correct": 1
+          }
+        },
+        "direct": {
+          "n": 3,
+          "outcomes": {
+            "abstained": 2,
+            "missing_food": 1
+          }
+        },
+        "no_board": {
+          "n": 0,
+          "outcomes": {}
+        },
+        "no_target": {
+          "n": 0,
+          "outcomes": {}
+        },
+        "off_board": {
+          "n": 1,
+          "outcomes": {
+            "control_uncertain": 1
+          }
+        },
+        "unknown": {
+          "n": 0,
+          "outcomes": {}
+        },
+        "control_frames": {
+          "n": 0,
+          "board_candidates": 0,
+          "container_candidates": 0,
+          "food_boxes": 0
+        }
+      }
+    },
+    "moving": {
+      "current_whole": {
+        "known_in_view": {
+          "n": 5,
+          "outcomes": {
+            "missing_food": 2,
+            "abstained": 2,
+            "correct": 1
+          }
+        },
+        "known_all": {
+          "n": 6,
+          "outcomes": {
+            "missing_food": 2,
+            "abstained": 2,
+            "correct": 2
+          }
+        },
+        "container_beside_board": {
+          "n": 1,
+          "outcomes": {
+            "missing_food": 1
+          }
+        },
+        "container_board_out_of_view": {
+          "n": 1,
+          "outcomes": {
+            "correct": 1
+          }
+        },
+        "container_over_board": {
+          "n": 1,
+          "outcomes": {
+            "missing_food": 1
+          }
+        },
+        "direct": {
+          "n": 3,
+          "outcomes": {
+            "abstained": 2,
+            "correct": 1
+          }
+        },
+        "no_board": {
+          "n": 0,
+          "outcomes": {}
+        },
+        "no_target": {
+          "n": 0,
+          "outcomes": {}
+        },
+        "off_board": {
+          "n": 1,
+          "outcomes": {
+            "control_uncertain": 1
+          }
+        },
+        "unknown": {
+          "n": 0,
+          "outcomes": {}
+        },
+        "control_frames": {
+          "n": 0,
+          "board_candidates": 0,
+          "container_candidates": 0,
+          "food_boxes": 0
+        }
+      },
+      "current_local": {
+        "known_in_view": {
+          "n": 5,
+          "outcomes": {
+            "missing_food": 2,
+            "correct": 2,
+            "abstained": 1
+          }
+        },
+        "known_all": {
+          "n": 6,
+          "outcomes": {
+            "missing_food": 2,
+            "correct": 3,
+            "abstained": 1
+          }
+        },
+        "container_beside_board": {
+          "n": 1,
+          "outcomes": {
+            "missing_food": 1
+          }
+        },
+        "container_board_out_of_view": {
+          "n": 1,
+          "outcomes": {
+            "correct": 1
+          }
+        },
+        "container_over_board": {
+          "n": 1,
+          "outcomes": {
+            "missing_food": 1
+          }
+        },
+        "direct": {
+          "n": 3,
+          "outcomes": {
+            "correct": 2,
+            "abstained": 1
+          }
+        },
+        "no_board": {
+          "n": 0,
+          "outcomes": {}
+        },
+        "no_target": {
+          "n": 0,
+          "outcomes": {}
+        },
+        "off_board": {
+          "n": 1,
+          "outcomes": {
+            "control_uncertain": 1
+          }
+        },
+        "unknown": {
+          "n": 0,
+          "outcomes": {}
+        },
+        "control_frames": {
+          "n": 0,
+          "board_candidates": 0,
+          "container_candidates": 0,
+          "food_boxes": 0
+        }
+      },
+      "history_raw_whole": {
+        "known_in_view": {
+          "n": 5,
+          "outcomes": {
+            "missing_food": 2,
+            "abstained": 2,
+            "correct": 1
+          }
+        },
+        "known_all": {
+          "n": 6,
+          "outcomes": {
+            "missing_food": 2,
+            "abstained": 2,
+            "correct": 2
+          }
+        },
+        "container_beside_board": {
+          "n": 1,
+          "outcomes": {
+            "missing_food": 1
+          }
+        },
+        "container_board_out_of_view": {
+          "n": 1,
+          "outcomes": {
+            "correct": 1
+          }
+        },
+        "container_over_board": {
+          "n": 1,
+          "outcomes": {
+            "missing_food": 1
+          }
+        },
+        "direct": {
+          "n": 3,
+          "outcomes": {
+            "abstained": 2,
+            "correct": 1
+          }
+        },
+        "no_board": {
+          "n": 0,
+          "outcomes": {}
+        },
+        "no_target": {
+          "n": 0,
+          "outcomes": {}
+        },
+        "off_board": {
+          "n": 1,
+          "outcomes": {
+            "control_uncertain": 1
+          }
+        },
+        "unknown": {
+          "n": 0,
+          "outcomes": {}
+        },
+        "control_frames": {
+          "n": 0,
+          "board_candidates": 0,
+          "container_candidates": 0,
+          "food_boxes": 0
+        }
+      },
+      "history_aligned_whole": {
+        "known_in_view": {
+          "n": 5,
+          "outcomes": {
+            "missing_food": 2,
+            "abstained": 2,
+            "correct": 1
+          }
+        },
+        "known_all": {
+          "n": 6,
+          "outcomes": {
+            "missing_food": 2,
+            "abstained": 2,
+            "correct": 2
+          }
+        },
+        "container_beside_board": {
+          "n": 1,
+          "outcomes": {
+            "missing_food": 1
+          }
+        },
+        "container_board_out_of_view": {
+          "n": 1,
+          "outcomes": {
+            "correct": 1
+          }
+        },
+        "container_over_board": {
+          "n": 1,
+          "outcomes": {
+            "missing_food": 1
+          }
+        },
+        "direct": {
+          "n": 3,
+          "outcomes": {
+            "abstained": 2,
+            "correct": 1
+          }
+        },
+        "no_board": {
+          "n": 0,
+          "outcomes": {}
+        },
+        "no_target": {
+          "n": 0,
+          "outcomes": {}
+        },
+        "off_board": {
+          "n": 1,
+          "outcomes": {
+            "control_uncertain": 1
+          }
+        },
+        "unknown": {
+          "n": 0,
+          "outcomes": {}
+        },
+        "control_frames": {
+          "n": 0,
+          "board_candidates": 0,
+          "container_candidates": 0,
+          "food_boxes": 0
+        }
+      },
+      "history_gated_whole": {
+        "known_in_view": {
+          "n": 5,
+          "outcomes": {
+            "missing_food": 2,
+            "abstained": 2,
+            "correct": 1
+          }
+        },
+        "known_all": {
+          "n": 6,
+          "outcomes": {
+            "missing_food": 2,
+            "abstained": 2,
+            "correct": 2
+          }
+        },
+        "container_beside_board": {
+          "n": 1,
+          "outcomes": {
+            "missing_food": 1
+          }
+        },
+        "container_board_out_of_view": {
+          "n": 1,
+          "outcomes": {
+            "correct": 1
+          }
+        },
+        "container_over_board": {
+          "n": 1,
+          "outcomes": {
+            "missing_food": 1
+          }
+        },
+        "direct": {
+          "n": 3,
+          "outcomes": {
+            "abstained": 2,
+            "correct": 1
+          }
+        },
+        "no_board": {
+          "n": 0,
+          "outcomes": {}
+        },
+        "no_target": {
+          "n": 0,
+          "outcomes": {}
+        },
+        "off_board": {
+          "n": 1,
+          "outcomes": {
+            "control_uncertain": 1
+          }
+        },
+        "unknown": {
+          "n": 0,
+          "outcomes": {}
+        },
+        "control_frames": {
+          "n": 0,
+          "board_candidates": 0,
+          "container_candidates": 0,
+          "food_boxes": 0
+        }
+      },
+      "history_gated_local": {
+        "known_in_view": {
+          "n": 5,
+          "outcomes": {
+            "missing_food": 2,
+            "correct": 2,
+            "abstained": 1
+          }
+        },
+        "known_all": {
+          "n": 6,
+          "outcomes": {
+            "missing_food": 2,
+            "correct": 3,
+            "abstained": 1
+          }
+        },
+        "container_beside_board": {
+          "n": 1,
+          "outcomes": {
+            "missing_food": 1
+          }
+        },
+        "container_board_out_of_view": {
+          "n": 1,
+          "outcomes": {
+            "correct": 1
+          }
+        },
+        "container_over_board": {
+          "n": 1,
+          "outcomes": {
+            "missing_food": 1
+          }
+        },
+        "direct": {
+          "n": 3,
+          "outcomes": {
+            "correct": 2,
+            "abstained": 1
+          }
+        },
+        "no_board": {
+          "n": 0,
+          "outcomes": {}
+        },
+        "no_target": {
+          "n": 0,
+          "outcomes": {}
+        },
+        "off_board": {
+          "n": 1,
+          "outcomes": {
+            "control_uncertain": 1
+          }
+        },
+        "unknown": {
+          "n": 0,
+          "outcomes": {}
+        },
+        "control_frames": {
+          "n": 0,
+          "board_candidates": 0,
+          "container_candidates": 0,
+          "food_boxes": 0
+        }
+      }
+    }
+  },
+  "paired_changes": [
+    {
+      "label_id": "BV1Vc411b7ov-f13928-t1",
+      "method": "current_local",
+      "camera": "moving",
+      "relation": "direct",
+      "baseline": "abstained",
+      "new": "correct"
+    },
+    {
+      "label_id": "BV1Vc411b7ov-f13928-t1",
+      "method": "history_gated_local",
+      "camera": "moving",
+      "relation": "direct",
+      "baseline": "abstained",
+      "new": "correct"
+    }
+  ],
+  "evaluated_food_groups": [
+    {
+      "label_id": "BV1Vc411b7ov-f13860-t1",
+      "source": "BV1Vc411b7ov",
+      "frame": 13860,
+      "camera": "moving",
+      "relation": "container_over_board",
+      "case_type": "盘与案板重叠",
+      "method": "current_whole",
+      "matched_iou": null,
+      "decision": {
+        "location": "missing_food"
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "missing_food"
+    },
+    {
+      "label_id": "BV1Vc411b7ov-f13860-t2",
+      "source": "BV1Vc411b7ov",
+      "frame": 13860,
+      "camera": "moving",
+      "relation": "off_board",
+      "case_type": "手持悬空负例",
+      "method": "current_whole",
+      "matched_iou": 0.8946745044173163,
+      "decision": {
+        "location": "uncertain",
+        "container_fraction": 0.0,
+        "board_fraction": 0.0,
+        "location_reason": "insufficient_board_box_coverage",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "control_uncertain"
+    },
+    {
+      "label_id": "BV1Vc411b7ov-f13860-t1",
+      "source": "BV1Vc411b7ov",
+      "frame": 13860,
+      "camera": "moving",
+      "relation": "container_over_board",
+      "case_type": "盘与案板重叠",
+      "method": "current_local",
+      "matched_iou": null,
+      "decision": {
+        "location": "missing_food"
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "missing_food"
+    },
+    {
+      "label_id": "BV1Vc411b7ov-f13860-t2",
+      "source": "BV1Vc411b7ov",
+      "frame": 13860,
+      "camera": "moving",
+      "relation": "off_board",
+      "case_type": "手持悬空负例",
+      "method": "current_local",
+      "matched_iou": 0.8946745044173163,
+      "decision": {
+        "location": "uncertain",
+        "container_fraction": 0.0,
+        "board_fraction": 0.0,
+        "location_reason": "insufficient_board_box_coverage",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false,
+        "local_support_roi_xyxy": [
+          455.64959999999996,
+          209.7408,
+          600.8304,
+          246.8352
+        ],
+        "local_board_fraction": 0.0,
+        "local_container_fraction": 0.0
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "control_uncertain"
+    },
+    {
+      "label_id": "BV1Vc411b7ov-f13860-t1",
+      "source": "BV1Vc411b7ov",
+      "frame": 13860,
+      "camera": "moving",
+      "relation": "container_over_board",
+      "case_type": "盘与案板重叠",
+      "method": "history_raw_whole",
+      "matched_iou": null,
+      "decision": {
+        "location": "missing_food"
+      },
+      "history_used": false,
+      "history_vs_truth_iou": 0.6789789846475973,
+      "outcome": "missing_food"
+    },
+    {
+      "label_id": "BV1Vc411b7ov-f13860-t2",
+      "source": "BV1Vc411b7ov",
+      "frame": 13860,
+      "camera": "moving",
+      "relation": "off_board",
+      "case_type": "手持悬空负例",
+      "method": "history_raw_whole",
+      "matched_iou": 0.8946745044173163,
+      "decision": {
+        "location": "uncertain",
+        "container_fraction": 0.0,
+        "board_fraction": 0.0,
+        "location_reason": "insufficient_board_box_coverage",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "history_used": false,
+      "history_vs_truth_iou": 0.6789789846475973,
+      "outcome": "control_uncertain"
+    },
+    {
+      "label_id": "BV1Vc411b7ov-f13860-t1",
+      "source": "BV1Vc411b7ov",
+      "frame": 13860,
+      "camera": "moving",
+      "relation": "container_over_board",
+      "case_type": "盘与案板重叠",
+      "method": "history_aligned_whole",
+      "matched_iou": null,
+      "decision": {
+        "location": "missing_food"
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "missing_food"
+    },
+    {
+      "label_id": "BV1Vc411b7ov-f13860-t2",
+      "source": "BV1Vc411b7ov",
+      "frame": 13860,
+      "camera": "moving",
+      "relation": "off_board",
+      "case_type": "手持悬空负例",
+      "method": "history_aligned_whole",
+      "matched_iou": 0.8946745044173163,
+      "decision": {
+        "location": "uncertain",
+        "container_fraction": 0.0,
+        "board_fraction": 0.0,
+        "location_reason": "insufficient_board_box_coverage",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "control_uncertain"
+    },
+    {
+      "label_id": "BV1Vc411b7ov-f13860-t1",
+      "source": "BV1Vc411b7ov",
+      "frame": 13860,
+      "camera": "moving",
+      "relation": "container_over_board",
+      "case_type": "盘与案板重叠",
+      "method": "history_gated_whole",
+      "matched_iou": null,
+      "decision": {
+        "location": "missing_food"
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "missing_food"
+    },
+    {
+      "label_id": "BV1Vc411b7ov-f13860-t2",
+      "source": "BV1Vc411b7ov",
+      "frame": 13860,
+      "camera": "moving",
+      "relation": "off_board",
+      "case_type": "手持悬空负例",
+      "method": "history_gated_whole",
+      "matched_iou": 0.8946745044173163,
+      "decision": {
+        "location": "uncertain",
+        "container_fraction": 0.0,
+        "board_fraction": 0.0,
+        "location_reason": "insufficient_board_box_coverage",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "control_uncertain"
+    },
+    {
+      "label_id": "BV1Vc411b7ov-f13860-t1",
+      "source": "BV1Vc411b7ov",
+      "frame": 13860,
+      "camera": "moving",
+      "relation": "container_over_board",
+      "case_type": "盘与案板重叠",
+      "method": "history_gated_local",
+      "matched_iou": null,
+      "decision": {
+        "location": "missing_food"
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "missing_food"
+    },
+    {
+      "label_id": "BV1Vc411b7ov-f13860-t2",
+      "source": "BV1Vc411b7ov",
+      "frame": 13860,
+      "camera": "moving",
+      "relation": "off_board",
+      "case_type": "手持悬空负例",
+      "method": "history_gated_local",
+      "matched_iou": 0.8946745044173163,
+      "decision": {
+        "location": "uncertain",
+        "container_fraction": 0.0,
+        "board_fraction": 0.0,
+        "location_reason": "insufficient_board_box_coverage",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false,
+        "local_support_roi_xyxy": [
+          455.64959999999996,
+          209.7408,
+          600.8304,
+          246.8352
+        ],
+        "local_board_fraction": 0.0,
+        "local_container_fraction": 0.0
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "control_uncertain"
+    },
+    {
+      "label_id": "BV1Vc411b7ov-f13928-t1",
+      "source": "BV1Vc411b7ov",
+      "frame": 13928,
+      "camera": "moving",
+      "relation": "direct",
+      "case_type": "切镜后的触板组",
+      "method": "current_whole",
+      "matched_iou": 0.8936718713045424,
+      "decision": {
+        "location": "uncertain",
+        "container_fraction": 0.006986899563318794,
+        "board_fraction": 0.6588235294117647,
+        "location_reason": "insufficient_board_box_coverage",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "abstained"
+    },
+    {
+      "label_id": "BV1Vc411b7ov-f13928-t1",
+      "source": "BV1Vc411b7ov",
+      "frame": 13928,
+      "camera": "moving",
+      "relation": "direct",
+      "case_type": "切镜后的触板组",
+      "method": "current_local",
+      "matched_iou": 0.8936718713045424,
+      "decision": {
+        "location": "board_candidate",
+        "container_fraction": 0.006986899563318794,
+        "board_fraction": 0.6588235294117647,
+        "location_reason": "local_support_box_on_board",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false,
+        "local_support_roi_xyxy": [
+          281.5008,
+          270.72,
+          632.6952,
+          319.68
+        ],
+        "local_board_fraction": 1.0,
+        "local_container_fraction": 0.0
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "correct"
+    },
+    {
+      "label_id": "BV1Vc411b7ov-f13928-t1",
+      "source": "BV1Vc411b7ov",
+      "frame": 13928,
+      "camera": "moving",
+      "relation": "direct",
+      "case_type": "切镜后的触板组",
+      "method": "history_raw_whole",
+      "matched_iou": 0.8936718713045424,
+      "decision": {
+        "location": "uncertain",
+        "container_fraction": 0.006986899563318794,
+        "board_fraction": 0.6588235294117647,
+        "location_reason": "insufficient_board_box_coverage",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "history_used": false,
+      "history_vs_truth_iou": 0.692231185766383,
+      "outcome": "abstained"
+    },
+    {
+      "label_id": "BV1Vc411b7ov-f13928-t1",
+      "source": "BV1Vc411b7ov",
+      "frame": 13928,
+      "camera": "moving",
+      "relation": "direct",
+      "case_type": "切镜后的触板组",
+      "method": "history_aligned_whole",
+      "matched_iou": 0.8936718713045424,
+      "decision": {
+        "location": "uncertain",
+        "container_fraction": 0.006986899563318794,
+        "board_fraction": 0.6588235294117647,
+        "location_reason": "insufficient_board_box_coverage",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "abstained"
+    },
+    {
+      "label_id": "BV1Vc411b7ov-f13928-t1",
+      "source": "BV1Vc411b7ov",
+      "frame": 13928,
+      "camera": "moving",
+      "relation": "direct",
+      "case_type": "切镜后的触板组",
+      "method": "history_gated_whole",
+      "matched_iou": 0.8936718713045424,
+      "decision": {
+        "location": "uncertain",
+        "container_fraction": 0.006986899563318794,
+        "board_fraction": 0.6588235294117647,
+        "location_reason": "insufficient_board_box_coverage",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "abstained"
+    },
+    {
+      "label_id": "BV1Vc411b7ov-f13928-t1",
+      "source": "BV1Vc411b7ov",
+      "frame": 13928,
+      "camera": "moving",
+      "relation": "direct",
+      "case_type": "切镜后的触板组",
+      "method": "history_gated_local",
+      "matched_iou": 0.8936718713045424,
+      "decision": {
+        "location": "board_candidate",
+        "container_fraction": 0.006986899563318794,
+        "board_fraction": 0.6588235294117647,
+        "location_reason": "local_support_box_on_board",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false,
+        "local_support_roi_xyxy": [
+          281.5008,
+          270.72,
+          632.6952,
+          319.68
+        ],
+        "local_board_fraction": 1.0,
+        "local_container_fraction": 0.0
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "correct"
+    },
+    {
+      "label_id": "BV1Vc411b7ov-f15720-t1",
+      "source": "BV1Vc411b7ov",
+      "frame": 15720,
+      "camera": "moving",
+      "relation": "direct",
+      "case_type": "直立外伸且手遮挡",
+      "method": "current_whole",
+      "matched_iou": 0.9397298360655738,
+      "decision": {
+        "location": "uncertain",
+        "container_fraction": 0.0,
+        "board_fraction": 0.2958199356913183,
+        "location_reason": "insufficient_board_box_coverage",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "abstained"
+    },
+    {
+      "label_id": "BV1Vc411b7ov-f15720-t1",
+      "source": "BV1Vc411b7ov",
+      "frame": 15720,
+      "camera": "moving",
+      "relation": "direct",
+      "case_type": "直立外伸且手遮挡",
+      "method": "current_local",
+      "matched_iou": 0.9397298360655738,
+      "decision": {
+        "location": "uncertain",
+        "container_fraction": 0.0,
+        "board_fraction": 0.2958199356913183,
+        "location_reason": "insufficient_board_box_coverage",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false,
+        "local_support_roi_xyxy": [
+          345.06,
+          282.7008,
+          467.74800000000005,
+          354.3552
+        ],
+        "local_board_fraction": 0.8992497320471597,
+        "local_container_fraction": 0.0
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "abstained"
+    },
+    {
+      "label_id": "BV1Vc411b7ov-f15720-t1",
+      "source": "BV1Vc411b7ov",
+      "frame": 15720,
+      "camera": "moving",
+      "relation": "direct",
+      "case_type": "直立外伸且手遮挡",
+      "method": "history_raw_whole",
+      "matched_iou": 0.9397298360655738,
+      "decision": {
+        "location": "uncertain",
+        "container_fraction": 0.0,
+        "board_fraction": 0.2958199356913183,
+        "location_reason": "insufficient_board_box_coverage",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "history_used": false,
+      "history_vs_truth_iou": 0.7237687289088863,
+      "outcome": "abstained"
+    },
+    {
+      "label_id": "BV1Vc411b7ov-f15720-t1",
+      "source": "BV1Vc411b7ov",
+      "frame": 15720,
+      "camera": "moving",
+      "relation": "direct",
+      "case_type": "直立外伸且手遮挡",
+      "method": "history_aligned_whole",
+      "matched_iou": 0.9397298360655738,
+      "decision": {
+        "location": "uncertain",
+        "container_fraction": 0.0,
+        "board_fraction": 0.2958199356913183,
+        "location_reason": "insufficient_board_box_coverage",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "abstained"
+    },
+    {
+      "label_id": "BV1Vc411b7ov-f15720-t1",
+      "source": "BV1Vc411b7ov",
+      "frame": 15720,
+      "camera": "moving",
+      "relation": "direct",
+      "case_type": "直立外伸且手遮挡",
+      "method": "history_gated_whole",
+      "matched_iou": 0.9397298360655738,
+      "decision": {
+        "location": "uncertain",
+        "container_fraction": 0.0,
+        "board_fraction": 0.2958199356913183,
+        "location_reason": "insufficient_board_box_coverage",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "abstained"
+    },
+    {
+      "label_id": "BV1Vc411b7ov-f15720-t1",
+      "source": "BV1Vc411b7ov",
+      "frame": 15720,
+      "camera": "moving",
+      "relation": "direct",
+      "case_type": "直立外伸且手遮挡",
+      "method": "history_gated_local",
+      "matched_iou": 0.9397298360655738,
+      "decision": {
+        "location": "uncertain",
+        "container_fraction": 0.0,
+        "board_fraction": 0.2958199356913183,
+        "location_reason": "insufficient_board_box_coverage",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false,
+        "local_support_roi_xyxy": [
+          345.06,
+          282.7008,
+          467.74800000000005,
+          354.3552
+        ],
+        "local_board_fraction": 0.8992497320471597,
+        "local_container_fraction": 0.0
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "abstained"
+    },
+    {
+      "label_id": "BV1Vc411b7ov-f15744-t1",
+      "source": "BV1Vc411b7ov",
+      "frame": 15744,
+      "camera": "moving",
+      "relation": "container_beside_board",
+      "case_type": "前景钢托盘与案板相邻",
+      "method": "current_whole",
+      "matched_iou": null,
+      "decision": {
+        "location": "missing_food"
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "missing_food"
+    },
+    {
+      "label_id": "BV1Vc411b7ov-f15744-t1",
+      "source": "BV1Vc411b7ov",
+      "frame": 15744,
+      "camera": "moving",
+      "relation": "container_beside_board",
+      "case_type": "前景钢托盘与案板相邻",
+      "method": "current_local",
+      "matched_iou": null,
+      "decision": {
+        "location": "missing_food"
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "missing_food"
+    },
+    {
+      "label_id": "BV1Vc411b7ov-f15744-t1",
+      "source": "BV1Vc411b7ov",
+      "frame": 15744,
+      "camera": "moving",
+      "relation": "container_beside_board",
+      "case_type": "前景钢托盘与案板相邻",
+      "method": "history_raw_whole",
+      "matched_iou": null,
+      "decision": {
+        "location": "missing_food"
+      },
+      "history_used": false,
+      "history_vs_truth_iou": 0.4098041850869437,
+      "outcome": "missing_food"
+    },
+    {
+      "label_id": "BV1Vc411b7ov-f15744-t1",
+      "source": "BV1Vc411b7ov",
+      "frame": 15744,
+      "camera": "moving",
+      "relation": "container_beside_board",
+      "case_type": "前景钢托盘与案板相邻",
+      "method": "history_aligned_whole",
+      "matched_iou": null,
+      "decision": {
+        "location": "missing_food"
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "missing_food"
+    },
+    {
+      "label_id": "BV1Vc411b7ov-f15744-t1",
+      "source": "BV1Vc411b7ov",
+      "frame": 15744,
+      "camera": "moving",
+      "relation": "container_beside_board",
+      "case_type": "前景钢托盘与案板相邻",
+      "method": "history_gated_whole",
+      "matched_iou": null,
+      "decision": {
+        "location": "missing_food"
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "missing_food"
+    },
+    {
+      "label_id": "BV1Vc411b7ov-f15744-t1",
+      "source": "BV1Vc411b7ov",
+      "frame": 15744,
+      "camera": "moving",
+      "relation": "container_beside_board",
+      "case_type": "前景钢托盘与案板相邻",
+      "method": "history_gated_local",
+      "matched_iou": null,
+      "decision": {
+        "location": "missing_food"
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "missing_food"
+    },
+    {
+      "label_id": "BV1Zq4y1j7mm-f755-t1",
+      "source": "BV1Zq4y1j7mm",
+      "frame": 755,
+      "camera": "moving",
+      "relation": "direct",
+      "case_type": "切镜后板边裁切及手遮挡",
+      "method": "current_whole",
+      "matched_iou": 0.6720362321498436,
+      "decision": {
+        "location": "board_candidate",
+        "container_fraction": 0,
+        "board_fraction": 1.0,
+        "location_reason": "mostly_inside_board_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "correct"
+    },
+    {
+      "label_id": "BV1Zq4y1j7mm-f755-t1",
+      "source": "BV1Zq4y1j7mm",
+      "frame": 755,
+      "camera": "moving",
+      "relation": "direct",
+      "case_type": "切镜后板边裁切及手遮挡",
+      "method": "current_local",
+      "matched_iou": 0.6720362321498436,
+      "decision": {
+        "location": "board_candidate",
+        "container_fraction": 0,
+        "board_fraction": 1.0,
+        "location_reason": "mostly_inside_board_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false,
+        "local_support_roi_xyxy": [
+          1075.2,
+          587.6928,
+          1228.8,
+          685.8432
+        ],
+        "local_board_fraction": 1.0,
+        "local_container_fraction": 0.0
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "correct"
+    },
+    {
+      "label_id": "BV1Zq4y1j7mm-f755-t1",
+      "source": "BV1Zq4y1j7mm",
+      "frame": 755,
+      "camera": "moving",
+      "relation": "direct",
+      "case_type": "切镜后板边裁切及手遮挡",
+      "method": "history_raw_whole",
+      "matched_iou": 0.6720362321498436,
+      "decision": {
+        "location": "board_candidate",
+        "container_fraction": 0,
+        "board_fraction": 1.0,
+        "location_reason": "mostly_inside_board_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "correct"
+    },
+    {
+      "label_id": "BV1Zq4y1j7mm-f755-t1",
+      "source": "BV1Zq4y1j7mm",
+      "frame": 755,
+      "camera": "moving",
+      "relation": "direct",
+      "case_type": "切镜后板边裁切及手遮挡",
+      "method": "history_aligned_whole",
+      "matched_iou": 0.6720362321498436,
+      "decision": {
+        "location": "board_candidate",
+        "container_fraction": 0,
+        "board_fraction": 1.0,
+        "location_reason": "mostly_inside_board_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "correct"
+    },
+    {
+      "label_id": "BV1Zq4y1j7mm-f755-t1",
+      "source": "BV1Zq4y1j7mm",
+      "frame": 755,
+      "camera": "moving",
+      "relation": "direct",
+      "case_type": "切镜后板边裁切及手遮挡",
+      "method": "history_gated_whole",
+      "matched_iou": 0.6720362321498436,
+      "decision": {
+        "location": "board_candidate",
+        "container_fraction": 0,
+        "board_fraction": 1.0,
+        "location_reason": "mostly_inside_board_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "correct"
+    },
+    {
+      "label_id": "BV1Zq4y1j7mm-f755-t1",
+      "source": "BV1Zq4y1j7mm",
+      "frame": 755,
+      "camera": "moving",
+      "relation": "direct",
+      "case_type": "切镜后板边裁切及手遮挡",
+      "method": "history_gated_local",
+      "matched_iou": 0.6720362321498436,
+      "decision": {
+        "location": "board_candidate",
+        "container_fraction": 0,
+        "board_fraction": 1.0,
+        "location_reason": "mostly_inside_board_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false,
+        "local_support_roi_xyxy": [
+          1075.2,
+          587.6928,
+          1228.8,
+          685.8432
+        ],
+        "local_board_fraction": 1.0,
+        "local_container_fraction": 0.0
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "correct"
+    },
+    {
+      "label_id": "BV1Zq4y1j7mm-f777-t1",
+      "source": "BV1Zq4y1j7mm",
+      "frame": 777,
+      "camera": "moving",
+      "relation": "container_board_out_of_view",
+      "case_type": "切镜后金属盘假板负例",
+      "method": "current_whole",
+      "matched_iou": 0.8517638457320414,
+      "decision": {
+        "location": "container_candidate",
+        "container_fraction": 1.0,
+        "board_fraction": 0,
+        "location_reason": "mostly_inside_container_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "correct"
+    },
+    {
+      "label_id": "BV1Zq4y1j7mm-f777-t1",
+      "source": "BV1Zq4y1j7mm",
+      "frame": 777,
+      "camera": "moving",
+      "relation": "container_board_out_of_view",
+      "case_type": "切镜后金属盘假板负例",
+      "method": "current_local",
+      "matched_iou": 0.8517638457320414,
+      "decision": {
+        "location": "container_candidate",
+        "container_fraction": 1.0,
+        "board_fraction": 0,
+        "location_reason": "mostly_inside_container_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false,
+        "local_support_roi_xyxy": [
+          478.72,
+          447.84000000000003,
+          762.8800000000001,
+          516.96
+        ],
+        "local_board_fraction": 0.0,
+        "local_container_fraction": 1.0
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "correct"
+    },
+    {
+      "label_id": "BV1Zq4y1j7mm-f777-t1",
+      "source": "BV1Zq4y1j7mm",
+      "frame": 777,
+      "camera": "moving",
+      "relation": "container_board_out_of_view",
+      "case_type": "切镜后金属盘假板负例",
+      "method": "history_raw_whole",
+      "matched_iou": 0.8517638457320414,
+      "decision": {
+        "location": "container_candidate",
+        "container_fraction": 1.0,
+        "board_fraction": 0.0,
+        "location_reason": "mostly_inside_container_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "history_used": true,
+      "history_vs_truth_iou": null,
+      "outcome": "correct"
+    },
+    {
+      "label_id": "BV1Zq4y1j7mm-f777-t1",
+      "source": "BV1Zq4y1j7mm",
+      "frame": 777,
+      "camera": "moving",
+      "relation": "container_board_out_of_view",
+      "case_type": "切镜后金属盘假板负例",
+      "method": "history_aligned_whole",
+      "matched_iou": 0.8517638457320414,
+      "decision": {
+        "location": "container_candidate",
+        "container_fraction": 1.0,
+        "board_fraction": 0,
+        "location_reason": "mostly_inside_container_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "correct"
+    },
+    {
+      "label_id": "BV1Zq4y1j7mm-f777-t1",
+      "source": "BV1Zq4y1j7mm",
+      "frame": 777,
+      "camera": "moving",
+      "relation": "container_board_out_of_view",
+      "case_type": "切镜后金属盘假板负例",
+      "method": "history_gated_whole",
+      "matched_iou": 0.8517638457320414,
+      "decision": {
+        "location": "container_candidate",
+        "container_fraction": 1.0,
+        "board_fraction": 0,
+        "location_reason": "mostly_inside_container_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "correct"
+    },
+    {
+      "label_id": "BV1Zq4y1j7mm-f777-t1",
+      "source": "BV1Zq4y1j7mm",
+      "frame": 777,
+      "camera": "moving",
+      "relation": "container_board_out_of_view",
+      "case_type": "切镜后金属盘假板负例",
+      "method": "history_gated_local",
+      "matched_iou": 0.8517638457320414,
+      "decision": {
+        "location": "container_candidate",
+        "container_fraction": 1.0,
+        "board_fraction": 0,
+        "location_reason": "mostly_inside_container_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false,
+        "local_support_roi_xyxy": [
+          478.72,
+          447.84000000000003,
+          762.8800000000001,
+          516.96
+        ],
+        "local_board_fraction": 0.0,
+        "local_container_fraction": 1.0
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "correct"
+    },
+    {
+      "label_id": "BV1pq4y147jk-f2565-t1",
+      "source": "BV1pq4y147jk",
+      "frame": 2565,
+      "camera": "fixed",
+      "relation": "direct",
+      "case_type": "cleaver_partial_occlusion",
+      "method": "current_whole",
+      "matched_iou": 0.9371129017840041,
+      "decision": {
+        "location": "uncertain",
+        "container_fraction": 0.0,
+        "board_fraction": 0,
+        "location_reason": "insufficient_board_box_coverage",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "abstained"
+    },
+    {
+      "label_id": "BV1pq4y147jk-f2565-t1",
+      "source": "BV1pq4y147jk",
+      "frame": 2565,
+      "camera": "fixed",
+      "relation": "direct",
+      "case_type": "cleaver_partial_occlusion",
+      "method": "current_local",
+      "matched_iou": 0.9371129017840041,
+      "decision": {
+        "location": "uncertain",
+        "container_fraction": 0.0,
+        "board_fraction": 0,
+        "location_reason": "insufficient_board_box_coverage",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false,
+        "local_support_roi_xyxy": [
+          744.704,
+          425.088,
+          893.696,
+          473.47200000000004
+        ],
+        "local_board_fraction": 0.0,
+        "local_container_fraction": 0.0
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "abstained"
+    },
+    {
+      "label_id": "BV1pq4y147jk-f2565-t1",
+      "source": "BV1pq4y147jk",
+      "frame": 2565,
+      "camera": "fixed",
+      "relation": "direct",
+      "case_type": "cleaver_partial_occlusion",
+      "method": "history_raw_whole",
+      "matched_iou": 0.9371129017840041,
+      "decision": {
+        "location": "uncertain",
+        "container_fraction": 0.0,
+        "board_fraction": 0,
+        "location_reason": "insufficient_board_box_coverage",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "abstained"
+    },
+    {
+      "label_id": "BV1pq4y147jk-f2565-t1",
+      "source": "BV1pq4y147jk",
+      "frame": 2565,
+      "camera": "fixed",
+      "relation": "direct",
+      "case_type": "cleaver_partial_occlusion",
+      "method": "history_aligned_whole",
+      "matched_iou": 0.9371129017840041,
+      "decision": {
+        "location": "uncertain",
+        "container_fraction": 0.0,
+        "board_fraction": 0,
+        "location_reason": "insufficient_board_box_coverage",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "abstained"
+    },
+    {
+      "label_id": "BV1pq4y147jk-f2565-t1",
+      "source": "BV1pq4y147jk",
+      "frame": 2565,
+      "camera": "fixed",
+      "relation": "direct",
+      "case_type": "cleaver_partial_occlusion",
+      "method": "history_gated_whole",
+      "matched_iou": 0.9371129017840041,
+      "decision": {
+        "location": "uncertain",
+        "container_fraction": 0.0,
+        "board_fraction": 0,
+        "location_reason": "insufficient_board_box_coverage",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "abstained"
+    },
+    {
+      "label_id": "BV1pq4y147jk-f2565-t1",
+      "source": "BV1pq4y147jk",
+      "frame": 2565,
+      "camera": "fixed",
+      "relation": "direct",
+      "case_type": "cleaver_partial_occlusion",
+      "method": "history_gated_local",
+      "matched_iou": 0.9371129017840041,
+      "decision": {
+        "location": "uncertain",
+        "container_fraction": 0.0,
+        "board_fraction": 0,
+        "location_reason": "insufficient_board_box_coverage",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false,
+        "local_support_roi_xyxy": [
+          744.704,
+          425.088,
+          893.696,
+          473.47200000000004
+        ],
+        "local_board_fraction": 0.0,
+        "local_container_fraction": 0.0
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "abstained"
+    },
+    {
+      "label_id": "BV1pq4y147jk-f2928-t1",
+      "source": "BV1pq4y147jk",
+      "frame": 2928,
+      "camera": "fixed",
+      "relation": "off_board",
+      "case_type": "hand_held_over_board",
+      "method": "current_whole",
+      "matched_iou": 0.8896599317563162,
+      "decision": {
+        "location": "uncertain",
+        "container_fraction": 0.0,
+        "board_fraction": 0,
+        "location_reason": "insufficient_board_box_coverage",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "control_uncertain"
+    },
+    {
+      "label_id": "BV1pq4y147jk-f2928-t1",
+      "source": "BV1pq4y147jk",
+      "frame": 2928,
+      "camera": "fixed",
+      "relation": "off_board",
+      "case_type": "hand_held_over_board",
+      "method": "current_local",
+      "matched_iou": 0.8896599317563162,
+      "decision": {
+        "location": "uncertain",
+        "container_fraction": 0.0,
+        "board_fraction": 0,
+        "location_reason": "insufficient_board_box_coverage",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false,
+        "local_support_roi_xyxy": [
+          691.2,
+          338.976,
+          844.8,
+          392.544
+        ],
+        "local_board_fraction": 0.0,
+        "local_container_fraction": 0.0
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "control_uncertain"
+    },
+    {
+      "label_id": "BV1pq4y147jk-f2928-t1",
+      "source": "BV1pq4y147jk",
+      "frame": 2928,
+      "camera": "fixed",
+      "relation": "off_board",
+      "case_type": "hand_held_over_board",
+      "method": "history_raw_whole",
+      "matched_iou": 0.8896599317563162,
+      "decision": {
+        "location": "uncertain",
+        "container_fraction": 0.0,
+        "board_fraction": 0,
+        "location_reason": "insufficient_board_box_coverage",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "control_uncertain"
+    },
+    {
+      "label_id": "BV1pq4y147jk-f2928-t1",
+      "source": "BV1pq4y147jk",
+      "frame": 2928,
+      "camera": "fixed",
+      "relation": "off_board",
+      "case_type": "hand_held_over_board",
+      "method": "history_aligned_whole",
+      "matched_iou": 0.8896599317563162,
+      "decision": {
+        "location": "uncertain",
+        "container_fraction": 0.0,
+        "board_fraction": 0,
+        "location_reason": "insufficient_board_box_coverage",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "control_uncertain"
+    },
+    {
+      "label_id": "BV1pq4y147jk-f2928-t1",
+      "source": "BV1pq4y147jk",
+      "frame": 2928,
+      "camera": "fixed",
+      "relation": "off_board",
+      "case_type": "hand_held_over_board",
+      "method": "history_gated_whole",
+      "matched_iou": 0.8896599317563162,
+      "decision": {
+        "location": "uncertain",
+        "container_fraction": 0.0,
+        "board_fraction": 0,
+        "location_reason": "insufficient_board_box_coverage",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "control_uncertain"
+    },
+    {
+      "label_id": "BV1pq4y147jk-f2928-t1",
+      "source": "BV1pq4y147jk",
+      "frame": 2928,
+      "camera": "fixed",
+      "relation": "off_board",
+      "case_type": "hand_held_over_board",
+      "method": "history_gated_local",
+      "matched_iou": 0.8896599317563162,
+      "decision": {
+        "location": "uncertain",
+        "container_fraction": 0.0,
+        "board_fraction": 0,
+        "location_reason": "insufficient_board_box_coverage",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false,
+        "local_support_roi_xyxy": [
+          691.2,
+          338.976,
+          844.8,
+          392.544
+        ],
+        "local_board_fraction": 0.0,
+        "local_container_fraction": 0.0
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "control_uncertain"
+    },
+    {
+      "label_id": "BV1ux411g7tW-f8631-t1",
+      "source": "BV1ux411g7tW",
+      "frame": 8631,
+      "camera": "fixed",
+      "relation": "direct",
+      "case_type": "knife_occluded_direct",
+      "method": "current_whole",
+      "matched_iou": null,
+      "decision": {
+        "location": "missing_food"
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "missing_food"
+    },
+    {
+      "label_id": "BV1ux411g7tW-f8631-t1",
+      "source": "BV1ux411g7tW",
+      "frame": 8631,
+      "camera": "fixed",
+      "relation": "direct",
+      "case_type": "knife_occluded_direct",
+      "method": "current_local",
+      "matched_iou": null,
+      "decision": {
+        "location": "missing_food"
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "missing_food"
+    },
+    {
+      "label_id": "BV1ux411g7tW-f8631-t1",
+      "source": "BV1ux411g7tW",
+      "frame": 8631,
+      "camera": "fixed",
+      "relation": "direct",
+      "case_type": "knife_occluded_direct",
+      "method": "history_raw_whole",
+      "matched_iou": null,
+      "decision": {
+        "location": "missing_food"
+      },
+      "history_used": false,
+      "history_vs_truth_iou": 0.9919999999999999,
+      "outcome": "missing_food"
+    },
+    {
+      "label_id": "BV1ux411g7tW-f8631-t1",
+      "source": "BV1ux411g7tW",
+      "frame": 8631,
+      "camera": "fixed",
+      "relation": "direct",
+      "case_type": "knife_occluded_direct",
+      "method": "history_aligned_whole",
+      "matched_iou": null,
+      "decision": {
+        "location": "missing_food"
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "missing_food"
+    },
+    {
+      "label_id": "BV1ux411g7tW-f8631-t1",
+      "source": "BV1ux411g7tW",
+      "frame": 8631,
+      "camera": "fixed",
+      "relation": "direct",
+      "case_type": "knife_occluded_direct",
+      "method": "history_gated_whole",
+      "matched_iou": null,
+      "decision": {
+        "location": "missing_food"
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "missing_food"
+    },
+    {
+      "label_id": "BV1ux411g7tW-f8631-t1",
+      "source": "BV1ux411g7tW",
+      "frame": 8631,
+      "camera": "fixed",
+      "relation": "direct",
+      "case_type": "knife_occluded_direct",
+      "method": "history_gated_local",
+      "matched_iou": null,
+      "decision": {
+        "location": "missing_food"
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "missing_food"
+    },
+    {
+      "label_id": "BV1ux411g7tW-f9021-t1",
+      "source": "BV1ux411g7tW",
+      "frame": 9021,
+      "camera": "fixed",
+      "relation": "container_over_board",
+      "case_type": "shallow_dish_over_board",
+      "method": "current_whole",
+      "matched_iou": 0.6254950829807377,
+      "decision": {
+        "location": "container_candidate",
+        "container_fraction": 1.0,
+        "board_fraction": 0,
+        "location_reason": "mostly_inside_container_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "correct"
+    },
+    {
+      "label_id": "BV1ux411g7tW-f9021-t1",
+      "source": "BV1ux411g7tW",
+      "frame": 9021,
+      "camera": "fixed",
+      "relation": "container_over_board",
+      "case_type": "shallow_dish_over_board",
+      "method": "current_local",
+      "matched_iou": 0.6254950829807377,
+      "decision": {
+        "location": "container_candidate",
+        "container_fraction": 1.0,
+        "board_fraction": 0,
+        "location_reason": "mostly_inside_container_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false,
+        "local_support_roi_xyxy": [
+          497.568,
+          356.35200000000003,
+          635.5920000000001,
+          377.088
+        ],
+        "local_board_fraction": 0.0,
+        "local_container_fraction": 1.0
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "correct"
+    },
+    {
+      "label_id": "BV1ux411g7tW-f9021-t1",
+      "source": "BV1ux411g7tW",
+      "frame": 9021,
+      "camera": "fixed",
+      "relation": "container_over_board",
+      "case_type": "shallow_dish_over_board",
+      "method": "history_raw_whole",
+      "matched_iou": 0.6254950829807377,
+      "decision": {
+        "location": "container_candidate",
+        "container_fraction": 1.0,
+        "board_fraction": 0,
+        "location_reason": "mostly_inside_container_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "correct"
+    },
+    {
+      "label_id": "BV1ux411g7tW-f9021-t1",
+      "source": "BV1ux411g7tW",
+      "frame": 9021,
+      "camera": "fixed",
+      "relation": "container_over_board",
+      "case_type": "shallow_dish_over_board",
+      "method": "history_aligned_whole",
+      "matched_iou": 0.6254950829807377,
+      "decision": {
+        "location": "container_candidate",
+        "container_fraction": 1.0,
+        "board_fraction": 0,
+        "location_reason": "mostly_inside_container_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "correct"
+    },
+    {
+      "label_id": "BV1ux411g7tW-f9021-t1",
+      "source": "BV1ux411g7tW",
+      "frame": 9021,
+      "camera": "fixed",
+      "relation": "container_over_board",
+      "case_type": "shallow_dish_over_board",
+      "method": "history_gated_whole",
+      "matched_iou": 0.6254950829807377,
+      "decision": {
+        "location": "container_candidate",
+        "container_fraction": 1.0,
+        "board_fraction": 0,
+        "location_reason": "mostly_inside_container_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "correct"
+    },
+    {
+      "label_id": "BV1ux411g7tW-f9021-t1",
+      "source": "BV1ux411g7tW",
+      "frame": 9021,
+      "camera": "fixed",
+      "relation": "container_over_board",
+      "case_type": "shallow_dish_over_board",
+      "method": "history_gated_local",
+      "matched_iou": 0.6254950829807377,
+      "decision": {
+        "location": "container_candidate",
+        "container_fraction": 1.0,
+        "board_fraction": 0,
+        "location_reason": "mostly_inside_container_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false,
+        "local_support_roi_xyxy": [
+          497.568,
+          356.35200000000003,
+          635.5920000000001,
+          377.088
+        ],
+        "local_board_fraction": 0.0,
+        "local_container_fraction": 1.0
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "correct"
+    },
+    {
+      "label_id": "BV1ux411g7tW-f9360-t1",
+      "source": "BV1ux411g7tW",
+      "frame": 9360,
+      "camera": "fixed",
+      "relation": "container_beside_board",
+      "case_type": "shallow_dish_beside_board",
+      "method": "current_whole",
+      "matched_iou": null,
+      "decision": {
+        "location": "missing_food"
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "missing_food"
+    },
+    {
+      "label_id": "BV1ux411g7tW-f9360-t1",
+      "source": "BV1ux411g7tW",
+      "frame": 9360,
+      "camera": "fixed",
+      "relation": "container_beside_board",
+      "case_type": "shallow_dish_beside_board",
+      "method": "current_local",
+      "matched_iou": null,
+      "decision": {
+        "location": "missing_food"
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "missing_food"
+    },
+    {
+      "label_id": "BV1ux411g7tW-f9360-t1",
+      "source": "BV1ux411g7tW",
+      "frame": 9360,
+      "camera": "fixed",
+      "relation": "container_beside_board",
+      "case_type": "shallow_dish_beside_board",
+      "method": "history_raw_whole",
+      "matched_iou": null,
+      "decision": {
+        "location": "missing_food"
+      },
+      "history_used": false,
+      "history_vs_truth_iou": 0.7778029825326543,
+      "outcome": "missing_food"
+    },
+    {
+      "label_id": "BV1ux411g7tW-f9360-t1",
+      "source": "BV1ux411g7tW",
+      "frame": 9360,
+      "camera": "fixed",
+      "relation": "container_beside_board",
+      "case_type": "shallow_dish_beside_board",
+      "method": "history_aligned_whole",
+      "matched_iou": null,
+      "decision": {
+        "location": "missing_food"
+      },
+      "history_used": false,
+      "history_vs_truth_iou": 0.7777581171520239,
+      "outcome": "missing_food"
+    },
+    {
+      "label_id": "BV1ux411g7tW-f9360-t1",
+      "source": "BV1ux411g7tW",
+      "frame": 9360,
+      "camera": "fixed",
+      "relation": "container_beside_board",
+      "case_type": "shallow_dish_beside_board",
+      "method": "history_gated_whole",
+      "matched_iou": null,
+      "decision": {
+        "location": "missing_food"
+      },
+      "history_used": false,
+      "history_vs_truth_iou": 0.7777581171520239,
+      "outcome": "missing_food"
+    },
+    {
+      "label_id": "BV1ux411g7tW-f9360-t1",
+      "source": "BV1ux411g7tW",
+      "frame": 9360,
+      "camera": "fixed",
+      "relation": "container_beside_board",
+      "case_type": "shallow_dish_beside_board",
+      "method": "history_gated_local",
+      "matched_iou": null,
+      "decision": {
+        "location": "missing_food"
+      },
+      "history_used": false,
+      "history_vs_truth_iou": 0.7777581171520239,
+      "outcome": "missing_food"
+    },
+    {
+      "label_id": "BV1ux411g7tW-f9620-t1",
+      "source": "BV1ux411g7tW",
+      "frame": 9620,
+      "camera": "fixed",
+      "relation": "direct",
+      "case_type": "direct_after_edited_cut",
+      "method": "current_whole",
+      "matched_iou": 0.9855840737557111,
+      "decision": {
+        "location": "uncertain",
+        "container_fraction": 0,
+        "board_fraction": 0,
+        "location_reason": "insufficient_board_box_coverage",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "abstained"
+    },
+    {
+      "label_id": "BV1ux411g7tW-f9620-t1",
+      "source": "BV1ux411g7tW",
+      "frame": 9620,
+      "camera": "fixed",
+      "relation": "direct",
+      "case_type": "direct_after_edited_cut",
+      "method": "current_local",
+      "matched_iou": 0.9855840737557111,
+      "decision": {
+        "location": "uncertain",
+        "container_fraction": 0,
+        "board_fraction": 0,
+        "location_reason": "insufficient_board_box_coverage",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false,
+        "local_support_roi_xyxy": [
+          333.64320000000004,
+          293.952,
+          549.8808,
+          372.288
+        ],
+        "local_board_fraction": 0.0,
+        "local_container_fraction": 0.0
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "abstained"
+    },
+    {
+      "label_id": "BV1ux411g7tW-f9620-t1",
+      "source": "BV1ux411g7tW",
+      "frame": 9620,
+      "camera": "fixed",
+      "relation": "direct",
+      "case_type": "direct_after_edited_cut",
+      "method": "history_raw_whole",
+      "matched_iou": 0.9855840737557111,
+      "decision": {
+        "location": "uncertain",
+        "container_fraction": 0,
+        "board_fraction": 0.017521902377972437,
+        "location_reason": "insufficient_board_box_coverage",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "history_used": true,
+      "history_vs_truth_iou": 0.06380000000000001,
+      "outcome": "abstained"
+    },
+    {
+      "label_id": "BV1ux411g7tW-f9620-t1",
+      "source": "BV1ux411g7tW",
+      "frame": 9620,
+      "camera": "fixed",
+      "relation": "direct",
+      "case_type": "direct_after_edited_cut",
+      "method": "history_aligned_whole",
+      "matched_iou": 0.9855840737557111,
+      "decision": {
+        "location": "uncertain",
+        "container_fraction": 0,
+        "board_fraction": 0,
+        "location_reason": "insufficient_board_box_coverage",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "abstained"
+    },
+    {
+      "label_id": "BV1ux411g7tW-f9620-t1",
+      "source": "BV1ux411g7tW",
+      "frame": 9620,
+      "camera": "fixed",
+      "relation": "direct",
+      "case_type": "direct_after_edited_cut",
+      "method": "history_gated_whole",
+      "matched_iou": 0.9855840737557111,
+      "decision": {
+        "location": "uncertain",
+        "container_fraction": 0,
+        "board_fraction": 0,
+        "location_reason": "insufficient_board_box_coverage",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "abstained"
+    },
+    {
+      "label_id": "BV1ux411g7tW-f9620-t1",
+      "source": "BV1ux411g7tW",
+      "frame": 9620,
+      "camera": "fixed",
+      "relation": "direct",
+      "case_type": "direct_after_edited_cut",
+      "method": "history_gated_local",
+      "matched_iou": 0.9855840737557111,
+      "decision": {
+        "location": "uncertain",
+        "container_fraction": 0,
+        "board_fraction": 0,
+        "location_reason": "insufficient_board_box_coverage",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false,
+        "local_support_roi_xyxy": [
+          333.64320000000004,
+          293.952,
+          549.8808,
+          372.288
+        ],
+        "local_board_fraction": 0.0,
+        "local_container_fraction": 0.0
+      },
+      "history_used": false,
+      "history_vs_truth_iou": null,
+      "outcome": "abstained"
+    }
+  ],
+  "history_audit": [
+    {
+      "source": "BV1Vc411b7ov",
+      "frame": 13860,
+      "previous_frame": 13840,
+      "camera": "moving",
+      "age_s": 0.6666666666666666,
+      "current_usable_boards": [
+        [
+          0.0,
+          277.44,
+          850.296,
+          479.04
+        ]
+      ],
+      "past_usable_boards": [
+        [
+          0.0,
+          345.6,
+          852.0,
+          479.52
+        ]
+      ],
+      "same_shot_human": true,
+      "same_board_support_human": true,
+      "raw_board": [
+        0.0,
+        345.6,
+        852.0,
+        479.52
+      ],
+      "aligned_board": null,
+      "gated_board": null,
+      "motion": {
+        "accepted": false,
+        "reason": "spatially_concentrated_background",
+        "warped_board_xyxy": null,
+        "matrix": null,
+        "diagnostics": {
+          "previous_background_fraction": 0.5973684210526315,
+          "previous_keypoints": 1377,
+          "current_keypoints": 1400,
+          "mutual_matches": 106,
+          "inliers": 81,
+          "inlier_fraction": 0.7641509433962265,
+          "source_inlier_hull_fraction": 0.027318186865594427,
+          "destination_inlier_hull_fraction": 0.027641296706809742,
+          "source_inlier_grid_cells": 3,
+          "destination_inlier_grid_cells": 1
+        }
+      },
+      "appearance": null,
+      "decision": "background_registration_rejected"
+    },
+    {
+      "source": "BV1Vc411b7ov",
+      "frame": 13928,
+      "previous_frame": 13895,
+      "camera": "moving",
+      "age_s": 1.1,
+      "current_usable_boards": [
+        [
+          65.604,
+          201.6,
+          852.0,
+          480.0
+        ]
+      ],
+      "past_usable_boards": [
+        [
+          0.0,
+          264.0,
+          852.0,
+          480.0
+        ]
+      ],
+      "same_shot_human": false,
+      "same_board_support_human": null,
+      "raw_board": [
+        0.0,
+        264.0,
+        852.0,
+        480.0
+      ],
+      "aligned_board": null,
+      "gated_board": null,
+      "motion": {
+        "accepted": false,
+        "reason": "insufficient_mutual_matches",
+        "warped_board_xyxy": null,
+        "matrix": null,
+        "diagnostics": {
+          "previous_background_fraction": 0.4368421052631579,
+          "previous_keypoints": 901,
+          "current_keypoints": 1400,
+          "mutual_matches": 2
+        }
+      },
+      "appearance": null,
+      "decision": "background_registration_rejected"
+    },
+    {
+      "source": "BV1Vc411b7ov",
+      "frame": 15720,
+      "previous_frame": 15699,
+      "camera": "moving",
+      "age_s": 0.7,
+      "current_usable_boards": [
+        [
+          213.0,
+          289.92,
+          575.1,
+          480.0
+        ]
+      ],
+      "past_usable_boards": [
+        [
+          141.432,
+          306.24,
+          543.576,
+          479.04
+        ]
+      ],
+      "same_shot_human": true,
+      "same_board_support_human": true,
+      "raw_board": [
+        141.432,
+        306.24,
+        543.576,
+        479.04
+      ],
+      "aligned_board": null,
+      "gated_board": null,
+      "motion": {
+        "accepted": false,
+        "reason": "insufficient_background_consensus",
+        "warped_board_xyxy": null,
+        "matrix": null,
+        "diagnostics": {
+          "previous_background_fraction": 0.6758440096952909,
+          "previous_keypoints": 563,
+          "current_keypoints": 1400,
+          "mutual_matches": 40,
+          "inliers": 19,
+          "inlier_fraction": 0.475
+        }
+      },
+      "appearance": null,
+      "decision": "background_registration_rejected"
+    },
+    {
+      "source": "BV1Vc411b7ov",
+      "frame": 15744,
+      "previous_frame": 15720,
+      "camera": "moving",
+      "age_s": 0.8,
+      "current_usable_boards": [
+        [
+          261.564,
+          210.24,
+          656.04,
+          427.2
+        ]
+      ],
+      "past_usable_boards": [
+        [
+          213.0,
+          289.92,
+          575.1,
+          480.0
+        ]
+      ],
+      "same_shot_human": true,
+      "same_board_support_human": true,
+      "raw_board": [
+        213.0,
+        289.92,
+        575.1,
+        480.0
+      ],
+      "aligned_board": null,
+      "gated_board": null,
+      "motion": {
+        "accepted": false,
+        "reason": "insufficient_mutual_matches",
+        "warped_board_xyxy": null,
+        "matrix": null,
+        "diagnostics": {
+          "previous_background_fraction": 0.6776315789473685,
+          "previous_keypoints": 702,
+          "current_keypoints": 980,
+          "mutual_matches": 16
+        }
+      },
+      "appearance": null,
+      "decision": "background_registration_rejected"
+    },
+    {
+      "source": "BV1Zq4y1j7mm",
+      "frame": 755,
+      "previous_frame": 734,
+      "camera": "moving",
+      "age_s": 0.84,
+      "current_usable_boards": [
+        [
+          883.2,
+          309.6,
+          1280.0,
+          718.56
+        ]
+      ],
+      "past_usable_boards": [],
+      "same_shot_human": false,
+      "same_board_support_human": false,
+      "raw_board": null,
+      "aligned_board": null,
+      "gated_board": null,
+      "motion": null,
+      "appearance": null,
+      "decision": "no_unambiguous_usable_past_board"
+    },
+    {
+      "source": "BV1Zq4y1j7mm",
+      "frame": 777,
+      "previous_frame": 755,
+      "camera": "moving",
+      "age_s": 0.88,
+      "current_usable_boards": [],
+      "past_usable_boards": [
+        [
+          883.2,
+          309.6,
+          1280.0,
+          718.56
+        ]
+      ],
+      "same_shot_human": false,
+      "same_board_support_human": false,
+      "raw_board": [
+        883.2,
+        309.6,
+        1280.0,
+        718.56
+      ],
+      "aligned_board": null,
+      "gated_board": null,
+      "motion": {
+        "accepted": false,
+        "reason": "spatially_concentrated_background",
+        "warped_board_xyxy": null,
+        "matrix": null,
+        "diagnostics": {
+          "previous_background_fraction": 0.6876302083333333,
+          "previous_keypoints": 1400,
+          "current_keypoints": 1400,
+          "mutual_matches": 112,
+          "inliers": 104,
+          "inlier_fraction": 0.9285714285714286,
+          "source_inlier_hull_fraction": 0.12042746805206762,
+          "destination_inlier_hull_fraction": 0.12042746805206762,
+          "source_inlier_grid_cells": 3,
+          "destination_inlier_grid_cells": 3
+        }
+      },
+      "appearance": null,
+      "decision": "background_registration_rejected"
+    },
+    {
+      "source": "BV1pq4y147jk",
+      "frame": 2565,
+      "previous_frame": 2535,
+      "camera": "fixed",
+      "age_s": 1.0,
+      "current_usable_boards": [],
+      "past_usable_boards": [],
+      "same_shot_human": true,
+      "same_board_support_human": true,
+      "raw_board": null,
+      "aligned_board": null,
+      "gated_board": null,
+      "motion": null,
+      "appearance": null,
+      "decision": "no_unambiguous_usable_past_board"
+    },
+    {
+      "source": "BV1pq4y147jk",
+      "frame": 2928,
+      "previous_frame": 2895,
+      "camera": "fixed",
+      "age_s": 1.1,
+      "current_usable_boards": [],
+      "past_usable_boards": [],
+      "same_shot_human": true,
+      "same_board_support_human": true,
+      "raw_board": null,
+      "aligned_board": null,
+      "gated_board": null,
+      "motion": null,
+      "appearance": null,
+      "decision": "no_unambiguous_usable_past_board"
+    },
+    {
+      "source": "BV1ux411g7tW",
+      "frame": 8631,
+      "previous_frame": 8616,
+      "camera": "fixed",
+      "age_s": 0.5005000000000001,
+      "current_usable_boards": [
+        [
+          0.0,
+          229.44,
+          852.0,
+          480.0
+        ]
+      ],
+      "past_usable_boards": [
+        [
+          0.0,
+          227.04,
+          852.0,
+          480.0
+        ]
+      ],
+      "same_shot_human": true,
+      "same_board_support_human": true,
+      "raw_board": [
+        0.0,
+        227.04,
+        852.0,
+        480.0
+      ],
+      "aligned_board": null,
+      "gated_board": null,
+      "motion": {
+        "accepted": false,
+        "reason": "spatially_concentrated_background",
+        "warped_board_xyxy": null,
+        "matrix": null,
+        "diagnostics": {
+          "previous_background_fraction": 0.3631578947368421,
+          "previous_keypoints": 265,
+          "current_keypoints": 1362,
+          "mutual_matches": 139,
+          "inliers": 88,
+          "inlier_fraction": 0.6330935251798561,
+          "source_inlier_hull_fraction": 0.05811683825364762,
+          "destination_inlier_hull_fraction": 0.05759443924196457,
+          "source_inlier_grid_cells": 3,
+          "destination_inlier_grid_cells": 3
+        }
+      },
+      "appearance": null,
+      "decision": "background_registration_rejected"
+    },
+    {
+      "source": "BV1ux411g7tW",
+      "frame": 9021,
+      "previous_frame": 9006,
+      "camera": "fixed",
+      "age_s": 0.5005000000000001,
+      "current_usable_boards": [],
+      "past_usable_boards": [],
+      "same_shot_human": true,
+      "same_board_support_human": true,
+      "raw_board": null,
+      "aligned_board": null,
+      "gated_board": null,
+      "motion": null,
+      "appearance": null,
+      "decision": "no_unambiguous_usable_past_board"
+    },
+    {
+      "source": "BV1ux411g7tW",
+      "frame": 9360,
+      "previous_frame": 9335,
+      "camera": "fixed",
+      "age_s": 0.8341666666666667,
+      "current_usable_boards": [
+        [
+          255.6,
+          382.56,
+          500.124,
+          474.24
+        ]
+      ],
+      "past_usable_boards": [
+        [
+          255.6,
+          380.64,
+          498.42,
+          468.48
+        ]
+      ],
+      "same_shot_human": true,
+      "same_board_support_human": true,
+      "raw_board": [
+        255.6,
+        380.64,
+        498.42,
+        468.48
+      ],
+      "aligned_board": [
+        255.5924835205078,
+        380.63311767578125,
+        498.41131591796875,
+        468.4786071777344
+      ],
+      "gated_board": [
+        255.5924835205078,
+        380.63311767578125,
+        498.41131591796875,
+        468.4786071777344
+      ],
+      "motion": {
+        "accepted": true,
+        "reason": "background_registered",
+        "warped_board_xyxy": [
+          255.59248409271243,
+          380.63311547783934,
+          498.41129779815674,
+          468.47861842105266
+        ],
+        "matrix": [
+          [
+            0.9999850299158075,
+            -2.810994840944804e-05,
+            0.00947376616656046
+          ],
+          [
+            2.8041993087512223e-05,
+            0.9999850299158075,
+            -0.00836186723892251
+          ]
+        ],
+        "diagnostics": {
+          "previous_background_fraction": 0.795996364265928,
+          "previous_keypoints": 1400,
+          "current_keypoints": 1400,
+          "mutual_matches": 645,
+          "inliers": 642,
+          "inlier_fraction": 0.9953488372093023,
+          "source_inlier_hull_fraction": 0.6272789672434903,
+          "destination_inlier_hull_fraction": 0.6272789672434903,
+          "source_inlier_grid_cells": 7,
+          "destination_inlier_grid_cells": 7,
+          "inlier_error_p90_work_px": 0.009329738746719675,
+          "scale": 0.9999850303099429,
+          "rotation_degrees": 0.00160865753293755,
+          "board_center_shift_diagonal_fraction": 9.308411100225587e-06,
+          "projected_board_visible_fraction": 0.9999999719836435,
+          "shared_background_fraction": 0.795996364265928,
+          "gray_median_offset": 0.0,
+          "gray_median_absolute_error": 1.0,
+          "gray_fraction_within_25": 0.8984704225505282
+        }
+      },
+      "appearance": {
+        "accepted": true,
+        "reason": "similar_board_region",
+        "rotation_deg": 0.0016067119052408194,
+        "agreeing_patches": 4,
+        "measured_patches": 9,
+        "patches": [
+          {
+            "row": 0,
+            "column": 0,
+            "correlation": 0.7114131631281031,
+            "color_distance_lab8": 17.029386365926403,
+            "agreement": false
+          },
+          {
+            "row": 0,
+            "column": 1,
+            "correlation": -0.476265530443056,
+            "color_distance_lab8": 35.52463933666322,
+            "agreement": false
+          },
+          {
+            "row": 0,
+            "column": 2,
+            "correlation": -0.2912951229569145,
+            "color_distance_lab8": 31.080540535840107,
+            "agreement": false
+          },
+          {
+            "row": 1,
+            "column": 0,
+            "correlation": 0.9137673722154613,
+            "color_distance_lab8": 13.152946437965905,
+            "agreement": true
+          },
+          {
+            "row": 1,
+            "column": 1,
+            "correlation": 0.6054475122725669,
+            "color_distance_lab8": 24.657656011875904,
+            "agreement": false
+          },
+          {
+            "row": 1,
+            "column": 2,
+            "correlation": 0.26301635577231774,
+            "color_distance_lab8": 1.7320508075688772,
+            "agreement": false
+          },
+          {
+            "row": 2,
+            "column": 0,
+            "correlation": 0.7296711214156141,
+            "color_distance_lab8": 5.0990195135927845,
+            "agreement": true
+          },
+          {
+            "row": 2,
+            "column": 1,
+            "correlation": 0.9844569529429134,
+            "color_distance_lab8": 2.449489742783178,
+            "agreement": true
+          },
+          {
+            "row": 2,
+            "column": 2,
+            "correlation": 0.9647649422302111,
+            "color_distance_lab8": 6.164414002968976,
+            "agreement": true
+          }
+        ]
+      },
+      "decision": "local_appearance_accepted",
+      "warped_visible_fraction": 1.0
+    },
+    {
+      "source": "BV1ux411g7tW",
+      "frame": 9620,
+      "previous_frame": 9590,
+      "camera": "fixed",
+      "age_s": 1.0010000000000001,
+      "current_usable_boards": [],
+      "past_usable_boards": [
+        [
+          253.044,
+          389.76,
+          500.124,
+          474.24
+        ]
+      ],
+      "same_shot_human": false,
+      "same_board_support_human": false,
+      "raw_board": [
+        253.044,
+        389.76,
+        500.124,
+        474.24
+      ],
+      "aligned_board": null,
+      "gated_board": null,
+      "motion": {
+        "accepted": false,
+        "reason": "insufficient_mutual_matches",
+        "warped_board_xyxy": null,
+        "matrix": null,
+        "diagnostics": {
+          "previous_background_fraction": 0.8016274238227147,
+          "previous_keypoints": 1400,
+          "current_keypoints": 513,
+          "mutual_matches": 1
+        }
+      },
+      "appearance": null,
+      "decision": "background_registration_rejected"
+    }
+  ],
+  "controls": [],
+  "manual_support_overlap_audit": [
+    {
+      "label_id": "BV1Vc411b7ov-f13928-t1",
+      "camera": "moving",
+      "proxy_roi": [
+        281.5008,
+        270.72,
+        632.6952,
+        319.68
+      ],
+      "manual_roi": [
+        186,
+        252,
+        279,
+        270
+      ],
+      "iou": 0.0,
+      "manual_support_coverage_by_proxy": 0.0
+    },
+    {
+      "label_id": "BV1Vc411b7ov-f15720-t1",
+      "camera": "moving",
+      "proxy_roi": [
+        345.06,
+        282.7008,
+        467.74800000000005,
+        354.3552
+      ],
+      "manual_roi": [
+        358,
+        353,
+        493,
+        381
+      ],
+      "iou": 0.011972761726590607,
+      "manual_support_coverage_by_proxy": 0.039346690370371105
+    },
+    {
+      "label_id": "BV1Zq4y1j7mm-f755-t1",
+      "camera": "moving",
+      "proxy_roi": [
+        1075.2,
+        587.6928,
+        1228.8,
+        685.8432
+      ],
+      "manual_roi": [
+        1188,
+        607,
+        1251,
+        657
+      ],
+      "iou": 0.12603561238539207,
+      "manual_support_coverage_by_proxy": 0.6476190476190469
+    },
+    {
+      "label_id": "BV1pq4y147jk-f2565-t1",
+      "camera": "fixed",
+      "proxy_roi": [
+        744.704,
+        425.088,
+        893.696,
+        473.47200000000004
+      ],
+      "manual_roi": [
+        755,
+        408,
+        912,
+        483
+      ],
+      "iou": 0.5467757573571225,
+      "manual_support_coverage_by_proxy": 0.5699080478980895
+    },
+    {
+      "label_id": "BV1ux411g7tW-f9021-t1",
+      "camera": "fixed",
+      "proxy_roi": [
+        497.568,
+        356.35200000000003,
+        635.5920000000001,
+        377.088
+      ],
+      "manual_roi": [
+        510,
+        327,
+        638,
+        357
+      ],
+      "iou": 0.01229233112388785,
+      "manual_support_coverage_by_proxy": 0.02119364999999896
+    },
+    {
+      "label_id": "BV1ux411g7tW-f9620-t1",
+      "camera": "fixed",
+      "proxy_roi": [
+        333.64320000000004,
+        293.952,
+        549.8808,
+        372.288
+      ],
+      "manual_roi": [
+        340,
+        374,
+        520,
+        399
+      ],
+      "iou": 0.0,
+      "manual_support_coverage_by_proxy": 0.0
+    }
+  ],
+  "manual_regions_diagnostic_only": [
+    {
+      "label_id": "BV1ux411g7tW-f8631-t1",
+      "relation": "direct",
+      "case_type": "knife_occluded_direct",
+      "manual_container_box_available": false,
+      "manual_whole_box_result": {
+        "location": "board_candidate",
+        "container_fraction": 0,
+        "board_fraction": 1.0,
+        "location_reason": "mostly_inside_board_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "manual_food_box_local_result": {
+        "location": "board_candidate",
+        "container_fraction": 0,
+        "board_fraction": 1.0,
+        "location_reason": "mostly_inside_board_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false,
+        "local_support_roi_xyxy": [
+          466.4,
+          397.24,
+          602.6,
+          413.56
+        ],
+        "local_board_fraction": 1.0,
+        "local_container_fraction": 0.0
+      },
+      "manual_support_region_result": {
+        "location": "board_candidate",
+        "container_fraction": 0,
+        "board_fraction": 1.0,
+        "location_reason": "mostly_inside_board_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      }
+    },
+    {
+      "label_id": "BV1ux411g7tW-f9021-t1",
+      "relation": "container_over_board",
+      "case_type": "shallow_dish_over_board",
+      "manual_container_box_available": true,
+      "manual_whole_box_result": {
+        "location": "container_candidate",
+        "container_fraction": 1.0,
+        "board_fraction": 1.0,
+        "location_reason": "mostly_inside_container_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "manual_food_box_local_result": {
+        "location": "container_candidate",
+        "container_fraction": 1.0,
+        "board_fraction": 1.0,
+        "location_reason": "mostly_inside_container_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false,
+        "local_support_roi_xyxy": [
+          500.4,
+          340.08,
+          633.6,
+          353.52
+        ],
+        "local_board_fraction": 1.0,
+        "local_container_fraction": 1.0
+      },
+      "manual_support_region_result": {
+        "location": "container_candidate",
+        "container_fraction": 1.0,
+        "board_fraction": 1.0,
+        "location_reason": "mostly_inside_container_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      }
+    },
+    {
+      "label_id": "BV1ux411g7tW-f9360-t1",
+      "relation": "container_beside_board",
+      "case_type": "shallow_dish_beside_board",
+      "manual_container_box_available": true,
+      "manual_whole_box_result": {
+        "location": "container_candidate",
+        "container_fraction": 1.0,
+        "board_fraction": 0.4,
+        "location_reason": "mostly_inside_container_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "manual_food_box_local_result": {
+        "location": "container_candidate",
+        "container_fraction": 1.0,
+        "board_fraction": 0.4,
+        "location_reason": "mostly_inside_container_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false,
+        "local_support_roi_xyxy": [
+          335.4,
+          467.8,
+          348.6,
+          470.2
+        ],
+        "local_board_fraction": 0.0,
+        "local_container_fraction": 1.0
+      },
+      "manual_support_region_result": {
+        "location": "container_candidate",
+        "container_fraction": 1.0,
+        "board_fraction": 0.0,
+        "location_reason": "mostly_inside_container_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      }
+    },
+    {
+      "label_id": "BV1ux411g7tW-f9620-t1",
+      "relation": "direct",
+      "case_type": "direct_after_edited_cut",
+      "manual_container_box_available": false,
+      "manual_whole_box_result": {
+        "location": "board_candidate",
+        "container_fraction": 0,
+        "board_fraction": 0.9237804878048781,
+        "location_reason": "mostly_inside_board_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "manual_food_box_local_result": {
+        "location": "board_candidate",
+        "container_fraction": 0,
+        "board_fraction": 0.9237804878048781,
+        "location_reason": "mostly_inside_board_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false,
+        "local_support_roi_xyxy": [
+          335.8,
+          294.04,
+          551.2,
+          372.76
+        ],
+        "local_board_fraction": 1.0,
+        "local_container_fraction": 0.0
+      },
+      "manual_support_region_result": {
+        "location": "board_candidate",
+        "container_fraction": 0,
+        "board_fraction": 1.0,
+        "location_reason": "mostly_inside_board_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      }
+    },
+    {
+      "label_id": "BV1pq4y147jk-f2565-t1",
+      "relation": "direct",
+      "case_type": "cleaver_partial_occlusion",
+      "manual_container_box_available": false,
+      "manual_whole_box_result": {
+        "location": "board_candidate",
+        "container_fraction": 0,
+        "board_fraction": 1.0,
+        "location_reason": "mostly_inside_board_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "manual_food_box_local_result": {
+        "location": "board_candidate",
+        "container_fraction": 0,
+        "board_fraction": 1.0,
+        "location_reason": "mostly_inside_board_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false,
+        "local_support_roi_xyxy": [
+          749.2,
+          424.96000000000004,
+          899.8,
+          472.24
+        ],
+        "local_board_fraction": 1.0,
+        "local_container_fraction": 0.0
+      },
+      "manual_support_region_result": {
+        "location": "board_candidate",
+        "container_fraction": 0,
+        "board_fraction": 1.0,
+        "location_reason": "mostly_inside_board_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      }
+    },
+    {
+      "label_id": "BV1pq4y147jk-f2928-t1",
+      "relation": "off_board",
+      "case_type": "hand_held_over_board",
+      "manual_container_box_available": false,
+      "manual_whole_box_result": {
+        "location": "board_candidate",
+        "container_fraction": 0,
+        "board_fraction": 1.0,
+        "location_reason": "mostly_inside_board_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "manual_food_box_local_result": {
+        "location": "board_candidate",
+        "container_fraction": 0,
+        "board_fraction": 1.0,
+        "location_reason": "mostly_inside_board_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false,
+        "local_support_roi_xyxy": [
+          695.6,
+          344.32000000000005,
+          859.4,
+          398.08000000000004
+        ],
+        "local_board_fraction": 1.0,
+        "local_container_fraction": 0.0
+      },
+      "manual_support_region_result": null
+    },
+    {
+      "label_id": "BV1Vc411b7ov-f13860-t1",
+      "relation": "container_over_board",
+      "case_type": "盘与案板重叠",
+      "manual_container_box_available": false,
+      "manual_whole_box_result": {
+        "location": "board_candidate",
+        "container_fraction": 0,
+        "board_fraction": 1.0,
+        "location_reason": "mostly_inside_board_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "manual_food_box_local_result": {
+        "location": "board_candidate",
+        "container_fraction": 0,
+        "board_fraction": 1.0,
+        "location_reason": "mostly_inside_board_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false,
+        "local_support_roi_xyxy": [
+          443.8,
+          313.88,
+          515.2,
+          323.72
+        ],
+        "local_board_fraction": 1.0,
+        "local_container_fraction": 0.0
+      },
+      "manual_support_region_result": null
+    },
+    {
+      "label_id": "BV1Vc411b7ov-f13860-t2",
+      "relation": "off_board",
+      "case_type": "手持悬空负例",
+      "manual_container_box_available": false,
+      "manual_whole_box_result": {
+        "location": "uncertain",
+        "container_fraction": 0,
+        "board_fraction": 0.0,
+        "location_reason": "insufficient_board_box_coverage",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "manual_food_box_local_result": {
+        "location": "uncertain",
+        "container_fraction": 0,
+        "board_fraction": 0.0,
+        "location_reason": "insufficient_board_box_coverage",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false,
+        "local_support_roi_xyxy": [
+          444.2,
+          213.84,
+          597.8,
+          252.96
+        ],
+        "local_board_fraction": 0.0,
+        "local_container_fraction": 0.0
+      },
+      "manual_support_region_result": null
+    },
+    {
+      "label_id": "BV1Vc411b7ov-f13928-t1",
+      "relation": "direct",
+      "case_type": "切镜后的触板组",
+      "manual_container_box_available": false,
+      "manual_whole_box_result": {
+        "location": "uncertain",
+        "container_fraction": 0,
+        "board_fraction": 0.6813725490196079,
+        "location_reason": "insufficient_board_box_coverage",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "manual_food_box_local_result": {
+        "location": "board_candidate",
+        "container_fraction": 0,
+        "board_fraction": 0.6813725490196079,
+        "location_reason": "local_support_box_on_board",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false,
+        "local_support_roi_xyxy": [
+          284.8,
+          260.72,
+          638.2,
+          309.68
+        ],
+        "local_board_fraction": 1.0,
+        "local_container_fraction": 0.0
+      },
+      "manual_support_region_result": {
+        "location": "board_candidate",
+        "container_fraction": 0,
+        "board_fraction": 1.0,
+        "location_reason": "mostly_inside_board_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      }
+    },
+    {
+      "label_id": "BV1Vc411b7ov-f15720-t1",
+      "relation": "direct",
+      "case_type": "直立外伸且手遮挡",
+      "manual_container_box_available": false,
+      "manual_whole_box_result": {
+        "location": "uncertain",
+        "container_fraction": 0,
+        "board_fraction": 0.29508196721311475,
+        "location_reason": "insufficient_board_box_coverage",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "manual_food_box_local_result": {
+        "location": "uncertain",
+        "container_fraction": 0,
+        "board_fraction": 0.29508196721311475,
+        "location_reason": "insufficient_board_box_coverage",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false,
+        "local_support_roi_xyxy": [
+          342.6,
+          283.4,
+          470.4,
+          356.6
+        ],
+        "local_board_fraction": 0.8961748633879779,
+        "local_container_fraction": 0.0
+      },
+      "manual_support_region_result": {
+        "location": "board_candidate",
+        "container_fraction": 0,
+        "board_fraction": 1.0,
+        "location_reason": "mostly_inside_board_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      }
+    },
+    {
+      "label_id": "BV1Vc411b7ov-f15744-t1",
+      "relation": "container_beside_board",
+      "case_type": "前景钢托盘与案板相邻",
+      "manual_container_box_available": false,
+      "manual_whole_box_result": {
+        "location": "uncertain",
+        "container_fraction": 0,
+        "board_fraction": 0.0,
+        "location_reason": "insufficient_board_box_coverage",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "manual_food_box_local_result": {
+        "location": "uncertain",
+        "container_fraction": 0,
+        "board_fraction": 0.0,
+        "location_reason": "insufficient_board_box_coverage",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false,
+        "local_support_roi_xyxy": [
+          24.0,
+          315.64,
+          96.0,
+          333.15999999999997
+        ],
+        "local_board_fraction": 0.0,
+        "local_container_fraction": 0.0
+      },
+      "manual_support_region_result": null
+    },
+    {
+      "label_id": "BV1Zq4y1j7mm-f755-t1",
+      "relation": "direct",
+      "case_type": "切镜后板边裁切及手遮挡",
+      "manual_container_box_available": false,
+      "manual_whole_box_result": {
+        "location": "board_candidate",
+        "container_fraction": 0,
+        "board_fraction": 1.0,
+        "location_reason": "mostly_inside_board_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "manual_food_box_local_result": {
+        "location": "board_candidate",
+        "container_fraction": 0,
+        "board_fraction": 1.0,
+        "location_reason": "mostly_inside_board_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false,
+        "local_support_roi_xyxy": [
+          1076.8,
+          572.36,
+          1229.2,
+          638.84
+        ],
+        "local_board_fraction": 1.0,
+        "local_container_fraction": 0.0
+      },
+      "manual_support_region_result": {
+        "location": "board_candidate",
+        "container_fraction": 0,
+        "board_fraction": 1.0,
+        "location_reason": "mostly_inside_board_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      }
+    },
+    {
+      "label_id": "BV1Zq4y1j7mm-f777-t1",
+      "relation": "container_board_out_of_view",
+      "case_type": "切镜后金属盘假板负例",
+      "manual_container_box_available": false,
+      "manual_whole_box_result": {
+        "location": "uncertain",
+        "container_fraction": 0,
+        "board_fraction": 0,
+        "location_reason": "insufficient_board_box_coverage",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "manual_food_box_local_result": {
+        "location": "uncertain",
+        "container_fraction": 0,
+        "board_fraction": 0,
+        "location_reason": "insufficient_board_box_coverage",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false,
+        "local_support_roi_xyxy": [
+          475.6,
+          437.76,
+          756.4000000000001,
+          517.44
+        ],
+        "local_board_fraction": 0.0,
+        "local_container_fraction": 0.0
+      },
+      "manual_support_region_result": null
+    }
+  ],
+  "miss_diagnostics": [
+    {
+      "label_id": "BV1Vc411b7ov-f13860-t1",
+      "relation": "container_over_board",
+      "camera": "moving",
+      "food_matched": false,
+      "n_food_proposals": 5,
+      "max_food_iou": 0.12239549005233895,
+      "grouped_food_match": false,
+      "current_region_for_grouped_match": null,
+      "visible_board_annotated": true,
+      "raw_model_board_boxes": [
+        [
+          0.0,
+          277.44,
+          850.296,
+          479.04
+        ]
+      ],
+      "usable_board_boxes": [
+        [
+          0.0,
+          277.44,
+          850.296,
+          479.04
+        ]
+      ]
+    },
+    {
+      "label_id": "BV1Vc411b7ov-f15744-t1",
+      "relation": "container_beside_board",
+      "camera": "moving",
+      "food_matched": false,
+      "n_food_proposals": 1,
+      "max_food_iou": 0.0,
+      "grouped_food_match": false,
+      "current_region_for_grouped_match": null,
+      "visible_board_annotated": true,
+      "raw_model_board_boxes": [
+        [
+          261.564,
+          210.24,
+          656.04,
+          427.2
+        ]
+      ],
+      "usable_board_boxes": [
+        [
+          261.564,
+          210.24,
+          656.04,
+          427.2
+        ]
+      ]
+    },
+    {
+      "label_id": "BV1Zq4y1j7mm-f777-t1",
+      "relation": "container_board_out_of_view",
+      "camera": "moving",
+      "food_matched": true,
+      "n_food_proposals": 1,
+      "max_food_iou": 0.8517638457320414,
+      "grouped_food_match": true,
+      "current_region_for_grouped_match": {
+        "location": "container_candidate",
+        "container_fraction": 1.0,
+        "board_fraction": 0,
+        "location_reason": "mostly_inside_container_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "visible_board_annotated": false,
+      "raw_model_board_boxes": [],
+      "usable_board_boxes": []
+    },
+    {
+      "label_id": "BV1pq4y147jk-f2565-t1",
+      "relation": "direct",
+      "camera": "fixed",
+      "food_matched": true,
+      "n_food_proposals": 2,
+      "max_food_iou": 0.9371129017840041,
+      "grouped_food_match": true,
+      "current_region_for_grouped_match": {
+        "location": "uncertain",
+        "container_fraction": 0.0,
+        "board_fraction": 0,
+        "location_reason": "insufficient_board_box_coverage",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "visible_board_annotated": true,
+      "raw_model_board_boxes": [
+        [
+          226.56,
+          124.56,
+          1280.0,
+          720.0
+        ]
+      ],
+      "usable_board_boxes": []
+    },
+    {
+      "label_id": "BV1pq4y147jk-f2928-t1",
+      "relation": "off_board",
+      "camera": "fixed",
+      "food_matched": true,
+      "n_food_proposals": 3,
+      "max_food_iou": 0.8896599317563162,
+      "grouped_food_match": true,
+      "current_region_for_grouped_match": {
+        "location": "uncertain",
+        "container_fraction": 0.0,
+        "board_fraction": 0,
+        "location_reason": "insufficient_board_box_coverage",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "visible_board_annotated": true,
+      "raw_model_board_boxes": [
+        [
+          254.72,
+          149.76,
+          1280.0,
+          720.0
+        ]
+      ],
+      "usable_board_boxes": []
+    },
+    {
+      "label_id": "BV1ux411g7tW-f8631-t1",
+      "relation": "direct",
+      "camera": "fixed",
+      "food_matched": false,
+      "n_food_proposals": 1,
+      "max_food_iou": 0.37993646360314387,
+      "grouped_food_match": true,
+      "current_region_for_grouped_match": {
+        "location": "board_candidate",
+        "container_fraction": 0,
+        "board_fraction": 1.0,
+        "location_reason": "mostly_inside_board_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "visible_board_annotated": true,
+      "raw_model_board_boxes": [
+        [
+          0.0,
+          229.44,
+          852.0,
+          480.0
+        ]
+      ],
+      "usable_board_boxes": [
+        [
+          0.0,
+          229.44,
+          852.0,
+          480.0
+        ]
+      ]
+    },
+    {
+      "label_id": "BV1ux411g7tW-f9021-t1",
+      "relation": "container_over_board",
+      "camera": "fixed",
+      "food_matched": true,
+      "n_food_proposals": 1,
+      "max_food_iou": 0.6254950829807377,
+      "grouped_food_match": true,
+      "current_region_for_grouped_match": {
+        "location": "container_candidate",
+        "container_fraction": 1.0,
+        "board_fraction": 0,
+        "location_reason": "mostly_inside_container_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "visible_board_annotated": true,
+      "raw_model_board_boxes": [
+        [
+          0.0,
+          100.8,
+          852.0,
+          479.52
+        ]
+      ],
+      "usable_board_boxes": []
+    },
+    {
+      "label_id": "BV1ux411g7tW-f9360-t1",
+      "relation": "container_beside_board",
+      "camera": "fixed",
+      "food_matched": false,
+      "n_food_proposals": 5,
+      "max_food_iou": 0.0,
+      "grouped_food_match": false,
+      "current_region_for_grouped_match": null,
+      "visible_board_annotated": true,
+      "raw_model_board_boxes": [
+        [
+          255.6,
+          382.56,
+          500.124,
+          474.24
+        ]
+      ],
+      "usable_board_boxes": [
+        [
+          255.6,
+          382.56,
+          500.124,
+          474.24
+        ]
+      ]
+    },
+    {
+      "label_id": "BV1ux411g7tW-f9620-t1",
+      "relation": "direct",
+      "camera": "fixed",
+      "food_matched": true,
+      "n_food_proposals": 1,
+      "max_food_iou": 0.9855840737557111,
+      "grouped_food_match": true,
+      "current_region_for_grouped_match": {
+        "location": "uncertain",
+        "container_fraction": 0,
+        "board_fraction": 0,
+        "location_reason": "insufficient_board_box_coverage",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "visible_board_annotated": true,
+      "raw_model_board_boxes": [
+        [
+          0.0,
+          96.0,
+          852.0,
+          479.04
+        ]
+      ],
+      "usable_board_boxes": []
+    }
+  ],
+  "posthoc_area_limit_diagnostics": [
+    {
+      "label_id": "BV1pq4y147jk-f2565-t1",
+      "relation": "direct",
+      "best_raw_board_iou": 0.9703437588408514,
+      "baseline": {
+        "location": "uncertain",
+        "container_fraction": 0.0,
+        "board_fraction": 0,
+        "location_reason": "insufficient_board_box_coverage",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "drop_area_limit_keep_short_side": {
+        "location": "board_candidate",
+        "container_fraction": 0.0,
+        "board_fraction": 1.0,
+        "location_reason": "mostly_inside_board_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      }
+    },
+    {
+      "label_id": "BV1pq4y147jk-f2928-t1",
+      "relation": "off_board",
+      "best_raw_board_iou": 0.9482358381502891,
+      "baseline": {
+        "location": "uncertain",
+        "container_fraction": 0.0,
+        "board_fraction": 0,
+        "location_reason": "insufficient_board_box_coverage",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "drop_area_limit_keep_short_side": {
+        "location": "board_candidate",
+        "container_fraction": 0.0,
+        "board_fraction": 1.0,
+        "location_reason": "mostly_inside_board_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      }
+    },
+    {
+      "label_id": "BV1ux411g7tW-f9021-t1",
+      "relation": "container_over_board",
+      "best_raw_board_iou": 0.9823839662447258,
+      "baseline": {
+        "location": "container_candidate",
+        "container_fraction": 1.0,
+        "board_fraction": 0,
+        "location_reason": "mostly_inside_container_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "drop_area_limit_keep_short_side": {
+        "location": "container_candidate",
+        "container_fraction": 1.0,
+        "board_fraction": 1.0,
+        "location_reason": "mostly_inside_container_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      }
+    },
+    {
+      "label_id": "BV1ux411g7tW-f9620-t1",
+      "relation": "direct",
+      "best_raw_board_iou": 0.9974999999999998,
+      "baseline": {
+        "location": "uncertain",
+        "container_fraction": 0,
+        "board_fraction": 0,
+        "location_reason": "insufficient_board_box_coverage",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "drop_area_limit_keep_short_side": {
+        "location": "board_candidate",
+        "container_fraction": 0,
+        "board_fraction": 0.9264705882352942,
+        "location_reason": "mostly_inside_board_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      }
+    }
+  ]
+}

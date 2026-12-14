@@ -1,0 +1,285 @@
+{
+  "sources": {
+    "BV1Vc411b7ov": {
+      "project_relative_path": "待导入视频/一位行政大厨如何管理米其林餐厅的后厨 [BV1Vc411b7ov].mp4",
+      "source_sha256": "1d59318a5d3fea3b7c9dee32b57498ca1ab5d9266043184b92671227cdeb7466",
+      "fps": 30.0,
+      "native_wh": [
+        852,
+        480
+      ],
+      "camera": "moving",
+      "prior_use_note": "Existing project videos. BVID not used in immediately preceding ranking comparison. Some frames were used in earlier, separate contact experiments; no model outputs used for the present food/distractor markup."
+    },
+    "BV1Mg411U7SV": {
+      "project_relative_path": "待导入视频/才知道，酒店后厨工作流程是这样的，太帅了，还是第一次见 [BV1Mg411U7SV].mp4",
+      "source_sha256": "2ffe311bf161e9b4346755e77ac405bd0cde15a82b5fcb2c1f2ae1362d535a72",
+      "fps": 30.0,
+      "native_wh": [
+        1280,
+        720
+      ],
+      "camera": "moving",
+      "prior_use_note": "Existing project videos. BVID not used in immediately preceding ranking comparison. Some frames were used in earlier, separate contact experiments; no model outputs used for the present food/distractor markup."
+    },
+    "BV1Zq4y1j7mm": {
+      "project_relative_path": "待导入视频/真实的餐厅厨房长什么模样，做好不舒服的心理准备 [BV1Zq4y1j7mm].mp4",
+      "source_sha256": "9d95e5e92fb630658658d9d09c1c63a38acd660d1c7155880619688d2cb2b291",
+      "fps": 25.0,
+      "native_wh": [
+        1280,
+        720
+      ],
+      "camera": "moving",
+      "prior_use_note": "Existing project videos. BVID not used in immediately preceding ranking comparison. Some frames were used in earlier, separate contact experiments; no model outputs used for the present food/distractor markup."
+    }
+  },
+  "frames": [
+    {
+      "video": "BV1Vc411b7ov",
+      "frame": 10189,
+      "decoded_bgr_sha256": "faefbb1d5c97c5aaf3b61b3f980d81d5ab4771a7ea970c47437951b1f6a05e4d",
+      "observation": "刀、碗、透明盘相对画幅同时移动，台面结构未切换。",
+      "motion_review_frames": [
+        10184,
+        10189,
+        10194
+      ],
+      "targets": [
+        {
+          "id": "yolk_right",
+          "state": "container",
+          "box": [
+            426,
+            228,
+            461,
+            265
+          ],
+          "details": "右侧黄色蛋黄状食材，清楚落在有卷边的透明浅盘内白色食材层上。"
+        }
+      ],
+      "distractors": [
+        {
+          "id": "empty_white_bowl",
+          "kind": "empty_container",
+          "box": [
+            521,
+            183,
+            605,
+            273
+          ],
+          "details": "椒磨左侧白碗前后可见内壁和空碗底，近右缘受椒磨遮挡。"
+        },
+        {
+          "id": "steel_knife",
+          "kind": "tool",
+          "box": [
+            404,
+            129,
+            547,
+            216
+          ],
+          "details": "白碗左上刀刃连刀柄完整可辨，无食材附着。"
+        }
+      ]
+    },
+    {
+      "video": "BV1Vc411b7ov",
+      "frame": 13860,
+      "decoded_bgr_sha256": "f85d17f347ac788984c0db33bb3e22b65bdc59a0a1704997a1f44dcd73083d81",
+      "observation": "钢台反射、橱柜接缝和案板边连续平移，前后均为同一镜头。",
+      "motion_review_frames": [
+        13848,
+        13860,
+        13868
+      ],
+      "targets": [
+        {
+          "id": "lifted_poultry",
+          "state": "held",
+          "box": [
+            393,
+            103,
+            649,
+            266
+          ],
+          "details": "厨师单手托举带腿禽类，腿部和案板有明确间隙。"
+        },
+        {
+          "id": "spice_in_shallow_bowl",
+          "state": "container",
+          "box": [
+            420,
+            286,
+            539,
+            327
+          ],
+          "details": "案板上浅碟内可辨的棕色碎调料，旁边/前景的禽类部位未纳入。"
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "video": "BV1Vc411b7ov",
+      "frame": 13928,
+      "decoded_bgr_sha256": "cbaa8b94ae8e53a26ebfbddc5a71161e757aacba06e5382eb193244970079993",
+      "observation": "背景钢台横梁、板缘和浅碗共同右移，镜头未切。",
+      "motion_review_frames": [
+        13920,
+        13928,
+        13936
+      ],
+      "targets": [
+        {
+          "id": "poultry_row",
+          "state": "board",
+          "box": [
+            167,
+            122,
+            756,
+            326
+          ],
+          "details": "后排四只带腿禽类连成一组，足腿边和最低可见部分接触案板。前排散件与容器不纳入。"
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "video": "BV1Vc411b7ov",
+      "frame": 27732,
+      "decoded_bgr_sha256": "2480c410144ebe3ba34c601c87107816321d56c0817bb77a452529baa21f865a",
+      "observation": "同一勺装填过程，锅柄端点和左侧台面线相对画幅连续右移。标注点在勺中食材与手持壳还未接触前。",
+      "motion_review_frames": [
+        27725,
+        27732,
+        27738
+      ],
+      "targets": [
+        {
+          "id": "yellow_spoonful",
+          "state": "held",
+          "box": [
+            365,
+            74,
+            478,
+            166
+          ],
+          "details": "高处勺内可辨认的黄色碎状混合食材，悬在空蛋壳上方。框仅围可见食材，排除金属柄、下方手和壳。"
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "video": "BV1Mg411U7SV",
+      "frame": 2000,
+      "decoded_bgr_sha256": "df612a0760e3f6e0f9744f6559ee8a50dd4c4ac0bdd121e7e37d92cf56a3ddd8",
+      "observation": "圆板轮廓、背景钢孔和木台位置缓慢移动，同镜头内手把条肉在板上方翻动。",
+      "motion_review_frames": [
+        1986,
+        2000,
+        2014
+      ],
+      "targets": [
+        {
+          "id": "raised_pork_strip",
+          "state": "held",
+          "box": [
+            0,
+            101,
+            1042,
+            453
+          ],
+          "details": "镜头前由手托起的狭长带皮五花肉。板上大张肉与手中肉条分开。手掌、桌上的大张肉不计入框。"
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "video": "BV1Mg411U7SV",
+      "frame": 2160,
+      "decoded_bgr_sha256": "88c26c7565712d7fdb9df9330f4061087b283dd5ef41639b096bb8468d32d209",
+      "observation": "托盘两侧边沿与外侧案板圆弧连续轻移，内部肉块堆叠保持。",
+      "motion_review_frames": [
+        2148,
+        2160,
+        2175
+      ],
+      "targets": [
+        {
+          "id": "pork_cube_heap",
+          "state": "container",
+          "box": [
+            160,
+            0,
+            1132,
+            720
+          ],
+          "details": "金属托盘内堆叠的五花肉切块，近端和后端被画幅裁切。按可见整组给框。"
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "video": "BV1Zq4y1j7mm",
+      "frame": 755,
+      "decoded_bgr_sha256": "0aa945205bbe82291933f468f9cbeced7df40595d434cf43db69e4ee3c1aae75",
+      "observation": "手持镜头横移，板边、桌边、后方器具同步改变画面位置。前后洋葱切配画面连续。",
+      "motion_review_frames": [
+        751,
+        755,
+        759
+      ],
+      "targets": [
+        {
+          "id": "sliced_onion_pile",
+          "state": "board",
+          "box": [
+            1026,
+            384,
+            1280,
+            661
+          ],
+          "details": "绿案板右缘切配的紫洋葱片和碎块，不包括上方整半只及零星散屑。"
+        }
+      ],
+      "distractors": [
+        {
+          "id": "knife_blade",
+          "kind": "tool",
+          "box": [
+            904,
+            151,
+            1280,
+            230
+          ],
+          "details": "由右手握住的水平刀身，刀缘沾的极少洋葱碎屑不构成食材组。只标刀身。"
+        }
+      ]
+    },
+    {
+      "video": "BV1Zq4y1j7mm",
+      "frame": 777,
+      "decoded_bgr_sha256": "0929ee4931e5c61d4919b8a1900425a33133b86b22e8d12788846f99237c56cc",
+      "observation": "红桌、餐盘卷边和白椅轮廓在同镜头有连续细微位移，下一道剪切发生在这一标注之后。",
+      "motion_review_frames": [
+        773,
+        777,
+        778
+      ],
+      "targets": [
+        {
+          "id": "burger_in_tray",
+          "state": "container",
+          "box": [
+            382,
+            212,
+            850,
+            544
+          ],
+          "details": "方金属餐盘托着主体汉堡，记面包、芝士及肉饼可见整体。"
+        }
+      ],
+      "distractors": []
+    }
+  ]
+}

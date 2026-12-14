@@ -1,0 +1,2054 @@
+{
+  "scope": "Score-only and schedule-only sensitivity after the locked comparison. No additional inference.",
+  "locked_manifest_sha256": "eeec036fa6636edc783de1d53bb0dcbd7f5b95122ce891b20e29d6ea26fd2601",
+  "activity_sha256": "00172a4c3f0129204cf444f7c3ec1fc55dfc1a88144e427973e448fcef9e8680",
+  "sensitivity_sha256": "4780296cbb3a1a8e8549165e7ec65973f24441f353c6496f08b6858411a354c5",
+  "summary": {
+    "all": {
+      "frozen": {
+        "pairs": 105,
+        "reliable": 54,
+        "possible_cut": 1,
+        "score_at_least_threshold": 53,
+        "triggered": {
+          "motion": 14,
+          "deadline": 7
+        }
+      },
+      "sensitivity": {
+        "pairs": 105,
+        "reliable": 54,
+        "possible_cut": 1,
+        "score_at_least_threshold": 53,
+        "triggered": {
+          "motion": 14,
+          "deadline": 7
+        }
+      },
+      "changed_capture_slots": 0,
+      "changed_reason_slots": 0
+    },
+    "fixed": {
+      "frozen": {
+        "pairs": 62,
+        "reliable": 49,
+        "possible_cut": 0,
+        "score_at_least_threshold": 48,
+        "triggered": {
+          "motion": 10
+        }
+      },
+      "sensitivity": {
+        "pairs": 62,
+        "reliable": 49,
+        "possible_cut": 0,
+        "score_at_least_threshold": 48,
+        "triggered": {
+          "motion": 10
+        }
+      },
+      "changed_capture_slots": 0,
+      "changed_reason_slots": 0
+    },
+    "moving": {
+      "frozen": {
+        "pairs": 43,
+        "reliable": 5,
+        "possible_cut": 1,
+        "score_at_least_threshold": 5,
+        "triggered": {
+          "deadline": 7,
+          "motion": 4
+        }
+      },
+      "sensitivity": {
+        "pairs": 43,
+        "reliable": 5,
+        "possible_cut": 1,
+        "score_at_least_threshold": 5,
+        "triggered": {
+          "deadline": 7,
+          "motion": 4
+        }
+      },
+      "changed_capture_slots": 0,
+      "changed_reason_slots": 0
+    }
+  },
+  "windows": [
+    {
+      "id": "red_transfer",
+      "camera": "fixed",
+      "changed_capture_slots": 0,
+      "changed_reason_slots": 0,
+      "frozen": {
+        "triggered": [
+          {
+            "frame": 3335,
+            "reason": "motion"
+          },
+          {
+            "frame": 3370,
+            "reason": "motion"
+          },
+          {
+            "frame": 3410,
+            "reason": "motion"
+          },
+          {
+            "frame": 3450,
+            "reason": "motion"
+          }
+        ],
+        "pairs": [
+          {
+            "frame": 3335,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.23761881667461646,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 3340,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 3345,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.27270991859969657,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 3350,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 3355,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.27740569324712644,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 3360,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 3365,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 3370,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.39329840464953447,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 3375,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.5526403523882273,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 3380,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 3385,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 3390,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.25722258705779344,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 3395,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.20297700564839644,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 3400,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.14525175214932656,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 3405,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.07304964944347447,
+            "reason": "similarity_registered",
+            "at_threshold": false
+          },
+          {
+            "frame": 3410,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.171443892720201,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 3415,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.10564791902124773,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 3420,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.07899278918477584,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 3425,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.07591453007788052,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 3430,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.15728559380415247,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 3435,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.16856406991326625,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 3440,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.15918349881978655,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 3445,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.12548760129570163,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 3450,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.07524564053304177,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 3455,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.23572229205314274,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 3460,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.35225145211074393,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 3465,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.2952780684251003,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 3470,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.10102237282339278,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 3475,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.18650335811976468,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 3480,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.229593486855267,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 3485,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.15579288910020578,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          }
+        ]
+      },
+      "sensitivity": {
+        "triggered": [
+          {
+            "frame": 3335,
+            "reason": "motion"
+          },
+          {
+            "frame": 3370,
+            "reason": "motion"
+          },
+          {
+            "frame": 3410,
+            "reason": "motion"
+          },
+          {
+            "frame": 3450,
+            "reason": "motion"
+          }
+        ],
+        "pairs": [
+          {
+            "frame": 3335,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.23761881667461646,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 3340,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 3345,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.27270991859969657,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 3350,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 3355,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.27740569324712644,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 3360,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 3365,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 3370,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.39329840464953447,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 3375,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.5526403523882273,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 3380,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 3385,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 3390,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.25722258705779344,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 3395,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.20297700564839644,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 3400,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.14525175214932656,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 3405,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.07304964944347447,
+            "reason": "similarity_registered",
+            "at_threshold": false
+          },
+          {
+            "frame": 3410,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.171443892720201,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 3415,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.10564791902124773,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 3420,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.07899278918477584,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 3425,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.07591453007788052,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 3430,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.15728559380415247,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 3435,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.16856406991326625,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 3440,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.15918349881978655,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 3445,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.12548760129570163,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 3450,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.07524564053304177,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 3455,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.23572229205314274,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 3460,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.35225145211074393,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 3465,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.2952780684251003,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 3470,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.10102237282339278,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 3475,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.18650335811976468,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 3480,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.229593486855267,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 3485,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.15579288910020578,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "pink_transfer",
+      "camera": "fixed",
+      "changed_capture_slots": 0,
+      "changed_reason_slots": 0,
+      "frozen": {
+        "triggered": [
+          {
+            "frame": 5726,
+            "reason": "motion"
+          },
+          {
+            "frame": 5756,
+            "reason": "motion"
+          },
+          {
+            "frame": 5798,
+            "reason": "motion"
+          },
+          {
+            "frame": 5852,
+            "reason": "motion"
+          }
+        ],
+        "pairs": [
+          {
+            "frame": 5726,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.6153373998740426,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 5732,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.5463098675923433,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 5738,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.4879741446296564,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 5744,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.5549953975233108,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 5750,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.43267976044917433,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 5756,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.3630124368646788,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 5762,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.6669161548312592,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 5768,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "registered_but_diffuse_residual",
+            "at_threshold": false
+          },
+          {
+            "frame": 5774,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.6178343176414431,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 5780,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.46911645133189384,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 5786,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.40089047228695296,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 5792,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.37356635993117043,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 5798,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.38337842499337005,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 5804,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 5810,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.3891077204070031,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 5816,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.4986070117036223,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 5822,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.5565002168415623,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 5828,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 5834,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 5840,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 5846,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 5852,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.6343300315024606,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 5858,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "registered_but_diffuse_residual",
+            "at_threshold": false
+          },
+          {
+            "frame": 5864,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.6318424015954572,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 5870,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.30872670313649825,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 5871,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.16014061486250336,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          }
+        ]
+      },
+      "sensitivity": {
+        "triggered": [
+          {
+            "frame": 5726,
+            "reason": "motion"
+          },
+          {
+            "frame": 5756,
+            "reason": "motion"
+          },
+          {
+            "frame": 5798,
+            "reason": "motion"
+          },
+          {
+            "frame": 5852,
+            "reason": "motion"
+          }
+        ],
+        "pairs": [
+          {
+            "frame": 5726,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.6153373998740426,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 5732,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.5463098675923433,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 5738,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.4879741446296564,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 5744,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.5549953975233108,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 5750,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.43267976044917433,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 5756,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.3630124368646788,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 5762,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.6669161548312592,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 5768,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "registered_but_diffuse_residual",
+            "at_threshold": false
+          },
+          {
+            "frame": 5774,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.6178343176414431,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 5780,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.46911645133189384,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 5786,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.40089047228695296,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 5792,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.37356635993117043,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 5798,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.38337842499337005,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 5804,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 5810,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.3891077204070031,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 5816,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.4986070117036223,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 5822,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.5565002168415623,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 5828,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 5834,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 5840,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 5846,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 5852,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.6343300315024606,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 5858,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "registered_but_diffuse_residual",
+            "at_threshold": false
+          },
+          {
+            "frame": 5864,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.6318424015954572,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 5870,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.30872670313649825,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 5871,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.16014061486250336,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "pov_carry",
+      "camera": "moving",
+      "changed_capture_slots": 0,
+      "changed_reason_slots": 0,
+      "frozen": {
+        "triggered": [
+          {
+            "frame": 16573,
+            "reason": "deadline"
+          },
+          {
+            "frame": 16597,
+            "reason": "deadline"
+          },
+          {
+            "frame": 16621,
+            "reason": "deadline"
+          }
+        ],
+        "pairs": [
+          {
+            "frame": 16567,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_bidirectional_tracks",
+            "at_threshold": false
+          },
+          {
+            "frame": 16573,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 16579,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 16585,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_bidirectional_tracks",
+            "at_threshold": false
+          },
+          {
+            "frame": 16591,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_bidirectional_tracks",
+            "at_threshold": false
+          },
+          {
+            "frame": 16597,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_bidirectional_tracks",
+            "at_threshold": false
+          },
+          {
+            "frame": 16603,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_bidirectional_tracks",
+            "at_threshold": false
+          },
+          {
+            "frame": 16609,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 16615,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 16621,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          }
+        ]
+      },
+      "sensitivity": {
+        "triggered": [
+          {
+            "frame": 16573,
+            "reason": "deadline"
+          },
+          {
+            "frame": 16597,
+            "reason": "deadline"
+          },
+          {
+            "frame": 16621,
+            "reason": "deadline"
+          }
+        ],
+        "pairs": [
+          {
+            "frame": 16567,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_bidirectional_tracks",
+            "at_threshold": false
+          },
+          {
+            "frame": 16573,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 16579,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 16585,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_bidirectional_tracks",
+            "at_threshold": false
+          },
+          {
+            "frame": 16591,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_bidirectional_tracks",
+            "at_threshold": false
+          },
+          {
+            "frame": 16597,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_bidirectional_tracks",
+            "at_threshold": false
+          },
+          {
+            "frame": 16603,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_bidirectional_tracks",
+            "at_threshold": false
+          },
+          {
+            "frame": 16609,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 16615,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 16621,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "pov_release",
+      "camera": "moving",
+      "changed_capture_slots": 0,
+      "changed_reason_slots": 0,
+      "frozen": {
+        "triggered": [
+          {
+            "frame": 17231,
+            "reason": "motion"
+          },
+          {
+            "frame": 17279,
+            "reason": "deadline"
+          },
+          {
+            "frame": 17306,
+            "reason": "deadline"
+          }
+        ],
+        "pairs": [
+          {
+            "frame": 17231,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.34567918229436223,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 17237,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 17243,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.5187208164410347,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 17249,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 17255,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 17261,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 17267,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 17273,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 17279,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 17285,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 17291,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 17297,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 17303,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 17306,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          }
+        ]
+      },
+      "sensitivity": {
+        "triggered": [
+          {
+            "frame": 17231,
+            "reason": "motion"
+          },
+          {
+            "frame": 17279,
+            "reason": "deadline"
+          },
+          {
+            "frame": 17306,
+            "reason": "deadline"
+          }
+        ],
+        "pairs": [
+          {
+            "frame": 17231,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.34567918229436223,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 17237,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 17243,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.5187208164410347,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 17249,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 17255,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 17261,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 17267,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 17273,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 17279,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 17285,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 17291,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 17297,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 17303,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 17306,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "pale_transfer",
+      "camera": "moving",
+      "changed_capture_slots": 0,
+      "changed_reason_slots": 0,
+      "frozen": {
+        "triggered": [
+          {
+            "frame": 4079,
+            "reason": "deadline"
+          },
+          {
+            "frame": 4085,
+            "reason": "motion"
+          },
+          {
+            "frame": 4115,
+            "reason": "motion"
+          }
+        ],
+        "pairs": [
+          {
+            "frame": 4061,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 4067,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 4073,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 4079,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "registered_but_diffuse_residual",
+            "at_threshold": false
+          },
+          {
+            "frame": 4085,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.47717634810526954,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 4091,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 4097,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_bidirectional_tracks",
+            "at_threshold": false
+          },
+          {
+            "frame": 4103,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 4109,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 4115,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.35777659893488256,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 4121,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 4127,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 4133,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 4139,
+            "reliable": false,
+            "possible_cut": true,
+            "score": 0.0,
+            "reason": "unregistered_diffuse_discontinuity",
+            "at_threshold": false
+          },
+          {
+            "frame": 4141,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          }
+        ]
+      },
+      "sensitivity": {
+        "triggered": [
+          {
+            "frame": 4079,
+            "reason": "deadline"
+          },
+          {
+            "frame": 4085,
+            "reason": "motion"
+          },
+          {
+            "frame": 4115,
+            "reason": "motion"
+          }
+        ],
+        "pairs": [
+          {
+            "frame": 4061,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 4067,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 4073,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 4079,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "registered_but_diffuse_residual",
+            "at_threshold": false
+          },
+          {
+            "frame": 4085,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.47717634810526954,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 4091,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 4097,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_bidirectional_tracks",
+            "at_threshold": false
+          },
+          {
+            "frame": 4103,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 4109,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 4115,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.35777659893488256,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 4121,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 4127,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 4133,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          },
+          {
+            "frame": 4139,
+            "reliable": false,
+            "possible_cut": true,
+            "score": 0.0,
+            "reason": "unregistered_diffuse_discontinuity",
+            "at_threshold": false
+          },
+          {
+            "frame": 4141,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "fixed_landing",
+      "camera": "fixed",
+      "changed_capture_slots": 0,
+      "changed_reason_slots": 0,
+      "frozen": {
+        "triggered": [
+          {
+            "frame": 2927,
+            "reason": "motion"
+          },
+          {
+            "frame": 2939,
+            "reason": "motion"
+          }
+        ],
+        "pairs": [
+          {
+            "frame": 2927,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.4417719068963688,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 2933,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.3807082281403941,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 2939,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.22234202701200534,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 2945,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.2364100305316092,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 2951,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.2970430551168625,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          }
+        ]
+      },
+      "sensitivity": {
+        "triggered": [
+          {
+            "frame": 2927,
+            "reason": "motion"
+          },
+          {
+            "frame": 2939,
+            "reason": "motion"
+          }
+        ],
+        "pairs": [
+          {
+            "frame": 2927,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.4417719068963688,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 2933,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.3807082281403941,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 2939,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.22234202701200534,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 2945,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.2364100305316092,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 2951,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.2970430551168625,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "moving_landing",
+      "camera": "moving",
+      "changed_capture_slots": 0,
+      "changed_reason_slots": 0,
+      "frozen": {
+        "triggered": [
+          {
+            "frame": 3977,
+            "reason": "deadline"
+          },
+          {
+            "frame": 3989,
+            "reason": "motion"
+          }
+        ],
+        "pairs": [
+          {
+            "frame": 3977,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_bidirectional_tracks",
+            "at_threshold": false
+          },
+          {
+            "frame": 3983,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_bidirectional_tracks",
+            "at_threshold": false
+          },
+          {
+            "frame": 3989,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.5054140350802966,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 3995,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          }
+        ]
+      },
+      "sensitivity": {
+        "triggered": [
+          {
+            "frame": 3977,
+            "reason": "deadline"
+          },
+          {
+            "frame": 3989,
+            "reason": "motion"
+          }
+        ],
+        "pairs": [
+          {
+            "frame": 3977,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_bidirectional_tracks",
+            "at_threshold": false
+          },
+          {
+            "frame": 3983,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_bidirectional_tracks",
+            "at_threshold": false
+          },
+          {
+            "frame": 3989,
+            "reliable": true,
+            "possible_cut": false,
+            "score": 0.5054140350802966,
+            "reason": "similarity_registered",
+            "at_threshold": true
+          },
+          {
+            "frame": 3995,
+            "reliable": false,
+            "possible_cut": false,
+            "score": 0.0,
+            "reason": "insufficient_camera_consensus",
+            "at_threshold": false
+          }
+        ]
+      }
+    }
+  ]
+}

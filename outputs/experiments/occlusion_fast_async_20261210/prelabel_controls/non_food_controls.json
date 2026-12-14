@@ -1,0 +1,220 @@
+{
+  "scope": "Purposefully selected non-food distractor regions, annotated visually before model results. Presence of other food on the same frame is allowed. No population false-positive rate.",
+  "recheck_manifest_sha256": "eeec036fa6636edc783de1d53bb0dcbd7f5b95122ce891b20e29d6ea26fd2601",
+  "controls": [
+    {
+      "window": "red_transfer",
+      "video": "BV1j441157px",
+      "camera": "fixed",
+      "frame": 3485,
+      "native_wh": [
+        852,
+        480
+      ],
+      "decoded_bgr_sha256": "728832bd475261d7c63f5c851e3bb4e1d0da39120a536fafbbb1ae00cde6a437",
+      "observations": [
+        {
+          "label": "knife_blade",
+          "box": [
+            54,
+            128,
+            312,
+            318
+          ],
+          "notes": "发亮的刀刃停在板左侧，框与板上两片剩余红椒分离。"
+        },
+        {
+          "label": "knife_handle",
+          "box": [
+            267,
+            53,
+            409,
+            149
+          ],
+          "notes": "黑色刀柄及铆钉，邻近板外暗背景。"
+        }
+      ]
+    },
+    {
+      "window": "pink_transfer",
+      "video": "BV1684y1r7HX",
+      "camera": "fixed",
+      "frame": 5756,
+      "native_wh": [
+        480,
+        852
+      ],
+      "decoded_bgr_sha256": "d39ed97f7f8b6f6a43753681d3fa0ea1c1105b6aaba5dde1d820fbb3633986dd",
+      "observations": [
+        {
+          "label": "empty_bowl",
+          "box": [
+            110,
+            528,
+            301,
+            721
+          ],
+          "notes": "白碗内可见整个底面，粉色食材仍在板上与手下，分离于碗边。"
+        }
+      ]
+    },
+    {
+      "window": "pov_carry",
+      "video": "BV1dHckzwEBA",
+      "camera": "moving",
+      "frame": 16573,
+      "native_wh": [
+        640,
+        360
+      ],
+      "decoded_bgr_sha256": "c925f8fd8d68a6d3a7453128cd64037de105fc12608bb007791c0578276fda03",
+      "observations": [
+        {
+          "label": "white_glove_no_food",
+          "box": [
+            541,
+            4,
+            640,
+            143
+          ],
+          "notes": "画面右边的另一只白手套未承托任何可见食材。棕块由左手持有。"
+        },
+        {
+          "label": "floor_drain",
+          "box": [
+            253,
+            198,
+            342,
+            316
+          ],
+          "notes": "走道地漏格栅，框内没有食材。"
+        }
+      ]
+    },
+    {
+      "window": "pov_release",
+      "video": "BV1dHckzwEBA",
+      "camera": "moving",
+      "frame": 17297,
+      "native_wh": [
+        640,
+        360
+      ],
+      "decoded_bgr_sha256": "8d50b410e16b971c7f0a333b935e103fc0b5548568434e488fd0c929826b2229",
+      "observations": [
+        {
+          "label": "board_after_transfer",
+          "box": [
+            273,
+            0,
+            543,
+            242
+          ],
+          "notes": "深色圆案板，棕块已进左侧容器。板面可见刀具、手套遮挡及旧污渍或零星碎屑，未见完整食材组。"
+        }
+      ]
+    },
+    {
+      "window": "pale_transfer",
+      "video": "BV1UALG6XEPE",
+      "camera": "moving",
+      "frame": 4133,
+      "native_wh": [
+        852,
+        480
+      ],
+      "decoded_bgr_sha256": "15e9b5eb0131d736d025bd40ece33272c1158b301bbc43aa95b9be3523579830",
+      "observations": [
+        {
+          "label": "empty_basket",
+          "box": [
+            22,
+            47,
+            298,
+            337
+          ],
+          "notes": "左侧白篮的可见内部为空，篮边有手，右篮中的浅色块与此框分离。"
+        }
+      ]
+    },
+    {
+      "window": "pale_transfer",
+      "video": "BV1UALG6XEPE",
+      "camera": "moving",
+      "frame": 4141,
+      "native_wh": [
+        852,
+        480
+      ],
+      "decoded_bgr_sha256": "660e31dcbcd470ed084f6a6ffdd8184f76b243253604bbec5aac4a9bf70eedb6",
+      "observations": [
+        {
+          "label": "pot_no_visible_food",
+          "box": [
+            230,
+            42,
+            581,
+            382
+          ],
+          "notes": "切镜后的中央钢锅无可辨识固体食材，右边装液体的小勺位于框外。"
+        }
+      ]
+    },
+    {
+      "window": "fixed_landing",
+      "video": "BV1pq4y147jk",
+      "camera": "fixed",
+      "frame": 2945,
+      "native_wh": [
+        1280,
+        720
+      ],
+      "decoded_bgr_sha256": "6b7d6debc0414e467382c95bf690deee05de12476bbf46eb4d641c233f68c9e2",
+      "observations": [
+        {
+          "label": "visible_empty_plate",
+          "box": [
+            0,
+            234,
+            246,
+            718
+          ],
+          "notes": "白盘在左缘裁切，可见盘面没有食材。胡萝卜都在右侧案板。"
+        },
+        {
+          "label": "cleaver_handle",
+          "box": [
+            357,
+            196,
+            509,
+            397
+          ],
+          "notes": "案板左侧横放刀具的木柄，和右侧胡萝卜分离。"
+        }
+      ]
+    },
+    {
+      "window": "moving_landing",
+      "video": "BV12a41187Ja",
+      "camera": "moving",
+      "frame": 3989,
+      "native_wh": [
+        1280,
+        720
+      ],
+      "decoded_bgr_sha256": "af3bb390596e2b32f895014e1ce475afcd3d2f7b5cd7378c31133a0194169b1d",
+      "observations": [
+        {
+          "label": "cleaver_blade_visible_section",
+          "box": [
+            515,
+            238,
+            704,
+            387
+          ],
+          "notes": "刀身左侧可见的钢面，避开右边手掌及下方浅色瓜条。"
+        }
+      ]
+    }
+  ]
+}

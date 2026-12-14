@@ -1,0 +1,25 @@
+{
+  "scope": "Causal target-conditioned short-term replay; previous four sources are development episodes. Any new sources are reported separately.",
+  "models": "Frozen Qwen box prompt and four-choice support classifier from occlusion_transition_20261209.",
+  "schedule": "Qwen box proposals only at pre-annotated anchor frames for the main comparison. Separately locked intermediate queries change the budget and are analyzed in probe arms. Use last evaluation-selected matched box as seed; score this target-conditioned experiment as conditional on true seed selection. No human ROI enters primary visual tracker.",
+  "flow": {
+    "horizons_s": [
+      0.75,
+      2
+    ],
+    "native_frame_step": 1,
+    "stop_at_first_rejection": true,
+    "flow_seeds_reset_on": "matched Qwen food proposal, never on carry-only output"
+  },
+  "arms": [
+    "qwen_anchor",
+    "hold_075",
+    "flow_075",
+    "hold_200",
+    "flow_200"
+  ],
+  "miss_policy": "Automatic Qwen anchor box preferred when matched; otherwise only a causal earlier seed within the requested horizon. All proposals must pass strict native-pixel IoU≥.50 for correct localization; report retained but misplaced boxes separately. Unknown is outside known-state denominators.",
+  "controls": "Output a stale identity if any earlier-seed propagation returns a box on a frame manually labeled out of view, removed or no longer individually identifiable due to merging. Semantic classification of arbitrary unmatched negative controls is not part of scoring. No future frames enter inference. Human evidence can verify disappearance or visual identity later for ground truth.",
+  "manual_seed_diagnostic": "Secondary stress using manual ROIs at prior annotated anchors, never read current truth before prediction. Report separately as conditional on a correct starting box, usable only when identity and ROI are available and state is known.",
+  "timing": "Replays assume Qwen anchor availability at its source frame and omit inference latency in tracking. Flow is CPU; exact times are illustrative."
+}

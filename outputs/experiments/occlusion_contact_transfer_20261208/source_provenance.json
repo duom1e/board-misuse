@@ -1,0 +1,93 @@
+{
+  "format": "board-misuse/contact-source-provenance-v1",
+  "scope": "比较上一轮接触关系试验与本轮迁移试验的 BVID，并核查本轮冻结模型的已记录训练数据。视频号不同，可证明这两批没有使用相同的视频号。更广泛的拍摄地点、创作者及预训练来源独立性未核实。",
+  "pilot_reference": "outputs/experiments/occlusion_localize_20261208/contact/source_contact_truth.json",
+  "prior_contact_pilot_bvids": [
+    "BV14W4y1T7LC",
+    "BV1UALG6XEPE",
+    "BV1hK411u73L",
+    "BV1wS4y1T78o",
+    "BV1nm4y1Z7qs"
+  ],
+  "transfer_bvids": [
+    "BV1684y1r7HX",
+    "BV1j441157px",
+    "BV1dHckzwEBA",
+    "BV12a41187Ja",
+    "BV1Mg411U7SV"
+  ],
+  "shared_bvids": [],
+  "frozen_models": {
+    "foodseg": {
+      "weights": "outputs/training_runs/foodseg_2cls/weights/best.pt",
+      "weights_sha256": "f8761c6d5e7643c6ca08ac5292944113e78c8d955f6eb3f46b46bf80faa982e8",
+      "separate_board_detector": false,
+      "trainer_args": "outputs/training_runs/foodseg_2cls/args.yaml",
+      "dataset_manifest": "outputs/foodseg_two_class/manifest.json",
+      "parent_positive_manifest": "outputs/foodseg_dataset/manifest.json",
+      "parent_background_manifest": "outputs/foodseg_dataset_v2/background_negatives.json",
+      "train_list": "outputs/foodseg_two_class/train.txt",
+      "train_list_sha256": "150880b24555e9efbe2c8009a6ed3e62dee0ff8add03652d479c07c83dcc28ca",
+      "documented_training_summary": {
+        "FoodSeg103_photos": 1552,
+        "Open_Images_board_backgrounds": 156
+      },
+      "transfer_ids_found_in_documented_train_val_test_lists": [],
+      "limitation": "根据可见的训练样本清单及声明的来源核查。基础 YOLO11n 的预训练未做内容级排重。"
+    },
+    "qwen": {
+      "model": "Qwen3-VL-4B-Instruct",
+      "configuration": "work/models/Qwen3-VL-4B-Instruct/config.json",
+      "configuration_sha256": "edac7703329133edfc53e46ac0081835144c99d7eebf28b71c732694d435224d",
+      "runner": "outputs/experiments/occlusion_localize_20261208/contact_qwen.py",
+      "project_use": "原样加载本地 Instruct 权重，提供案板、容器和食材框。本轮的方案共享同一组案板和容器框。",
+      "limitation": "未核实通用 Qwen 预训练是否收录过这些公开素材。"
+    }
+  },
+  "source_history": {
+    "BV1684y1r7HX": {
+      "camera": "fixed",
+      "existing_project_touchpoint": "此前案板遮挡测试抽过同源 20 帧。固定样本与过去记录的最小时间差为 3.48 秒。",
+      "references": [
+        "outputs/experiments/occlusion_phase0/blind_v2_manifest.json"
+      ]
+    },
+    "BV1j441157px": {
+      "camera": "fixed",
+      "existing_project_touchpoint": "此前案板遮挡测试抽过同源 20 帧，也用过同源的搬起和放回事件样本。本轮 F3475 在 139.0 秒，距离早期测试抽样的 138.54 秒约 0.46 秒。",
+      "references": [
+        "outputs/experiments/occlusion_phase0/blind_v2_manifest.json",
+        "outputs/experiments/occlusion_events_20261205/event_manifest.json"
+      ]
+    },
+    "BV1dHckzwEBA": {
+      "camera": "moving",
+      "existing_project_touchpoint": "辅助案板训练清单中有 3 张同源图，辅助食材训练回放清单中另有 3 张同源图，时点是 930、940、1000 秒。此外项目曾在其他时段抽取案板关键帧。",
+      "references": [
+        "outputs/experiments/board_tony_mix_v1/manifest.json",
+        "outputs/experiments/board_balanced_mix_v1/manifest.json",
+        "outputs/pov_operation_replay_v1/manifest.json",
+        "outputs/experiments/occlusion_anchor_20261206/keyframes_manifest.json"
+      ]
+    },
+    "BV12a41187Ja": {
+      "camera": "moving",
+      "existing_project_touchpoint": "辅助案板框和分割的训练清单均有同源帧，时点为 90、190、240 秒。",
+      "references": [
+        "outputs/experiments/board_multisource_bbox_v1/manifest.json",
+        "outputs/datasets/board_seg_v4/manifest.json",
+        "outputs/experiments/new_source_video_v3/frames_manifest.json"
+      ]
+    },
+    "BV1Mg411U7SV": {
+      "camera": "moving",
+      "existing_project_touchpoint": "此前案板评测从同源抽过 10 帧，另有同源帧用于辅助食材实验的评测和设计。本轮 F1440 按 30 FPS 是 48.0 秒，旧案板评测最近的抽样记录为 42.25 秒。",
+      "references": [
+        "outputs/experiments/blind_test_v1/frames_manifest.json",
+        "outputs/experiments/food_closeup_20261116/train_compare.py",
+        "outputs/experiments/food_closeup_20261116/报告.md"
+      ]
+    }
+  },
+  "interpretation": "可表述为冻结规则在上一轮接触试验未用过的视频源上的迁移复测。项目此前使用过这些素材，含辅助模型训练和已有评测，因此应把结果限定为已有项目素材的跨源迁移证据。"
+}

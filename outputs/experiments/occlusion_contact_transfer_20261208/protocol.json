@@ -1,0 +1,25 @@
+{
+  "purpose": "Cross-source transfer of the previously selected hybrid. Do not tune thresholds on these annotations.",
+  "prior_result": "../occlusion_auto_contact_20261208/hybrid_food_replay.json",
+  "excluded_contact_pilot_sources": [
+    "BV14W4y1T7LC",
+    "BV1UALG6XEPE",
+    "BV1hK411u73L",
+    "BV1wS4y1T78o",
+    "BV1nm4y1Z7qs"
+  ],
+  "annotation": "Select local real frames and label targets, visible board extent, and contact relation before running these models. Include a no-target control where identifiable. No exhaustive food labels.",
+  "camera_stratification": "Classify the shot around the anchor as fixed or moving using neighboring frames. Site and creator independence are not established.",
+  "qwen": "Reuse the 4B runner, prompt, parser and PIL thumbnail=512. Native RGB JPEG quality 96, subsampling 0.",
+  "foodseg": {
+    "image_size": 960,
+    "rect": true,
+    "cache_minimum_confidence": 0.01,
+    "baseline_confidence": 0.25,
+    "hybrid_confidence": 0.05
+  },
+  "hybrid": "Keep Qwen food boxes first. Add descending .05+ FoodSeg boxes if IoU < .50 with every retained box. Then discard only additions labeled uncertain by the previous spatial gate. Both arms share Qwen board/container boxes.",
+  "primary": "One-to-one matching at IoU >= .50. Count each direct food group or food in a container with a visible board once. Exact prior scoring for the two candidate types.",
+  "sensitivity": "Grouped ROI coverage criterion from previous experiment, plus all known relations separately. Unknown and no-target controls are outside the primary denominator.",
+  "extra_review": "Show every added box with a visible-ID context and crop. Review whether it is a food object, likely duplicates a Qwen proposal, and whether the predicted region is supported by video."
+}

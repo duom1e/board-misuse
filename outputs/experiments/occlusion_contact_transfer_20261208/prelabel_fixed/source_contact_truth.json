@@ -1,0 +1,334 @@
+{
+  "format": "board-misuse/source-contact-truth-pilot-v1",
+  "protocol": {
+    "unit": "A visually identified food group and same-frame board, or a marked control.",
+    "review": "Purposive manual review of original footage before viewing frozen model predictions.",
+    "frame_numbering": "Zero-based OpenCV decoded frame number.",
+    "coordinate_convention": "Approximate visible xyxy ROI in native decoded pixels, half-open right and bottom.",
+    "limitations": "Single visual review. Not exhaustive food-group annotation. Exact frames only. Fixed-view contexts in existing project sources. No site-specific misuse labels.",
+    "relations": {
+      "direct": "The selected food directly touches the cutting board.",
+      "container_over_board": "A visible container separates the selected food from the board below it.",
+      "container_beside_board": "A visible container holds the selected food next to the board.",
+      "container_board_out_of_view": "The target is clearly in a container. No annotatable board is in view.",
+      "unknown": "The visual evidence is insufficient to decide the selected group contact.",
+      "no_target": "No food group was selected on the marked control frame."
+    }
+  },
+  "sources": {
+    "BV1684y1r7HX": {
+      "source_id": "BV1684y1r7HX",
+      "source_url": "https://www.bilibili.com/video/BV1684y1r7HX/",
+      "project_relative_path": "待导入视频/沉浸式切菜 [BV1684y1r7HX].mp4",
+      "source_sha256": "7e509f53b72aa635591031ca84b8d31a4181b65b29920cf24ff7861df7511ede",
+      "camera_in_reviewed_interval": "fixed",
+      "camera_evidence": "0–260 秒中跨段对照台面花纹、碗脚位置及画面边缘。抽选帧为同一竖屏固定俯视视角，案板被操作者移走并放回。",
+      "fps": 30.0,
+      "native_wh": [
+        480,
+        852
+      ],
+      "candidate_frames_reviewed": [
+        240,
+        480,
+        600,
+        690,
+        810,
+        1050,
+        1350,
+        1650,
+        1890,
+        2160,
+        2400,
+        2670,
+        2760,
+        3000,
+        3210,
+        3420,
+        3750,
+        4200,
+        4650,
+        5100,
+        5550,
+        6000,
+        6450,
+        6900,
+        7350,
+        7800
+      ],
+      "evidence": "BV1684y1r7HX_discovery.jpg",
+      "additional_contact_sheets": [
+        "BV1684y1r7HX_late_discovery.jpg"
+      ]
+    },
+    "BV1j441157px": {
+      "source_id": "BV1j441157px",
+      "source_url": "https://www.bilibili.com/video/BV1j441157px/",
+      "project_relative_path": "待导入视频/【德叔助眠】听起来像是在雪峰上切菜的声音 [BV1j441157px].mp4",
+      "source_sha256": "9c554af6bb2b3478c5fa62e4682f2d20438b28ed24dfd5fae16a1c551dbec20d",
+      "camera_in_reviewed_interval": "fixed",
+      "camera_evidence": "第 7、100、139、256 秒及其附近取样中，视角和案板同一摆放位置的前缘五金扣投影保持稳定。约 150–179 秒移动的是案板，画面相对桌面无明显整体位移。",
+      "fps": 25.0,
+      "native_wh": [
+        852,
+        480
+      ],
+      "candidate_frames_reviewed": [
+        12,
+        50,
+        175,
+        250,
+        550,
+        700,
+        800,
+        900,
+        1125,
+        2500,
+        3125,
+        3238,
+        3250,
+        3325,
+        3375,
+        3425,
+        3475,
+        3500,
+        3512,
+        3550,
+        3600,
+        3750,
+        4000,
+        4200,
+        4425,
+        4475,
+        5750,
+        5850,
+        6150,
+        6275,
+        6400
+      ],
+      "evidence": "BV1j441157px_discovery.jpg",
+      "additional_contact_sheets": [
+        "BV1j441157px_late_discovery.jpg"
+      ]
+    }
+  },
+  "counts": {
+    "sources": 2,
+    "frames": 7,
+    "labels": 9,
+    "by_relation": {
+      "direct": 4,
+      "container_beside_board": 3,
+      "container_board_out_of_view": 1,
+      "no_target": 1
+    }
+  },
+  "labels": [
+    {
+      "label_id": "BV1684y1r7HX-f2400-t1",
+      "source_id": "BV1684y1r7HX",
+      "source_frame": 2400,
+      "seconds_from_frame_over_nominal_fps": 80.0,
+      "decoded_bgr_sha256": "4f03b71632385e7ddb062b6aa097a93e56ca2bb26f1c55dec429467cbbd60daf",
+      "camera_in_reviewed_interval": "fixed",
+      "target_food_group": "案板中左侧相邻的紫洋葱圈和切片",
+      "relation": "direct",
+      "visible_board_roi_xyxy": [
+        0,
+        218,
+        480,
+        594
+      ],
+      "target_food_roi_xyxy": [
+        67,
+        251,
+        273,
+        478
+      ],
+      "evidence": "BV1684y1r7HX_2400_reference.jpg",
+      "observation": "多数切片可见贴在木案板上。右手和刀刃遮住东北侧一小部分。"
+    },
+    {
+      "label_id": "BV1684y1r7HX-f2400-t2",
+      "source_id": "BV1684y1r7HX",
+      "source_frame": 2400,
+      "seconds_from_frame_over_nominal_fps": 80.0,
+      "decoded_bgr_sha256": "4f03b71632385e7ddb062b6aa097a93e56ca2bb26f1c55dec429467cbbd60daf",
+      "camera_in_reviewed_interval": "fixed",
+      "target_food_group": "画面下方白碗里粉色块状食材",
+      "relation": "container_beside_board",
+      "visible_board_roi_xyxy": [
+        0,
+        218,
+        480,
+        594
+      ],
+      "target_food_roi_xyxy": [
+        114,
+        620,
+        213,
+        726
+      ],
+      "evidence": "BV1684y1r7HX_2400_reference.jpg",
+      "observation": "白碗与木板下缘相邻。粉色食材边缘均在碗内，后段可见取出切片再装回，板上洋葱另记。"
+    },
+    {
+      "label_id": "BV1684y1r7HX-f3210-t1",
+      "source_id": "BV1684y1r7HX",
+      "source_frame": 3210,
+      "seconds_from_frame_over_nominal_fps": 107.0,
+      "decoded_bgr_sha256": "919ebaa24d013dacd68fb78a64828ac23d8b18bdef1f55912ced27c5ebe45e38",
+      "camera_in_reviewed_interval": "fixed",
+      "target_food_group": "画面下方白碗里粉色块状食材",
+      "relation": "container_board_out_of_view",
+      "visible_board_roi_xyxy": null,
+      "target_food_roi_xyxy": [
+        114,
+        620,
+        213,
+        726
+      ],
+      "evidence": "BV1684y1r7HX_3210_reference.jpg",
+      "observation": "相同位置可见带纹台面和刀，木案板已移离画面。食材仍在白碗中。"
+    },
+    {
+      "label_id": "BV1684y1r7HX-f7800-t1",
+      "source_id": "BV1684y1r7HX",
+      "source_frame": 7800,
+      "seconds_from_frame_over_nominal_fps": 260.0,
+      "decoded_bgr_sha256": "6d5fc59a792d27efd34dbd3eec2ec3abd83eb287129e869e8edca79d26f12bd6",
+      "camera_in_reviewed_interval": "fixed",
+      "target_food_group": "画面下方白碗中堆叠的粉色食材切片",
+      "relation": "container_beside_board",
+      "visible_board_roi_xyxy": [
+        0,
+        166,
+        480,
+        552
+      ],
+      "target_food_roi_xyxy": [
+        70,
+        637,
+        228,
+        793
+      ],
+      "evidence": "BV1684y1r7HX_7800_reference.jpg",
+      "observation": "碗完整位于木板下缘之外，垫在带纹台面上。碗里粉色食材与案板表面分离。"
+    },
+    {
+      "label_id": "BV1j441157px-f175-t1",
+      "source_id": "BV1j441157px",
+      "source_frame": 175,
+      "seconds_from_frame_over_nominal_fps": 7.0,
+      "decoded_bgr_sha256": "d82554bd109573ad88e6c67e4b791257c008f0844fd56007786f4f656a70ca99",
+      "camera_in_reviewed_interval": "fixed",
+      "target_food_group": "未定义",
+      "relation": "no_target",
+      "visible_board_roi_xyxy": [
+        85,
+        95,
+        783,
+        418
+      ],
+      "target_food_roi_xyxy": null,
+      "evidence": "BV1j441157px_175_reference.jpg",
+      "observation": "空板对照。能看到手、带蓝色反光的刀刃及案板，画面没有可见的食材。"
+    },
+    {
+      "label_id": "BV1j441157px-f2500-t1",
+      "source_id": "BV1j441157px",
+      "source_frame": 2500,
+      "seconds_from_frame_over_nominal_fps": 100.0,
+      "decoded_bgr_sha256": "2e091cb77e44ab85f8690bd82b10a0f978be36dd57a623b6e1abfcf1b56222c8",
+      "camera_in_reviewed_interval": "fixed",
+      "target_food_group": "案板中央相邻的一堆已切红椒圈片",
+      "relation": "direct",
+      "visible_board_roi_xyxy": [
+        87,
+        95,
+        784,
+        418
+      ],
+      "target_food_roi_xyxy": [
+        306,
+        141,
+        594,
+        352
+      ],
+      "evidence": "BV1j441157px_2500_reference.jpg",
+      "observation": "红椒圈片直接铺在木板上。右上手指夹持的独立椒块及离散椒籽没有纳入参考框。"
+    },
+    {
+      "label_id": "BV1j441157px-f3475-t1",
+      "source_id": "BV1j441157px",
+      "source_frame": 3475,
+      "seconds_from_frame_over_nominal_fps": 139.0,
+      "decoded_bgr_sha256": "b3a8308d85477f94e7b6cfb747dec95e488f005471a88e24ad1b161bdf95d7a3",
+      "camera_in_reviewed_interval": "fixed",
+      "target_food_group": "左上蓝扣透明盒里可见的红椒切片",
+      "relation": "container_beside_board",
+      "visible_board_roi_xyxy": [
+        84,
+        95,
+        783,
+        418
+      ],
+      "target_food_roi_xyxy": [
+        0,
+        51,
+        58,
+        136
+      ],
+      "evidence": "BV1j441157px_3475_reference.jpg",
+      "observation": "透明盒放在板左侧的深色台面，和木板之间有清楚间隙。参考框只覆盖盒口处可辨认的红椒，手与蓝色扣件单独排除。"
+    },
+    {
+      "label_id": "BV1j441157px-f3475-t2",
+      "source_id": "BV1j441157px",
+      "source_frame": 3475,
+      "seconds_from_frame_over_nominal_fps": 139.0,
+      "decoded_bgr_sha256": "b3a8308d85477f94e7b6cfb747dec95e488f005471a88e24ad1b161bdf95d7a3",
+      "camera_in_reviewed_interval": "fixed",
+      "target_food_group": "案板左下的一个独立圆形红椒切片",
+      "relation": "direct",
+      "visible_board_roi_xyxy": [
+        84,
+        95,
+        783,
+        418
+      ],
+      "target_food_roi_xyxy": [
+        352,
+        302,
+        409,
+        353
+      ],
+      "evidence": "BV1j441157px_3475_reference.jpg",
+      "observation": "小红椒留在木板上，远离左上蓝扣盒。右上另一片及零散椒籽没有标作这个目标。"
+    },
+    {
+      "label_id": "BV1j441157px-f6400-t1",
+      "source_id": "BV1j441157px",
+      "source_frame": 6400,
+      "seconds_from_frame_over_nominal_fps": 256.0,
+      "decoded_bgr_sha256": "7ab8bcdc11cd201078d327ed7bb1c7ba5b238972d4475cd8053ecd94356c8123",
+      "camera_in_reviewed_interval": "fixed",
+      "target_food_group": "案板右侧正在切的整把叶菜",
+      "relation": "direct",
+      "visible_board_roi_xyxy": [
+        83,
+        100,
+        784,
+        426
+      ],
+      "target_food_roi_xyxy": [
+        214,
+        0,
+        775,
+        381
+      ],
+      "evidence": "BV1j441157px_6400_reference.jpg",
+      "observation": "刀尖越过菜梗抵到板面，菜梗搁在板面上。手挡住部分菜梗，部分叶从板上方伸出，左侧刚切除的小块不计入。"
+    }
+  ]
+}

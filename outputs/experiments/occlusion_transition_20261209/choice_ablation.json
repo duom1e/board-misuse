@@ -1,0 +1,314 @@
+{
+  "scope": "Posthoc same-sample format ablation on matched automatic boxes without a cue.",
+  "prompt": "For the food marked by the magenta rectangle in the last image, choose the visible current support. Previous images are context for the same food only. Current frame decides. A: held by a hand or utensil with a visible gap from the cutting board and any container. B: visibly supported directly by a cutting board. C: visibly supported by a bowl, plate or tray. D: support is unclear, hidden or ambiguous. A hand touching the food does not prove it is suspended. Output only one uppercase letter A, B, C, or D.\nAnswer:",
+  "option_token_ids": {
+    "A": [
+      32,
+      362
+    ],
+    "B": [
+      33,
+      425
+    ],
+    "C": [
+      34,
+      356
+    ],
+    "D": [
+      35,
+      422
+    ]
+  },
+  "script_sha256": "b37b2c3276dca6d01e53e3389220dae68dd28aad167275ac1474e5635905578a",
+  "stage": "complete",
+  "source_inference_sha256": {
+    "fixed": "be2b313d86c1d1a15f6b61a0ebdd39cff5fb2d2ba02ad96e789b5f7d05feb4d0",
+    "moving": "e45f4391e1d42839b777341708a56a1fa935ae1aa880bd2521b5a990bb4f3e73"
+  },
+  "rows": [
+    {
+      "camera": "fixed",
+      "episode": "fixed_red_pepper_to_box",
+      "frame": 3290,
+      "arm": "semantic_current",
+      "truth": "board",
+      "choice": "board",
+      "raw_scores": {
+        "A": 37.75,
+        "B": 54.75,
+        "C": 35.25,
+        "D": 34.25
+      },
+      "elapsed_s": 1.658
+    },
+    {
+      "camera": "fixed",
+      "episode": "fixed_red_pepper_to_box",
+      "frame": 3290,
+      "arm": "semantic_history",
+      "truth": "board",
+      "choice": "board",
+      "raw_scores": {
+        "A": 33.75,
+        "B": 45.25,
+        "C": 30.75,
+        "D": 31.375
+      },
+      "elapsed_s": 0.303
+    },
+    {
+      "camera": "fixed",
+      "episode": "fixed_red_pepper_to_box",
+      "frame": 3372,
+      "arm": "semantic_current",
+      "truth": "held",
+      "choice": "held",
+      "raw_scores": {
+        "A": 49.75,
+        "B": 34.25,
+        "C": 31.25,
+        "D": 31.375
+      },
+      "elapsed_s": 0.155
+    },
+    {
+      "camera": "fixed",
+      "episode": "fixed_red_pepper_to_box",
+      "frame": 3372,
+      "arm": "semantic_history",
+      "truth": "held",
+      "choice": "held",
+      "raw_scores": {
+        "A": 40.0,
+        "B": 35.75,
+        "C": 26.5,
+        "D": 28.375
+      },
+      "elapsed_s": 0.457
+    },
+    {
+      "camera": "fixed",
+      "episode": "fixed_red_pepper_to_box",
+      "frame": 3375,
+      "arm": "semantic_current",
+      "truth": "held",
+      "choice": "held",
+      "raw_scores": {
+        "A": 50.75,
+        "B": 33.5,
+        "C": 31.5,
+        "D": 31.625
+      },
+      "elapsed_s": 0.155
+    },
+    {
+      "camera": "fixed",
+      "episode": "fixed_red_pepper_to_box",
+      "frame": 3375,
+      "arm": "semantic_history",
+      "truth": "held",
+      "choice": "held",
+      "raw_scores": {
+        "A": 42.0,
+        "B": 31.75,
+        "C": 27.5,
+        "D": 29.5
+      },
+      "elapsed_s": 0.319
+    },
+    {
+      "camera": "fixed",
+      "episode": "fixed_red_pepper_to_box",
+      "frame": 3415,
+      "arm": "semantic_current",
+      "truth": "container",
+      "choice": "container",
+      "raw_scores": {
+        "A": 35.25,
+        "B": 29.125,
+        "C": 37.25,
+        "D": 34.0
+      },
+      "elapsed_s": 0.169
+    },
+    {
+      "camera": "fixed",
+      "episode": "fixed_red_pepper_to_box",
+      "frame": 3415,
+      "arm": "semantic_history",
+      "truth": "container",
+      "choice": "container",
+      "raw_scores": {
+        "A": 32.25,
+        "B": 27.5,
+        "C": 35.25,
+        "D": 31.625
+      },
+      "elapsed_s": 0.394
+    },
+    {
+      "camera": "fixed",
+      "episode": "fixed_pink_slices_to_bowl",
+      "frame": 5715,
+      "arm": "semantic_current",
+      "truth": "board",
+      "choice": "board",
+      "raw_scores": {
+        "A": 37.0,
+        "B": 50.0,
+        "C": 33.5,
+        "D": 32.75
+      },
+      "elapsed_s": 0.151
+    },
+    {
+      "camera": "fixed",
+      "episode": "fixed_pink_slices_to_bowl",
+      "frame": 5715,
+      "arm": "semantic_history",
+      "truth": "board",
+      "choice": "board",
+      "raw_scores": {
+        "A": 33.5,
+        "B": 45.0,
+        "C": 31.375,
+        "D": 31.5
+      },
+      "elapsed_s": 0.3
+    },
+    {
+      "camera": "fixed",
+      "episode": "fixed_pink_slices_to_bowl",
+      "frame": 5862,
+      "arm": "semantic_current",
+      "truth": "container",
+      "choice": "container",
+      "raw_scores": {
+        "A": 35.75,
+        "B": 34.25,
+        "C": 48.75,
+        "D": 30.875
+      },
+      "elapsed_s": 0.164
+    },
+    {
+      "camera": "fixed",
+      "episode": "fixed_pink_slices_to_bowl",
+      "frame": 5862,
+      "arm": "semantic_history",
+      "truth": "container",
+      "choice": "container",
+      "raw_scores": {
+        "A": 33.25,
+        "B": 31.0,
+        "C": 42.75,
+        "D": 28.375
+      },
+      "elapsed_s": 0.339
+    },
+    {
+      "camera": "moving",
+      "episode": "moving_brown_cube",
+      "frame": 16613,
+      "arm": "semantic_current",
+      "truth": "board",
+      "choice": "board",
+      "raw_scores": {
+        "A": 37.75,
+        "B": 42.5,
+        "C": 30.625,
+        "D": 28.375
+      },
+      "elapsed_s": 0.155
+    },
+    {
+      "camera": "moving",
+      "episode": "moving_brown_cube",
+      "frame": 16613,
+      "arm": "semantic_history",
+      "truth": "board",
+      "choice": "board",
+      "raw_scores": {
+        "A": 34.0,
+        "B": 38.75,
+        "C": 28.5,
+        "D": 25.75
+      },
+      "elapsed_s": 0.304
+    },
+    {
+      "camera": "moving",
+      "episode": "moving_brown_cube",
+      "frame": 17240,
+      "arm": "semantic_current",
+      "truth": "board",
+      "choice": "board",
+      "raw_scores": {
+        "A": 39.25,
+        "B": 47.25,
+        "C": 31.25,
+        "D": 30.5
+      },
+      "elapsed_s": 0.171
+    },
+    {
+      "camera": "moving",
+      "episode": "moving_brown_cube",
+      "frame": 17240,
+      "arm": "semantic_history",
+      "truth": "board",
+      "choice": "board",
+      "raw_scores": {
+        "A": 36.0,
+        "B": 44.0,
+        "C": 28.75,
+        "D": 28.25
+      },
+      "elapsed_s": 0.333
+    }
+  ],
+  "known_summary": {
+    "semantic_current": {
+      "n": 8,
+      "correct": 8,
+      "confusions": [
+        {
+          "truth": "board",
+          "choice": "board",
+          "n": 4
+        },
+        {
+          "truth": "container",
+          "choice": "container",
+          "n": 2
+        },
+        {
+          "truth": "held",
+          "choice": "held",
+          "n": 2
+        }
+      ]
+    },
+    "semantic_history": {
+      "n": 8,
+      "correct": 8,
+      "confusions": [
+        {
+          "truth": "board",
+          "choice": "board",
+          "n": 4
+        },
+        {
+          "truth": "container",
+          "choice": "container",
+          "n": 2
+        },
+        {
+          "truth": "held",
+          "choice": "held",
+          "n": 2
+        }
+      ]
+    }
+  }
+}

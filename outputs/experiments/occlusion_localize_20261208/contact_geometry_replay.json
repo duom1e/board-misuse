@@ -1,0 +1,1671 @@
+{
+  "inputs": {
+    "source_contact_truth.json": "2a5274b0ac308e9f70250f51025f475a5f78dce7e2abf59350857f8259060a7f",
+    "contact_qwen_manifest.json": "4b819141362f133fb6b2e06162fefad6d59bfdf4fd8a593e278749fb67276dc2",
+    "contact_qwen_predictions.json": "1fde800f2f355ed66f1bcb16118401bfda17cd316c7fc2552bf67907c7f230dc",
+    "food_region_gate.py": "34e4cd8e9f8aaeef2b5b35e1d793265504bc4c5a42159a78aaca529f29a00dd4"
+  },
+  "scope": "Manual target food boxes in all arms. Qwen full prompt predicts region boxes on source frames. The existing gate provides geometry-only candidates. No food detector scoring, positive physical contact automation or board-usage verification.",
+  "stats": {
+    "manual_board_only": {
+      "same_frame_scorable": {
+        "n": 14,
+        "outcomes": {
+          "true_board_candidate": 6,
+          "false_board_candidate": 5,
+          "abstained_negative": 3
+        }
+      },
+      "direct": {
+        "n": 6,
+        "outcomes": {
+          "true_board_candidate": 6
+        }
+      },
+      "container_over_board": {
+        "n": 5,
+        "outcomes": {
+          "false_board_candidate": 5
+        }
+      },
+      "container_beside_board": {
+        "n": 3,
+        "outcomes": {
+          "abstained_negative": 3
+        }
+      },
+      "container_board_out_of_view": {
+        "n": 2,
+        "outcomes": {
+          "abstained_negative": 2
+        }
+      },
+      "unknown": {
+        "n": 3,
+        "outcomes": {
+          "unverified_board_candidate": 3
+        }
+      }
+    },
+    "manual_board_qwen_container": {
+      "same_frame_scorable": {
+        "n": 14,
+        "outcomes": {
+          "true_board_candidate": 6,
+          "container_candidate": 7,
+          "false_board_candidate": 1
+        }
+      },
+      "direct": {
+        "n": 6,
+        "outcomes": {
+          "true_board_candidate": 6
+        }
+      },
+      "container_over_board": {
+        "n": 5,
+        "outcomes": {
+          "container_candidate": 4,
+          "false_board_candidate": 1
+        }
+      },
+      "container_beside_board": {
+        "n": 3,
+        "outcomes": {
+          "container_candidate": 3
+        }
+      },
+      "container_board_out_of_view": {
+        "n": 2,
+        "outcomes": {
+          "container_candidate": 2
+        }
+      },
+      "unknown": {
+        "n": 3,
+        "outcomes": {
+          "unverified_board_candidate": 2,
+          "unverified_container_candidate": 1
+        }
+      }
+    },
+    "qwen_board_only": {
+      "same_frame_scorable": {
+        "n": 14,
+        "outcomes": {
+          "abstained_direct": 1,
+          "true_board_candidate": 5,
+          "abstained_negative": 8
+        }
+      },
+      "direct": {
+        "n": 6,
+        "outcomes": {
+          "abstained_direct": 1,
+          "true_board_candidate": 5
+        }
+      },
+      "container_over_board": {
+        "n": 5,
+        "outcomes": {
+          "abstained_negative": 5
+        }
+      },
+      "container_beside_board": {
+        "n": 3,
+        "outcomes": {
+          "abstained_negative": 3
+        }
+      },
+      "container_board_out_of_view": {
+        "n": 2,
+        "outcomes": {
+          "abstained_negative": 2
+        }
+      },
+      "unknown": {
+        "n": 3,
+        "outcomes": {
+          "unverified_board_candidate": 2,
+          "unverified_uncertain": 1
+        }
+      }
+    },
+    "qwen_board_qwen_container": {
+      "same_frame_scorable": {
+        "n": 14,
+        "outcomes": {
+          "abstained_direct": 1,
+          "true_board_candidate": 5,
+          "container_candidate": 7,
+          "abstained_negative": 1
+        }
+      },
+      "direct": {
+        "n": 6,
+        "outcomes": {
+          "abstained_direct": 1,
+          "true_board_candidate": 5
+        }
+      },
+      "container_over_board": {
+        "n": 5,
+        "outcomes": {
+          "container_candidate": 4,
+          "abstained_negative": 1
+        }
+      },
+      "container_beside_board": {
+        "n": 3,
+        "outcomes": {
+          "container_candidate": 3
+        }
+      },
+      "container_board_out_of_view": {
+        "n": 2,
+        "outcomes": {
+          "container_candidate": 2
+        }
+      },
+      "unknown": {
+        "n": 3,
+        "outcomes": {
+          "unverified_board_candidate": 2,
+          "unverified_container_candidate": 1
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "label_id": "BV14W4y1T7LC-f1200-t1",
+      "source_id": "BV14W4y1T7LC",
+      "frame": 1200,
+      "relation": "direct",
+      "qwen_parse_ok": true,
+      "model_board_boxes": [
+        [
+          409.6,
+          308.16,
+          738.56,
+          576.0
+        ]
+      ],
+      "model_container_boxes": [
+        [
+          0.0,
+          279.36,
+          368.64,
+          627.84
+        ],
+        [
+          226.56,
+          72.0,
+          444.16,
+          200.16
+        ],
+        [
+          153.6,
+          113.76,
+          368.64,
+          236.16
+        ],
+        [
+          640.0,
+          113.76,
+          738.56,
+          200.16
+        ],
+        [
+          640.0,
+          72.0,
+          738.56,
+          113.76
+        ],
+        [
+          640.0,
+          200.16,
+          738.56,
+          236.16
+        ]
+      ],
+      "results": {
+        "manual_board_only": {
+          "location": "board_candidate",
+          "container_fraction": 0,
+          "board_fraction": 0.8652482269503546,
+          "location_reason": "mostly_inside_board_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        },
+        "manual_board_qwen_container": {
+          "location": "board_candidate",
+          "container_fraction": 0.0,
+          "board_fraction": 0.8652482269503546,
+          "location_reason": "mostly_inside_board_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        },
+        "qwen_board_only": {
+          "location": "uncertain",
+          "container_fraction": 0,
+          "board_fraction": 0.713554502369668,
+          "location_reason": "insufficient_board_box_coverage",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        },
+        "qwen_board_qwen_container": {
+          "location": "uncertain",
+          "container_fraction": 0.0,
+          "board_fraction": 0.713554502369668,
+          "location_reason": "insufficient_board_box_coverage",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        }
+      }
+    },
+    {
+      "label_id": "BV14W4y1T7LC-f1440-t1",
+      "source_id": "BV14W4y1T7LC",
+      "frame": 1440,
+      "relation": "direct",
+      "qwen_parse_ok": true,
+      "model_board_boxes": [
+        [
+          396.8,
+          288.0,
+          768.0,
+          504.0
+        ]
+      ],
+      "model_container_boxes": [
+        [
+          12.8,
+          302.4,
+          409.6,
+          612.0
+        ],
+        [
+          128.0,
+          108.0,
+          256.0,
+          180.0
+        ],
+        [
+          243.2,
+          72.0,
+          473.6,
+          216.0
+        ],
+        [
+          640.0,
+          108.0,
+          729.6,
+          216.0
+        ]
+      ],
+      "results": {
+        "manual_board_only": {
+          "location": "board_candidate",
+          "container_fraction": 0,
+          "board_fraction": 1.0,
+          "location_reason": "mostly_inside_board_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        },
+        "manual_board_qwen_container": {
+          "location": "board_candidate",
+          "container_fraction": 0.0,
+          "board_fraction": 1.0,
+          "location_reason": "mostly_inside_board_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        },
+        "qwen_board_only": {
+          "location": "board_candidate",
+          "container_fraction": 0,
+          "board_fraction": 1.0,
+          "location_reason": "mostly_inside_board_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        },
+        "qwen_board_qwen_container": {
+          "location": "board_candidate",
+          "container_fraction": 0.0,
+          "board_fraction": 1.0,
+          "location_reason": "mostly_inside_board_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        }
+      }
+    },
+    {
+      "label_id": "BV14W4y1T7LC-f1680-t1",
+      "source_id": "BV14W4y1T7LC",
+      "frame": 1680,
+      "relation": "container_over_board",
+      "qwen_parse_ok": true,
+      "model_board_boxes": [],
+      "model_container_boxes": [
+        [
+          0.0,
+          286.56,
+          1280.0,
+          720.0
+        ],
+        [
+          537.6,
+          288.0,
+          870.4,
+          446.4
+        ],
+        [
+          128.0,
+          108.0,
+          256.0,
+          144.0
+        ],
+        [
+          128.0,
+          144.0,
+          256.0,
+          180.0
+        ],
+        [
+          128.0,
+          180.0,
+          256.0,
+          216.0
+        ],
+        [
+          128.0,
+          216.0,
+          256.0,
+          252.0
+        ]
+      ],
+      "results": {
+        "manual_board_only": {
+          "location": "board_candidate",
+          "container_fraction": 0,
+          "board_fraction": 0.9473684210526315,
+          "location_reason": "mostly_inside_board_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        },
+        "manual_board_qwen_container": {
+          "location": "container_candidate",
+          "container_fraction": 0.9732330827067669,
+          "board_fraction": 0.9473684210526315,
+          "location_reason": "mostly_inside_container_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        },
+        "qwen_board_only": {
+          "location": "uncertain",
+          "container_fraction": 0,
+          "board_fraction": 0,
+          "location_reason": "insufficient_board_box_coverage",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        },
+        "qwen_board_qwen_container": {
+          "location": "container_candidate",
+          "container_fraction": 0.9732330827067669,
+          "board_fraction": 0,
+          "location_reason": "mostly_inside_container_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        }
+      }
+    },
+    {
+      "label_id": "BV14W4y1T7LC-f1740-t1",
+      "source_id": "BV14W4y1T7LC",
+      "frame": 1740,
+      "relation": "container_over_board",
+      "qwen_parse_ok": true,
+      "model_board_boxes": [
+        [
+          431.36,
+          329.76,
+          793.6,
+          504.0
+        ]
+      ],
+      "model_container_boxes": [
+        [
+          0.0,
+          288.0,
+          409.6,
+          612.0
+        ],
+        [
+          128.0,
+          108.0,
+          256.0,
+          144.0
+        ],
+        [
+          128.0,
+          144.0,
+          256.0,
+          180.0
+        ],
+        [
+          128.0,
+          180.0,
+          256.0,
+          216.0
+        ],
+        [
+          128.0,
+          216.0,
+          256.0,
+          252.0
+        ],
+        [
+          128.0,
+          252.0,
+          256.0,
+          288.0
+        ]
+      ],
+      "results": {
+        "manual_board_only": {
+          "location": "board_candidate",
+          "container_fraction": 0,
+          "board_fraction": 0.9618320610687023,
+          "location_reason": "mostly_inside_board_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        },
+        "manual_board_qwen_container": {
+          "location": "board_candidate",
+          "container_fraction": 0.0,
+          "board_fraction": 0.9618320610687023,
+          "location_reason": "mostly_inside_board_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        },
+        "qwen_board_only": {
+          "location": "uncertain",
+          "container_fraction": 0,
+          "board_fraction": 0.658320610687023,
+          "location_reason": "insufficient_board_box_coverage",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        },
+        "qwen_board_qwen_container": {
+          "location": "uncertain",
+          "container_fraction": 0.0,
+          "board_fraction": 0.658320610687023,
+          "location_reason": "insufficient_board_box_coverage",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        }
+      }
+    },
+    {
+      "label_id": "BV1UALG6XEPE-f3720-t1",
+      "source_id": "BV1UALG6XEPE",
+      "frame": 3720,
+      "relation": "direct",
+      "qwen_parse_ok": true,
+      "model_board_boxes": [
+        [
+          108.204,
+          120.0,
+          491.604,
+          408.0
+        ]
+      ],
+      "model_container_boxes": [
+        [
+          0.0,
+          85.44,
+          170.4,
+          336.0
+        ],
+        [
+          628.776,
+          61.44,
+          713.976,
+          120.0
+        ],
+        [
+          713.976,
+          61.44,
+          799.176,
+          120.0
+        ],
+        [
+          799.176,
+          61.44,
+          852.0,
+          120.0
+        ]
+      ],
+      "results": {
+        "manual_board_only": {
+          "location": "board_candidate",
+          "container_fraction": 0,
+          "board_fraction": 1.0,
+          "location_reason": "mostly_inside_board_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        },
+        "manual_board_qwen_container": {
+          "location": "board_candidate",
+          "container_fraction": 0.18275862068965518,
+          "board_fraction": 1.0,
+          "location_reason": "mostly_inside_board_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        },
+        "qwen_board_only": {
+          "location": "board_candidate",
+          "container_fraction": 0,
+          "board_fraction": 1.0,
+          "location_reason": "mostly_inside_board_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        },
+        "qwen_board_qwen_container": {
+          "location": "board_candidate",
+          "container_fraction": 0.18275862068965518,
+          "board_fraction": 1.0,
+          "location_reason": "mostly_inside_board_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        }
+      }
+    },
+    {
+      "label_id": "BV1UALG6XEPE-f3720-t2",
+      "source_id": "BV1UALG6XEPE",
+      "frame": 3720,
+      "relation": "container_beside_board",
+      "qwen_parse_ok": true,
+      "model_board_boxes": [
+        [
+          108.204,
+          120.0,
+          491.604,
+          408.0
+        ]
+      ],
+      "model_container_boxes": [
+        [
+          0.0,
+          85.44,
+          170.4,
+          336.0
+        ],
+        [
+          628.776,
+          61.44,
+          713.976,
+          120.0
+        ],
+        [
+          713.976,
+          61.44,
+          799.176,
+          120.0
+        ],
+        [
+          799.176,
+          61.44,
+          852.0,
+          120.0
+        ]
+      ],
+      "results": {
+        "manual_board_only": {
+          "location": "uncertain",
+          "container_fraction": 0,
+          "board_fraction": 0.2912621359223301,
+          "location_reason": "insufficient_board_box_coverage",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        },
+        "manual_board_qwen_container": {
+          "location": "container_candidate",
+          "container_fraction": 0.9719626168224299,
+          "board_fraction": 0.2912621359223301,
+          "location_reason": "mostly_inside_container_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        },
+        "qwen_board_only": {
+          "location": "uncertain",
+          "container_fraction": 0,
+          "board_fraction": 0.0,
+          "location_reason": "insufficient_board_box_coverage",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        },
+        "qwen_board_qwen_container": {
+          "location": "container_candidate",
+          "container_fraction": 0.9719626168224299,
+          "board_fraction": 0.0,
+          "location_reason": "mostly_inside_container_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        }
+      }
+    },
+    {
+      "label_id": "BV1UALG6XEPE-f3840-t1",
+      "source_id": "BV1UALG6XEPE",
+      "frame": 3840,
+      "relation": "unknown",
+      "qwen_parse_ok": true,
+      "model_board_boxes": [
+        [
+          255.6,
+          75.84,
+          596.4,
+          432.0
+        ]
+      ],
+      "model_container_boxes": [
+        [
+          0.0,
+          75.84,
+          253.044,
+          336.0
+        ],
+        [
+          553.8,
+          96.0,
+          850.296,
+          336.0
+        ],
+        [
+          253.044,
+          75.84,
+          340.8,
+          144.0
+        ],
+        [
+          340.8,
+          75.84,
+          426.0,
+          144.0
+        ],
+        [
+          426.0,
+          75.84,
+          511.2,
+          144.0
+        ]
+      ],
+      "results": {
+        "manual_board_only": {
+          "location": "board_candidate",
+          "container_fraction": 0,
+          "board_fraction": 1.0,
+          "location_reason": "mostly_inside_board_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        },
+        "manual_board_qwen_container": {
+          "location": "board_candidate",
+          "container_fraction": 0.0,
+          "board_fraction": 1.0,
+          "location_reason": "mostly_inside_board_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        },
+        "qwen_board_only": {
+          "location": "board_candidate",
+          "container_fraction": 0,
+          "board_fraction": 1.0,
+          "location_reason": "mostly_inside_board_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        },
+        "qwen_board_qwen_container": {
+          "location": "board_candidate",
+          "container_fraction": 0.0,
+          "board_fraction": 1.0,
+          "location_reason": "mostly_inside_board_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        }
+      }
+    },
+    {
+      "label_id": "BV1UALG6XEPE-f3960-t1",
+      "source_id": "BV1UALG6XEPE",
+      "frame": 3960,
+      "relation": "direct",
+      "qwen_parse_ok": true,
+      "model_board_boxes": [
+        [
+          255.6,
+          56.16,
+          596.4,
+          384.0
+        ]
+      ],
+      "model_container_boxes": [
+        [
+          204.48,
+          0.0,
+          340.8,
+          87.84
+        ],
+        [
+          85.2,
+          0.0,
+          204.48,
+          87.84
+        ],
+        [
+          536.76,
+          57.6,
+          850.296,
+          321.6
+        ],
+        [
+          0.0,
+          48.0,
+          255.6,
+          321.6
+        ]
+      ],
+      "results": {
+        "manual_board_only": {
+          "location": "board_candidate",
+          "container_fraction": 0,
+          "board_fraction": 1.0,
+          "location_reason": "mostly_inside_board_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        },
+        "manual_board_qwen_container": {
+          "location": "board_candidate",
+          "container_fraction": 0.006321120689655199,
+          "board_fraction": 1.0,
+          "location_reason": "mostly_inside_board_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        },
+        "qwen_board_only": {
+          "location": "board_candidate",
+          "container_fraction": 0,
+          "board_fraction": 1.0,
+          "location_reason": "mostly_inside_board_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        },
+        "qwen_board_qwen_container": {
+          "location": "board_candidate",
+          "container_fraction": 0.006321120689655199,
+          "board_fraction": 1.0,
+          "location_reason": "mostly_inside_board_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        }
+      }
+    },
+    {
+      "label_id": "BV1UALG6XEPE-f3960-t2",
+      "source_id": "BV1UALG6XEPE",
+      "frame": 3960,
+      "relation": "container_beside_board",
+      "qwen_parse_ok": true,
+      "model_board_boxes": [
+        [
+          255.6,
+          56.16,
+          596.4,
+          384.0
+        ]
+      ],
+      "model_container_boxes": [
+        [
+          204.48,
+          0.0,
+          340.8,
+          87.84
+        ],
+        [
+          85.2,
+          0.0,
+          204.48,
+          87.84
+        ],
+        [
+          536.76,
+          57.6,
+          850.296,
+          321.6
+        ],
+        [
+          0.0,
+          48.0,
+          255.6,
+          321.6
+        ]
+      ],
+      "results": {
+        "manual_board_only": {
+          "location": "uncertain",
+          "container_fraction": 0,
+          "board_fraction": 0.14979757085020243,
+          "location_reason": "insufficient_board_box_coverage",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        },
+        "manual_board_qwen_container": {
+          "location": "container_candidate",
+          "container_fraction": 1.0,
+          "board_fraction": 0.14979757085020243,
+          "location_reason": "mostly_inside_container_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        },
+        "qwen_board_only": {
+          "location": "uncertain",
+          "container_fraction": 0,
+          "board_fraction": 0.0,
+          "location_reason": "insufficient_board_box_coverage",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        },
+        "qwen_board_qwen_container": {
+          "location": "container_candidate",
+          "container_fraction": 1.0,
+          "board_fraction": 0.0,
+          "location_reason": "mostly_inside_container_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        }
+      }
+    },
+    {
+      "label_id": "BV1UALG6XEPE-f4080-t1",
+      "source_id": "BV1UALG6XEPE",
+      "frame": 4080,
+      "relation": "unknown",
+      "qwen_parse_ok": true,
+      "model_board_boxes": [
+        [
+          236.004,
+          80.64,
+          662.004,
+          374.88
+        ]
+      ],
+      "model_container_boxes": [
+        [
+          0.0,
+          85.44,
+          236.004,
+          398.88
+        ],
+        [
+          576.804,
+          74.88,
+          850.296,
+          339.84
+        ],
+        [
+          193.404,
+          4.8,
+          346.764,
+          123.84
+        ],
+        [
+          372.324,
+          4.8,
+          491.604,
+          66.24
+        ],
+        [
+          730.164,
+          51.84,
+          815.364,
+          114.24
+        ]
+      ],
+      "results": {
+        "manual_board_only": {
+          "location": "board_candidate",
+          "container_fraction": 0,
+          "board_fraction": 1.0,
+          "location_reason": "mostly_inside_board_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        },
+        "manual_board_qwen_container": {
+          "location": "board_candidate",
+          "container_fraction": 0.0,
+          "board_fraction": 1.0,
+          "location_reason": "mostly_inside_board_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        },
+        "qwen_board_only": {
+          "location": "board_candidate",
+          "container_fraction": 0,
+          "board_fraction": 1.0,
+          "location_reason": "mostly_inside_board_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        },
+        "qwen_board_qwen_container": {
+          "location": "board_candidate",
+          "container_fraction": 0.0,
+          "board_fraction": 1.0,
+          "location_reason": "mostly_inside_board_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        }
+      }
+    },
+    {
+      "label_id": "BV1hK411u73L-f10176-t1",
+      "source_id": "BV1hK411u73L",
+      "frame": 10176,
+      "relation": "container_over_board",
+      "qwen_parse_ok": true,
+      "model_board_boxes": [],
+      "model_container_boxes": [
+        [
+          268.38,
+          0.0,
+          1095.246,
+          576.0
+        ]
+      ],
+      "results": {
+        "manual_board_only": {
+          "location": "board_candidate",
+          "container_fraction": 0,
+          "board_fraction": 1.0,
+          "location_reason": "mostly_inside_board_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        },
+        "manual_board_qwen_container": {
+          "location": "container_candidate",
+          "container_fraction": 1.0,
+          "board_fraction": 1.0,
+          "location_reason": "mostly_inside_container_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        },
+        "qwen_board_only": {
+          "location": "uncertain",
+          "container_fraction": 0,
+          "board_fraction": 0,
+          "location_reason": "insufficient_board_box_coverage",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        },
+        "qwen_board_qwen_container": {
+          "location": "container_candidate",
+          "container_fraction": 1.0,
+          "board_fraction": 0,
+          "location_reason": "mostly_inside_container_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        }
+      }
+    },
+    {
+      "label_id": "BV1hK411u73L-f10380-t1",
+      "source_id": "BV1hK411u73L",
+      "frame": 10380,
+      "relation": "container_over_board",
+      "qwen_parse_ok": true,
+      "model_board_boxes": [],
+      "model_container_boxes": [
+        [
+          212.148,
+          0.0,
+          1064.574,
+          720.0
+        ]
+      ],
+      "results": {
+        "manual_board_only": {
+          "location": "board_candidate",
+          "container_fraction": 0,
+          "board_fraction": 1.0,
+          "location_reason": "mostly_inside_board_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        },
+        "manual_board_qwen_container": {
+          "location": "container_candidate",
+          "container_fraction": 1.0,
+          "board_fraction": 1.0,
+          "location_reason": "mostly_inside_container_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        },
+        "qwen_board_only": {
+          "location": "uncertain",
+          "container_fraction": 0,
+          "board_fraction": 0,
+          "location_reason": "insufficient_board_box_coverage",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        },
+        "qwen_board_qwen_container": {
+          "location": "container_candidate",
+          "container_fraction": 1.0,
+          "board_fraction": 0,
+          "location_reason": "mostly_inside_container_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        }
+      }
+    },
+    {
+      "label_id": "BV1hK411u73L-f10464-t1",
+      "source_id": "BV1hK411u73L",
+      "frame": 10464,
+      "relation": "container_over_board",
+      "qwen_parse_ok": true,
+      "model_board_boxes": [],
+      "model_container_boxes": [
+        [
+          189.144,
+          0.0,
+          1124.64,
+          720.0
+        ]
+      ],
+      "results": {
+        "manual_board_only": {
+          "location": "board_candidate",
+          "container_fraction": 0,
+          "board_fraction": 1.0,
+          "location_reason": "mostly_inside_board_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        },
+        "manual_board_qwen_container": {
+          "location": "container_candidate",
+          "container_fraction": 1.0,
+          "board_fraction": 1.0,
+          "location_reason": "mostly_inside_container_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        },
+        "qwen_board_only": {
+          "location": "uncertain",
+          "container_fraction": 0,
+          "board_fraction": 0,
+          "location_reason": "insufficient_board_box_coverage",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        },
+        "qwen_board_qwen_container": {
+          "location": "container_candidate",
+          "container_fraction": 1.0,
+          "board_fraction": 0,
+          "location_reason": "mostly_inside_container_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        }
+      }
+    },
+    {
+      "label_id": "BV1wS4y1T78o-f2280-t1",
+      "source_id": "BV1wS4y1T78o",
+      "frame": 2280,
+      "relation": "container_beside_board",
+      "qwen_parse_ok": true,
+      "model_board_boxes": [
+        [
+          0.0,
+          0.0,
+          213.12,
+          360.0
+        ]
+      ],
+      "model_container_boxes": [
+        [
+          213.12,
+          53.28,
+          606.08,
+          358.92
+        ]
+      ],
+      "results": {
+        "manual_board_only": {
+          "location": "uncertain",
+          "container_fraction": 0,
+          "board_fraction": 0.0,
+          "location_reason": "insufficient_board_box_coverage",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        },
+        "manual_board_qwen_container": {
+          "location": "container_candidate",
+          "container_fraction": 1.0,
+          "board_fraction": 0.0,
+          "location_reason": "mostly_inside_container_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        },
+        "qwen_board_only": {
+          "location": "uncertain",
+          "container_fraction": 0,
+          "board_fraction": 0.0,
+          "location_reason": "insufficient_board_box_coverage",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        },
+        "qwen_board_qwen_container": {
+          "location": "container_candidate",
+          "container_fraction": 1.0,
+          "board_fraction": 0.0,
+          "location_reason": "mostly_inside_container_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        }
+      }
+    },
+    {
+      "label_id": "BV1wS4y1T78o-f2325-t1",
+      "source_id": "BV1wS4y1T78o",
+      "frame": 2325,
+      "relation": "container_board_out_of_view",
+      "qwen_parse_ok": true,
+      "model_board_boxes": [],
+      "model_container_boxes": [
+        [
+          0.0,
+          0.0,
+          640.0,
+          360.0
+        ]
+      ],
+      "results": {
+        "manual_board_only": {
+          "location": "uncertain",
+          "container_fraction": 0,
+          "board_fraction": 0,
+          "location_reason": "insufficient_board_box_coverage",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        },
+        "manual_board_qwen_container": {
+          "location": "container_candidate",
+          "container_fraction": 1.0,
+          "board_fraction": 0,
+          "location_reason": "mostly_inside_container_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        },
+        "qwen_board_only": {
+          "location": "uncertain",
+          "container_fraction": 0,
+          "board_fraction": 0,
+          "location_reason": "insufficient_board_box_coverage",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        },
+        "qwen_board_qwen_container": {
+          "location": "container_candidate",
+          "container_fraction": 1.0,
+          "board_fraction": 0,
+          "location_reason": "mostly_inside_container_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        }
+      }
+    },
+    {
+      "label_id": "BV1nm4y1Z7qs-f2550-t1",
+      "source_id": "BV1nm4y1Z7qs",
+      "frame": 2550,
+      "relation": "direct",
+      "qwen_parse_ok": true,
+      "model_board_boxes": [
+        [
+          228.48,
+          100.08,
+          567.68,
+          358.92
+        ]
+      ],
+      "model_container_boxes": [
+        [
+          74.88,
+          21.6,
+          179.2,
+          75.6
+        ]
+      ],
+      "results": {
+        "manual_board_only": {
+          "location": "board_candidate",
+          "container_fraction": 0,
+          "board_fraction": 1.0,
+          "location_reason": "mostly_inside_board_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        },
+        "manual_board_qwen_container": {
+          "location": "board_candidate",
+          "container_fraction": 0.0,
+          "board_fraction": 1.0,
+          "location_reason": "mostly_inside_board_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        },
+        "qwen_board_only": {
+          "location": "board_candidate",
+          "container_fraction": 0,
+          "board_fraction": 1.0,
+          "location_reason": "mostly_inside_board_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        },
+        "qwen_board_qwen_container": {
+          "location": "board_candidate",
+          "container_fraction": 0.0,
+          "board_fraction": 1.0,
+          "location_reason": "mostly_inside_board_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        }
+      }
+    },
+    {
+      "label_id": "BV1nm4y1Z7qs-f2586-t1",
+      "source_id": "BV1nm4y1Z7qs",
+      "frame": 2586,
+      "relation": "direct",
+      "qwen_parse_ok": true,
+      "model_board_boxes": [
+        [
+          254.72,
+          102.96,
+          566.4,
+          358.92
+        ]
+      ],
+      "model_container_boxes": [
+        [
+          81.28,
+          28.08,
+          181.12,
+          84.96
+        ]
+      ],
+      "results": {
+        "manual_board_only": {
+          "location": "board_candidate",
+          "container_fraction": 0,
+          "board_fraction": 1.0,
+          "location_reason": "mostly_inside_board_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        },
+        "manual_board_qwen_container": {
+          "location": "board_candidate",
+          "container_fraction": 0.0,
+          "board_fraction": 1.0,
+          "location_reason": "mostly_inside_board_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        },
+        "qwen_board_only": {
+          "location": "board_candidate",
+          "container_fraction": 0,
+          "board_fraction": 1.0,
+          "location_reason": "mostly_inside_board_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        },
+        "qwen_board_qwen_container": {
+          "location": "board_candidate",
+          "container_fraction": 0.0,
+          "board_fraction": 1.0,
+          "location_reason": "mostly_inside_board_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        }
+      }
+    },
+    {
+      "label_id": "BV1nm4y1Z7qs-f2622-t1",
+      "source_id": "BV1nm4y1Z7qs",
+      "frame": 2622,
+      "relation": "unknown",
+      "qwen_parse_ok": true,
+      "model_board_boxes": [],
+      "model_container_boxes": [
+        [
+          94.72,
+          0.0,
+          640.0,
+          360.0
+        ]
+      ],
+      "results": {
+        "manual_board_only": {
+          "location": "board_candidate",
+          "container_fraction": 0,
+          "board_fraction": 1.0,
+          "location_reason": "mostly_inside_board_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        },
+        "manual_board_qwen_container": {
+          "location": "container_candidate",
+          "container_fraction": 1.0,
+          "board_fraction": 1.0,
+          "location_reason": "mostly_inside_container_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        },
+        "qwen_board_only": {
+          "location": "uncertain",
+          "container_fraction": 0,
+          "board_fraction": 0,
+          "location_reason": "insufficient_board_box_coverage",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        },
+        "qwen_board_qwen_container": {
+          "location": "container_candidate",
+          "container_fraction": 1.0,
+          "board_fraction": 0,
+          "location_reason": "mostly_inside_container_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        }
+      }
+    },
+    {
+      "label_id": "BV1nm4y1Z7qs-f2670-t1",
+      "source_id": "BV1nm4y1Z7qs",
+      "frame": 2670,
+      "relation": "container_board_out_of_view",
+      "qwen_parse_ok": true,
+      "model_board_boxes": [],
+      "model_container_boxes": [
+        [
+          42.88,
+          0.0,
+          640.0,
+          360.0
+        ]
+      ],
+      "results": {
+        "manual_board_only": {
+          "location": "uncertain",
+          "container_fraction": 0,
+          "board_fraction": 0,
+          "location_reason": "insufficient_board_box_coverage",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        },
+        "manual_board_qwen_container": {
+          "location": "container_candidate",
+          "container_fraction": 1.0,
+          "board_fraction": 0,
+          "location_reason": "mostly_inside_container_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        },
+        "qwen_board_only": {
+          "location": "uncertain",
+          "container_fraction": 0,
+          "board_fraction": 0,
+          "location_reason": "insufficient_board_box_coverage",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        },
+        "qwen_board_qwen_container": {
+          "location": "container_candidate",
+          "container_fraction": 1.0,
+          "board_fraction": 0,
+          "location_reason": "mostly_inside_container_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,6354 @@
+{
+  "protocol_sha256": "8a0c9a2e55f95d1e3b2bc9cb2770655042736eb466a006e045f57d1d4d11c2e9",
+  "truth_sha256": "f3e279f94a518b7010c426d9c28428071e93a2357dd38cc11321505b47dfb6b5",
+  "prediction_sha256": {
+    "qwen": "6a866c9628d365f3d30804da818a066ab743524f8bb7fed157fa29d76698a2a9",
+    "foodseg": "ac9237a1d435aedc44e4b2bd2948465ecf515e3adc37f8ca7281b0410aa0274e"
+  },
+  "rule_files_sha256": {
+    "food_region_gate.py": "34e4cd8e9f8aaeef2b5b35e1d793265504bc4c5a42159a78aaca529f29a00dd4",
+    "replay_hybrid_food.py": "0313541b26f91fe8d904a263283b7fffdcb1289af057451a2acdc1f6262819d9",
+    "score_automatic_contact.py": "ed6376f4d023202524f405617a54dba6d72e5cbf130ea3c0a290dbf926d515e0"
+  },
+  "parse_failures": [],
+  "qwen_median_seconds": 4.9559999999999995,
+  "foodseg_median_ms": 12.454,
+  "summary": {
+    "strict_iou": {
+      "all": {
+        "qwen": {
+          "groups": {
+            "board_in_view": {
+              "n": 13,
+              "matched": 12,
+              "outcomes": {
+                "abstained": 3,
+                "correct_candidate": 8,
+                "wrong_container_candidate": 1,
+                "missing_food": 1
+              }
+            },
+            "all_known": {
+              "n": 15,
+              "matched": 14,
+              "outcomes": {
+                "abstained": 4,
+                "correct_candidate": 9,
+                "wrong_container_candidate": 1,
+                "missing_food": 1
+              }
+            },
+            "container_beside_board": {
+              "n": 4,
+              "matched": 3,
+              "outcomes": {
+                "correct_candidate": 3,
+                "missing_food": 1
+              }
+            },
+            "container_board_out_of_view": {
+              "n": 2,
+              "matched": 2,
+              "outcomes": {
+                "correct_candidate": 1,
+                "abstained": 1
+              }
+            },
+            "container_over_board": {
+              "n": 2,
+              "matched": 2,
+              "outcomes": {
+                "correct_candidate": 2
+              }
+            },
+            "direct": {
+              "n": 7,
+              "matched": 7,
+              "outcomes": {
+                "abstained": 3,
+                "correct_candidate": 3,
+                "wrong_container_candidate": 1
+              }
+            },
+            "unknown": {
+              "n": 0,
+              "matched": 0,
+              "outcomes": {}
+            }
+          },
+          "workload": {
+            "frames": 14,
+            "food_boxes": 21,
+            "region_candidates": 13,
+            "no_target_frames": 2,
+            "no_target_predicted_food": 0,
+            "no_target_predicted_region": 0
+          }
+        },
+        "foodseg_025": {
+          "groups": {
+            "board_in_view": {
+              "n": 13,
+              "matched": 2,
+              "outcomes": {
+                "missing_food": 11,
+                "correct_candidate": 2
+              }
+            },
+            "all_known": {
+              "n": 15,
+              "matched": 3,
+              "outcomes": {
+                "missing_food": 12,
+                "correct_candidate": 3
+              }
+            },
+            "container_beside_board": {
+              "n": 4,
+              "matched": 0,
+              "outcomes": {
+                "missing_food": 4
+              }
+            },
+            "container_board_out_of_view": {
+              "n": 2,
+              "matched": 1,
+              "outcomes": {
+                "correct_candidate": 1,
+                "missing_food": 1
+              }
+            },
+            "container_over_board": {
+              "n": 2,
+              "matched": 2,
+              "outcomes": {
+                "correct_candidate": 2
+              }
+            },
+            "direct": {
+              "n": 7,
+              "matched": 0,
+              "outcomes": {
+                "missing_food": 7
+              }
+            },
+            "unknown": {
+              "n": 0,
+              "matched": 0,
+              "outcomes": {}
+            }
+          },
+          "workload": {
+            "frames": 14,
+            "food_boxes": 6,
+            "region_candidates": 4,
+            "no_target_frames": 2,
+            "no_target_predicted_food": 0,
+            "no_target_predicted_region": 0
+          }
+        },
+        "foodseg_005": {
+          "groups": {
+            "board_in_view": {
+              "n": 13,
+              "matched": 5,
+              "outcomes": {
+                "missing_food": 8,
+                "abstained": 1,
+                "correct_candidate": 4
+              }
+            },
+            "all_known": {
+              "n": 15,
+              "matched": 6,
+              "outcomes": {
+                "missing_food": 9,
+                "abstained": 1,
+                "correct_candidate": 5
+              }
+            },
+            "container_beside_board": {
+              "n": 4,
+              "matched": 1,
+              "outcomes": {
+                "correct_candidate": 1,
+                "missing_food": 3
+              }
+            },
+            "container_board_out_of_view": {
+              "n": 2,
+              "matched": 1,
+              "outcomes": {
+                "correct_candidate": 1,
+                "missing_food": 1
+              }
+            },
+            "container_over_board": {
+              "n": 2,
+              "matched": 2,
+              "outcomes": {
+                "correct_candidate": 2
+              }
+            },
+            "direct": {
+              "n": 7,
+              "matched": 2,
+              "outcomes": {
+                "missing_food": 5,
+                "abstained": 1,
+                "correct_candidate": 1
+              }
+            },
+            "unknown": {
+              "n": 0,
+              "matched": 0,
+              "outcomes": {}
+            }
+          },
+          "workload": {
+            "frames": 14,
+            "food_boxes": 29,
+            "region_candidates": 8,
+            "no_target_frames": 2,
+            "no_target_predicted_food": 4,
+            "no_target_predicted_region": 0
+          }
+        },
+        "hybrid": {
+          "groups": {
+            "board_in_view": {
+              "n": 13,
+              "matched": 12,
+              "outcomes": {
+                "abstained": 3,
+                "correct_candidate": 8,
+                "wrong_container_candidate": 1,
+                "missing_food": 1
+              }
+            },
+            "all_known": {
+              "n": 15,
+              "matched": 14,
+              "outcomes": {
+                "abstained": 4,
+                "correct_candidate": 9,
+                "wrong_container_candidate": 1,
+                "missing_food": 1
+              }
+            },
+            "container_beside_board": {
+              "n": 4,
+              "matched": 3,
+              "outcomes": {
+                "correct_candidate": 3,
+                "missing_food": 1
+              }
+            },
+            "container_board_out_of_view": {
+              "n": 2,
+              "matched": 2,
+              "outcomes": {
+                "correct_candidate": 1,
+                "abstained": 1
+              }
+            },
+            "container_over_board": {
+              "n": 2,
+              "matched": 2,
+              "outcomes": {
+                "correct_candidate": 2
+              }
+            },
+            "direct": {
+              "n": 7,
+              "matched": 7,
+              "outcomes": {
+                "abstained": 3,
+                "correct_candidate": 3,
+                "wrong_container_candidate": 1
+              }
+            },
+            "unknown": {
+              "n": 0,
+              "matched": 0,
+              "outcomes": {}
+            }
+          },
+          "workload": {
+            "frames": 14,
+            "food_boxes": 23,
+            "region_candidates": 15,
+            "no_target_frames": 2,
+            "no_target_predicted_food": 0,
+            "no_target_predicted_region": 0
+          }
+        },
+        "hybrid_ungated": {
+          "groups": {
+            "board_in_view": {
+              "n": 13,
+              "matched": 12,
+              "outcomes": {
+                "abstained": 3,
+                "correct_candidate": 8,
+                "wrong_container_candidate": 1,
+                "missing_food": 1
+              }
+            },
+            "all_known": {
+              "n": 15,
+              "matched": 14,
+              "outcomes": {
+                "abstained": 4,
+                "correct_candidate": 9,
+                "wrong_container_candidate": 1,
+                "missing_food": 1
+              }
+            },
+            "container_beside_board": {
+              "n": 4,
+              "matched": 3,
+              "outcomes": {
+                "correct_candidate": 3,
+                "missing_food": 1
+              }
+            },
+            "container_board_out_of_view": {
+              "n": 2,
+              "matched": 2,
+              "outcomes": {
+                "correct_candidate": 1,
+                "abstained": 1
+              }
+            },
+            "container_over_board": {
+              "n": 2,
+              "matched": 2,
+              "outcomes": {
+                "correct_candidate": 2
+              }
+            },
+            "direct": {
+              "n": 7,
+              "matched": 7,
+              "outcomes": {
+                "abstained": 3,
+                "correct_candidate": 3,
+                "wrong_container_candidate": 1
+              }
+            },
+            "unknown": {
+              "n": 0,
+              "matched": 0,
+              "outcomes": {}
+            }
+          },
+          "workload": {
+            "frames": 14,
+            "food_boxes": 37,
+            "region_candidates": 15,
+            "no_target_frames": 2,
+            "no_target_predicted_food": 3,
+            "no_target_predicted_region": 0
+          }
+        }
+      },
+      "fixed": {
+        "qwen": {
+          "groups": {
+            "board_in_view": {
+              "n": 7,
+              "matched": 6,
+              "outcomes": {
+                "correct_candidate": 5,
+                "missing_food": 1,
+                "abstained": 1
+              }
+            },
+            "all_known": {
+              "n": 8,
+              "matched": 7,
+              "outcomes": {
+                "correct_candidate": 6,
+                "missing_food": 1,
+                "abstained": 1
+              }
+            },
+            "container_beside_board": {
+              "n": 3,
+              "matched": 2,
+              "outcomes": {
+                "correct_candidate": 2,
+                "missing_food": 1
+              }
+            },
+            "container_board_out_of_view": {
+              "n": 1,
+              "matched": 1,
+              "outcomes": {
+                "correct_candidate": 1
+              }
+            },
+            "container_over_board": {
+              "n": 0,
+              "matched": 0,
+              "outcomes": {}
+            },
+            "direct": {
+              "n": 4,
+              "matched": 4,
+              "outcomes": {
+                "correct_candidate": 3,
+                "abstained": 1
+              }
+            },
+            "unknown": {
+              "n": 0,
+              "matched": 0,
+              "outcomes": {}
+            }
+          },
+          "workload": {
+            "frames": 7,
+            "food_boxes": 13,
+            "region_candidates": 8,
+            "no_target_frames": 1,
+            "no_target_predicted_food": 0,
+            "no_target_predicted_region": 0
+          }
+        },
+        "foodseg_025": {
+          "groups": {
+            "board_in_view": {
+              "n": 7,
+              "matched": 0,
+              "outcomes": {
+                "missing_food": 7
+              }
+            },
+            "all_known": {
+              "n": 8,
+              "matched": 1,
+              "outcomes": {
+                "missing_food": 7,
+                "correct_candidate": 1
+              }
+            },
+            "container_beside_board": {
+              "n": 3,
+              "matched": 0,
+              "outcomes": {
+                "missing_food": 3
+              }
+            },
+            "container_board_out_of_view": {
+              "n": 1,
+              "matched": 1,
+              "outcomes": {
+                "correct_candidate": 1
+              }
+            },
+            "container_over_board": {
+              "n": 0,
+              "matched": 0,
+              "outcomes": {}
+            },
+            "direct": {
+              "n": 4,
+              "matched": 0,
+              "outcomes": {
+                "missing_food": 4
+              }
+            },
+            "unknown": {
+              "n": 0,
+              "matched": 0,
+              "outcomes": {}
+            }
+          },
+          "workload": {
+            "frames": 7,
+            "food_boxes": 2,
+            "region_candidates": 1,
+            "no_target_frames": 1,
+            "no_target_predicted_food": 0,
+            "no_target_predicted_region": 0
+          }
+        },
+        "foodseg_005": {
+          "groups": {
+            "board_in_view": {
+              "n": 7,
+              "matched": 1,
+              "outcomes": {
+                "missing_food": 6,
+                "correct_candidate": 1
+              }
+            },
+            "all_known": {
+              "n": 8,
+              "matched": 2,
+              "outcomes": {
+                "missing_food": 6,
+                "correct_candidate": 2
+              }
+            },
+            "container_beside_board": {
+              "n": 3,
+              "matched": 0,
+              "outcomes": {
+                "missing_food": 3
+              }
+            },
+            "container_board_out_of_view": {
+              "n": 1,
+              "matched": 1,
+              "outcomes": {
+                "correct_candidate": 1
+              }
+            },
+            "container_over_board": {
+              "n": 0,
+              "matched": 0,
+              "outcomes": {}
+            },
+            "direct": {
+              "n": 4,
+              "matched": 1,
+              "outcomes": {
+                "missing_food": 3,
+                "correct_candidate": 1
+              }
+            },
+            "unknown": {
+              "n": 0,
+              "matched": 0,
+              "outcomes": {}
+            }
+          },
+          "workload": {
+            "frames": 7,
+            "food_boxes": 12,
+            "region_candidates": 2,
+            "no_target_frames": 1,
+            "no_target_predicted_food": 1,
+            "no_target_predicted_region": 0
+          }
+        },
+        "hybrid": {
+          "groups": {
+            "board_in_view": {
+              "n": 7,
+              "matched": 6,
+              "outcomes": {
+                "correct_candidate": 5,
+                "missing_food": 1,
+                "abstained": 1
+              }
+            },
+            "all_known": {
+              "n": 8,
+              "matched": 7,
+              "outcomes": {
+                "correct_candidate": 6,
+                "missing_food": 1,
+                "abstained": 1
+              }
+            },
+            "container_beside_board": {
+              "n": 3,
+              "matched": 2,
+              "outcomes": {
+                "correct_candidate": 2,
+                "missing_food": 1
+              }
+            },
+            "container_board_out_of_view": {
+              "n": 1,
+              "matched": 1,
+              "outcomes": {
+                "correct_candidate": 1
+              }
+            },
+            "container_over_board": {
+              "n": 0,
+              "matched": 0,
+              "outcomes": {}
+            },
+            "direct": {
+              "n": 4,
+              "matched": 4,
+              "outcomes": {
+                "correct_candidate": 3,
+                "abstained": 1
+              }
+            },
+            "unknown": {
+              "n": 0,
+              "matched": 0,
+              "outcomes": {}
+            }
+          },
+          "workload": {
+            "frames": 7,
+            "food_boxes": 13,
+            "region_candidates": 8,
+            "no_target_frames": 1,
+            "no_target_predicted_food": 0,
+            "no_target_predicted_region": 0
+          }
+        },
+        "hybrid_ungated": {
+          "groups": {
+            "board_in_view": {
+              "n": 7,
+              "matched": 6,
+              "outcomes": {
+                "correct_candidate": 5,
+                "missing_food": 1,
+                "abstained": 1
+              }
+            },
+            "all_known": {
+              "n": 8,
+              "matched": 7,
+              "outcomes": {
+                "correct_candidate": 6,
+                "missing_food": 1,
+                "abstained": 1
+              }
+            },
+            "container_beside_board": {
+              "n": 3,
+              "matched": 2,
+              "outcomes": {
+                "correct_candidate": 2,
+                "missing_food": 1
+              }
+            },
+            "container_board_out_of_view": {
+              "n": 1,
+              "matched": 1,
+              "outcomes": {
+                "correct_candidate": 1
+              }
+            },
+            "container_over_board": {
+              "n": 0,
+              "matched": 0,
+              "outcomes": {}
+            },
+            "direct": {
+              "n": 4,
+              "matched": 4,
+              "outcomes": {
+                "correct_candidate": 3,
+                "abstained": 1
+              }
+            },
+            "unknown": {
+              "n": 0,
+              "matched": 0,
+              "outcomes": {}
+            }
+          },
+          "workload": {
+            "frames": 7,
+            "food_boxes": 19,
+            "region_candidates": 8,
+            "no_target_frames": 1,
+            "no_target_predicted_food": 1,
+            "no_target_predicted_region": 0
+          }
+        }
+      },
+      "moving": {
+        "qwen": {
+          "groups": {
+            "board_in_view": {
+              "n": 6,
+              "matched": 6,
+              "outcomes": {
+                "abstained": 2,
+                "correct_candidate": 3,
+                "wrong_container_candidate": 1
+              }
+            },
+            "all_known": {
+              "n": 7,
+              "matched": 7,
+              "outcomes": {
+                "abstained": 3,
+                "correct_candidate": 3,
+                "wrong_container_candidate": 1
+              }
+            },
+            "container_beside_board": {
+              "n": 1,
+              "matched": 1,
+              "outcomes": {
+                "correct_candidate": 1
+              }
+            },
+            "container_board_out_of_view": {
+              "n": 1,
+              "matched": 1,
+              "outcomes": {
+                "abstained": 1
+              }
+            },
+            "container_over_board": {
+              "n": 2,
+              "matched": 2,
+              "outcomes": {
+                "correct_candidate": 2
+              }
+            },
+            "direct": {
+              "n": 3,
+              "matched": 3,
+              "outcomes": {
+                "abstained": 2,
+                "wrong_container_candidate": 1
+              }
+            },
+            "unknown": {
+              "n": 0,
+              "matched": 0,
+              "outcomes": {}
+            }
+          },
+          "workload": {
+            "frames": 7,
+            "food_boxes": 8,
+            "region_candidates": 5,
+            "no_target_frames": 1,
+            "no_target_predicted_food": 0,
+            "no_target_predicted_region": 0
+          }
+        },
+        "foodseg_025": {
+          "groups": {
+            "board_in_view": {
+              "n": 6,
+              "matched": 2,
+              "outcomes": {
+                "missing_food": 4,
+                "correct_candidate": 2
+              }
+            },
+            "all_known": {
+              "n": 7,
+              "matched": 2,
+              "outcomes": {
+                "missing_food": 5,
+                "correct_candidate": 2
+              }
+            },
+            "container_beside_board": {
+              "n": 1,
+              "matched": 0,
+              "outcomes": {
+                "missing_food": 1
+              }
+            },
+            "container_board_out_of_view": {
+              "n": 1,
+              "matched": 0,
+              "outcomes": {
+                "missing_food": 1
+              }
+            },
+            "container_over_board": {
+              "n": 2,
+              "matched": 2,
+              "outcomes": {
+                "correct_candidate": 2
+              }
+            },
+            "direct": {
+              "n": 3,
+              "matched": 0,
+              "outcomes": {
+                "missing_food": 3
+              }
+            },
+            "unknown": {
+              "n": 0,
+              "matched": 0,
+              "outcomes": {}
+            }
+          },
+          "workload": {
+            "frames": 7,
+            "food_boxes": 4,
+            "region_candidates": 3,
+            "no_target_frames": 1,
+            "no_target_predicted_food": 0,
+            "no_target_predicted_region": 0
+          }
+        },
+        "foodseg_005": {
+          "groups": {
+            "board_in_view": {
+              "n": 6,
+              "matched": 4,
+              "outcomes": {
+                "missing_food": 2,
+                "abstained": 1,
+                "correct_candidate": 3
+              }
+            },
+            "all_known": {
+              "n": 7,
+              "matched": 4,
+              "outcomes": {
+                "missing_food": 3,
+                "abstained": 1,
+                "correct_candidate": 3
+              }
+            },
+            "container_beside_board": {
+              "n": 1,
+              "matched": 1,
+              "outcomes": {
+                "correct_candidate": 1
+              }
+            },
+            "container_board_out_of_view": {
+              "n": 1,
+              "matched": 0,
+              "outcomes": {
+                "missing_food": 1
+              }
+            },
+            "container_over_board": {
+              "n": 2,
+              "matched": 2,
+              "outcomes": {
+                "correct_candidate": 2
+              }
+            },
+            "direct": {
+              "n": 3,
+              "matched": 1,
+              "outcomes": {
+                "missing_food": 2,
+                "abstained": 1
+              }
+            },
+            "unknown": {
+              "n": 0,
+              "matched": 0,
+              "outcomes": {}
+            }
+          },
+          "workload": {
+            "frames": 7,
+            "food_boxes": 17,
+            "region_candidates": 6,
+            "no_target_frames": 1,
+            "no_target_predicted_food": 3,
+            "no_target_predicted_region": 0
+          }
+        },
+        "hybrid": {
+          "groups": {
+            "board_in_view": {
+              "n": 6,
+              "matched": 6,
+              "outcomes": {
+                "abstained": 2,
+                "correct_candidate": 3,
+                "wrong_container_candidate": 1
+              }
+            },
+            "all_known": {
+              "n": 7,
+              "matched": 7,
+              "outcomes": {
+                "abstained": 3,
+                "correct_candidate": 3,
+                "wrong_container_candidate": 1
+              }
+            },
+            "container_beside_board": {
+              "n": 1,
+              "matched": 1,
+              "outcomes": {
+                "correct_candidate": 1
+              }
+            },
+            "container_board_out_of_view": {
+              "n": 1,
+              "matched": 1,
+              "outcomes": {
+                "abstained": 1
+              }
+            },
+            "container_over_board": {
+              "n": 2,
+              "matched": 2,
+              "outcomes": {
+                "correct_candidate": 2
+              }
+            },
+            "direct": {
+              "n": 3,
+              "matched": 3,
+              "outcomes": {
+                "abstained": 2,
+                "wrong_container_candidate": 1
+              }
+            },
+            "unknown": {
+              "n": 0,
+              "matched": 0,
+              "outcomes": {}
+            }
+          },
+          "workload": {
+            "frames": 7,
+            "food_boxes": 10,
+            "region_candidates": 7,
+            "no_target_frames": 1,
+            "no_target_predicted_food": 0,
+            "no_target_predicted_region": 0
+          }
+        },
+        "hybrid_ungated": {
+          "groups": {
+            "board_in_view": {
+              "n": 6,
+              "matched": 6,
+              "outcomes": {
+                "abstained": 2,
+                "correct_candidate": 3,
+                "wrong_container_candidate": 1
+              }
+            },
+            "all_known": {
+              "n": 7,
+              "matched": 7,
+              "outcomes": {
+                "abstained": 3,
+                "correct_candidate": 3,
+                "wrong_container_candidate": 1
+              }
+            },
+            "container_beside_board": {
+              "n": 1,
+              "matched": 1,
+              "outcomes": {
+                "correct_candidate": 1
+              }
+            },
+            "container_board_out_of_view": {
+              "n": 1,
+              "matched": 1,
+              "outcomes": {
+                "abstained": 1
+              }
+            },
+            "container_over_board": {
+              "n": 2,
+              "matched": 2,
+              "outcomes": {
+                "correct_candidate": 2
+              }
+            },
+            "direct": {
+              "n": 3,
+              "matched": 3,
+              "outcomes": {
+                "abstained": 2,
+                "wrong_container_candidate": 1
+              }
+            },
+            "unknown": {
+              "n": 0,
+              "matched": 0,
+              "outcomes": {}
+            }
+          },
+          "workload": {
+            "frames": 7,
+            "food_boxes": 18,
+            "region_candidates": 7,
+            "no_target_frames": 1,
+            "no_target_predicted_food": 2,
+            "no_target_predicted_region": 0
+          }
+        }
+      }
+    },
+    "grouped_roi": {
+      "all": {
+        "qwen": {
+          "groups": {
+            "board_in_view": {
+              "n": 13,
+              "matched": 12,
+              "outcomes": {
+                "abstained": 3,
+                "correct_candidate": 8,
+                "wrong_container_candidate": 1,
+                "missing_food": 1
+              }
+            },
+            "all_known": {
+              "n": 15,
+              "matched": 14,
+              "outcomes": {
+                "abstained": 4,
+                "correct_candidate": 9,
+                "wrong_container_candidate": 1,
+                "missing_food": 1
+              }
+            },
+            "container_beside_board": {
+              "n": 4,
+              "matched": 3,
+              "outcomes": {
+                "correct_candidate": 3,
+                "missing_food": 1
+              }
+            },
+            "container_board_out_of_view": {
+              "n": 2,
+              "matched": 2,
+              "outcomes": {
+                "correct_candidate": 1,
+                "abstained": 1
+              }
+            },
+            "container_over_board": {
+              "n": 2,
+              "matched": 2,
+              "outcomes": {
+                "correct_candidate": 2
+              }
+            },
+            "direct": {
+              "n": 7,
+              "matched": 7,
+              "outcomes": {
+                "abstained": 3,
+                "correct_candidate": 3,
+                "wrong_container_candidate": 1
+              }
+            },
+            "unknown": {
+              "n": 0,
+              "matched": 0,
+              "outcomes": {}
+            }
+          },
+          "workload": {
+            "frames": 14,
+            "food_boxes": 21,
+            "region_candidates": 13,
+            "no_target_frames": 2,
+            "no_target_predicted_food": 0,
+            "no_target_predicted_region": 0
+          }
+        },
+        "foodseg_025": {
+          "groups": {
+            "board_in_view": {
+              "n": 13,
+              "matched": 2,
+              "outcomes": {
+                "missing_food": 11,
+                "correct_candidate": 2
+              }
+            },
+            "all_known": {
+              "n": 15,
+              "matched": 3,
+              "outcomes": {
+                "missing_food": 12,
+                "correct_candidate": 3
+              }
+            },
+            "container_beside_board": {
+              "n": 4,
+              "matched": 0,
+              "outcomes": {
+                "missing_food": 4
+              }
+            },
+            "container_board_out_of_view": {
+              "n": 2,
+              "matched": 1,
+              "outcomes": {
+                "correct_candidate": 1,
+                "missing_food": 1
+              }
+            },
+            "container_over_board": {
+              "n": 2,
+              "matched": 2,
+              "outcomes": {
+                "correct_candidate": 2
+              }
+            },
+            "direct": {
+              "n": 7,
+              "matched": 0,
+              "outcomes": {
+                "missing_food": 7
+              }
+            },
+            "unknown": {
+              "n": 0,
+              "matched": 0,
+              "outcomes": {}
+            }
+          },
+          "workload": {
+            "frames": 14,
+            "food_boxes": 6,
+            "region_candidates": 4,
+            "no_target_frames": 2,
+            "no_target_predicted_food": 0,
+            "no_target_predicted_region": 0
+          }
+        },
+        "foodseg_005": {
+          "groups": {
+            "board_in_view": {
+              "n": 13,
+              "matched": 5,
+              "outcomes": {
+                "missing_food": 8,
+                "abstained": 1,
+                "correct_candidate": 4
+              }
+            },
+            "all_known": {
+              "n": 15,
+              "matched": 6,
+              "outcomes": {
+                "missing_food": 9,
+                "abstained": 1,
+                "correct_candidate": 5
+              }
+            },
+            "container_beside_board": {
+              "n": 4,
+              "matched": 1,
+              "outcomes": {
+                "correct_candidate": 1,
+                "missing_food": 3
+              }
+            },
+            "container_board_out_of_view": {
+              "n": 2,
+              "matched": 1,
+              "outcomes": {
+                "correct_candidate": 1,
+                "missing_food": 1
+              }
+            },
+            "container_over_board": {
+              "n": 2,
+              "matched": 2,
+              "outcomes": {
+                "correct_candidate": 2
+              }
+            },
+            "direct": {
+              "n": 7,
+              "matched": 2,
+              "outcomes": {
+                "missing_food": 5,
+                "abstained": 1,
+                "correct_candidate": 1
+              }
+            },
+            "unknown": {
+              "n": 0,
+              "matched": 0,
+              "outcomes": {}
+            }
+          },
+          "workload": {
+            "frames": 14,
+            "food_boxes": 29,
+            "region_candidates": 8,
+            "no_target_frames": 2,
+            "no_target_predicted_food": 4,
+            "no_target_predicted_region": 0
+          }
+        },
+        "hybrid": {
+          "groups": {
+            "board_in_view": {
+              "n": 13,
+              "matched": 12,
+              "outcomes": {
+                "abstained": 3,
+                "correct_candidate": 8,
+                "wrong_container_candidate": 1,
+                "missing_food": 1
+              }
+            },
+            "all_known": {
+              "n": 15,
+              "matched": 14,
+              "outcomes": {
+                "abstained": 4,
+                "correct_candidate": 9,
+                "wrong_container_candidate": 1,
+                "missing_food": 1
+              }
+            },
+            "container_beside_board": {
+              "n": 4,
+              "matched": 3,
+              "outcomes": {
+                "correct_candidate": 3,
+                "missing_food": 1
+              }
+            },
+            "container_board_out_of_view": {
+              "n": 2,
+              "matched": 2,
+              "outcomes": {
+                "correct_candidate": 1,
+                "abstained": 1
+              }
+            },
+            "container_over_board": {
+              "n": 2,
+              "matched": 2,
+              "outcomes": {
+                "correct_candidate": 2
+              }
+            },
+            "direct": {
+              "n": 7,
+              "matched": 7,
+              "outcomes": {
+                "abstained": 3,
+                "correct_candidate": 3,
+                "wrong_container_candidate": 1
+              }
+            },
+            "unknown": {
+              "n": 0,
+              "matched": 0,
+              "outcomes": {}
+            }
+          },
+          "workload": {
+            "frames": 14,
+            "food_boxes": 23,
+            "region_candidates": 15,
+            "no_target_frames": 2,
+            "no_target_predicted_food": 0,
+            "no_target_predicted_region": 0
+          }
+        },
+        "hybrid_ungated": {
+          "groups": {
+            "board_in_view": {
+              "n": 13,
+              "matched": 12,
+              "outcomes": {
+                "abstained": 3,
+                "correct_candidate": 8,
+                "wrong_container_candidate": 1,
+                "missing_food": 1
+              }
+            },
+            "all_known": {
+              "n": 15,
+              "matched": 14,
+              "outcomes": {
+                "abstained": 4,
+                "correct_candidate": 9,
+                "wrong_container_candidate": 1,
+                "missing_food": 1
+              }
+            },
+            "container_beside_board": {
+              "n": 4,
+              "matched": 3,
+              "outcomes": {
+                "correct_candidate": 3,
+                "missing_food": 1
+              }
+            },
+            "container_board_out_of_view": {
+              "n": 2,
+              "matched": 2,
+              "outcomes": {
+                "correct_candidate": 1,
+                "abstained": 1
+              }
+            },
+            "container_over_board": {
+              "n": 2,
+              "matched": 2,
+              "outcomes": {
+                "correct_candidate": 2
+              }
+            },
+            "direct": {
+              "n": 7,
+              "matched": 7,
+              "outcomes": {
+                "abstained": 3,
+                "correct_candidate": 3,
+                "wrong_container_candidate": 1
+              }
+            },
+            "unknown": {
+              "n": 0,
+              "matched": 0,
+              "outcomes": {}
+            }
+          },
+          "workload": {
+            "frames": 14,
+            "food_boxes": 37,
+            "region_candidates": 15,
+            "no_target_frames": 2,
+            "no_target_predicted_food": 3,
+            "no_target_predicted_region": 0
+          }
+        }
+      },
+      "fixed": {
+        "qwen": {
+          "groups": {
+            "board_in_view": {
+              "n": 7,
+              "matched": 6,
+              "outcomes": {
+                "correct_candidate": 5,
+                "missing_food": 1,
+                "abstained": 1
+              }
+            },
+            "all_known": {
+              "n": 8,
+              "matched": 7,
+              "outcomes": {
+                "correct_candidate": 6,
+                "missing_food": 1,
+                "abstained": 1
+              }
+            },
+            "container_beside_board": {
+              "n": 3,
+              "matched": 2,
+              "outcomes": {
+                "correct_candidate": 2,
+                "missing_food": 1
+              }
+            },
+            "container_board_out_of_view": {
+              "n": 1,
+              "matched": 1,
+              "outcomes": {
+                "correct_candidate": 1
+              }
+            },
+            "container_over_board": {
+              "n": 0,
+              "matched": 0,
+              "outcomes": {}
+            },
+            "direct": {
+              "n": 4,
+              "matched": 4,
+              "outcomes": {
+                "correct_candidate": 3,
+                "abstained": 1
+              }
+            },
+            "unknown": {
+              "n": 0,
+              "matched": 0,
+              "outcomes": {}
+            }
+          },
+          "workload": {
+            "frames": 7,
+            "food_boxes": 13,
+            "region_candidates": 8,
+            "no_target_frames": 1,
+            "no_target_predicted_food": 0,
+            "no_target_predicted_region": 0
+          }
+        },
+        "foodseg_025": {
+          "groups": {
+            "board_in_view": {
+              "n": 7,
+              "matched": 0,
+              "outcomes": {
+                "missing_food": 7
+              }
+            },
+            "all_known": {
+              "n": 8,
+              "matched": 1,
+              "outcomes": {
+                "missing_food": 7,
+                "correct_candidate": 1
+              }
+            },
+            "container_beside_board": {
+              "n": 3,
+              "matched": 0,
+              "outcomes": {
+                "missing_food": 3
+              }
+            },
+            "container_board_out_of_view": {
+              "n": 1,
+              "matched": 1,
+              "outcomes": {
+                "correct_candidate": 1
+              }
+            },
+            "container_over_board": {
+              "n": 0,
+              "matched": 0,
+              "outcomes": {}
+            },
+            "direct": {
+              "n": 4,
+              "matched": 0,
+              "outcomes": {
+                "missing_food": 4
+              }
+            },
+            "unknown": {
+              "n": 0,
+              "matched": 0,
+              "outcomes": {}
+            }
+          },
+          "workload": {
+            "frames": 7,
+            "food_boxes": 2,
+            "region_candidates": 1,
+            "no_target_frames": 1,
+            "no_target_predicted_food": 0,
+            "no_target_predicted_region": 0
+          }
+        },
+        "foodseg_005": {
+          "groups": {
+            "board_in_view": {
+              "n": 7,
+              "matched": 1,
+              "outcomes": {
+                "missing_food": 6,
+                "correct_candidate": 1
+              }
+            },
+            "all_known": {
+              "n": 8,
+              "matched": 2,
+              "outcomes": {
+                "missing_food": 6,
+                "correct_candidate": 2
+              }
+            },
+            "container_beside_board": {
+              "n": 3,
+              "matched": 0,
+              "outcomes": {
+                "missing_food": 3
+              }
+            },
+            "container_board_out_of_view": {
+              "n": 1,
+              "matched": 1,
+              "outcomes": {
+                "correct_candidate": 1
+              }
+            },
+            "container_over_board": {
+              "n": 0,
+              "matched": 0,
+              "outcomes": {}
+            },
+            "direct": {
+              "n": 4,
+              "matched": 1,
+              "outcomes": {
+                "missing_food": 3,
+                "correct_candidate": 1
+              }
+            },
+            "unknown": {
+              "n": 0,
+              "matched": 0,
+              "outcomes": {}
+            }
+          },
+          "workload": {
+            "frames": 7,
+            "food_boxes": 12,
+            "region_candidates": 2,
+            "no_target_frames": 1,
+            "no_target_predicted_food": 1,
+            "no_target_predicted_region": 0
+          }
+        },
+        "hybrid": {
+          "groups": {
+            "board_in_view": {
+              "n": 7,
+              "matched": 6,
+              "outcomes": {
+                "correct_candidate": 5,
+                "missing_food": 1,
+                "abstained": 1
+              }
+            },
+            "all_known": {
+              "n": 8,
+              "matched": 7,
+              "outcomes": {
+                "correct_candidate": 6,
+                "missing_food": 1,
+                "abstained": 1
+              }
+            },
+            "container_beside_board": {
+              "n": 3,
+              "matched": 2,
+              "outcomes": {
+                "correct_candidate": 2,
+                "missing_food": 1
+              }
+            },
+            "container_board_out_of_view": {
+              "n": 1,
+              "matched": 1,
+              "outcomes": {
+                "correct_candidate": 1
+              }
+            },
+            "container_over_board": {
+              "n": 0,
+              "matched": 0,
+              "outcomes": {}
+            },
+            "direct": {
+              "n": 4,
+              "matched": 4,
+              "outcomes": {
+                "correct_candidate": 3,
+                "abstained": 1
+              }
+            },
+            "unknown": {
+              "n": 0,
+              "matched": 0,
+              "outcomes": {}
+            }
+          },
+          "workload": {
+            "frames": 7,
+            "food_boxes": 13,
+            "region_candidates": 8,
+            "no_target_frames": 1,
+            "no_target_predicted_food": 0,
+            "no_target_predicted_region": 0
+          }
+        },
+        "hybrid_ungated": {
+          "groups": {
+            "board_in_view": {
+              "n": 7,
+              "matched": 6,
+              "outcomes": {
+                "correct_candidate": 5,
+                "missing_food": 1,
+                "abstained": 1
+              }
+            },
+            "all_known": {
+              "n": 8,
+              "matched": 7,
+              "outcomes": {
+                "correct_candidate": 6,
+                "missing_food": 1,
+                "abstained": 1
+              }
+            },
+            "container_beside_board": {
+              "n": 3,
+              "matched": 2,
+              "outcomes": {
+                "correct_candidate": 2,
+                "missing_food": 1
+              }
+            },
+            "container_board_out_of_view": {
+              "n": 1,
+              "matched": 1,
+              "outcomes": {
+                "correct_candidate": 1
+              }
+            },
+            "container_over_board": {
+              "n": 0,
+              "matched": 0,
+              "outcomes": {}
+            },
+            "direct": {
+              "n": 4,
+              "matched": 4,
+              "outcomes": {
+                "correct_candidate": 3,
+                "abstained": 1
+              }
+            },
+            "unknown": {
+              "n": 0,
+              "matched": 0,
+              "outcomes": {}
+            }
+          },
+          "workload": {
+            "frames": 7,
+            "food_boxes": 19,
+            "region_candidates": 8,
+            "no_target_frames": 1,
+            "no_target_predicted_food": 1,
+            "no_target_predicted_region": 0
+          }
+        }
+      },
+      "moving": {
+        "qwen": {
+          "groups": {
+            "board_in_view": {
+              "n": 6,
+              "matched": 6,
+              "outcomes": {
+                "abstained": 2,
+                "correct_candidate": 3,
+                "wrong_container_candidate": 1
+              }
+            },
+            "all_known": {
+              "n": 7,
+              "matched": 7,
+              "outcomes": {
+                "abstained": 3,
+                "correct_candidate": 3,
+                "wrong_container_candidate": 1
+              }
+            },
+            "container_beside_board": {
+              "n": 1,
+              "matched": 1,
+              "outcomes": {
+                "correct_candidate": 1
+              }
+            },
+            "container_board_out_of_view": {
+              "n": 1,
+              "matched": 1,
+              "outcomes": {
+                "abstained": 1
+              }
+            },
+            "container_over_board": {
+              "n": 2,
+              "matched": 2,
+              "outcomes": {
+                "correct_candidate": 2
+              }
+            },
+            "direct": {
+              "n": 3,
+              "matched": 3,
+              "outcomes": {
+                "abstained": 2,
+                "wrong_container_candidate": 1
+              }
+            },
+            "unknown": {
+              "n": 0,
+              "matched": 0,
+              "outcomes": {}
+            }
+          },
+          "workload": {
+            "frames": 7,
+            "food_boxes": 8,
+            "region_candidates": 5,
+            "no_target_frames": 1,
+            "no_target_predicted_food": 0,
+            "no_target_predicted_region": 0
+          }
+        },
+        "foodseg_025": {
+          "groups": {
+            "board_in_view": {
+              "n": 6,
+              "matched": 2,
+              "outcomes": {
+                "missing_food": 4,
+                "correct_candidate": 2
+              }
+            },
+            "all_known": {
+              "n": 7,
+              "matched": 2,
+              "outcomes": {
+                "missing_food": 5,
+                "correct_candidate": 2
+              }
+            },
+            "container_beside_board": {
+              "n": 1,
+              "matched": 0,
+              "outcomes": {
+                "missing_food": 1
+              }
+            },
+            "container_board_out_of_view": {
+              "n": 1,
+              "matched": 0,
+              "outcomes": {
+                "missing_food": 1
+              }
+            },
+            "container_over_board": {
+              "n": 2,
+              "matched": 2,
+              "outcomes": {
+                "correct_candidate": 2
+              }
+            },
+            "direct": {
+              "n": 3,
+              "matched": 0,
+              "outcomes": {
+                "missing_food": 3
+              }
+            },
+            "unknown": {
+              "n": 0,
+              "matched": 0,
+              "outcomes": {}
+            }
+          },
+          "workload": {
+            "frames": 7,
+            "food_boxes": 4,
+            "region_candidates": 3,
+            "no_target_frames": 1,
+            "no_target_predicted_food": 0,
+            "no_target_predicted_region": 0
+          }
+        },
+        "foodseg_005": {
+          "groups": {
+            "board_in_view": {
+              "n": 6,
+              "matched": 4,
+              "outcomes": {
+                "missing_food": 2,
+                "abstained": 1,
+                "correct_candidate": 3
+              }
+            },
+            "all_known": {
+              "n": 7,
+              "matched": 4,
+              "outcomes": {
+                "missing_food": 3,
+                "abstained": 1,
+                "correct_candidate": 3
+              }
+            },
+            "container_beside_board": {
+              "n": 1,
+              "matched": 1,
+              "outcomes": {
+                "correct_candidate": 1
+              }
+            },
+            "container_board_out_of_view": {
+              "n": 1,
+              "matched": 0,
+              "outcomes": {
+                "missing_food": 1
+              }
+            },
+            "container_over_board": {
+              "n": 2,
+              "matched": 2,
+              "outcomes": {
+                "correct_candidate": 2
+              }
+            },
+            "direct": {
+              "n": 3,
+              "matched": 1,
+              "outcomes": {
+                "missing_food": 2,
+                "abstained": 1
+              }
+            },
+            "unknown": {
+              "n": 0,
+              "matched": 0,
+              "outcomes": {}
+            }
+          },
+          "workload": {
+            "frames": 7,
+            "food_boxes": 17,
+            "region_candidates": 6,
+            "no_target_frames": 1,
+            "no_target_predicted_food": 3,
+            "no_target_predicted_region": 0
+          }
+        },
+        "hybrid": {
+          "groups": {
+            "board_in_view": {
+              "n": 6,
+              "matched": 6,
+              "outcomes": {
+                "abstained": 2,
+                "correct_candidate": 3,
+                "wrong_container_candidate": 1
+              }
+            },
+            "all_known": {
+              "n": 7,
+              "matched": 7,
+              "outcomes": {
+                "abstained": 3,
+                "correct_candidate": 3,
+                "wrong_container_candidate": 1
+              }
+            },
+            "container_beside_board": {
+              "n": 1,
+              "matched": 1,
+              "outcomes": {
+                "correct_candidate": 1
+              }
+            },
+            "container_board_out_of_view": {
+              "n": 1,
+              "matched": 1,
+              "outcomes": {
+                "abstained": 1
+              }
+            },
+            "container_over_board": {
+              "n": 2,
+              "matched": 2,
+              "outcomes": {
+                "correct_candidate": 2
+              }
+            },
+            "direct": {
+              "n": 3,
+              "matched": 3,
+              "outcomes": {
+                "abstained": 2,
+                "wrong_container_candidate": 1
+              }
+            },
+            "unknown": {
+              "n": 0,
+              "matched": 0,
+              "outcomes": {}
+            }
+          },
+          "workload": {
+            "frames": 7,
+            "food_boxes": 10,
+            "region_candidates": 7,
+            "no_target_frames": 1,
+            "no_target_predicted_food": 0,
+            "no_target_predicted_region": 0
+          }
+        },
+        "hybrid_ungated": {
+          "groups": {
+            "board_in_view": {
+              "n": 6,
+              "matched": 6,
+              "outcomes": {
+                "abstained": 2,
+                "correct_candidate": 3,
+                "wrong_container_candidate": 1
+              }
+            },
+            "all_known": {
+              "n": 7,
+              "matched": 7,
+              "outcomes": {
+                "abstained": 3,
+                "correct_candidate": 3,
+                "wrong_container_candidate": 1
+              }
+            },
+            "container_beside_board": {
+              "n": 1,
+              "matched": 1,
+              "outcomes": {
+                "correct_candidate": 1
+              }
+            },
+            "container_board_out_of_view": {
+              "n": 1,
+              "matched": 1,
+              "outcomes": {
+                "abstained": 1
+              }
+            },
+            "container_over_board": {
+              "n": 2,
+              "matched": 2,
+              "outcomes": {
+                "correct_candidate": 2
+              }
+            },
+            "direct": {
+              "n": 3,
+              "matched": 3,
+              "outcomes": {
+                "abstained": 2,
+                "wrong_container_candidate": 1
+              }
+            },
+            "unknown": {
+              "n": 0,
+              "matched": 0,
+              "outcomes": {}
+            }
+          },
+          "workload": {
+            "frames": 7,
+            "food_boxes": 18,
+            "region_candidates": 7,
+            "no_target_frames": 1,
+            "no_target_predicted_food": 2,
+            "no_target_predicted_region": 0
+          }
+        }
+      }
+    }
+  },
+  "paired_changes_or_yolo_matches": {
+    "strict_iou": [],
+    "grouped_roi": []
+  },
+  "individual_scores": {
+    "strict_iou": [
+      {
+        "arm": "qwen",
+        "source_id": "BV12a41187Ja",
+        "frame": 1497,
+        "camera": "moving",
+        "label_id": "BV12a41187Ja-f1497-t1",
+        "relation": "direct",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            176.64,
+            106.56,
+            844.8,
+            473.04
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.5470868331070913,
+        "predicted_location": "uncertain",
+        "outcome": "abstained",
+        "diagnostic_manual_board_location": "board_candidate",
+        "diagnostic_manual_food_location": "uncertain"
+      },
+      {
+        "arm": "foodseg_025",
+        "source_id": "BV12a41187Ja",
+        "frame": 1497,
+        "camera": "moving",
+        "label_id": "BV12a41187Ja-f1497-t1",
+        "relation": "direct",
+        "prediction": null,
+        "extra_id": null,
+        "match_iou": null,
+        "predicted_location": "missing",
+        "outcome": "missing_food",
+        "diagnostic_manual_board_location": "missing",
+        "diagnostic_manual_food_location": "uncertain"
+      },
+      {
+        "arm": "foodseg_005",
+        "source_id": "BV12a41187Ja",
+        "frame": 1497,
+        "camera": "moving",
+        "label_id": "BV12a41187Ja-f1497-t1",
+        "relation": "direct",
+        "prediction": null,
+        "extra_id": null,
+        "match_iou": null,
+        "predicted_location": "missing",
+        "outcome": "missing_food",
+        "diagnostic_manual_board_location": "missing",
+        "diagnostic_manual_food_location": "uncertain"
+      },
+      {
+        "arm": "hybrid",
+        "source_id": "BV12a41187Ja",
+        "frame": 1497,
+        "camera": "moving",
+        "label_id": "BV12a41187Ja-f1497-t1",
+        "relation": "direct",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            176.64,
+            106.56,
+            844.8,
+            473.04
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.5470868331070913,
+        "predicted_location": "uncertain",
+        "outcome": "abstained",
+        "diagnostic_manual_board_location": "board_candidate",
+        "diagnostic_manual_food_location": "uncertain"
+      },
+      {
+        "arm": "hybrid_ungated",
+        "source_id": "BV12a41187Ja",
+        "frame": 1497,
+        "camera": "moving",
+        "label_id": "BV12a41187Ja-f1497-t1",
+        "relation": "direct",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            176.64,
+            106.56,
+            844.8,
+            473.04
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.5470868331070913,
+        "predicted_location": "uncertain",
+        "outcome": "abstained",
+        "diagnostic_manual_board_location": "board_candidate",
+        "diagnostic_manual_food_location": "uncertain"
+      },
+      {
+        "arm": "qwen",
+        "source_id": "BV12a41187Ja",
+        "frame": 3891,
+        "camera": "moving",
+        "label_id": "BV12a41187Ja-f3891-t1",
+        "relation": "direct",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            509.44,
+            200.16,
+            768.0,
+            344.16
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.7736736043904887,
+        "predicted_location": "uncertain",
+        "outcome": "abstained",
+        "diagnostic_manual_board_location": "uncertain",
+        "diagnostic_manual_food_location": "uncertain"
+      },
+      {
+        "arm": "qwen",
+        "source_id": "BV12a41187Ja",
+        "frame": 3891,
+        "camera": "moving",
+        "label_id": "BV12a41187Ja-f3891-t2",
+        "relation": "container_beside_board",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            880.64,
+            495.36,
+            1216.0,
+            632.16
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.6890779499241106,
+        "predicted_location": "container_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "container_candidate",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "foodseg_025",
+        "source_id": "BV12a41187Ja",
+        "frame": 3891,
+        "camera": "moving",
+        "label_id": "BV12a41187Ja-f3891-t1",
+        "relation": "direct",
+        "prediction": null,
+        "extra_id": null,
+        "match_iou": null,
+        "predicted_location": "missing",
+        "outcome": "missing_food",
+        "diagnostic_manual_board_location": "missing",
+        "diagnostic_manual_food_location": "uncertain"
+      },
+      {
+        "arm": "foodseg_025",
+        "source_id": "BV12a41187Ja",
+        "frame": 3891,
+        "camera": "moving",
+        "label_id": "BV12a41187Ja-f3891-t2",
+        "relation": "container_beside_board",
+        "prediction": null,
+        "extra_id": null,
+        "match_iou": null,
+        "predicted_location": "missing",
+        "outcome": "missing_food",
+        "diagnostic_manual_board_location": "missing",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "foodseg_005",
+        "source_id": "BV12a41187Ja",
+        "frame": 3891,
+        "camera": "moving",
+        "label_id": "BV12a41187Ja-f3891-t1",
+        "relation": "direct",
+        "prediction": {
+          "box": [
+            522.414306640625,
+            193.6513671875,
+            759.6305541992188,
+            330.79327392578125
+          ],
+          "score": 0.21168826520442963,
+          "category": "meat",
+          "engine": "foodseg"
+        },
+        "extra_id": null,
+        "match_iou": 0.9537955090058917,
+        "predicted_location": "uncertain",
+        "outcome": "abstained",
+        "diagnostic_manual_board_location": "uncertain",
+        "diagnostic_manual_food_location": "uncertain"
+      },
+      {
+        "arm": "foodseg_005",
+        "source_id": "BV12a41187Ja",
+        "frame": 3891,
+        "camera": "moving",
+        "label_id": "BV12a41187Ja-f3891-t2",
+        "relation": "container_beside_board",
+        "prediction": {
+          "box": [
+            913.6793823242188,
+            533.1199951171875,
+            1204.583740234375,
+            629.7244873046875
+          ],
+          "score": 0.15644516050815582,
+          "category": "meat",
+          "engine": "foodseg"
+        },
+        "extra_id": null,
+        "match_iou": 0.8764493671394671,
+        "predicted_location": "container_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "container_candidate",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "hybrid",
+        "source_id": "BV12a41187Ja",
+        "frame": 3891,
+        "camera": "moving",
+        "label_id": "BV12a41187Ja-f3891-t1",
+        "relation": "direct",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            509.44,
+            200.16,
+            768.0,
+            344.16
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.7736736043904887,
+        "predicted_location": "uncertain",
+        "outcome": "abstained",
+        "diagnostic_manual_board_location": "uncertain",
+        "diagnostic_manual_food_location": "uncertain"
+      },
+      {
+        "arm": "hybrid",
+        "source_id": "BV12a41187Ja",
+        "frame": 3891,
+        "camera": "moving",
+        "label_id": "BV12a41187Ja-f3891-t2",
+        "relation": "container_beside_board",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            880.64,
+            495.36,
+            1216.0,
+            632.16
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.6890779499241106,
+        "predicted_location": "container_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "container_candidate",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "hybrid_ungated",
+        "source_id": "BV12a41187Ja",
+        "frame": 3891,
+        "camera": "moving",
+        "label_id": "BV12a41187Ja-f3891-t1",
+        "relation": "direct",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            509.44,
+            200.16,
+            768.0,
+            344.16
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.7736736043904887,
+        "predicted_location": "uncertain",
+        "outcome": "abstained",
+        "diagnostic_manual_board_location": "uncertain",
+        "diagnostic_manual_food_location": "uncertain"
+      },
+      {
+        "arm": "hybrid_ungated",
+        "source_id": "BV12a41187Ja",
+        "frame": 3891,
+        "camera": "moving",
+        "label_id": "BV12a41187Ja-f3891-t2",
+        "relation": "container_beside_board",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            880.64,
+            495.36,
+            1216.0,
+            632.16
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.6890779499241106,
+        "predicted_location": "container_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "container_candidate",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "qwen",
+        "source_id": "BV1684y1r7HX",
+        "frame": 2400,
+        "camera": "fixed",
+        "label_id": "BV1684y1r7HX-f2400-t1",
+        "relation": "direct",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            66.24,
+            230.04,
+            277.44,
+            468.6
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.8567539557133802,
+        "predicted_location": "board_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "board_candidate",
+        "diagnostic_manual_food_location": "board_candidate"
+      },
+      {
+        "arm": "qwen",
+        "source_id": "BV1684y1r7HX",
+        "frame": 2400,
+        "camera": "fixed",
+        "label_id": "BV1684y1r7HX-f2400-t2",
+        "relation": "container_beside_board",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            123.84,
+            613.44,
+            229.44,
+            730.164
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.7069259679997475,
+        "predicted_location": "container_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "container_candidate",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "foodseg_025",
+        "source_id": "BV1684y1r7HX",
+        "frame": 2400,
+        "camera": "fixed",
+        "label_id": "BV1684y1r7HX-f2400-t1",
+        "relation": "direct",
+        "prediction": null,
+        "extra_id": null,
+        "match_iou": null,
+        "predicted_location": "missing",
+        "outcome": "missing_food",
+        "diagnostic_manual_board_location": "missing",
+        "diagnostic_manual_food_location": "board_candidate"
+      },
+      {
+        "arm": "foodseg_025",
+        "source_id": "BV1684y1r7HX",
+        "frame": 2400,
+        "camera": "fixed",
+        "label_id": "BV1684y1r7HX-f2400-t2",
+        "relation": "container_beside_board",
+        "prediction": null,
+        "extra_id": null,
+        "match_iou": null,
+        "predicted_location": "missing",
+        "outcome": "missing_food",
+        "diagnostic_manual_board_location": "missing",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "foodseg_005",
+        "source_id": "BV1684y1r7HX",
+        "frame": 2400,
+        "camera": "fixed",
+        "label_id": "BV1684y1r7HX-f2400-t1",
+        "relation": "direct",
+        "prediction": null,
+        "extra_id": null,
+        "match_iou": null,
+        "predicted_location": "missing",
+        "outcome": "missing_food",
+        "diagnostic_manual_board_location": "missing",
+        "diagnostic_manual_food_location": "board_candidate"
+      },
+      {
+        "arm": "foodseg_005",
+        "source_id": "BV1684y1r7HX",
+        "frame": 2400,
+        "camera": "fixed",
+        "label_id": "BV1684y1r7HX-f2400-t2",
+        "relation": "container_beside_board",
+        "prediction": null,
+        "extra_id": null,
+        "match_iou": null,
+        "predicted_location": "missing",
+        "outcome": "missing_food",
+        "diagnostic_manual_board_location": "missing",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "hybrid",
+        "source_id": "BV1684y1r7HX",
+        "frame": 2400,
+        "camera": "fixed",
+        "label_id": "BV1684y1r7HX-f2400-t1",
+        "relation": "direct",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            66.24,
+            230.04,
+            277.44,
+            468.6
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.8567539557133802,
+        "predicted_location": "board_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "board_candidate",
+        "diagnostic_manual_food_location": "board_candidate"
+      },
+      {
+        "arm": "hybrid",
+        "source_id": "BV1684y1r7HX",
+        "frame": 2400,
+        "camera": "fixed",
+        "label_id": "BV1684y1r7HX-f2400-t2",
+        "relation": "container_beside_board",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            123.84,
+            613.44,
+            229.44,
+            730.164
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.7069259679997475,
+        "predicted_location": "container_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "container_candidate",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "hybrid_ungated",
+        "source_id": "BV1684y1r7HX",
+        "frame": 2400,
+        "camera": "fixed",
+        "label_id": "BV1684y1r7HX-f2400-t1",
+        "relation": "direct",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            66.24,
+            230.04,
+            277.44,
+            468.6
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.8567539557133802,
+        "predicted_location": "board_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "board_candidate",
+        "diagnostic_manual_food_location": "board_candidate"
+      },
+      {
+        "arm": "hybrid_ungated",
+        "source_id": "BV1684y1r7HX",
+        "frame": 2400,
+        "camera": "fixed",
+        "label_id": "BV1684y1r7HX-f2400-t2",
+        "relation": "container_beside_board",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            123.84,
+            613.44,
+            229.44,
+            730.164
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.7069259679997475,
+        "predicted_location": "container_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "container_candidate",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "qwen",
+        "source_id": "BV1684y1r7HX",
+        "frame": 3210,
+        "camera": "fixed",
+        "label_id": "BV1684y1r7HX-f3210-t1",
+        "relation": "container_board_out_of_view",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            119.04,
+            628.776,
+            210.24,
+            730.164
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.8154337974525975,
+        "predicted_location": "container_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "container_candidate",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "foodseg_025",
+        "source_id": "BV1684y1r7HX",
+        "frame": 3210,
+        "camera": "fixed",
+        "label_id": "BV1684y1r7HX-f3210-t1",
+        "relation": "container_board_out_of_view",
+        "prediction": {
+          "box": [
+            116.44649505615234,
+            619.6737670898438,
+            213.37518310546875,
+            723.55615234375
+          ],
+          "score": 0.4688313603401184,
+          "category": "vegetable",
+          "engine": "foodseg"
+        },
+        "extra_id": null,
+        "match_iou": 0.9464465161519061,
+        "predicted_location": "container_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "container_candidate",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "foodseg_005",
+        "source_id": "BV1684y1r7HX",
+        "frame": 3210,
+        "camera": "fixed",
+        "label_id": "BV1684y1r7HX-f3210-t1",
+        "relation": "container_board_out_of_view",
+        "prediction": {
+          "box": [
+            116.44649505615234,
+            619.6737670898438,
+            213.37518310546875,
+            723.55615234375
+          ],
+          "score": 0.4688313603401184,
+          "category": "vegetable",
+          "engine": "foodseg"
+        },
+        "extra_id": null,
+        "match_iou": 0.9464465161519061,
+        "predicted_location": "container_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "container_candidate",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "hybrid",
+        "source_id": "BV1684y1r7HX",
+        "frame": 3210,
+        "camera": "fixed",
+        "label_id": "BV1684y1r7HX-f3210-t1",
+        "relation": "container_board_out_of_view",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            119.04,
+            628.776,
+            210.24,
+            730.164
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.8154337974525975,
+        "predicted_location": "container_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "container_candidate",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "hybrid_ungated",
+        "source_id": "BV1684y1r7HX",
+        "frame": 3210,
+        "camera": "fixed",
+        "label_id": "BV1684y1r7HX-f3210-t1",
+        "relation": "container_board_out_of_view",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            119.04,
+            628.776,
+            210.24,
+            730.164
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.8154337974525975,
+        "predicted_location": "container_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "container_candidate",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "qwen",
+        "source_id": "BV1684y1r7HX",
+        "frame": 7800,
+        "camera": "fixed",
+        "label_id": "BV1684y1r7HX-f7800-t1",
+        "relation": "container_beside_board",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            62.4,
+            621.96,
+            240.0,
+            800.88
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.7756750714497195,
+        "predicted_location": "container_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "container_candidate",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "foodseg_025",
+        "source_id": "BV1684y1r7HX",
+        "frame": 7800,
+        "camera": "fixed",
+        "label_id": "BV1684y1r7HX-f7800-t1",
+        "relation": "container_beside_board",
+        "prediction": null,
+        "extra_id": null,
+        "match_iou": null,
+        "predicted_location": "missing",
+        "outcome": "missing_food",
+        "diagnostic_manual_board_location": "missing",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "foodseg_005",
+        "source_id": "BV1684y1r7HX",
+        "frame": 7800,
+        "camera": "fixed",
+        "label_id": "BV1684y1r7HX-f7800-t1",
+        "relation": "container_beside_board",
+        "prediction": null,
+        "extra_id": null,
+        "match_iou": null,
+        "predicted_location": "missing",
+        "outcome": "missing_food",
+        "diagnostic_manual_board_location": "missing",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "hybrid",
+        "source_id": "BV1684y1r7HX",
+        "frame": 7800,
+        "camera": "fixed",
+        "label_id": "BV1684y1r7HX-f7800-t1",
+        "relation": "container_beside_board",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            62.4,
+            621.96,
+            240.0,
+            800.88
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.7756750714497195,
+        "predicted_location": "container_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "container_candidate",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "hybrid_ungated",
+        "source_id": "BV1684y1r7HX",
+        "frame": 7800,
+        "camera": "fixed",
+        "label_id": "BV1684y1r7HX-f7800-t1",
+        "relation": "container_beside_board",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            62.4,
+            621.96,
+            240.0,
+            800.88
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.7756750714497195,
+        "predicted_location": "container_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "container_candidate",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "qwen",
+        "source_id": "BV1Mg411U7SV",
+        "frame": 1440,
+        "camera": "moving",
+        "label_id": "BV1Mg411U7SV-f1440-t1",
+        "relation": "container_board_out_of_view",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            0.0,
+            0.0,
+            1280.0,
+            720.0
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.934375,
+        "predicted_location": "uncertain",
+        "outcome": "abstained",
+        "diagnostic_manual_board_location": "uncertain",
+        "diagnostic_manual_food_location": "uncertain"
+      },
+      {
+        "arm": "foodseg_025",
+        "source_id": "BV1Mg411U7SV",
+        "frame": 1440,
+        "camera": "moving",
+        "label_id": "BV1Mg411U7SV-f1440-t1",
+        "relation": "container_board_out_of_view",
+        "prediction": null,
+        "extra_id": null,
+        "match_iou": null,
+        "predicted_location": "missing",
+        "outcome": "missing_food",
+        "diagnostic_manual_board_location": "missing",
+        "diagnostic_manual_food_location": "uncertain"
+      },
+      {
+        "arm": "foodseg_005",
+        "source_id": "BV1Mg411U7SV",
+        "frame": 1440,
+        "camera": "moving",
+        "label_id": "BV1Mg411U7SV-f1440-t1",
+        "relation": "container_board_out_of_view",
+        "prediction": null,
+        "extra_id": null,
+        "match_iou": null,
+        "predicted_location": "missing",
+        "outcome": "missing_food",
+        "diagnostic_manual_board_location": "missing",
+        "diagnostic_manual_food_location": "uncertain"
+      },
+      {
+        "arm": "hybrid",
+        "source_id": "BV1Mg411U7SV",
+        "frame": 1440,
+        "camera": "moving",
+        "label_id": "BV1Mg411U7SV-f1440-t1",
+        "relation": "container_board_out_of_view",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            0.0,
+            0.0,
+            1280.0,
+            720.0
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.934375,
+        "predicted_location": "uncertain",
+        "outcome": "abstained",
+        "diagnostic_manual_board_location": "uncertain",
+        "diagnostic_manual_food_location": "uncertain"
+      },
+      {
+        "arm": "hybrid_ungated",
+        "source_id": "BV1Mg411U7SV",
+        "frame": 1440,
+        "camera": "moving",
+        "label_id": "BV1Mg411U7SV-f1440-t1",
+        "relation": "container_board_out_of_view",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            0.0,
+            0.0,
+            1280.0,
+            720.0
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.934375,
+        "predicted_location": "uncertain",
+        "outcome": "abstained",
+        "diagnostic_manual_board_location": "uncertain",
+        "diagnostic_manual_food_location": "uncertain"
+      },
+      {
+        "arm": "qwen",
+        "source_id": "BV1dHckzwEBA",
+        "frame": 300,
+        "camera": "moving",
+        "label_id": "BV1dHckzwEBA-f300-t1",
+        "relation": "container_over_board",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            247.68,
+            53.28,
+            375.68,
+            187.2
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.7592427923950917,
+        "predicted_location": "container_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "container_candidate",
+        "diagnostic_manual_food_location": "uncertain"
+      },
+      {
+        "arm": "foodseg_025",
+        "source_id": "BV1dHckzwEBA",
+        "frame": 300,
+        "camera": "moving",
+        "label_id": "BV1dHckzwEBA-f300-t1",
+        "relation": "container_over_board",
+        "prediction": {
+          "box": [
+            255.71640014648438,
+            52.4580078125,
+            397.3565368652344,
+            192.36154174804688
+          ],
+          "score": 0.3587547838687897,
+          "category": "vegetable",
+          "engine": "foodseg"
+        },
+        "extra_id": null,
+        "match_iou": 0.9710252841662393,
+        "predicted_location": "container_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "container_candidate",
+        "diagnostic_manual_food_location": "uncertain"
+      },
+      {
+        "arm": "foodseg_005",
+        "source_id": "BV1dHckzwEBA",
+        "frame": 300,
+        "camera": "moving",
+        "label_id": "BV1dHckzwEBA-f300-t1",
+        "relation": "container_over_board",
+        "prediction": {
+          "box": [
+            255.71640014648438,
+            52.4580078125,
+            397.3565368652344,
+            192.36154174804688
+          ],
+          "score": 0.3587547838687897,
+          "category": "vegetable",
+          "engine": "foodseg"
+        },
+        "extra_id": null,
+        "match_iou": 0.9710252841662393,
+        "predicted_location": "container_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "container_candidate",
+        "diagnostic_manual_food_location": "uncertain"
+      },
+      {
+        "arm": "hybrid",
+        "source_id": "BV1dHckzwEBA",
+        "frame": 300,
+        "camera": "moving",
+        "label_id": "BV1dHckzwEBA-f300-t1",
+        "relation": "container_over_board",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            247.68,
+            53.28,
+            375.68,
+            187.2
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.7592427923950917,
+        "predicted_location": "container_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "container_candidate",
+        "diagnostic_manual_food_location": "uncertain"
+      },
+      {
+        "arm": "hybrid_ungated",
+        "source_id": "BV1dHckzwEBA",
+        "frame": 300,
+        "camera": "moving",
+        "label_id": "BV1dHckzwEBA-f300-t1",
+        "relation": "container_over_board",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            247.68,
+            53.28,
+            375.68,
+            187.2
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.7592427923950917,
+        "predicted_location": "container_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "container_candidate",
+        "diagnostic_manual_food_location": "uncertain"
+      },
+      {
+        "arm": "qwen",
+        "source_id": "BV1dHckzwEBA",
+        "frame": 8700,
+        "camera": "moving",
+        "label_id": "BV1dHckzwEBA-f8700-t1",
+        "relation": "container_over_board",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            208.0,
+            10.8,
+            400.0,
+            234.0
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.9272793458781363,
+        "predicted_location": "container_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "container_candidate",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "foodseg_025",
+        "source_id": "BV1dHckzwEBA",
+        "frame": 8700,
+        "camera": "moving",
+        "label_id": "BV1dHckzwEBA-f8700-t1",
+        "relation": "container_over_board",
+        "prediction": {
+          "box": [
+            221.09469604492188,
+            9.759115219116211,
+            404.35113525390625,
+            238.5853271484375
+          ],
+          "score": 0.6689469814300537,
+          "category": "vegetable",
+          "engine": "foodseg"
+        },
+        "extra_id": null,
+        "match_iou": 0.9466588675892117,
+        "predicted_location": "container_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "container_candidate",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "foodseg_005",
+        "source_id": "BV1dHckzwEBA",
+        "frame": 8700,
+        "camera": "moving",
+        "label_id": "BV1dHckzwEBA-f8700-t1",
+        "relation": "container_over_board",
+        "prediction": {
+          "box": [
+            221.09469604492188,
+            9.759115219116211,
+            404.35113525390625,
+            238.5853271484375
+          ],
+          "score": 0.6689469814300537,
+          "category": "vegetable",
+          "engine": "foodseg"
+        },
+        "extra_id": null,
+        "match_iou": 0.9466588675892117,
+        "predicted_location": "container_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "container_candidate",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "hybrid",
+        "source_id": "BV1dHckzwEBA",
+        "frame": 8700,
+        "camera": "moving",
+        "label_id": "BV1dHckzwEBA-f8700-t1",
+        "relation": "container_over_board",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            208.0,
+            10.8,
+            400.0,
+            234.0
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.9272793458781363,
+        "predicted_location": "container_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "container_candidate",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "hybrid_ungated",
+        "source_id": "BV1dHckzwEBA",
+        "frame": 8700,
+        "camera": "moving",
+        "label_id": "BV1dHckzwEBA-f8700-t1",
+        "relation": "container_over_board",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            208.0,
+            10.8,
+            400.0,
+            234.0
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.9272793458781363,
+        "predicted_location": "container_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "container_candidate",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "qwen",
+        "source_id": "BV1dHckzwEBA",
+        "frame": 14100,
+        "camera": "moving",
+        "label_id": "BV1dHckzwEBA-f14100-t1",
+        "relation": "direct",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            241.28,
+            111.6,
+            314.88,
+            175.68
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.6887987642020718,
+        "predicted_location": "container_candidate",
+        "outcome": "wrong_container_candidate",
+        "diagnostic_manual_board_location": "container_candidate",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "foodseg_025",
+        "source_id": "BV1dHckzwEBA",
+        "frame": 14100,
+        "camera": "moving",
+        "label_id": "BV1dHckzwEBA-f14100-t1",
+        "relation": "direct",
+        "prediction": null,
+        "extra_id": null,
+        "match_iou": null,
+        "predicted_location": "missing",
+        "outcome": "missing_food",
+        "diagnostic_manual_board_location": "missing",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "foodseg_005",
+        "source_id": "BV1dHckzwEBA",
+        "frame": 14100,
+        "camera": "moving",
+        "label_id": "BV1dHckzwEBA-f14100-t1",
+        "relation": "direct",
+        "prediction": null,
+        "extra_id": null,
+        "match_iou": null,
+        "predicted_location": "missing",
+        "outcome": "missing_food",
+        "diagnostic_manual_board_location": "missing",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "hybrid",
+        "source_id": "BV1dHckzwEBA",
+        "frame": 14100,
+        "camera": "moving",
+        "label_id": "BV1dHckzwEBA-f14100-t1",
+        "relation": "direct",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            241.28,
+            111.6,
+            314.88,
+            175.68
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.6887987642020718,
+        "predicted_location": "container_candidate",
+        "outcome": "wrong_container_candidate",
+        "diagnostic_manual_board_location": "container_candidate",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "hybrid_ungated",
+        "source_id": "BV1dHckzwEBA",
+        "frame": 14100,
+        "camera": "moving",
+        "label_id": "BV1dHckzwEBA-f14100-t1",
+        "relation": "direct",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            241.28,
+            111.6,
+            314.88,
+            175.68
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.6887987642020718,
+        "predicted_location": "container_candidate",
+        "outcome": "wrong_container_candidate",
+        "diagnostic_manual_board_location": "container_candidate",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "qwen",
+        "source_id": "BV1j441157px",
+        "frame": 2500,
+        "camera": "fixed",
+        "label_id": "BV1j441157px-f2500-t1",
+        "relation": "direct",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            305.868,
+            143.04,
+            644.964,
+            360.0
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.811519349392634,
+        "predicted_location": "board_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "board_candidate",
+        "diagnostic_manual_food_location": "board_candidate"
+      },
+      {
+        "arm": "foodseg_025",
+        "source_id": "BV1j441157px",
+        "frame": 2500,
+        "camera": "fixed",
+        "label_id": "BV1j441157px-f2500-t1",
+        "relation": "direct",
+        "prediction": null,
+        "extra_id": null,
+        "match_iou": null,
+        "predicted_location": "missing",
+        "outcome": "missing_food",
+        "diagnostic_manual_board_location": "missing",
+        "diagnostic_manual_food_location": "board_candidate"
+      },
+      {
+        "arm": "foodseg_005",
+        "source_id": "BV1j441157px",
+        "frame": 2500,
+        "camera": "fixed",
+        "label_id": "BV1j441157px-f2500-t1",
+        "relation": "direct",
+        "prediction": {
+          "box": [
+            306.5147705078125,
+            133.403076171875,
+            650.1969604492188,
+            353.4676208496094
+          ],
+          "score": 0.15373271703720093,
+          "category": "vegetable",
+          "engine": "foodseg"
+        },
+        "extra_id": null,
+        "match_iou": 0.8008803494944426,
+        "predicted_location": "board_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "board_candidate",
+        "diagnostic_manual_food_location": "board_candidate"
+      },
+      {
+        "arm": "hybrid",
+        "source_id": "BV1j441157px",
+        "frame": 2500,
+        "camera": "fixed",
+        "label_id": "BV1j441157px-f2500-t1",
+        "relation": "direct",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            305.868,
+            143.04,
+            644.964,
+            360.0
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.811519349392634,
+        "predicted_location": "board_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "board_candidate",
+        "diagnostic_manual_food_location": "board_candidate"
+      },
+      {
+        "arm": "hybrid_ungated",
+        "source_id": "BV1j441157px",
+        "frame": 2500,
+        "camera": "fixed",
+        "label_id": "BV1j441157px-f2500-t1",
+        "relation": "direct",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            305.868,
+            143.04,
+            644.964,
+            360.0
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.811519349392634,
+        "predicted_location": "board_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "board_candidate",
+        "diagnostic_manual_food_location": "board_candidate"
+      },
+      {
+        "arm": "qwen",
+        "source_id": "BV1j441157px",
+        "frame": 3475,
+        "camera": "fixed",
+        "label_id": "BV1j441157px-f3475-t1",
+        "relation": "container_beside_board",
+        "prediction": null,
+        "extra_id": null,
+        "match_iou": null,
+        "predicted_location": "missing",
+        "outcome": "missing_food",
+        "diagnostic_manual_board_location": "missing",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "qwen",
+        "source_id": "BV1j441157px",
+        "frame": 3475,
+        "camera": "fixed",
+        "label_id": "BV1j441157px-f3475-t2",
+        "relation": "direct",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            347.616,
+            306.24,
+            411.516,
+            354.24
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.8055051860448242,
+        "predicted_location": "board_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "board_candidate",
+        "diagnostic_manual_food_location": "board_candidate"
+      },
+      {
+        "arm": "foodseg_025",
+        "source_id": "BV1j441157px",
+        "frame": 3475,
+        "camera": "fixed",
+        "label_id": "BV1j441157px-f3475-t1",
+        "relation": "container_beside_board",
+        "prediction": null,
+        "extra_id": null,
+        "match_iou": null,
+        "predicted_location": "missing",
+        "outcome": "missing_food",
+        "diagnostic_manual_board_location": "missing",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "foodseg_025",
+        "source_id": "BV1j441157px",
+        "frame": 3475,
+        "camera": "fixed",
+        "label_id": "BV1j441157px-f3475-t2",
+        "relation": "direct",
+        "prediction": null,
+        "extra_id": null,
+        "match_iou": null,
+        "predicted_location": "missing",
+        "outcome": "missing_food",
+        "diagnostic_manual_board_location": "missing",
+        "diagnostic_manual_food_location": "board_candidate"
+      },
+      {
+        "arm": "foodseg_005",
+        "source_id": "BV1j441157px",
+        "frame": 3475,
+        "camera": "fixed",
+        "label_id": "BV1j441157px-f3475-t1",
+        "relation": "container_beside_board",
+        "prediction": null,
+        "extra_id": null,
+        "match_iou": null,
+        "predicted_location": "missing",
+        "outcome": "missing_food",
+        "diagnostic_manual_board_location": "missing",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "foodseg_005",
+        "source_id": "BV1j441157px",
+        "frame": 3475,
+        "camera": "fixed",
+        "label_id": "BV1j441157px-f3475-t2",
+        "relation": "direct",
+        "prediction": null,
+        "extra_id": null,
+        "match_iou": null,
+        "predicted_location": "missing",
+        "outcome": "missing_food",
+        "diagnostic_manual_board_location": "missing",
+        "diagnostic_manual_food_location": "board_candidate"
+      },
+      {
+        "arm": "hybrid",
+        "source_id": "BV1j441157px",
+        "frame": 3475,
+        "camera": "fixed",
+        "label_id": "BV1j441157px-f3475-t1",
+        "relation": "container_beside_board",
+        "prediction": null,
+        "extra_id": null,
+        "match_iou": null,
+        "predicted_location": "missing",
+        "outcome": "missing_food",
+        "diagnostic_manual_board_location": "missing",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "hybrid",
+        "source_id": "BV1j441157px",
+        "frame": 3475,
+        "camera": "fixed",
+        "label_id": "BV1j441157px-f3475-t2",
+        "relation": "direct",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            347.616,
+            306.24,
+            411.516,
+            354.24
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.8055051860448242,
+        "predicted_location": "board_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "board_candidate",
+        "diagnostic_manual_food_location": "board_candidate"
+      },
+      {
+        "arm": "hybrid_ungated",
+        "source_id": "BV1j441157px",
+        "frame": 3475,
+        "camera": "fixed",
+        "label_id": "BV1j441157px-f3475-t1",
+        "relation": "container_beside_board",
+        "prediction": null,
+        "extra_id": null,
+        "match_iou": null,
+        "predicted_location": "missing",
+        "outcome": "missing_food",
+        "diagnostic_manual_board_location": "missing",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "hybrid_ungated",
+        "source_id": "BV1j441157px",
+        "frame": 3475,
+        "camera": "fixed",
+        "label_id": "BV1j441157px-f3475-t2",
+        "relation": "direct",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            347.616,
+            306.24,
+            411.516,
+            354.24
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.8055051860448242,
+        "predicted_location": "board_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "board_candidate",
+        "diagnostic_manual_food_location": "board_candidate"
+      },
+      {
+        "arm": "qwen",
+        "source_id": "BV1j441157px",
+        "frame": 6400,
+        "camera": "fixed",
+        "label_id": "BV1j441157px-f6400-t1",
+        "relation": "direct",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            215.556,
+            0.0,
+            774.468,
+            378.24
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.9890609423554674,
+        "predicted_location": "uncertain",
+        "outcome": "abstained",
+        "diagnostic_manual_board_location": "uncertain",
+        "diagnostic_manual_food_location": "uncertain"
+      },
+      {
+        "arm": "foodseg_025",
+        "source_id": "BV1j441157px",
+        "frame": 6400,
+        "camera": "fixed",
+        "label_id": "BV1j441157px-f6400-t1",
+        "relation": "direct",
+        "prediction": null,
+        "extra_id": null,
+        "match_iou": null,
+        "predicted_location": "missing",
+        "outcome": "missing_food",
+        "diagnostic_manual_board_location": "missing",
+        "diagnostic_manual_food_location": "uncertain"
+      },
+      {
+        "arm": "foodseg_005",
+        "source_id": "BV1j441157px",
+        "frame": 6400,
+        "camera": "fixed",
+        "label_id": "BV1j441157px-f6400-t1",
+        "relation": "direct",
+        "prediction": null,
+        "extra_id": null,
+        "match_iou": null,
+        "predicted_location": "missing",
+        "outcome": "missing_food",
+        "diagnostic_manual_board_location": "missing",
+        "diagnostic_manual_food_location": "uncertain"
+      },
+      {
+        "arm": "hybrid",
+        "source_id": "BV1j441157px",
+        "frame": 6400,
+        "camera": "fixed",
+        "label_id": "BV1j441157px-f6400-t1",
+        "relation": "direct",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            215.556,
+            0.0,
+            774.468,
+            378.24
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.9890609423554674,
+        "predicted_location": "uncertain",
+        "outcome": "abstained",
+        "diagnostic_manual_board_location": "uncertain",
+        "diagnostic_manual_food_location": "uncertain"
+      },
+      {
+        "arm": "hybrid_ungated",
+        "source_id": "BV1j441157px",
+        "frame": 6400,
+        "camera": "fixed",
+        "label_id": "BV1j441157px-f6400-t1",
+        "relation": "direct",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            215.556,
+            0.0,
+            774.468,
+            378.24
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.9890609423554674,
+        "predicted_location": "uncertain",
+        "outcome": "abstained",
+        "diagnostic_manual_board_location": "uncertain",
+        "diagnostic_manual_food_location": "uncertain"
+      }
+    ],
+    "grouped_roi": [
+      {
+        "arm": "qwen",
+        "source_id": "BV12a41187Ja",
+        "frame": 1497,
+        "camera": "moving",
+        "label_id": "BV12a41187Ja-f1497-t1",
+        "relation": "direct",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            176.64,
+            106.56,
+            844.8,
+            473.04
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.5470868331070913,
+        "predicted_location": "uncertain",
+        "outcome": "abstained",
+        "diagnostic_manual_board_location": "board_candidate",
+        "diagnostic_manual_food_location": "uncertain"
+      },
+      {
+        "arm": "foodseg_025",
+        "source_id": "BV12a41187Ja",
+        "frame": 1497,
+        "camera": "moving",
+        "label_id": "BV12a41187Ja-f1497-t1",
+        "relation": "direct",
+        "prediction": null,
+        "extra_id": null,
+        "match_iou": null,
+        "predicted_location": "missing",
+        "outcome": "missing_food",
+        "diagnostic_manual_board_location": "missing",
+        "diagnostic_manual_food_location": "uncertain"
+      },
+      {
+        "arm": "foodseg_005",
+        "source_id": "BV12a41187Ja",
+        "frame": 1497,
+        "camera": "moving",
+        "label_id": "BV12a41187Ja-f1497-t1",
+        "relation": "direct",
+        "prediction": null,
+        "extra_id": null,
+        "match_iou": null,
+        "predicted_location": "missing",
+        "outcome": "missing_food",
+        "diagnostic_manual_board_location": "missing",
+        "diagnostic_manual_food_location": "uncertain"
+      },
+      {
+        "arm": "hybrid",
+        "source_id": "BV12a41187Ja",
+        "frame": 1497,
+        "camera": "moving",
+        "label_id": "BV12a41187Ja-f1497-t1",
+        "relation": "direct",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            176.64,
+            106.56,
+            844.8,
+            473.04
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.5470868331070913,
+        "predicted_location": "uncertain",
+        "outcome": "abstained",
+        "diagnostic_manual_board_location": "board_candidate",
+        "diagnostic_manual_food_location": "uncertain"
+      },
+      {
+        "arm": "hybrid_ungated",
+        "source_id": "BV12a41187Ja",
+        "frame": 1497,
+        "camera": "moving",
+        "label_id": "BV12a41187Ja-f1497-t1",
+        "relation": "direct",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            176.64,
+            106.56,
+            844.8,
+            473.04
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.5470868331070913,
+        "predicted_location": "uncertain",
+        "outcome": "abstained",
+        "diagnostic_manual_board_location": "board_candidate",
+        "diagnostic_manual_food_location": "uncertain"
+      },
+      {
+        "arm": "qwen",
+        "source_id": "BV12a41187Ja",
+        "frame": 3891,
+        "camera": "moving",
+        "label_id": "BV12a41187Ja-f3891-t1",
+        "relation": "direct",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            509.44,
+            200.16,
+            768.0,
+            344.16
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.7736736043904887,
+        "predicted_location": "uncertain",
+        "outcome": "abstained",
+        "diagnostic_manual_board_location": "uncertain",
+        "diagnostic_manual_food_location": "uncertain"
+      },
+      {
+        "arm": "qwen",
+        "source_id": "BV12a41187Ja",
+        "frame": 3891,
+        "camera": "moving",
+        "label_id": "BV12a41187Ja-f3891-t2",
+        "relation": "container_beside_board",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            880.64,
+            495.36,
+            1216.0,
+            632.16
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.6890779499241106,
+        "predicted_location": "container_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "container_candidate",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "foodseg_025",
+        "source_id": "BV12a41187Ja",
+        "frame": 3891,
+        "camera": "moving",
+        "label_id": "BV12a41187Ja-f3891-t1",
+        "relation": "direct",
+        "prediction": null,
+        "extra_id": null,
+        "match_iou": null,
+        "predicted_location": "missing",
+        "outcome": "missing_food",
+        "diagnostic_manual_board_location": "missing",
+        "diagnostic_manual_food_location": "uncertain"
+      },
+      {
+        "arm": "foodseg_025",
+        "source_id": "BV12a41187Ja",
+        "frame": 3891,
+        "camera": "moving",
+        "label_id": "BV12a41187Ja-f3891-t2",
+        "relation": "container_beside_board",
+        "prediction": null,
+        "extra_id": null,
+        "match_iou": null,
+        "predicted_location": "missing",
+        "outcome": "missing_food",
+        "diagnostic_manual_board_location": "missing",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "foodseg_005",
+        "source_id": "BV12a41187Ja",
+        "frame": 3891,
+        "camera": "moving",
+        "label_id": "BV12a41187Ja-f3891-t1",
+        "relation": "direct",
+        "prediction": {
+          "box": [
+            522.414306640625,
+            193.6513671875,
+            759.6305541992188,
+            330.79327392578125
+          ],
+          "score": 0.21168826520442963,
+          "category": "meat",
+          "engine": "foodseg"
+        },
+        "extra_id": null,
+        "match_iou": 0.9537955090058917,
+        "predicted_location": "uncertain",
+        "outcome": "abstained",
+        "diagnostic_manual_board_location": "uncertain",
+        "diagnostic_manual_food_location": "uncertain"
+      },
+      {
+        "arm": "foodseg_005",
+        "source_id": "BV12a41187Ja",
+        "frame": 3891,
+        "camera": "moving",
+        "label_id": "BV12a41187Ja-f3891-t2",
+        "relation": "container_beside_board",
+        "prediction": {
+          "box": [
+            913.6793823242188,
+            533.1199951171875,
+            1204.583740234375,
+            629.7244873046875
+          ],
+          "score": 0.15644516050815582,
+          "category": "meat",
+          "engine": "foodseg"
+        },
+        "extra_id": null,
+        "match_iou": 0.8764493671394671,
+        "predicted_location": "container_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "container_candidate",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "hybrid",
+        "source_id": "BV12a41187Ja",
+        "frame": 3891,
+        "camera": "moving",
+        "label_id": "BV12a41187Ja-f3891-t1",
+        "relation": "direct",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            509.44,
+            200.16,
+            768.0,
+            344.16
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.7736736043904887,
+        "predicted_location": "uncertain",
+        "outcome": "abstained",
+        "diagnostic_manual_board_location": "uncertain",
+        "diagnostic_manual_food_location": "uncertain"
+      },
+      {
+        "arm": "hybrid",
+        "source_id": "BV12a41187Ja",
+        "frame": 3891,
+        "camera": "moving",
+        "label_id": "BV12a41187Ja-f3891-t2",
+        "relation": "container_beside_board",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            880.64,
+            495.36,
+            1216.0,
+            632.16
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.6890779499241106,
+        "predicted_location": "container_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "container_candidate",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "hybrid_ungated",
+        "source_id": "BV12a41187Ja",
+        "frame": 3891,
+        "camera": "moving",
+        "label_id": "BV12a41187Ja-f3891-t1",
+        "relation": "direct",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            509.44,
+            200.16,
+            768.0,
+            344.16
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.7736736043904887,
+        "predicted_location": "uncertain",
+        "outcome": "abstained",
+        "diagnostic_manual_board_location": "uncertain",
+        "diagnostic_manual_food_location": "uncertain"
+      },
+      {
+        "arm": "hybrid_ungated",
+        "source_id": "BV12a41187Ja",
+        "frame": 3891,
+        "camera": "moving",
+        "label_id": "BV12a41187Ja-f3891-t2",
+        "relation": "container_beside_board",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            880.64,
+            495.36,
+            1216.0,
+            632.16
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.6890779499241106,
+        "predicted_location": "container_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "container_candidate",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "qwen",
+        "source_id": "BV1684y1r7HX",
+        "frame": 2400,
+        "camera": "fixed",
+        "label_id": "BV1684y1r7HX-f2400-t1",
+        "relation": "direct",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            66.24,
+            230.04,
+            277.44,
+            468.6
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.8567539557133802,
+        "predicted_location": "board_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "board_candidate",
+        "diagnostic_manual_food_location": "board_candidate"
+      },
+      {
+        "arm": "qwen",
+        "source_id": "BV1684y1r7HX",
+        "frame": 2400,
+        "camera": "fixed",
+        "label_id": "BV1684y1r7HX-f2400-t2",
+        "relation": "container_beside_board",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            123.84,
+            613.44,
+            229.44,
+            730.164
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.7069259679997475,
+        "predicted_location": "container_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "container_candidate",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "foodseg_025",
+        "source_id": "BV1684y1r7HX",
+        "frame": 2400,
+        "camera": "fixed",
+        "label_id": "BV1684y1r7HX-f2400-t1",
+        "relation": "direct",
+        "prediction": null,
+        "extra_id": null,
+        "match_iou": null,
+        "predicted_location": "missing",
+        "outcome": "missing_food",
+        "diagnostic_manual_board_location": "missing",
+        "diagnostic_manual_food_location": "board_candidate"
+      },
+      {
+        "arm": "foodseg_025",
+        "source_id": "BV1684y1r7HX",
+        "frame": 2400,
+        "camera": "fixed",
+        "label_id": "BV1684y1r7HX-f2400-t2",
+        "relation": "container_beside_board",
+        "prediction": null,
+        "extra_id": null,
+        "match_iou": null,
+        "predicted_location": "missing",
+        "outcome": "missing_food",
+        "diagnostic_manual_board_location": "missing",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "foodseg_005",
+        "source_id": "BV1684y1r7HX",
+        "frame": 2400,
+        "camera": "fixed",
+        "label_id": "BV1684y1r7HX-f2400-t1",
+        "relation": "direct",
+        "prediction": null,
+        "extra_id": null,
+        "match_iou": null,
+        "predicted_location": "missing",
+        "outcome": "missing_food",
+        "diagnostic_manual_board_location": "missing",
+        "diagnostic_manual_food_location": "board_candidate"
+      },
+      {
+        "arm": "foodseg_005",
+        "source_id": "BV1684y1r7HX",
+        "frame": 2400,
+        "camera": "fixed",
+        "label_id": "BV1684y1r7HX-f2400-t2",
+        "relation": "container_beside_board",
+        "prediction": null,
+        "extra_id": null,
+        "match_iou": null,
+        "predicted_location": "missing",
+        "outcome": "missing_food",
+        "diagnostic_manual_board_location": "missing",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "hybrid",
+        "source_id": "BV1684y1r7HX",
+        "frame": 2400,
+        "camera": "fixed",
+        "label_id": "BV1684y1r7HX-f2400-t1",
+        "relation": "direct",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            66.24,
+            230.04,
+            277.44,
+            468.6
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.8567539557133802,
+        "predicted_location": "board_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "board_candidate",
+        "diagnostic_manual_food_location": "board_candidate"
+      },
+      {
+        "arm": "hybrid",
+        "source_id": "BV1684y1r7HX",
+        "frame": 2400,
+        "camera": "fixed",
+        "label_id": "BV1684y1r7HX-f2400-t2",
+        "relation": "container_beside_board",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            123.84,
+            613.44,
+            229.44,
+            730.164
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.7069259679997475,
+        "predicted_location": "container_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "container_candidate",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "hybrid_ungated",
+        "source_id": "BV1684y1r7HX",
+        "frame": 2400,
+        "camera": "fixed",
+        "label_id": "BV1684y1r7HX-f2400-t1",
+        "relation": "direct",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            66.24,
+            230.04,
+            277.44,
+            468.6
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.8567539557133802,
+        "predicted_location": "board_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "board_candidate",
+        "diagnostic_manual_food_location": "board_candidate"
+      },
+      {
+        "arm": "hybrid_ungated",
+        "source_id": "BV1684y1r7HX",
+        "frame": 2400,
+        "camera": "fixed",
+        "label_id": "BV1684y1r7HX-f2400-t2",
+        "relation": "container_beside_board",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            123.84,
+            613.44,
+            229.44,
+            730.164
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.7069259679997475,
+        "predicted_location": "container_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "container_candidate",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "qwen",
+        "source_id": "BV1684y1r7HX",
+        "frame": 3210,
+        "camera": "fixed",
+        "label_id": "BV1684y1r7HX-f3210-t1",
+        "relation": "container_board_out_of_view",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            119.04,
+            628.776,
+            210.24,
+            730.164
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.8154337974525975,
+        "predicted_location": "container_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "container_candidate",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "foodseg_025",
+        "source_id": "BV1684y1r7HX",
+        "frame": 3210,
+        "camera": "fixed",
+        "label_id": "BV1684y1r7HX-f3210-t1",
+        "relation": "container_board_out_of_view",
+        "prediction": {
+          "box": [
+            116.44649505615234,
+            619.6737670898438,
+            213.37518310546875,
+            723.55615234375
+          ],
+          "score": 0.4688313603401184,
+          "category": "vegetable",
+          "engine": "foodseg"
+        },
+        "extra_id": null,
+        "match_iou": 0.9464465161519061,
+        "predicted_location": "container_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "container_candidate",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "foodseg_005",
+        "source_id": "BV1684y1r7HX",
+        "frame": 3210,
+        "camera": "fixed",
+        "label_id": "BV1684y1r7HX-f3210-t1",
+        "relation": "container_board_out_of_view",
+        "prediction": {
+          "box": [
+            116.44649505615234,
+            619.6737670898438,
+            213.37518310546875,
+            723.55615234375
+          ],
+          "score": 0.4688313603401184,
+          "category": "vegetable",
+          "engine": "foodseg"
+        },
+        "extra_id": null,
+        "match_iou": 0.9464465161519061,
+        "predicted_location": "container_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "container_candidate",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "hybrid",
+        "source_id": "BV1684y1r7HX",
+        "frame": 3210,
+        "camera": "fixed",
+        "label_id": "BV1684y1r7HX-f3210-t1",
+        "relation": "container_board_out_of_view",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            119.04,
+            628.776,
+            210.24,
+            730.164
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.8154337974525975,
+        "predicted_location": "container_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "container_candidate",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "hybrid_ungated",
+        "source_id": "BV1684y1r7HX",
+        "frame": 3210,
+        "camera": "fixed",
+        "label_id": "BV1684y1r7HX-f3210-t1",
+        "relation": "container_board_out_of_view",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            119.04,
+            628.776,
+            210.24,
+            730.164
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.8154337974525975,
+        "predicted_location": "container_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "container_candidate",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "qwen",
+        "source_id": "BV1684y1r7HX",
+        "frame": 7800,
+        "camera": "fixed",
+        "label_id": "BV1684y1r7HX-f7800-t1",
+        "relation": "container_beside_board",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            62.4,
+            621.96,
+            240.0,
+            800.88
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.7756750714497195,
+        "predicted_location": "container_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "container_candidate",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "foodseg_025",
+        "source_id": "BV1684y1r7HX",
+        "frame": 7800,
+        "camera": "fixed",
+        "label_id": "BV1684y1r7HX-f7800-t1",
+        "relation": "container_beside_board",
+        "prediction": null,
+        "extra_id": null,
+        "match_iou": null,
+        "predicted_location": "missing",
+        "outcome": "missing_food",
+        "diagnostic_manual_board_location": "missing",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "foodseg_005",
+        "source_id": "BV1684y1r7HX",
+        "frame": 7800,
+        "camera": "fixed",
+        "label_id": "BV1684y1r7HX-f7800-t1",
+        "relation": "container_beside_board",
+        "prediction": null,
+        "extra_id": null,
+        "match_iou": null,
+        "predicted_location": "missing",
+        "outcome": "missing_food",
+        "diagnostic_manual_board_location": "missing",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "hybrid",
+        "source_id": "BV1684y1r7HX",
+        "frame": 7800,
+        "camera": "fixed",
+        "label_id": "BV1684y1r7HX-f7800-t1",
+        "relation": "container_beside_board",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            62.4,
+            621.96,
+            240.0,
+            800.88
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.7756750714497195,
+        "predicted_location": "container_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "container_candidate",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "hybrid_ungated",
+        "source_id": "BV1684y1r7HX",
+        "frame": 7800,
+        "camera": "fixed",
+        "label_id": "BV1684y1r7HX-f7800-t1",
+        "relation": "container_beside_board",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            62.4,
+            621.96,
+            240.0,
+            800.88
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.7756750714497195,
+        "predicted_location": "container_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "container_candidate",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "qwen",
+        "source_id": "BV1Mg411U7SV",
+        "frame": 1440,
+        "camera": "moving",
+        "label_id": "BV1Mg411U7SV-f1440-t1",
+        "relation": "container_board_out_of_view",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            0.0,
+            0.0,
+            1280.0,
+            720.0
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.934375,
+        "predicted_location": "uncertain",
+        "outcome": "abstained",
+        "diagnostic_manual_board_location": "uncertain",
+        "diagnostic_manual_food_location": "uncertain"
+      },
+      {
+        "arm": "foodseg_025",
+        "source_id": "BV1Mg411U7SV",
+        "frame": 1440,
+        "camera": "moving",
+        "label_id": "BV1Mg411U7SV-f1440-t1",
+        "relation": "container_board_out_of_view",
+        "prediction": null,
+        "extra_id": null,
+        "match_iou": null,
+        "predicted_location": "missing",
+        "outcome": "missing_food",
+        "diagnostic_manual_board_location": "missing",
+        "diagnostic_manual_food_location": "uncertain"
+      },
+      {
+        "arm": "foodseg_005",
+        "source_id": "BV1Mg411U7SV",
+        "frame": 1440,
+        "camera": "moving",
+        "label_id": "BV1Mg411U7SV-f1440-t1",
+        "relation": "container_board_out_of_view",
+        "prediction": null,
+        "extra_id": null,
+        "match_iou": null,
+        "predicted_location": "missing",
+        "outcome": "missing_food",
+        "diagnostic_manual_board_location": "missing",
+        "diagnostic_manual_food_location": "uncertain"
+      },
+      {
+        "arm": "hybrid",
+        "source_id": "BV1Mg411U7SV",
+        "frame": 1440,
+        "camera": "moving",
+        "label_id": "BV1Mg411U7SV-f1440-t1",
+        "relation": "container_board_out_of_view",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            0.0,
+            0.0,
+            1280.0,
+            720.0
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.934375,
+        "predicted_location": "uncertain",
+        "outcome": "abstained",
+        "diagnostic_manual_board_location": "uncertain",
+        "diagnostic_manual_food_location": "uncertain"
+      },
+      {
+        "arm": "hybrid_ungated",
+        "source_id": "BV1Mg411U7SV",
+        "frame": 1440,
+        "camera": "moving",
+        "label_id": "BV1Mg411U7SV-f1440-t1",
+        "relation": "container_board_out_of_view",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            0.0,
+            0.0,
+            1280.0,
+            720.0
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.934375,
+        "predicted_location": "uncertain",
+        "outcome": "abstained",
+        "diagnostic_manual_board_location": "uncertain",
+        "diagnostic_manual_food_location": "uncertain"
+      },
+      {
+        "arm": "qwen",
+        "source_id": "BV1dHckzwEBA",
+        "frame": 300,
+        "camera": "moving",
+        "label_id": "BV1dHckzwEBA-f300-t1",
+        "relation": "container_over_board",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            247.68,
+            53.28,
+            375.68,
+            187.2
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.7592427923950917,
+        "predicted_location": "container_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "container_candidate",
+        "diagnostic_manual_food_location": "uncertain"
+      },
+      {
+        "arm": "foodseg_025",
+        "source_id": "BV1dHckzwEBA",
+        "frame": 300,
+        "camera": "moving",
+        "label_id": "BV1dHckzwEBA-f300-t1",
+        "relation": "container_over_board",
+        "prediction": {
+          "box": [
+            255.71640014648438,
+            52.4580078125,
+            397.3565368652344,
+            192.36154174804688
+          ],
+          "score": 0.3587547838687897,
+          "category": "vegetable",
+          "engine": "foodseg"
+        },
+        "extra_id": null,
+        "match_iou": 0.9710252841662393,
+        "predicted_location": "container_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "container_candidate",
+        "diagnostic_manual_food_location": "uncertain"
+      },
+      {
+        "arm": "foodseg_005",
+        "source_id": "BV1dHckzwEBA",
+        "frame": 300,
+        "camera": "moving",
+        "label_id": "BV1dHckzwEBA-f300-t1",
+        "relation": "container_over_board",
+        "prediction": {
+          "box": [
+            255.71640014648438,
+            52.4580078125,
+            397.3565368652344,
+            192.36154174804688
+          ],
+          "score": 0.3587547838687897,
+          "category": "vegetable",
+          "engine": "foodseg"
+        },
+        "extra_id": null,
+        "match_iou": 0.9710252841662393,
+        "predicted_location": "container_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "container_candidate",
+        "diagnostic_manual_food_location": "uncertain"
+      },
+      {
+        "arm": "hybrid",
+        "source_id": "BV1dHckzwEBA",
+        "frame": 300,
+        "camera": "moving",
+        "label_id": "BV1dHckzwEBA-f300-t1",
+        "relation": "container_over_board",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            247.68,
+            53.28,
+            375.68,
+            187.2
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.7592427923950917,
+        "predicted_location": "container_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "container_candidate",
+        "diagnostic_manual_food_location": "uncertain"
+      },
+      {
+        "arm": "hybrid_ungated",
+        "source_id": "BV1dHckzwEBA",
+        "frame": 300,
+        "camera": "moving",
+        "label_id": "BV1dHckzwEBA-f300-t1",
+        "relation": "container_over_board",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            247.68,
+            53.28,
+            375.68,
+            187.2
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.7592427923950917,
+        "predicted_location": "container_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "container_candidate",
+        "diagnostic_manual_food_location": "uncertain"
+      },
+      {
+        "arm": "qwen",
+        "source_id": "BV1dHckzwEBA",
+        "frame": 8700,
+        "camera": "moving",
+        "label_id": "BV1dHckzwEBA-f8700-t1",
+        "relation": "container_over_board",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            208.0,
+            10.8,
+            400.0,
+            234.0
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.9272793458781363,
+        "predicted_location": "container_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "container_candidate",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "foodseg_025",
+        "source_id": "BV1dHckzwEBA",
+        "frame": 8700,
+        "camera": "moving",
+        "label_id": "BV1dHckzwEBA-f8700-t1",
+        "relation": "container_over_board",
+        "prediction": {
+          "box": [
+            221.09469604492188,
+            9.759115219116211,
+            404.35113525390625,
+            238.5853271484375
+          ],
+          "score": 0.6689469814300537,
+          "category": "vegetable",
+          "engine": "foodseg"
+        },
+        "extra_id": null,
+        "match_iou": 0.9466588675892117,
+        "predicted_location": "container_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "container_candidate",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "foodseg_005",
+        "source_id": "BV1dHckzwEBA",
+        "frame": 8700,
+        "camera": "moving",
+        "label_id": "BV1dHckzwEBA-f8700-t1",
+        "relation": "container_over_board",
+        "prediction": {
+          "box": [
+            221.09469604492188,
+            9.759115219116211,
+            404.35113525390625,
+            238.5853271484375
+          ],
+          "score": 0.6689469814300537,
+          "category": "vegetable",
+          "engine": "foodseg"
+        },
+        "extra_id": null,
+        "match_iou": 0.9466588675892117,
+        "predicted_location": "container_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "container_candidate",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "hybrid",
+        "source_id": "BV1dHckzwEBA",
+        "frame": 8700,
+        "camera": "moving",
+        "label_id": "BV1dHckzwEBA-f8700-t1",
+        "relation": "container_over_board",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            208.0,
+            10.8,
+            400.0,
+            234.0
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.9272793458781363,
+        "predicted_location": "container_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "container_candidate",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "hybrid_ungated",
+        "source_id": "BV1dHckzwEBA",
+        "frame": 8700,
+        "camera": "moving",
+        "label_id": "BV1dHckzwEBA-f8700-t1",
+        "relation": "container_over_board",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            208.0,
+            10.8,
+            400.0,
+            234.0
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.9272793458781363,
+        "predicted_location": "container_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "container_candidate",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "qwen",
+        "source_id": "BV1dHckzwEBA",
+        "frame": 14100,
+        "camera": "moving",
+        "label_id": "BV1dHckzwEBA-f14100-t1",
+        "relation": "direct",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            241.28,
+            111.6,
+            314.88,
+            175.68
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.6887987642020718,
+        "predicted_location": "container_candidate",
+        "outcome": "wrong_container_candidate",
+        "diagnostic_manual_board_location": "container_candidate",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "foodseg_025",
+        "source_id": "BV1dHckzwEBA",
+        "frame": 14100,
+        "camera": "moving",
+        "label_id": "BV1dHckzwEBA-f14100-t1",
+        "relation": "direct",
+        "prediction": null,
+        "extra_id": null,
+        "match_iou": null,
+        "predicted_location": "missing",
+        "outcome": "missing_food",
+        "diagnostic_manual_board_location": "missing",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "foodseg_005",
+        "source_id": "BV1dHckzwEBA",
+        "frame": 14100,
+        "camera": "moving",
+        "label_id": "BV1dHckzwEBA-f14100-t1",
+        "relation": "direct",
+        "prediction": null,
+        "extra_id": null,
+        "match_iou": null,
+        "predicted_location": "missing",
+        "outcome": "missing_food",
+        "diagnostic_manual_board_location": "missing",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "hybrid",
+        "source_id": "BV1dHckzwEBA",
+        "frame": 14100,
+        "camera": "moving",
+        "label_id": "BV1dHckzwEBA-f14100-t1",
+        "relation": "direct",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            241.28,
+            111.6,
+            314.88,
+            175.68
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.6887987642020718,
+        "predicted_location": "container_candidate",
+        "outcome": "wrong_container_candidate",
+        "diagnostic_manual_board_location": "container_candidate",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "hybrid_ungated",
+        "source_id": "BV1dHckzwEBA",
+        "frame": 14100,
+        "camera": "moving",
+        "label_id": "BV1dHckzwEBA-f14100-t1",
+        "relation": "direct",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            241.28,
+            111.6,
+            314.88,
+            175.68
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.6887987642020718,
+        "predicted_location": "container_candidate",
+        "outcome": "wrong_container_candidate",
+        "diagnostic_manual_board_location": "container_candidate",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "qwen",
+        "source_id": "BV1j441157px",
+        "frame": 2500,
+        "camera": "fixed",
+        "label_id": "BV1j441157px-f2500-t1",
+        "relation": "direct",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            305.868,
+            143.04,
+            644.964,
+            360.0
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.811519349392634,
+        "predicted_location": "board_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "board_candidate",
+        "diagnostic_manual_food_location": "board_candidate"
+      },
+      {
+        "arm": "foodseg_025",
+        "source_id": "BV1j441157px",
+        "frame": 2500,
+        "camera": "fixed",
+        "label_id": "BV1j441157px-f2500-t1",
+        "relation": "direct",
+        "prediction": null,
+        "extra_id": null,
+        "match_iou": null,
+        "predicted_location": "missing",
+        "outcome": "missing_food",
+        "diagnostic_manual_board_location": "missing",
+        "diagnostic_manual_food_location": "board_candidate"
+      },
+      {
+        "arm": "foodseg_005",
+        "source_id": "BV1j441157px",
+        "frame": 2500,
+        "camera": "fixed",
+        "label_id": "BV1j441157px-f2500-t1",
+        "relation": "direct",
+        "prediction": {
+          "box": [
+            306.5147705078125,
+            133.403076171875,
+            650.1969604492188,
+            353.4676208496094
+          ],
+          "score": 0.15373271703720093,
+          "category": "vegetable",
+          "engine": "foodseg"
+        },
+        "extra_id": null,
+        "match_iou": 0.8008803494944426,
+        "predicted_location": "board_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "board_candidate",
+        "diagnostic_manual_food_location": "board_candidate"
+      },
+      {
+        "arm": "hybrid",
+        "source_id": "BV1j441157px",
+        "frame": 2500,
+        "camera": "fixed",
+        "label_id": "BV1j441157px-f2500-t1",
+        "relation": "direct",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            305.868,
+            143.04,
+            644.964,
+            360.0
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.811519349392634,
+        "predicted_location": "board_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "board_candidate",
+        "diagnostic_manual_food_location": "board_candidate"
+      },
+      {
+        "arm": "hybrid_ungated",
+        "source_id": "BV1j441157px",
+        "frame": 2500,
+        "camera": "fixed",
+        "label_id": "BV1j441157px-f2500-t1",
+        "relation": "direct",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            305.868,
+            143.04,
+            644.964,
+            360.0
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.811519349392634,
+        "predicted_location": "board_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "board_candidate",
+        "diagnostic_manual_food_location": "board_candidate"
+      },
+      {
+        "arm": "qwen",
+        "source_id": "BV1j441157px",
+        "frame": 3475,
+        "camera": "fixed",
+        "label_id": "BV1j441157px-f3475-t1",
+        "relation": "container_beside_board",
+        "prediction": null,
+        "extra_id": null,
+        "match_iou": null,
+        "predicted_location": "missing",
+        "outcome": "missing_food",
+        "diagnostic_manual_board_location": "missing",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "qwen",
+        "source_id": "BV1j441157px",
+        "frame": 3475,
+        "camera": "fixed",
+        "label_id": "BV1j441157px-f3475-t2",
+        "relation": "direct",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            347.616,
+            306.24,
+            411.516,
+            354.24
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.8055051860448242,
+        "predicted_location": "board_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "board_candidate",
+        "diagnostic_manual_food_location": "board_candidate"
+      },
+      {
+        "arm": "foodseg_025",
+        "source_id": "BV1j441157px",
+        "frame": 3475,
+        "camera": "fixed",
+        "label_id": "BV1j441157px-f3475-t1",
+        "relation": "container_beside_board",
+        "prediction": null,
+        "extra_id": null,
+        "match_iou": null,
+        "predicted_location": "missing",
+        "outcome": "missing_food",
+        "diagnostic_manual_board_location": "missing",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "foodseg_025",
+        "source_id": "BV1j441157px",
+        "frame": 3475,
+        "camera": "fixed",
+        "label_id": "BV1j441157px-f3475-t2",
+        "relation": "direct",
+        "prediction": null,
+        "extra_id": null,
+        "match_iou": null,
+        "predicted_location": "missing",
+        "outcome": "missing_food",
+        "diagnostic_manual_board_location": "missing",
+        "diagnostic_manual_food_location": "board_candidate"
+      },
+      {
+        "arm": "foodseg_005",
+        "source_id": "BV1j441157px",
+        "frame": 3475,
+        "camera": "fixed",
+        "label_id": "BV1j441157px-f3475-t1",
+        "relation": "container_beside_board",
+        "prediction": null,
+        "extra_id": null,
+        "match_iou": null,
+        "predicted_location": "missing",
+        "outcome": "missing_food",
+        "diagnostic_manual_board_location": "missing",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "foodseg_005",
+        "source_id": "BV1j441157px",
+        "frame": 3475,
+        "camera": "fixed",
+        "label_id": "BV1j441157px-f3475-t2",
+        "relation": "direct",
+        "prediction": null,
+        "extra_id": null,
+        "match_iou": null,
+        "predicted_location": "missing",
+        "outcome": "missing_food",
+        "diagnostic_manual_board_location": "missing",
+        "diagnostic_manual_food_location": "board_candidate"
+      },
+      {
+        "arm": "hybrid",
+        "source_id": "BV1j441157px",
+        "frame": 3475,
+        "camera": "fixed",
+        "label_id": "BV1j441157px-f3475-t1",
+        "relation": "container_beside_board",
+        "prediction": null,
+        "extra_id": null,
+        "match_iou": null,
+        "predicted_location": "missing",
+        "outcome": "missing_food",
+        "diagnostic_manual_board_location": "missing",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "hybrid",
+        "source_id": "BV1j441157px",
+        "frame": 3475,
+        "camera": "fixed",
+        "label_id": "BV1j441157px-f3475-t2",
+        "relation": "direct",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            347.616,
+            306.24,
+            411.516,
+            354.24
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.8055051860448242,
+        "predicted_location": "board_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "board_candidate",
+        "diagnostic_manual_food_location": "board_candidate"
+      },
+      {
+        "arm": "hybrid_ungated",
+        "source_id": "BV1j441157px",
+        "frame": 3475,
+        "camera": "fixed",
+        "label_id": "BV1j441157px-f3475-t1",
+        "relation": "container_beside_board",
+        "prediction": null,
+        "extra_id": null,
+        "match_iou": null,
+        "predicted_location": "missing",
+        "outcome": "missing_food",
+        "diagnostic_manual_board_location": "missing",
+        "diagnostic_manual_food_location": "container_candidate"
+      },
+      {
+        "arm": "hybrid_ungated",
+        "source_id": "BV1j441157px",
+        "frame": 3475,
+        "camera": "fixed",
+        "label_id": "BV1j441157px-f3475-t2",
+        "relation": "direct",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            347.616,
+            306.24,
+            411.516,
+            354.24
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.8055051860448242,
+        "predicted_location": "board_candidate",
+        "outcome": "correct_candidate",
+        "diagnostic_manual_board_location": "board_candidate",
+        "diagnostic_manual_food_location": "board_candidate"
+      },
+      {
+        "arm": "qwen",
+        "source_id": "BV1j441157px",
+        "frame": 6400,
+        "camera": "fixed",
+        "label_id": "BV1j441157px-f6400-t1",
+        "relation": "direct",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            215.556,
+            0.0,
+            774.468,
+            378.24
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.9890609423554674,
+        "predicted_location": "uncertain",
+        "outcome": "abstained",
+        "diagnostic_manual_board_location": "uncertain",
+        "diagnostic_manual_food_location": "uncertain"
+      },
+      {
+        "arm": "foodseg_025",
+        "source_id": "BV1j441157px",
+        "frame": 6400,
+        "camera": "fixed",
+        "label_id": "BV1j441157px-f6400-t1",
+        "relation": "direct",
+        "prediction": null,
+        "extra_id": null,
+        "match_iou": null,
+        "predicted_location": "missing",
+        "outcome": "missing_food",
+        "diagnostic_manual_board_location": "missing",
+        "diagnostic_manual_food_location": "uncertain"
+      },
+      {
+        "arm": "foodseg_005",
+        "source_id": "BV1j441157px",
+        "frame": 6400,
+        "camera": "fixed",
+        "label_id": "BV1j441157px-f6400-t1",
+        "relation": "direct",
+        "prediction": null,
+        "extra_id": null,
+        "match_iou": null,
+        "predicted_location": "missing",
+        "outcome": "missing_food",
+        "diagnostic_manual_board_location": "missing",
+        "diagnostic_manual_food_location": "uncertain"
+      },
+      {
+        "arm": "hybrid",
+        "source_id": "BV1j441157px",
+        "frame": 6400,
+        "camera": "fixed",
+        "label_id": "BV1j441157px-f6400-t1",
+        "relation": "direct",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            215.556,
+            0.0,
+            774.468,
+            378.24
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.9890609423554674,
+        "predicted_location": "uncertain",
+        "outcome": "abstained",
+        "diagnostic_manual_board_location": "uncertain",
+        "diagnostic_manual_food_location": "uncertain"
+      },
+      {
+        "arm": "hybrid_ungated",
+        "source_id": "BV1j441157px",
+        "frame": 6400,
+        "camera": "fixed",
+        "label_id": "BV1j441157px-f6400-t1",
+        "relation": "direct",
+        "prediction": {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            215.556,
+            0.0,
+            774.468,
+            378.24
+          ]
+        },
+        "extra_id": null,
+        "match_iou": 0.9890609423554674,
+        "predicted_location": "uncertain",
+        "outcome": "abstained",
+        "diagnostic_manual_board_location": "uncertain",
+        "diagnostic_manual_food_location": "uncertain"
+      }
+    ]
+  },
+  "per_frame_load": [
+    {
+      "arm": "qwen",
+      "source_id": "BV12a41187Ja",
+      "frame": 1497,
+      "camera": "moving",
+      "food_boxes": 1,
+      "no_target_control": false,
+      "region_candidates": 0
+    },
+    {
+      "arm": "foodseg_025",
+      "source_id": "BV12a41187Ja",
+      "frame": 1497,
+      "camera": "moving",
+      "food_boxes": 1,
+      "no_target_control": false,
+      "region_candidates": 0
+    },
+    {
+      "arm": "foodseg_005",
+      "source_id": "BV12a41187Ja",
+      "frame": 1497,
+      "camera": "moving",
+      "food_boxes": 3,
+      "no_target_control": false,
+      "region_candidates": 0
+    },
+    {
+      "arm": "hybrid",
+      "source_id": "BV12a41187Ja",
+      "frame": 1497,
+      "camera": "moving",
+      "food_boxes": 1,
+      "no_target_control": false,
+      "region_candidates": 0
+    },
+    {
+      "arm": "hybrid_ungated",
+      "source_id": "BV12a41187Ja",
+      "frame": 1497,
+      "camera": "moving",
+      "food_boxes": 3,
+      "no_target_control": false,
+      "region_candidates": 0
+    },
+    {
+      "arm": "qwen",
+      "source_id": "BV12a41187Ja",
+      "frame": 3891,
+      "camera": "moving",
+      "food_boxes": 2,
+      "no_target_control": false,
+      "region_candidates": 1
+    },
+    {
+      "arm": "foodseg_025",
+      "source_id": "BV12a41187Ja",
+      "frame": 3891,
+      "camera": "moving",
+      "food_boxes": 0,
+      "no_target_control": false,
+      "region_candidates": 0
+    },
+    {
+      "arm": "foodseg_005",
+      "source_id": "BV12a41187Ja",
+      "frame": 3891,
+      "camera": "moving",
+      "food_boxes": 3,
+      "no_target_control": false,
+      "region_candidates": 2
+    },
+    {
+      "arm": "hybrid",
+      "source_id": "BV12a41187Ja",
+      "frame": 3891,
+      "camera": "moving",
+      "food_boxes": 3,
+      "no_target_control": false,
+      "region_candidates": 2
+    },
+    {
+      "arm": "hybrid_ungated",
+      "source_id": "BV12a41187Ja",
+      "frame": 3891,
+      "camera": "moving",
+      "food_boxes": 3,
+      "no_target_control": false,
+      "region_candidates": 2
+    },
+    {
+      "arm": "qwen",
+      "source_id": "BV1684y1r7HX",
+      "frame": 2400,
+      "camera": "fixed",
+      "food_boxes": 4,
+      "no_target_control": false,
+      "region_candidates": 2
+    },
+    {
+      "arm": "foodseg_025",
+      "source_id": "BV1684y1r7HX",
+      "frame": 2400,
+      "camera": "fixed",
+      "food_boxes": 0,
+      "no_target_control": false,
+      "region_candidates": 0
+    },
+    {
+      "arm": "foodseg_005",
+      "source_id": "BV1684y1r7HX",
+      "frame": 2400,
+      "camera": "fixed",
+      "food_boxes": 3,
+      "no_target_control": false,
+      "region_candidates": 0
+    },
+    {
+      "arm": "hybrid",
+      "source_id": "BV1684y1r7HX",
+      "frame": 2400,
+      "camera": "fixed",
+      "food_boxes": 4,
+      "no_target_control": false,
+      "region_candidates": 2
+    },
+    {
+      "arm": "hybrid_ungated",
+      "source_id": "BV1684y1r7HX",
+      "frame": 2400,
+      "camera": "fixed",
+      "food_boxes": 5,
+      "no_target_control": false,
+      "region_candidates": 2
+    },
+    {
+      "arm": "qwen",
+      "source_id": "BV1684y1r7HX",
+      "frame": 3210,
+      "camera": "fixed",
+      "food_boxes": 1,
+      "no_target_control": false,
+      "region_candidates": 1
+    },
+    {
+      "arm": "foodseg_025",
+      "source_id": "BV1684y1r7HX",
+      "frame": 3210,
+      "camera": "fixed",
+      "food_boxes": 2,
+      "no_target_control": false,
+      "region_candidates": 1
+    },
+    {
+      "arm": "foodseg_005",
+      "source_id": "BV1684y1r7HX",
+      "frame": 3210,
+      "camera": "fixed",
+      "food_boxes": 5,
+      "no_target_control": false,
+      "region_candidates": 1
+    },
+    {
+      "arm": "hybrid",
+      "source_id": "BV1684y1r7HX",
+      "frame": 3210,
+      "camera": "fixed",
+      "food_boxes": 1,
+      "no_target_control": false,
+      "region_candidates": 1
+    },
+    {
+      "arm": "hybrid_ungated",
+      "source_id": "BV1684y1r7HX",
+      "frame": 3210,
+      "camera": "fixed",
+      "food_boxes": 5,
+      "no_target_control": false,
+      "region_candidates": 1
+    },
+    {
+      "arm": "qwen",
+      "source_id": "BV1684y1r7HX",
+      "frame": 7800,
+      "camera": "fixed",
+      "food_boxes": 3,
+      "no_target_control": false,
+      "region_candidates": 1
+    },
+    {
+      "arm": "foodseg_025",
+      "source_id": "BV1684y1r7HX",
+      "frame": 7800,
+      "camera": "fixed",
+      "food_boxes": 0,
+      "no_target_control": false,
+      "region_candidates": 0
+    },
+    {
+      "arm": "foodseg_005",
+      "source_id": "BV1684y1r7HX",
+      "frame": 7800,
+      "camera": "fixed",
+      "food_boxes": 2,
+      "no_target_control": false,
+      "region_candidates": 0
+    },
+    {
+      "arm": "hybrid",
+      "source_id": "BV1684y1r7HX",
+      "frame": 7800,
+      "camera": "fixed",
+      "food_boxes": 3,
+      "no_target_control": false,
+      "region_candidates": 1
+    },
+    {
+      "arm": "hybrid_ungated",
+      "source_id": "BV1684y1r7HX",
+      "frame": 7800,
+      "camera": "fixed",
+      "food_boxes": 3,
+      "no_target_control": false,
+      "region_candidates": 1
+    },
+    {
+      "arm": "qwen",
+      "source_id": "BV1Mg411U7SV",
+      "frame": 1440,
+      "camera": "moving",
+      "food_boxes": 1,
+      "no_target_control": false,
+      "region_candidates": 0
+    },
+    {
+      "arm": "foodseg_025",
+      "source_id": "BV1Mg411U7SV",
+      "frame": 1440,
+      "camera": "moving",
+      "food_boxes": 0,
+      "no_target_control": false,
+      "region_candidates": 0
+    },
+    {
+      "arm": "foodseg_005",
+      "source_id": "BV1Mg411U7SV",
+      "frame": 1440,
+      "camera": "moving",
+      "food_boxes": 0,
+      "no_target_control": false,
+      "region_candidates": 0
+    },
+    {
+      "arm": "hybrid",
+      "source_id": "BV1Mg411U7SV",
+      "frame": 1440,
+      "camera": "moving",
+      "food_boxes": 1,
+      "no_target_control": false,
+      "region_candidates": 0
+    },
+    {
+      "arm": "hybrid_ungated",
+      "source_id": "BV1Mg411U7SV",
+      "frame": 1440,
+      "camera": "moving",
+      "food_boxes": 1,
+      "no_target_control": false,
+      "region_candidates": 0
+    },
+    {
+      "arm": "qwen",
+      "source_id": "BV1dHckzwEBA",
+      "frame": 300,
+      "camera": "moving",
+      "food_boxes": 2,
+      "no_target_control": false,
+      "region_candidates": 2
+    },
+    {
+      "arm": "foodseg_025",
+      "source_id": "BV1dHckzwEBA",
+      "frame": 300,
+      "camera": "moving",
+      "food_boxes": 2,
+      "no_target_control": false,
+      "region_candidates": 2
+    },
+    {
+      "arm": "foodseg_005",
+      "source_id": "BV1dHckzwEBA",
+      "frame": 300,
+      "camera": "moving",
+      "food_boxes": 3,
+      "no_target_control": false,
+      "region_candidates": 2
+    },
+    {
+      "arm": "hybrid",
+      "source_id": "BV1dHckzwEBA",
+      "frame": 300,
+      "camera": "moving",
+      "food_boxes": 2,
+      "no_target_control": false,
+      "region_candidates": 2
+    },
+    {
+      "arm": "hybrid_ungated",
+      "source_id": "BV1dHckzwEBA",
+      "frame": 300,
+      "camera": "moving",
+      "food_boxes": 3,
+      "no_target_control": false,
+      "region_candidates": 2
+    },
+    {
+      "arm": "qwen",
+      "source_id": "BV1dHckzwEBA",
+      "frame": 8700,
+      "camera": "moving",
+      "food_boxes": 1,
+      "no_target_control": false,
+      "region_candidates": 1
+    },
+    {
+      "arm": "foodseg_025",
+      "source_id": "BV1dHckzwEBA",
+      "frame": 8700,
+      "camera": "moving",
+      "food_boxes": 1,
+      "no_target_control": false,
+      "region_candidates": 1
+    },
+    {
+      "arm": "foodseg_005",
+      "source_id": "BV1dHckzwEBA",
+      "frame": 8700,
+      "camera": "moving",
+      "food_boxes": 2,
+      "no_target_control": false,
+      "region_candidates": 1
+    },
+    {
+      "arm": "hybrid",
+      "source_id": "BV1dHckzwEBA",
+      "frame": 8700,
+      "camera": "moving",
+      "food_boxes": 1,
+      "no_target_control": false,
+      "region_candidates": 1
+    },
+    {
+      "arm": "hybrid_ungated",
+      "source_id": "BV1dHckzwEBA",
+      "frame": 8700,
+      "camera": "moving",
+      "food_boxes": 2,
+      "no_target_control": false,
+      "region_candidates": 1
+    },
+    {
+      "arm": "qwen",
+      "source_id": "BV1dHckzwEBA",
+      "frame": 14100,
+      "camera": "moving",
+      "food_boxes": 1,
+      "no_target_control": false,
+      "region_candidates": 1
+    },
+    {
+      "arm": "foodseg_025",
+      "source_id": "BV1dHckzwEBA",
+      "frame": 14100,
+      "camera": "moving",
+      "food_boxes": 0,
+      "no_target_control": false,
+      "region_candidates": 0
+    },
+    {
+      "arm": "foodseg_005",
+      "source_id": "BV1dHckzwEBA",
+      "frame": 14100,
+      "camera": "moving",
+      "food_boxes": 3,
+      "no_target_control": false,
+      "region_candidates": 1
+    },
+    {
+      "arm": "hybrid",
+      "source_id": "BV1dHckzwEBA",
+      "frame": 14100,
+      "camera": "moving",
+      "food_boxes": 2,
+      "no_target_control": false,
+      "region_candidates": 2
+    },
+    {
+      "arm": "hybrid_ungated",
+      "source_id": "BV1dHckzwEBA",
+      "frame": 14100,
+      "camera": "moving",
+      "food_boxes": 4,
+      "no_target_control": false,
+      "region_candidates": 2
+    },
+    {
+      "arm": "qwen",
+      "source_id": "BV1dHckzwEBA",
+      "frame": 21000,
+      "camera": "moving",
+      "food_boxes": 0,
+      "no_target_control": true,
+      "region_candidates": 0
+    },
+    {
+      "arm": "foodseg_025",
+      "source_id": "BV1dHckzwEBA",
+      "frame": 21000,
+      "camera": "moving",
+      "food_boxes": 0,
+      "no_target_control": true,
+      "region_candidates": 0
+    },
+    {
+      "arm": "foodseg_005",
+      "source_id": "BV1dHckzwEBA",
+      "frame": 21000,
+      "camera": "moving",
+      "food_boxes": 3,
+      "no_target_control": true,
+      "region_candidates": 0
+    },
+    {
+      "arm": "hybrid",
+      "source_id": "BV1dHckzwEBA",
+      "frame": 21000,
+      "camera": "moving",
+      "food_boxes": 0,
+      "no_target_control": true,
+      "region_candidates": 0
+    },
+    {
+      "arm": "hybrid_ungated",
+      "source_id": "BV1dHckzwEBA",
+      "frame": 21000,
+      "camera": "moving",
+      "food_boxes": 2,
+      "no_target_control": true,
+      "region_candidates": 0
+    },
+    {
+      "arm": "qwen",
+      "source_id": "BV1j441157px",
+      "frame": 175,
+      "camera": "fixed",
+      "food_boxes": 0,
+      "no_target_control": true,
+      "region_candidates": 0
+    },
+    {
+      "arm": "foodseg_025",
+      "source_id": "BV1j441157px",
+      "frame": 175,
+      "camera": "fixed",
+      "food_boxes": 0,
+      "no_target_control": true,
+      "region_candidates": 0
+    },
+    {
+      "arm": "foodseg_005",
+      "source_id": "BV1j441157px",
+      "frame": 175,
+      "camera": "fixed",
+      "food_boxes": 1,
+      "no_target_control": true,
+      "region_candidates": 0
+    },
+    {
+      "arm": "hybrid",
+      "source_id": "BV1j441157px",
+      "frame": 175,
+      "camera": "fixed",
+      "food_boxes": 0,
+      "no_target_control": true,
+      "region_candidates": 0
+    },
+    {
+      "arm": "hybrid_ungated",
+      "source_id": "BV1j441157px",
+      "frame": 175,
+      "camera": "fixed",
+      "food_boxes": 1,
+      "no_target_control": true,
+      "region_candidates": 0
+    },
+    {
+      "arm": "qwen",
+      "source_id": "BV1j441157px",
+      "frame": 2500,
+      "camera": "fixed",
+      "food_boxes": 1,
+      "no_target_control": false,
+      "region_candidates": 1
+    },
+    {
+      "arm": "foodseg_025",
+      "source_id": "BV1j441157px",
+      "frame": 2500,
+      "camera": "fixed",
+      "food_boxes": 0,
+      "no_target_control": false,
+      "region_candidates": 0
+    },
+    {
+      "arm": "foodseg_005",
+      "source_id": "BV1j441157px",
+      "frame": 2500,
+      "camera": "fixed",
+      "food_boxes": 1,
+      "no_target_control": false,
+      "region_candidates": 1
+    },
+    {
+      "arm": "hybrid",
+      "source_id": "BV1j441157px",
+      "frame": 2500,
+      "camera": "fixed",
+      "food_boxes": 1,
+      "no_target_control": false,
+      "region_candidates": 1
+    },
+    {
+      "arm": "hybrid_ungated",
+      "source_id": "BV1j441157px",
+      "frame": 2500,
+      "camera": "fixed",
+      "food_boxes": 1,
+      "no_target_control": false,
+      "region_candidates": 1
+    },
+    {
+      "arm": "qwen",
+      "source_id": "BV1j441157px",
+      "frame": 3475,
+      "camera": "fixed",
+      "food_boxes": 2,
+      "no_target_control": false,
+      "region_candidates": 2
+    },
+    {
+      "arm": "foodseg_025",
+      "source_id": "BV1j441157px",
+      "frame": 3475,
+      "camera": "fixed",
+      "food_boxes": 0,
+      "no_target_control": false,
+      "region_candidates": 0
+    },
+    {
+      "arm": "foodseg_005",
+      "source_id": "BV1j441157px",
+      "frame": 3475,
+      "camera": "fixed",
+      "food_boxes": 0,
+      "no_target_control": false,
+      "region_candidates": 0
+    },
+    {
+      "arm": "hybrid",
+      "source_id": "BV1j441157px",
+      "frame": 3475,
+      "camera": "fixed",
+      "food_boxes": 2,
+      "no_target_control": false,
+      "region_candidates": 2
+    },
+    {
+      "arm": "hybrid_ungated",
+      "source_id": "BV1j441157px",
+      "frame": 3475,
+      "camera": "fixed",
+      "food_boxes": 2,
+      "no_target_control": false,
+      "region_candidates": 2
+    },
+    {
+      "arm": "qwen",
+      "source_id": "BV1j441157px",
+      "frame": 6400,
+      "camera": "fixed",
+      "food_boxes": 2,
+      "no_target_control": false,
+      "region_candidates": 1
+    },
+    {
+      "arm": "foodseg_025",
+      "source_id": "BV1j441157px",
+      "frame": 6400,
+      "camera": "fixed",
+      "food_boxes": 0,
+      "no_target_control": false,
+      "region_candidates": 0
+    },
+    {
+      "arm": "foodseg_005",
+      "source_id": "BV1j441157px",
+      "frame": 6400,
+      "camera": "fixed",
+      "food_boxes": 0,
+      "no_target_control": false,
+      "region_candidates": 0
+    },
+    {
+      "arm": "hybrid",
+      "source_id": "BV1j441157px",
+      "frame": 6400,
+      "camera": "fixed",
+      "food_boxes": 2,
+      "no_target_control": false,
+      "region_candidates": 1
+    },
+    {
+      "arm": "hybrid_ungated",
+      "source_id": "BV1j441157px",
+      "frame": 6400,
+      "camera": "fixed",
+      "food_boxes": 2,
+      "no_target_control": false,
+      "region_candidates": 1
+    }
+  ],
+  "context_boxes": {
+    "BV12a41187Ja/1497": {
+      "qwen_parse_ok": true,
+      "qwen_food": [
+        {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            176.64,
+            106.56,
+            844.8,
+            473.04
+          ]
+        }
+      ],
+      "usable_qwen_boards": [],
+      "qwen_containers": [],
+      "low_foodseg_before_dedup": 3
+    },
+    "BV12a41187Ja/3891": {
+      "qwen_parse_ok": true,
+      "qwen_food": [
+        {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            509.44,
+            200.16,
+            768.0,
+            344.16
+          ]
+        },
+        {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            880.64,
+            495.36,
+            1216.0,
+            632.16
+          ]
+        }
+      ],
+      "usable_qwen_boards": [
+        [
+          419.84,
+          200.16,
+          851.2,
+          524.16
+        ]
+      ],
+      "qwen_containers": [
+        [
+          268.8,
+          99.36,
+          544.0,
+          315.36
+        ],
+        [
+          176.64,
+          20.16,
+          320.0,
+          113.76
+        ],
+        [
+          800.0,
+          387.36,
+          1280.0,
+          718.56
+        ],
+        [
+          560.64,
+          7.2,
+          832.0,
+          236.16
+        ]
+      ],
+      "low_foodseg_before_dedup": 3
+    },
+    "BV1684y1r7HX/2400": {
+      "qwen_parse_ok": true,
+      "qwen_food": [
+        {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            66.24,
+            230.04,
+            277.44,
+            468.6
+          ]
+        },
+        {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            123.84,
+            613.44,
+            229.44,
+            730.164
+          ]
+        },
+        {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            0.0,
+            687.564,
+            75.84,
+            745.5
+          ]
+        },
+        {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            0.0,
+            772.764,
+            90.24,
+            852.0
+          ]
+        }
+      ],
+      "usable_qwen_boards": [
+        [
+          0.0,
+          210.444,
+          480.0,
+          586.176
+        ]
+      ],
+      "qwen_containers": [
+        [
+          75.84,
+          593.844,
+          264.0,
+          772.764
+        ],
+        [
+          219.84,
+          745.5,
+          330.24,
+          852.0
+        ],
+        [
+          325.44,
+          687.564,
+          479.04,
+          852.0
+        ],
+        [
+          123.84,
+          781.284,
+          234.24,
+          852.0
+        ]
+      ],
+      "low_foodseg_before_dedup": 3
+    },
+    "BV1684y1r7HX/3210": {
+      "qwen_parse_ok": true,
+      "qwen_food": [
+        {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            119.04,
+            628.776,
+            210.24,
+            730.164
+          ]
+        }
+      ],
+      "usable_qwen_boards": [],
+      "qwen_containers": [
+        [
+          71.04,
+          586.176,
+          263.04,
+          777.024
+        ]
+      ],
+      "low_foodseg_before_dedup": 5
+    },
+    "BV1684y1r7HX/7800": {
+      "qwen_parse_ok": true,
+      "qwen_food": [
+        {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            62.4,
+            621.96,
+            240.0,
+            800.88
+          ]
+        },
+        {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            0.0,
+            687.564,
+            62.4,
+            747.204
+          ]
+        },
+        {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            0.0,
+            766.8,
+            86.4,
+            852.0
+          ]
+        }
+      ],
+      "usable_qwen_boards": [
+        [
+          0.0,
+          150.804,
+          480.0,
+          553.8
+        ]
+      ],
+      "qwen_containers": [
+        [
+          48.0,
+          619.404,
+          248.16,
+          809.4
+        ],
+        [
+          215.04,
+          747.204,
+          324.96,
+          852.0
+        ],
+        [
+          324.96,
+          687.564,
+          479.04,
+          852.0
+        ]
+      ],
+      "low_foodseg_before_dedup": 2
+    },
+    "BV1Mg411U7SV/1440": {
+      "qwen_parse_ok": true,
+      "qwen_food": [
+        {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            0.0,
+            0.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ],
+      "usable_qwen_boards": [],
+      "qwen_containers": [],
+      "low_foodseg_before_dedup": 0
+    },
+    "BV1dHckzwEBA/300": {
+      "qwen_parse_ok": true,
+      "qwen_food": [
+        {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            247.68,
+            53.28,
+            375.68,
+            187.2
+          ]
+        },
+        {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            382.08,
+            60.48,
+            580.48,
+            277.2
+          ]
+        }
+      ],
+      "usable_qwen_boards": [
+        [
+          132.48,
+          74.88,
+          375.68,
+          308.52
+        ]
+      ],
+      "qwen_containers": [
+        [
+          241.92,
+          53.28,
+          375.68,
+          187.2
+        ],
+        [
+          382.08,
+          60.48,
+          580.48,
+          277.2
+        ],
+        [
+          247.68,
+          0.0,
+          401.28,
+          49.68
+        ],
+        [
+          132.48,
+          43.2,
+          215.68,
+          121.68
+        ]
+      ],
+      "low_foodseg_before_dedup": 3
+    },
+    "BV1dHckzwEBA/8700": {
+      "qwen_parse_ok": true,
+      "qwen_food": [
+        {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            208.0,
+            10.8,
+            400.0,
+            234.0
+          ]
+        }
+      ],
+      "usable_qwen_boards": [],
+      "qwen_containers": [
+        [
+          192.0,
+          0.0,
+          432.0,
+          252.0
+        ],
+        [
+          448.0,
+          0.0,
+          640.0,
+          151.2
+        ],
+        [
+          432.0,
+          0.0,
+          640.0,
+          151.2
+        ]
+      ],
+      "low_foodseg_before_dedup": 2
+    },
+    "BV1dHckzwEBA/14100": {
+      "qwen_parse_ok": true,
+      "qwen_food": [
+        {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            241.28,
+            111.6,
+            314.88,
+            175.68
+          ]
+        }
+      ],
+      "usable_qwen_boards": [],
+      "qwen_containers": [
+        [
+          172.8,
+          35.28,
+          422.4,
+          261.72
+        ]
+      ],
+      "low_foodseg_before_dedup": 3
+    },
+    "BV1dHckzwEBA/21000": {
+      "qwen_parse_ok": true,
+      "qwen_food": [],
+      "usable_qwen_boards": [],
+      "qwen_containers": [],
+      "low_foodseg_before_dedup": 3
+    },
+    "BV1j441157px/175": {
+      "qwen_parse_ok": true,
+      "qwen_food": [],
+      "usable_qwen_boards": [
+        [
+          84.348,
+          95.04,
+          779.58,
+          426.24
+        ]
+      ],
+      "qwen_containers": [],
+      "low_foodseg_before_dedup": 1
+    },
+    "BV1j441157px/2500": {
+      "qwen_parse_ok": true,
+      "qwen_food": [
+        {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            305.868,
+            143.04,
+            644.964,
+            360.0
+          ]
+        }
+      ],
+      "usable_qwen_boards": [
+        [
+          85.2,
+          96.0,
+          781.284,
+          426.24
+        ]
+      ],
+      "qwen_containers": [],
+      "low_foodseg_before_dedup": 1
+    },
+    "BV1j441157px/3475": {
+      "qwen_parse_ok": true,
+      "qwen_food": [
+        {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            347.616,
+            306.24,
+            411.516,
+            354.24
+          ]
+        },
+        {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            543.576,
+            157.44,
+            631.332,
+            205.44
+          ]
+        }
+      ],
+      "usable_qwen_boards": [
+        [
+          84.348,
+          87.84,
+          781.284,
+          426.24
+        ]
+      ],
+      "qwen_containers": [
+        [
+          0.0,
+          37.44,
+          136.32,
+          242.4
+        ]
+      ],
+      "low_foodseg_before_dedup": 0
+    },
+    "BV1j441157px/6400": {
+      "qwen_parse_ok": true,
+      "qwen_food": [
+        {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            215.556,
+            0.0,
+            774.468,
+            378.24
+          ]
+        },
+        {
+          "engine": "qwen",
+          "score": 1.0,
+          "box": [
+            123.54,
+            180.0,
+            195.96,
+            228.0
+          ]
+        }
+      ],
+      "usable_qwen_boards": [
+        [
+          84.348,
+          96.0,
+          781.284,
+          432.0
+        ]
+      ],
+      "qwen_containers": [],
+      "low_foodseg_before_dedup": 0
+    }
+  },
+  "added_after_gate": [
+    {
+      "extra_id": "BV12a41187Ja-F3891-E01",
+      "source_id": "BV12a41187Ja",
+      "frame": 3891,
+      "camera": "moving",
+      "prediction": {
+        "box": [
+          713.0423583984375,
+          160.19631958007812,
+          809.66015625,
+          212.28990173339844
+        ],
+        "score": 0.07002007961273193,
+        "category": "meat",
+        "engine": "foodseg"
+      },
+      "geometry": {
+        "location": "container_candidate",
+        "container_fraction": 1.0,
+        "board_fraction": 0.23284829401245757,
+        "location_reason": "mostly_inside_container_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "max_iou_with_qwen_food": 0.016025095923839217
+    },
+    {
+      "extra_id": "BV1dHckzwEBA-F14100-E01",
+      "source_id": "BV1dHckzwEBA",
+      "frame": 14100,
+      "camera": "moving",
+      "prediction": {
+        "box": [
+          182.707763671875,
+          49.426780700683594,
+          368.75830078125,
+          239.6713104248047
+        ],
+        "score": 0.05101817473769188,
+        "category": "meat",
+        "engine": "foodseg"
+      },
+      "geometry": {
+        "location": "container_candidate",
+        "container_fraction": 1.0,
+        "board_fraction": 0,
+        "location_reason": "mostly_inside_container_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      },
+      "max_iou_with_qwen_food": 0.13324692988849532
+    }
+  ]
+}

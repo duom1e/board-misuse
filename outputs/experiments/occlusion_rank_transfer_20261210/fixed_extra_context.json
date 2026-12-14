@@ -1,0 +1,84 @@
+{
+  "stage": "complete",
+  "inputs_sha256": "eee9fb78fe82ad8658e4e6181773af3ce01c1e23f3d4711e07c6f7f0e7671b53",
+  "prompt": "Ignore subtitles. Locate visible cutting boards, food containers (bowls, plates, jars, processor bowls), and visible food groups. Return JSON only with keys boards, containers, food; each value is a list of bounding boxes [x1,y1,x2,y2]. Coordinates must be normalized integers 0 to 1000 relative to the whole image. Do not include hands or knives as food. Empty lists if absent. Use separate boxes for separate groups; food in containers still needs a food box. Maximum 6 boxes per category.",
+  "model_config_sha256": "edac7703329133edfc53e46ac0081835144c99d7eebf28b71c732694d435224d",
+  "rows": [
+    {
+      "video": "BV1ux411g7tW",
+      "frame": 8866,
+      "raw": "{\n  \"boards\": [\n    [\n      0,\n      267,\n      1000,\n      999\n    ]\n  ],\n  \"containers\": [\n    [\n      440,\n      510,\n      820,\n      886\n    ]\n  ],\n  \"food\": [\n    [\n      90,\n      207,\n      230,\n      457\n    ],\n    [\n      300,\n      673,\n      440,\n      857\n    ]\n  ]\n}",
+      "seconds": 10.085,
+      "regions": {
+        "boards": [
+          [
+            0.0,
+            128.16,
+            852.0,
+            479.52
+          ]
+        ],
+        "containers": [
+          [
+            374.88,
+            244.8,
+            698.64,
+            425.28
+          ]
+        ],
+        "food": [
+          [
+            76.68,
+            99.36,
+            195.96,
+            219.36
+          ],
+          [
+            255.6,
+            323.04,
+            374.88,
+            411.36
+          ]
+        ]
+      }
+    },
+    {
+      "video": "BV1ux411g7tW",
+      "frame": 8877,
+      "raw": "{\n  \"boards\": [\n    [\n      0,\n      288,\n      1000,\n      1000\n    ]\n  ],\n  \"containers\": [\n    [\n      430,\n      517,\n      780,\n      893\n    ]\n  ],\n  \"food\": [\n    [\n      348, 250, 520, 450\n    ],\n    [\n      300, 675, 440, 860\n    ]\n  ]\n}",
+      "seconds": 8.314,
+      "regions": {
+        "boards": [
+          [
+            0.0,
+            138.24,
+            852.0,
+            480.0
+          ]
+        ],
+        "containers": [
+          [
+            366.36,
+            248.16,
+            664.56,
+            428.64
+          ]
+        ],
+        "food": [
+          [
+            296.496,
+            120.0,
+            443.04,
+            216.0
+          ],
+          [
+            255.6,
+            324.0,
+            374.88,
+            412.8
+          ]
+        ]
+      }
+    }
+  ]
+}

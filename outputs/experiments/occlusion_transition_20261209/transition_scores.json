@@ -1,0 +1,4123 @@
+{
+  "source_sha256": {
+    "fixed": {
+      "input": "196359e6343facd1208d28e900289727709d468e1e8a98ee926f2e8521d90d00",
+      "result": "be2b313d86c1d1a15f6b61a0ebdd39cff5fb2d2ba02ad96e789b5f7d05feb4d0"
+    },
+    "moving": {
+      "input": "3cc9dfc5e482a29fa3ce509e6fa688ca6ba0b7bda733df1696113bc78325d5eb",
+      "result": "e45f4391e1d42839b777341708a56a1fa935ae1aa880bd2521b5a990bb4f3e73"
+    }
+  },
+  "protocol_sha256": "2441ed7c5eb7031fc214240fd0843b756776856c9d0e378b6e70f53677df0524",
+  "previous_rules_sha256": "5a6c5fe8855ea7bfe34cd0475ba5b9e455e799a1e3112faf039bdfb6ba9426ea",
+  "history_lags_seconds": [
+    0.25,
+    0.5
+  ],
+  "previous_local_experiment_source_use": {
+    "BV1684y1r7HX": [
+      "occlusion_contact_transfer_20261208/transfer_truth.json"
+    ],
+    "BV1UALG6XEPE": [
+      "occlusion_localize_20261208/contact/source_contact_truth.json"
+    ],
+    "BV1dHckzwEBA": [
+      "occlusion_contact_transfer_20261208/transfer_truth.json"
+    ],
+    "BV1j441157px": [
+      "occlusion_contact_transfer_20261208/transfer_truth.json"
+    ]
+  },
+  "summary": {
+    "all": {
+      "whole_geometry": {
+        "known_n": 16,
+        "known_matched_n": 8,
+        "correct": 6,
+        "episode_n": 4,
+        "all_known_anchors_correct_episodes": 0,
+        "wrong_non_abstaining": 0,
+        "abstained_when_matched": 2,
+        "missing_current_food": 8,
+        "false_board_on_held_or_container": 0,
+        "false_container_on_held_or_board": 0,
+        "unknown_truth_predictions": {
+          "missing_food": 3
+        },
+        "by_state": {
+          "board": {
+            "board": 4,
+            "missing_food": 1
+          },
+          "container": {
+            "container": 2,
+            "missing_food": 2
+          },
+          "held": {
+            "unknown": 2,
+            "missing_food": 5
+          }
+        },
+        "transition_correct": 0,
+        "transition_n": 5,
+        "transition_types": {
+          "board/container": {
+            "n": 1,
+            "correct": 0
+          },
+          "board/held": {
+            "n": 2,
+            "correct": 0
+          },
+          "held/board": {
+            "n": 1,
+            "correct": 0
+          },
+          "held/container": {
+            "n": 1,
+            "correct": 0
+          }
+        }
+      },
+      "local_geometry": {
+        "known_n": 16,
+        "known_matched_n": 8,
+        "correct": 6,
+        "episode_n": 4,
+        "all_known_anchors_correct_episodes": 0,
+        "wrong_non_abstaining": 2,
+        "abstained_when_matched": 0,
+        "missing_current_food": 8,
+        "false_board_on_held_or_container": 2,
+        "false_container_on_held_or_board": 0,
+        "unknown_truth_predictions": {
+          "missing_food": 3
+        },
+        "by_state": {
+          "board": {
+            "board": 4,
+            "missing_food": 1
+          },
+          "container": {
+            "container": 2,
+            "missing_food": 2
+          },
+          "held": {
+            "board": 2,
+            "missing_food": 5
+          }
+        },
+        "transition_correct": 0,
+        "transition_n": 5,
+        "transition_types": {
+          "board/container": {
+            "n": 1,
+            "correct": 0
+          },
+          "board/held": {
+            "n": 2,
+            "correct": 0
+          },
+          "held/board": {
+            "n": 1,
+            "correct": 0
+          },
+          "held/container": {
+            "n": 1,
+            "correct": 0
+          }
+        }
+      },
+      "semantic_current": {
+        "known_n": 16,
+        "known_matched_n": 8,
+        "correct": 1,
+        "episode_n": 4,
+        "all_known_anchors_correct_episodes": 0,
+        "wrong_non_abstaining": 0,
+        "abstained_when_matched": 7,
+        "missing_current_food": 8,
+        "false_board_on_held_or_container": 0,
+        "false_container_on_held_or_board": 0,
+        "unknown_truth_predictions": {
+          "missing_food": 3
+        },
+        "by_state": {
+          "board": {
+            "unknown": 4,
+            "missing_food": 1
+          },
+          "container": {
+            "unknown": 2,
+            "missing_food": 2
+          },
+          "held": {
+            "held": 1,
+            "unknown": 1,
+            "missing_food": 5
+          }
+        },
+        "transition_correct": 0,
+        "transition_n": 5,
+        "transition_types": {
+          "board/container": {
+            "n": 1,
+            "correct": 0
+          },
+          "board/held": {
+            "n": 2,
+            "correct": 0
+          },
+          "held/board": {
+            "n": 1,
+            "correct": 0
+          },
+          "held/container": {
+            "n": 1,
+            "correct": 0
+          }
+        }
+      },
+      "semantic_history": {
+        "known_n": 16,
+        "known_matched_n": 8,
+        "correct": 2,
+        "episode_n": 4,
+        "all_known_anchors_correct_episodes": 0,
+        "wrong_non_abstaining": 0,
+        "abstained_when_matched": 6,
+        "missing_current_food": 8,
+        "false_board_on_held_or_container": 0,
+        "false_container_on_held_or_board": 0,
+        "unknown_truth_predictions": {
+          "missing_food": 3
+        },
+        "by_state": {
+          "board": {
+            "board": 1,
+            "unknown": 3,
+            "missing_food": 1
+          },
+          "container": {
+            "container": 1,
+            "unknown": 1,
+            "missing_food": 2
+          },
+          "held": {
+            "unknown": 2,
+            "missing_food": 5
+          }
+        },
+        "transition_correct": 0,
+        "transition_n": 5,
+        "transition_types": {
+          "board/container": {
+            "n": 1,
+            "correct": 0
+          },
+          "board/held": {
+            "n": 2,
+            "correct": 0
+          },
+          "held/board": {
+            "n": 1,
+            "correct": 0
+          },
+          "held/container": {
+            "n": 1,
+            "correct": 0
+          }
+        }
+      }
+    },
+    "fixed": {
+      "whole_geometry": {
+        "known_n": 8,
+        "known_matched_n": 6,
+        "correct": 4,
+        "episode_n": 2,
+        "all_known_anchors_correct_episodes": 0,
+        "wrong_non_abstaining": 0,
+        "abstained_when_matched": 2,
+        "missing_current_food": 2,
+        "false_board_on_held_or_container": 0,
+        "false_container_on_held_or_board": 0,
+        "unknown_truth_predictions": {
+          "missing_food": 2
+        },
+        "by_state": {
+          "board": {
+            "board": 2
+          },
+          "container": {
+            "container": 2
+          },
+          "held": {
+            "unknown": 2,
+            "missing_food": 2
+          }
+        },
+        "transition_correct": 0,
+        "transition_n": 2,
+        "transition_types": {
+          "board/held": {
+            "n": 2,
+            "correct": 0
+          }
+        }
+      },
+      "local_geometry": {
+        "known_n": 8,
+        "known_matched_n": 6,
+        "correct": 4,
+        "episode_n": 2,
+        "all_known_anchors_correct_episodes": 0,
+        "wrong_non_abstaining": 2,
+        "abstained_when_matched": 0,
+        "missing_current_food": 2,
+        "false_board_on_held_or_container": 2,
+        "false_container_on_held_or_board": 0,
+        "unknown_truth_predictions": {
+          "missing_food": 2
+        },
+        "by_state": {
+          "board": {
+            "board": 2
+          },
+          "container": {
+            "container": 2
+          },
+          "held": {
+            "board": 2,
+            "missing_food": 2
+          }
+        },
+        "transition_correct": 0,
+        "transition_n": 2,
+        "transition_types": {
+          "board/held": {
+            "n": 2,
+            "correct": 0
+          }
+        }
+      },
+      "semantic_current": {
+        "known_n": 8,
+        "known_matched_n": 6,
+        "correct": 1,
+        "episode_n": 2,
+        "all_known_anchors_correct_episodes": 0,
+        "wrong_non_abstaining": 0,
+        "abstained_when_matched": 5,
+        "missing_current_food": 2,
+        "false_board_on_held_or_container": 0,
+        "false_container_on_held_or_board": 0,
+        "unknown_truth_predictions": {
+          "missing_food": 2
+        },
+        "by_state": {
+          "board": {
+            "unknown": 2
+          },
+          "container": {
+            "unknown": 2
+          },
+          "held": {
+            "held": 1,
+            "unknown": 1,
+            "missing_food": 2
+          }
+        },
+        "transition_correct": 0,
+        "transition_n": 2,
+        "transition_types": {
+          "board/held": {
+            "n": 2,
+            "correct": 0
+          }
+        }
+      },
+      "semantic_history": {
+        "known_n": 8,
+        "known_matched_n": 6,
+        "correct": 2,
+        "episode_n": 2,
+        "all_known_anchors_correct_episodes": 0,
+        "wrong_non_abstaining": 0,
+        "abstained_when_matched": 4,
+        "missing_current_food": 2,
+        "false_board_on_held_or_container": 0,
+        "false_container_on_held_or_board": 0,
+        "unknown_truth_predictions": {
+          "missing_food": 2
+        },
+        "by_state": {
+          "board": {
+            "board": 1,
+            "unknown": 1
+          },
+          "container": {
+            "container": 1,
+            "unknown": 1
+          },
+          "held": {
+            "unknown": 2,
+            "missing_food": 2
+          }
+        },
+        "transition_correct": 0,
+        "transition_n": 2,
+        "transition_types": {
+          "board/held": {
+            "n": 2,
+            "correct": 0
+          }
+        }
+      }
+    },
+    "moving": {
+      "whole_geometry": {
+        "known_n": 8,
+        "known_matched_n": 2,
+        "correct": 2,
+        "episode_n": 2,
+        "all_known_anchors_correct_episodes": 0,
+        "wrong_non_abstaining": 0,
+        "abstained_when_matched": 0,
+        "missing_current_food": 6,
+        "false_board_on_held_or_container": 0,
+        "false_container_on_held_or_board": 0,
+        "unknown_truth_predictions": {
+          "missing_food": 1
+        },
+        "by_state": {
+          "board": {
+            "board": 2,
+            "missing_food": 1
+          },
+          "container": {
+            "missing_food": 2
+          },
+          "held": {
+            "missing_food": 3
+          }
+        },
+        "transition_correct": 0,
+        "transition_n": 3,
+        "transition_types": {
+          "board/container": {
+            "n": 1,
+            "correct": 0
+          },
+          "held/board": {
+            "n": 1,
+            "correct": 0
+          },
+          "held/container": {
+            "n": 1,
+            "correct": 0
+          }
+        }
+      },
+      "local_geometry": {
+        "known_n": 8,
+        "known_matched_n": 2,
+        "correct": 2,
+        "episode_n": 2,
+        "all_known_anchors_correct_episodes": 0,
+        "wrong_non_abstaining": 0,
+        "abstained_when_matched": 0,
+        "missing_current_food": 6,
+        "false_board_on_held_or_container": 0,
+        "false_container_on_held_or_board": 0,
+        "unknown_truth_predictions": {
+          "missing_food": 1
+        },
+        "by_state": {
+          "board": {
+            "board": 2,
+            "missing_food": 1
+          },
+          "container": {
+            "missing_food": 2
+          },
+          "held": {
+            "missing_food": 3
+          }
+        },
+        "transition_correct": 0,
+        "transition_n": 3,
+        "transition_types": {
+          "board/container": {
+            "n": 1,
+            "correct": 0
+          },
+          "held/board": {
+            "n": 1,
+            "correct": 0
+          },
+          "held/container": {
+            "n": 1,
+            "correct": 0
+          }
+        }
+      },
+      "semantic_current": {
+        "known_n": 8,
+        "known_matched_n": 2,
+        "correct": 0,
+        "episode_n": 2,
+        "all_known_anchors_correct_episodes": 0,
+        "wrong_non_abstaining": 0,
+        "abstained_when_matched": 2,
+        "missing_current_food": 6,
+        "false_board_on_held_or_container": 0,
+        "false_container_on_held_or_board": 0,
+        "unknown_truth_predictions": {
+          "missing_food": 1
+        },
+        "by_state": {
+          "board": {
+            "unknown": 2,
+            "missing_food": 1
+          },
+          "container": {
+            "missing_food": 2
+          },
+          "held": {
+            "missing_food": 3
+          }
+        },
+        "transition_correct": 0,
+        "transition_n": 3,
+        "transition_types": {
+          "board/container": {
+            "n": 1,
+            "correct": 0
+          },
+          "held/board": {
+            "n": 1,
+            "correct": 0
+          },
+          "held/container": {
+            "n": 1,
+            "correct": 0
+          }
+        }
+      },
+      "semantic_history": {
+        "known_n": 8,
+        "known_matched_n": 2,
+        "correct": 0,
+        "episode_n": 2,
+        "all_known_anchors_correct_episodes": 0,
+        "wrong_non_abstaining": 0,
+        "abstained_when_matched": 2,
+        "missing_current_food": 6,
+        "false_board_on_held_or_container": 0,
+        "false_container_on_held_or_board": 0,
+        "unknown_truth_predictions": {
+          "missing_food": 1
+        },
+        "by_state": {
+          "board": {
+            "unknown": 2,
+            "missing_food": 1
+          },
+          "container": {
+            "missing_food": 2
+          },
+          "held": {
+            "missing_food": 3
+          }
+        },
+        "transition_correct": 0,
+        "transition_n": 3,
+        "transition_types": {
+          "board/container": {
+            "n": 1,
+            "correct": 0
+          },
+          "held/board": {
+            "n": 1,
+            "correct": 0
+          },
+          "held/container": {
+            "n": 1,
+            "correct": 0
+          }
+        }
+      }
+    }
+  },
+  "run_diagnostics": {
+    "fixed": {
+      "box_queries": 10,
+      "box_parse_failures": 1,
+      "box_median_s": 8.2365,
+      "semantics": {
+        "semantic_current": {
+          "rows": 6,
+          "queries": 6,
+          "median_s": 1.1284999999999998,
+          "with_earlier_images": 0,
+          "json_errors": 5,
+          "cue_rejections": 0
+        },
+        "semantic_history": {
+          "rows": 6,
+          "queries": 6,
+          "median_s": 1.352,
+          "with_earlier_images": 6,
+          "json_errors": 4,
+          "cue_rejections": 0
+        }
+      }
+    },
+    "moving": {
+      "box_queries": 9,
+      "box_parse_failures": 1,
+      "box_median_s": 6.716,
+      "semantics": {
+        "semantic_current": {
+          "rows": 2,
+          "queries": 2,
+          "median_s": 2.536,
+          "with_earlier_images": 0,
+          "json_errors": 2,
+          "cue_rejections": 0
+        },
+        "semantic_history": {
+          "rows": 2,
+          "queries": 2,
+          "median_s": 2.4815,
+          "with_earlier_images": 2,
+          "json_errors": 2,
+          "cue_rejections": 0
+        }
+      }
+    }
+  },
+  "matched_with_real_history": {
+    "all": {
+      "whole_geometry": {
+        "known_n": 8,
+        "known_matched_n": 8,
+        "correct": 6,
+        "episode_n": 3,
+        "all_known_anchors_correct_episodes": 2,
+        "wrong_non_abstaining": 0,
+        "abstained_when_matched": 2,
+        "missing_current_food": 0,
+        "false_board_on_held_or_container": 0,
+        "false_container_on_held_or_board": 0,
+        "unknown_truth_predictions": {},
+        "by_state": {
+          "board": {
+            "board": 4
+          },
+          "container": {
+            "container": 2
+          },
+          "held": {
+            "unknown": 2
+          }
+        },
+        "transition_correct": 0,
+        "transition_n": 0,
+        "transition_types": {}
+      },
+      "local_geometry": {
+        "known_n": 8,
+        "known_matched_n": 8,
+        "correct": 6,
+        "episode_n": 3,
+        "all_known_anchors_correct_episodes": 2,
+        "wrong_non_abstaining": 2,
+        "abstained_when_matched": 0,
+        "missing_current_food": 0,
+        "false_board_on_held_or_container": 2,
+        "false_container_on_held_or_board": 0,
+        "unknown_truth_predictions": {},
+        "by_state": {
+          "board": {
+            "board": 4
+          },
+          "container": {
+            "container": 2
+          },
+          "held": {
+            "board": 2
+          }
+        },
+        "transition_correct": 0,
+        "transition_n": 0,
+        "transition_types": {}
+      },
+      "semantic_current": {
+        "known_n": 8,
+        "known_matched_n": 8,
+        "correct": 1,
+        "episode_n": 3,
+        "all_known_anchors_correct_episodes": 0,
+        "wrong_non_abstaining": 0,
+        "abstained_when_matched": 7,
+        "missing_current_food": 0,
+        "false_board_on_held_or_container": 0,
+        "false_container_on_held_or_board": 0,
+        "unknown_truth_predictions": {},
+        "by_state": {
+          "board": {
+            "unknown": 4
+          },
+          "container": {
+            "unknown": 2
+          },
+          "held": {
+            "held": 1,
+            "unknown": 1
+          }
+        },
+        "transition_correct": 0,
+        "transition_n": 0,
+        "transition_types": {}
+      },
+      "semantic_history": {
+        "known_n": 8,
+        "known_matched_n": 8,
+        "correct": 2,
+        "episode_n": 3,
+        "all_known_anchors_correct_episodes": 0,
+        "wrong_non_abstaining": 0,
+        "abstained_when_matched": 6,
+        "missing_current_food": 0,
+        "false_board_on_held_or_container": 0,
+        "false_container_on_held_or_board": 0,
+        "unknown_truth_predictions": {},
+        "by_state": {
+          "board": {
+            "board": 1,
+            "unknown": 3
+          },
+          "container": {
+            "container": 1,
+            "unknown": 1
+          },
+          "held": {
+            "unknown": 2
+          }
+        },
+        "transition_correct": 0,
+        "transition_n": 0,
+        "transition_types": {}
+      }
+    },
+    "fixed": {
+      "whole_geometry": {
+        "known_n": 6,
+        "known_matched_n": 6,
+        "correct": 4,
+        "episode_n": 2,
+        "all_known_anchors_correct_episodes": 1,
+        "wrong_non_abstaining": 0,
+        "abstained_when_matched": 2,
+        "missing_current_food": 0,
+        "false_board_on_held_or_container": 0,
+        "false_container_on_held_or_board": 0,
+        "unknown_truth_predictions": {},
+        "by_state": {
+          "board": {
+            "board": 2
+          },
+          "container": {
+            "container": 2
+          },
+          "held": {
+            "unknown": 2
+          }
+        },
+        "transition_correct": 0,
+        "transition_n": 0,
+        "transition_types": {}
+      },
+      "local_geometry": {
+        "known_n": 6,
+        "known_matched_n": 6,
+        "correct": 4,
+        "episode_n": 2,
+        "all_known_anchors_correct_episodes": 1,
+        "wrong_non_abstaining": 2,
+        "abstained_when_matched": 0,
+        "missing_current_food": 0,
+        "false_board_on_held_or_container": 2,
+        "false_container_on_held_or_board": 0,
+        "unknown_truth_predictions": {},
+        "by_state": {
+          "board": {
+            "board": 2
+          },
+          "container": {
+            "container": 2
+          },
+          "held": {
+            "board": 2
+          }
+        },
+        "transition_correct": 0,
+        "transition_n": 0,
+        "transition_types": {}
+      },
+      "semantic_current": {
+        "known_n": 6,
+        "known_matched_n": 6,
+        "correct": 1,
+        "episode_n": 2,
+        "all_known_anchors_correct_episodes": 0,
+        "wrong_non_abstaining": 0,
+        "abstained_when_matched": 5,
+        "missing_current_food": 0,
+        "false_board_on_held_or_container": 0,
+        "false_container_on_held_or_board": 0,
+        "unknown_truth_predictions": {},
+        "by_state": {
+          "board": {
+            "unknown": 2
+          },
+          "container": {
+            "unknown": 2
+          },
+          "held": {
+            "held": 1,
+            "unknown": 1
+          }
+        },
+        "transition_correct": 0,
+        "transition_n": 0,
+        "transition_types": {}
+      },
+      "semantic_history": {
+        "known_n": 6,
+        "known_matched_n": 6,
+        "correct": 2,
+        "episode_n": 2,
+        "all_known_anchors_correct_episodes": 0,
+        "wrong_non_abstaining": 0,
+        "abstained_when_matched": 4,
+        "missing_current_food": 0,
+        "false_board_on_held_or_container": 0,
+        "false_container_on_held_or_board": 0,
+        "unknown_truth_predictions": {},
+        "by_state": {
+          "board": {
+            "board": 1,
+            "unknown": 1
+          },
+          "container": {
+            "container": 1,
+            "unknown": 1
+          },
+          "held": {
+            "unknown": 2
+          }
+        },
+        "transition_correct": 0,
+        "transition_n": 0,
+        "transition_types": {}
+      }
+    },
+    "moving": {
+      "whole_geometry": {
+        "known_n": 2,
+        "known_matched_n": 2,
+        "correct": 2,
+        "episode_n": 1,
+        "all_known_anchors_correct_episodes": 1,
+        "wrong_non_abstaining": 0,
+        "abstained_when_matched": 0,
+        "missing_current_food": 0,
+        "false_board_on_held_or_container": 0,
+        "false_container_on_held_or_board": 0,
+        "unknown_truth_predictions": {},
+        "by_state": {
+          "board": {
+            "board": 2
+          },
+          "container": {},
+          "held": {}
+        },
+        "transition_correct": 0,
+        "transition_n": 0,
+        "transition_types": {}
+      },
+      "local_geometry": {
+        "known_n": 2,
+        "known_matched_n": 2,
+        "correct": 2,
+        "episode_n": 1,
+        "all_known_anchors_correct_episodes": 1,
+        "wrong_non_abstaining": 0,
+        "abstained_when_matched": 0,
+        "missing_current_food": 0,
+        "false_board_on_held_or_container": 0,
+        "false_container_on_held_or_board": 0,
+        "unknown_truth_predictions": {},
+        "by_state": {
+          "board": {
+            "board": 2
+          },
+          "container": {},
+          "held": {}
+        },
+        "transition_correct": 0,
+        "transition_n": 0,
+        "transition_types": {}
+      },
+      "semantic_current": {
+        "known_n": 2,
+        "known_matched_n": 2,
+        "correct": 0,
+        "episode_n": 1,
+        "all_known_anchors_correct_episodes": 0,
+        "wrong_non_abstaining": 0,
+        "abstained_when_matched": 2,
+        "missing_current_food": 0,
+        "false_board_on_held_or_container": 0,
+        "false_container_on_held_or_board": 0,
+        "unknown_truth_predictions": {},
+        "by_state": {
+          "board": {
+            "unknown": 2
+          },
+          "container": {},
+          "held": {}
+        },
+        "transition_correct": 0,
+        "transition_n": 0,
+        "transition_types": {}
+      },
+      "semantic_history": {
+        "known_n": 2,
+        "known_matched_n": 2,
+        "correct": 0,
+        "episode_n": 1,
+        "all_known_anchors_correct_episodes": 0,
+        "wrong_non_abstaining": 0,
+        "abstained_when_matched": 2,
+        "missing_current_food": 0,
+        "false_board_on_held_or_container": 0,
+        "false_container_on_held_or_board": 0,
+        "unknown_truth_predictions": {},
+        "by_state": {
+          "board": {
+            "unknown": 2
+          },
+          "container": {},
+          "held": {}
+        },
+        "transition_correct": 0,
+        "transition_n": 0,
+        "transition_types": {}
+      }
+    }
+  },
+  "endpoint_diagnostic": {
+    "all": {
+      "whole_geometry": {
+        "known_n": 16,
+        "known_matched_n": 8,
+        "correct": 6,
+        "episode_n": 4,
+        "all_known_anchors_correct_episodes": 0,
+        "wrong_non_abstaining": 0,
+        "abstained_when_matched": 2,
+        "missing_current_food": 8,
+        "false_board_on_held_or_container": 0,
+        "false_container_on_held_or_board": 0,
+        "unknown_truth_predictions": {
+          "missing_food": 3
+        },
+        "by_state": {
+          "board": {
+            "board": 4,
+            "missing_food": 1
+          },
+          "container": {
+            "container": 2,
+            "missing_food": 2
+          },
+          "held": {
+            "unknown": 2,
+            "missing_food": 5
+          }
+        },
+        "transition_correct": 0,
+        "transition_n": 8,
+        "transition_types": {
+          "board/container": {
+            "n": 1,
+            "correct": 0
+          },
+          "board/held": {
+            "n": 3,
+            "correct": 0
+          },
+          "held/board": {
+            "n": 1,
+            "correct": 0
+          },
+          "held/container": {
+            "n": 3,
+            "correct": 0
+          }
+        }
+      },
+      "local_geometry": {
+        "known_n": 16,
+        "known_matched_n": 8,
+        "correct": 6,
+        "episode_n": 4,
+        "all_known_anchors_correct_episodes": 0,
+        "wrong_non_abstaining": 2,
+        "abstained_when_matched": 0,
+        "missing_current_food": 8,
+        "false_board_on_held_or_container": 2,
+        "false_container_on_held_or_board": 0,
+        "unknown_truth_predictions": {
+          "missing_food": 3
+        },
+        "by_state": {
+          "board": {
+            "board": 4,
+            "missing_food": 1
+          },
+          "container": {
+            "container": 2,
+            "missing_food": 2
+          },
+          "held": {
+            "board": 2,
+            "missing_food": 5
+          }
+        },
+        "transition_correct": 0,
+        "transition_n": 8,
+        "transition_types": {
+          "board/container": {
+            "n": 1,
+            "correct": 0
+          },
+          "board/held": {
+            "n": 3,
+            "correct": 0
+          },
+          "held/board": {
+            "n": 1,
+            "correct": 0
+          },
+          "held/container": {
+            "n": 3,
+            "correct": 0
+          }
+        }
+      },
+      "semantic_current": {
+        "known_n": 16,
+        "known_matched_n": 8,
+        "correct": 1,
+        "episode_n": 4,
+        "all_known_anchors_correct_episodes": 0,
+        "wrong_non_abstaining": 0,
+        "abstained_when_matched": 7,
+        "missing_current_food": 8,
+        "false_board_on_held_or_container": 0,
+        "false_container_on_held_or_board": 0,
+        "unknown_truth_predictions": {
+          "missing_food": 3
+        },
+        "by_state": {
+          "board": {
+            "unknown": 4,
+            "missing_food": 1
+          },
+          "container": {
+            "unknown": 2,
+            "missing_food": 2
+          },
+          "held": {
+            "held": 1,
+            "unknown": 1,
+            "missing_food": 5
+          }
+        },
+        "transition_correct": 0,
+        "transition_n": 8,
+        "transition_types": {
+          "board/container": {
+            "n": 1,
+            "correct": 0
+          },
+          "board/held": {
+            "n": 3,
+            "correct": 0
+          },
+          "held/board": {
+            "n": 1,
+            "correct": 0
+          },
+          "held/container": {
+            "n": 3,
+            "correct": 0
+          }
+        }
+      },
+      "semantic_history": {
+        "known_n": 16,
+        "known_matched_n": 8,
+        "correct": 2,
+        "episode_n": 4,
+        "all_known_anchors_correct_episodes": 0,
+        "wrong_non_abstaining": 0,
+        "abstained_when_matched": 6,
+        "missing_current_food": 8,
+        "false_board_on_held_or_container": 0,
+        "false_container_on_held_or_board": 0,
+        "unknown_truth_predictions": {
+          "missing_food": 3
+        },
+        "by_state": {
+          "board": {
+            "board": 1,
+            "unknown": 3,
+            "missing_food": 1
+          },
+          "container": {
+            "container": 1,
+            "unknown": 1,
+            "missing_food": 2
+          },
+          "held": {
+            "unknown": 2,
+            "missing_food": 5
+          }
+        },
+        "transition_correct": 0,
+        "transition_n": 8,
+        "transition_types": {
+          "board/container": {
+            "n": 1,
+            "correct": 0
+          },
+          "board/held": {
+            "n": 3,
+            "correct": 0
+          },
+          "held/board": {
+            "n": 1,
+            "correct": 0
+          },
+          "held/container": {
+            "n": 3,
+            "correct": 0
+          }
+        }
+      }
+    },
+    "fixed": {
+      "whole_geometry": {
+        "known_n": 8,
+        "known_matched_n": 6,
+        "correct": 4,
+        "episode_n": 2,
+        "all_known_anchors_correct_episodes": 0,
+        "wrong_non_abstaining": 0,
+        "abstained_when_matched": 2,
+        "missing_current_food": 2,
+        "false_board_on_held_or_container": 0,
+        "false_container_on_held_or_board": 0,
+        "unknown_truth_predictions": {
+          "missing_food": 2
+        },
+        "by_state": {
+          "board": {
+            "board": 2
+          },
+          "container": {
+            "container": 2
+          },
+          "held": {
+            "unknown": 2,
+            "missing_food": 2
+          }
+        },
+        "transition_correct": 0,
+        "transition_n": 4,
+        "transition_types": {
+          "board/held": {
+            "n": 2,
+            "correct": 0
+          },
+          "held/container": {
+            "n": 2,
+            "correct": 0
+          }
+        }
+      },
+      "local_geometry": {
+        "known_n": 8,
+        "known_matched_n": 6,
+        "correct": 4,
+        "episode_n": 2,
+        "all_known_anchors_correct_episodes": 0,
+        "wrong_non_abstaining": 2,
+        "abstained_when_matched": 0,
+        "missing_current_food": 2,
+        "false_board_on_held_or_container": 2,
+        "false_container_on_held_or_board": 0,
+        "unknown_truth_predictions": {
+          "missing_food": 2
+        },
+        "by_state": {
+          "board": {
+            "board": 2
+          },
+          "container": {
+            "container": 2
+          },
+          "held": {
+            "board": 2,
+            "missing_food": 2
+          }
+        },
+        "transition_correct": 0,
+        "transition_n": 4,
+        "transition_types": {
+          "board/held": {
+            "n": 2,
+            "correct": 0
+          },
+          "held/container": {
+            "n": 2,
+            "correct": 0
+          }
+        }
+      },
+      "semantic_current": {
+        "known_n": 8,
+        "known_matched_n": 6,
+        "correct": 1,
+        "episode_n": 2,
+        "all_known_anchors_correct_episodes": 0,
+        "wrong_non_abstaining": 0,
+        "abstained_when_matched": 5,
+        "missing_current_food": 2,
+        "false_board_on_held_or_container": 0,
+        "false_container_on_held_or_board": 0,
+        "unknown_truth_predictions": {
+          "missing_food": 2
+        },
+        "by_state": {
+          "board": {
+            "unknown": 2
+          },
+          "container": {
+            "unknown": 2
+          },
+          "held": {
+            "held": 1,
+            "unknown": 1,
+            "missing_food": 2
+          }
+        },
+        "transition_correct": 0,
+        "transition_n": 4,
+        "transition_types": {
+          "board/held": {
+            "n": 2,
+            "correct": 0
+          },
+          "held/container": {
+            "n": 2,
+            "correct": 0
+          }
+        }
+      },
+      "semantic_history": {
+        "known_n": 8,
+        "known_matched_n": 6,
+        "correct": 2,
+        "episode_n": 2,
+        "all_known_anchors_correct_episodes": 0,
+        "wrong_non_abstaining": 0,
+        "abstained_when_matched": 4,
+        "missing_current_food": 2,
+        "false_board_on_held_or_container": 0,
+        "false_container_on_held_or_board": 0,
+        "unknown_truth_predictions": {
+          "missing_food": 2
+        },
+        "by_state": {
+          "board": {
+            "board": 1,
+            "unknown": 1
+          },
+          "container": {
+            "container": 1,
+            "unknown": 1
+          },
+          "held": {
+            "unknown": 2,
+            "missing_food": 2
+          }
+        },
+        "transition_correct": 0,
+        "transition_n": 4,
+        "transition_types": {
+          "board/held": {
+            "n": 2,
+            "correct": 0
+          },
+          "held/container": {
+            "n": 2,
+            "correct": 0
+          }
+        }
+      }
+    },
+    "moving": {
+      "whole_geometry": {
+        "known_n": 8,
+        "known_matched_n": 2,
+        "correct": 2,
+        "episode_n": 2,
+        "all_known_anchors_correct_episodes": 0,
+        "wrong_non_abstaining": 0,
+        "abstained_when_matched": 0,
+        "missing_current_food": 6,
+        "false_board_on_held_or_container": 0,
+        "false_container_on_held_or_board": 0,
+        "unknown_truth_predictions": {
+          "missing_food": 1
+        },
+        "by_state": {
+          "board": {
+            "board": 2,
+            "missing_food": 1
+          },
+          "container": {
+            "missing_food": 2
+          },
+          "held": {
+            "missing_food": 3
+          }
+        },
+        "transition_correct": 0,
+        "transition_n": 4,
+        "transition_types": {
+          "board/container": {
+            "n": 1,
+            "correct": 0
+          },
+          "board/held": {
+            "n": 1,
+            "correct": 0
+          },
+          "held/board": {
+            "n": 1,
+            "correct": 0
+          },
+          "held/container": {
+            "n": 1,
+            "correct": 0
+          }
+        }
+      },
+      "local_geometry": {
+        "known_n": 8,
+        "known_matched_n": 2,
+        "correct": 2,
+        "episode_n": 2,
+        "all_known_anchors_correct_episodes": 0,
+        "wrong_non_abstaining": 0,
+        "abstained_when_matched": 0,
+        "missing_current_food": 6,
+        "false_board_on_held_or_container": 0,
+        "false_container_on_held_or_board": 0,
+        "unknown_truth_predictions": {
+          "missing_food": 1
+        },
+        "by_state": {
+          "board": {
+            "board": 2,
+            "missing_food": 1
+          },
+          "container": {
+            "missing_food": 2
+          },
+          "held": {
+            "missing_food": 3
+          }
+        },
+        "transition_correct": 0,
+        "transition_n": 4,
+        "transition_types": {
+          "board/container": {
+            "n": 1,
+            "correct": 0
+          },
+          "board/held": {
+            "n": 1,
+            "correct": 0
+          },
+          "held/board": {
+            "n": 1,
+            "correct": 0
+          },
+          "held/container": {
+            "n": 1,
+            "correct": 0
+          }
+        }
+      },
+      "semantic_current": {
+        "known_n": 8,
+        "known_matched_n": 2,
+        "correct": 0,
+        "episode_n": 2,
+        "all_known_anchors_correct_episodes": 0,
+        "wrong_non_abstaining": 0,
+        "abstained_when_matched": 2,
+        "missing_current_food": 6,
+        "false_board_on_held_or_container": 0,
+        "false_container_on_held_or_board": 0,
+        "unknown_truth_predictions": {
+          "missing_food": 1
+        },
+        "by_state": {
+          "board": {
+            "unknown": 2,
+            "missing_food": 1
+          },
+          "container": {
+            "missing_food": 2
+          },
+          "held": {
+            "missing_food": 3
+          }
+        },
+        "transition_correct": 0,
+        "transition_n": 4,
+        "transition_types": {
+          "board/container": {
+            "n": 1,
+            "correct": 0
+          },
+          "board/held": {
+            "n": 1,
+            "correct": 0
+          },
+          "held/board": {
+            "n": 1,
+            "correct": 0
+          },
+          "held/container": {
+            "n": 1,
+            "correct": 0
+          }
+        }
+      },
+      "semantic_history": {
+        "known_n": 8,
+        "known_matched_n": 2,
+        "correct": 0,
+        "episode_n": 2,
+        "all_known_anchors_correct_episodes": 0,
+        "wrong_non_abstaining": 0,
+        "abstained_when_matched": 2,
+        "missing_current_food": 6,
+        "false_board_on_held_or_container": 0,
+        "false_container_on_held_or_board": 0,
+        "unknown_truth_predictions": {
+          "missing_food": 1
+        },
+        "by_state": {
+          "board": {
+            "unknown": 2,
+            "missing_food": 1
+          },
+          "container": {
+            "missing_food": 2
+          },
+          "held": {
+            "missing_food": 3
+          }
+        },
+        "transition_correct": 0,
+        "transition_n": 4,
+        "transition_types": {
+          "board/container": {
+            "n": 1,
+            "correct": 0
+          },
+          "board/held": {
+            "n": 1,
+            "correct": 0
+          },
+          "held/board": {
+            "n": 1,
+            "correct": 0
+          },
+          "held/container": {
+            "n": 1,
+            "correct": 0
+          }
+        }
+      }
+    }
+  },
+  "semantic_pair_changes": [
+    {
+      "episode": "fixed_red_pepper_to_box",
+      "video": "BV1j441157px",
+      "camera": "fixed",
+      "frame": 3290,
+      "truth": "board",
+      "matched": true,
+      "current": "unknown",
+      "history": "board"
+    },
+    {
+      "episode": "fixed_red_pepper_to_box",
+      "video": "BV1j441157px",
+      "camera": "fixed",
+      "frame": 3372,
+      "truth": "held",
+      "matched": true,
+      "current": "held",
+      "history": "unknown"
+    },
+    {
+      "episode": "fixed_red_pepper_to_box",
+      "video": "BV1j441157px",
+      "camera": "fixed",
+      "frame": 3415,
+      "truth": "container",
+      "matched": true,
+      "current": "unknown",
+      "history": "container"
+    }
+  ],
+  "per_target": [
+    {
+      "episode": "fixed_red_pepper_to_box",
+      "video": "BV1j441157px",
+      "camera": "fixed",
+      "frame": 3290,
+      "truth": "board",
+      "matched": true,
+      "method": "whole_geometry",
+      "prediction": "board",
+      "correct": true,
+      "food_iou": 0.6837093192031918,
+      "detail": {
+        "location": "board_candidate",
+        "container_fraction": 0.0,
+        "board_fraction": 1.0,
+        "location_reason": "mostly_inside_board_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      }
+    },
+    {
+      "episode": "fixed_red_pepper_to_box",
+      "video": "BV1j441157px",
+      "camera": "fixed",
+      "frame": 3290,
+      "truth": "board",
+      "matched": true,
+      "method": "local_geometry",
+      "prediction": "board",
+      "correct": true,
+      "food_iou": 0.6837093192031918,
+      "detail": {
+        "location": "board_candidate",
+        "container_fraction": 0.0,
+        "board_fraction": 1.0,
+        "location_reason": "mostly_inside_board_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false,
+        "local_support_roi_xyxy": [
+          361.4184,
+          285.8688,
+          533.1816,
+          339.66720000000004
+        ],
+        "local_board_fraction": 1.0,
+        "local_container_fraction": 0.0
+      }
+    },
+    {
+      "episode": "fixed_red_pepper_to_box",
+      "video": "BV1j441157px",
+      "camera": "fixed",
+      "frame": 3290,
+      "truth": "board",
+      "matched": true,
+      "method": "semantic_current",
+      "prediction": "unknown",
+      "correct": false,
+      "food_iou": 0.6837093192031918,
+      "detail": {
+        "cue": null,
+        "history_frames": []
+      }
+    },
+    {
+      "episode": "fixed_red_pepper_to_box",
+      "video": "BV1j441157px",
+      "camera": "fixed",
+      "frame": 3290,
+      "truth": "board",
+      "matched": true,
+      "method": "semantic_history",
+      "prediction": "board",
+      "correct": true,
+      "food_iou": 0.6837093192031918,
+      "detail": {
+        "cue": "board_contact",
+        "history_frames": [
+          3278,
+          3284
+        ]
+      }
+    },
+    {
+      "episode": "fixed_red_pepper_to_box",
+      "video": "BV1j441157px",
+      "camera": "fixed",
+      "frame": 3372,
+      "truth": "held",
+      "matched": true,
+      "method": "whole_geometry",
+      "prediction": "unknown",
+      "correct": false,
+      "food_iou": 0.9081852656696067,
+      "detail": {
+        "location": "uncertain",
+        "container_fraction": 0.0,
+        "board_fraction": 0.7428571428571429,
+        "location_reason": "insufficient_board_box_coverage",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      }
+    },
+    {
+      "episode": "fixed_red_pepper_to_box",
+      "video": "BV1j441157px",
+      "camera": "fixed",
+      "frame": 3372,
+      "truth": "held",
+      "matched": true,
+      "method": "local_geometry",
+      "prediction": "board",
+      "correct": false,
+      "food_iou": 0.9081852656696067,
+      "detail": {
+        "location": "board_candidate",
+        "container_fraction": 0.0,
+        "board_fraction": 0.7428571428571429,
+        "location_reason": "local_support_box_on_board",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false,
+        "local_support_roi_xyxy": [
+          363.804,
+          162.24,
+          509.496,
+          202.56
+        ],
+        "local_board_fraction": 1.0,
+        "local_container_fraction": 0.0
+      }
+    },
+    {
+      "episode": "fixed_red_pepper_to_box",
+      "video": "BV1j441157px",
+      "camera": "fixed",
+      "frame": 3372,
+      "truth": "held",
+      "matched": true,
+      "method": "semantic_current",
+      "prediction": "held",
+      "correct": true,
+      "food_iou": 0.9081852656696067,
+      "detail": {
+        "cue": "visible_air_gap",
+        "history_frames": []
+      }
+    },
+    {
+      "episode": "fixed_red_pepper_to_box",
+      "video": "BV1j441157px",
+      "camera": "fixed",
+      "frame": 3372,
+      "truth": "held",
+      "matched": true,
+      "method": "semantic_history",
+      "prediction": "unknown",
+      "correct": false,
+      "food_iou": 0.9081852656696067,
+      "detail": {
+        "cue": null,
+        "history_frames": [
+          3360,
+          3366
+        ]
+      }
+    },
+    {
+      "episode": "fixed_red_pepper_to_box",
+      "video": "BV1j441157px",
+      "camera": "fixed",
+      "frame": 3375,
+      "truth": "held",
+      "matched": true,
+      "method": "whole_geometry",
+      "prediction": "unknown",
+      "correct": false,
+      "food_iou": 0.8806612153119211,
+      "detail": {
+        "location": "uncertain",
+        "container_fraction": 0.0,
+        "board_fraction": 0.48104956268221566,
+        "location_reason": "insufficient_board_box_coverage",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      }
+    },
+    {
+      "episode": "fixed_red_pepper_to_box",
+      "video": "BV1j441157px",
+      "camera": "fixed",
+      "frame": 3375,
+      "truth": "held",
+      "matched": true,
+      "method": "local_geometry",
+      "prediction": "board",
+      "correct": false,
+      "food_iou": 0.8806612153119211,
+      "detail": {
+        "location": "board_candidate",
+        "container_fraction": 0.0,
+        "board_fraction": 0.48104956268221566,
+        "location_reason": "local_support_box_on_board",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false,
+        "local_support_roi_xyxy": [
+          246.5688,
+          111.9552,
+          403.5072,
+          151.4688
+        ],
+        "local_board_fraction": 1.0,
+        "local_container_fraction": 0.0
+      }
+    },
+    {
+      "episode": "fixed_red_pepper_to_box",
+      "video": "BV1j441157px",
+      "camera": "fixed",
+      "frame": 3375,
+      "truth": "held",
+      "matched": true,
+      "method": "semantic_current",
+      "prediction": "unknown",
+      "correct": false,
+      "food_iou": 0.8806612153119211,
+      "detail": {
+        "cue": null,
+        "history_frames": []
+      }
+    },
+    {
+      "episode": "fixed_red_pepper_to_box",
+      "video": "BV1j441157px",
+      "camera": "fixed",
+      "frame": 3375,
+      "truth": "held",
+      "matched": true,
+      "method": "semantic_history",
+      "prediction": "unknown",
+      "correct": false,
+      "food_iou": 0.8806612153119211,
+      "detail": {
+        "cue": null,
+        "history_frames": [
+          3363,
+          3369
+        ]
+      }
+    },
+    {
+      "episode": "fixed_red_pepper_to_box",
+      "video": "BV1j441157px",
+      "camera": "fixed",
+      "frame": 3383,
+      "truth": "unknown",
+      "matched": false,
+      "method": "whole_geometry",
+      "prediction": "missing_food",
+      "correct": false,
+      "food_iou": null,
+      "detail": null
+    },
+    {
+      "episode": "fixed_red_pepper_to_box",
+      "video": "BV1j441157px",
+      "camera": "fixed",
+      "frame": 3383,
+      "truth": "unknown",
+      "matched": false,
+      "method": "local_geometry",
+      "prediction": "missing_food",
+      "correct": false,
+      "food_iou": null,
+      "detail": null
+    },
+    {
+      "episode": "fixed_red_pepper_to_box",
+      "video": "BV1j441157px",
+      "camera": "fixed",
+      "frame": 3383,
+      "truth": "unknown",
+      "matched": false,
+      "method": "semantic_current",
+      "prediction": "missing_food",
+      "correct": false,
+      "food_iou": null,
+      "detail": null
+    },
+    {
+      "episode": "fixed_red_pepper_to_box",
+      "video": "BV1j441157px",
+      "camera": "fixed",
+      "frame": 3383,
+      "truth": "unknown",
+      "matched": false,
+      "method": "semantic_history",
+      "prediction": "missing_food",
+      "correct": false,
+      "food_iou": null,
+      "detail": null
+    },
+    {
+      "episode": "fixed_red_pepper_to_box",
+      "video": "BV1j441157px",
+      "camera": "fixed",
+      "frame": 3415,
+      "truth": "container",
+      "matched": true,
+      "method": "whole_geometry",
+      "prediction": "container",
+      "correct": true,
+      "food_iou": 0.6291568857589983,
+      "detail": {
+        "location": "container_candidate",
+        "container_fraction": 1.0,
+        "board_fraction": 0.012699999999999986,
+        "location_reason": "mostly_inside_container_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      }
+    },
+    {
+      "episode": "fixed_red_pepper_to_box",
+      "video": "BV1j441157px",
+      "camera": "fixed",
+      "frame": 3415,
+      "truth": "container",
+      "matched": true,
+      "method": "local_geometry",
+      "prediction": "container",
+      "correct": true,
+      "food_iou": 0.6291568857589983,
+      "detail": {
+        "location": "container_candidate",
+        "container_fraction": 1.0,
+        "board_fraction": 0.012699999999999986,
+        "location_reason": "mostly_inside_container_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false,
+        "local_support_roi_xyxy": [
+          17.040000000000003,
+          97.92,
+          68.16000000000001,
+          132.48000000000002
+        ],
+        "local_board_fraction": 0.0,
+        "local_container_fraction": 1.0
+      }
+    },
+    {
+      "episode": "fixed_red_pepper_to_box",
+      "video": "BV1j441157px",
+      "camera": "fixed",
+      "frame": 3415,
+      "truth": "container",
+      "matched": true,
+      "method": "semantic_current",
+      "prediction": "unknown",
+      "correct": false,
+      "food_iou": 0.6291568857589983,
+      "detail": {
+        "cue": null,
+        "history_frames": []
+      }
+    },
+    {
+      "episode": "fixed_red_pepper_to_box",
+      "video": "BV1j441157px",
+      "camera": "fixed",
+      "frame": 3415,
+      "truth": "container",
+      "matched": true,
+      "method": "semantic_history",
+      "prediction": "container",
+      "correct": true,
+      "food_iou": 0.6291568857589983,
+      "detail": {
+        "cue": "container_support",
+        "history_frames": [
+          3403,
+          3409
+        ]
+      }
+    },
+    {
+      "episode": "fixed_pink_slices_to_bowl",
+      "video": "BV1684y1r7HX",
+      "camera": "fixed",
+      "frame": 5715,
+      "truth": "board",
+      "matched": true,
+      "method": "whole_geometry",
+      "prediction": "board",
+      "correct": true,
+      "food_iou": 0.8688183082318595,
+      "detail": {
+        "location": "board_candidate",
+        "container_fraction": 0.0,
+        "board_fraction": 1.0,
+        "location_reason": "mostly_inside_board_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      }
+    },
+    {
+      "episode": "fixed_pink_slices_to_bowl",
+      "video": "BV1684y1r7HX",
+      "camera": "fixed",
+      "frame": 5715,
+      "truth": "board",
+      "matched": true,
+      "method": "local_geometry",
+      "prediction": "board",
+      "correct": true,
+      "food_iou": 0.8688183082318595,
+      "detail": {
+        "location": "board_candidate",
+        "container_fraction": 0.0,
+        "board_fraction": 1.0,
+        "location_reason": "mostly_inside_board_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false,
+        "local_support_roi_xyxy": [
+          71.03999999999999,
+          432.67968,
+          212.16,
+          491.56992
+        ],
+        "local_board_fraction": 1.0,
+        "local_container_fraction": 0.0
+      }
+    },
+    {
+      "episode": "fixed_pink_slices_to_bowl",
+      "video": "BV1684y1r7HX",
+      "camera": "fixed",
+      "frame": 5715,
+      "truth": "board",
+      "matched": true,
+      "method": "semantic_current",
+      "prediction": "unknown",
+      "correct": false,
+      "food_iou": 0.8688183082318595,
+      "detail": {
+        "cue": null,
+        "history_frames": []
+      }
+    },
+    {
+      "episode": "fixed_pink_slices_to_bowl",
+      "video": "BV1684y1r7HX",
+      "camera": "fixed",
+      "frame": 5715,
+      "truth": "board",
+      "matched": true,
+      "method": "semantic_history",
+      "prediction": "unknown",
+      "correct": false,
+      "food_iou": 0.8688183082318595,
+      "detail": {
+        "cue": null,
+        "history_frames": [
+          5700,
+          5707
+        ]
+      }
+    },
+    {
+      "episode": "fixed_pink_slices_to_bowl",
+      "video": "BV1684y1r7HX",
+      "camera": "fixed",
+      "frame": 5767,
+      "truth": "held",
+      "matched": false,
+      "method": "whole_geometry",
+      "prediction": "missing_food",
+      "correct": false,
+      "food_iou": null,
+      "detail": null
+    },
+    {
+      "episode": "fixed_pink_slices_to_bowl",
+      "video": "BV1684y1r7HX",
+      "camera": "fixed",
+      "frame": 5767,
+      "truth": "held",
+      "matched": false,
+      "method": "local_geometry",
+      "prediction": "missing_food",
+      "correct": false,
+      "food_iou": null,
+      "detail": null
+    },
+    {
+      "episode": "fixed_pink_slices_to_bowl",
+      "video": "BV1684y1r7HX",
+      "camera": "fixed",
+      "frame": 5767,
+      "truth": "held",
+      "matched": false,
+      "method": "semantic_current",
+      "prediction": "missing_food",
+      "correct": false,
+      "food_iou": null,
+      "detail": null
+    },
+    {
+      "episode": "fixed_pink_slices_to_bowl",
+      "video": "BV1684y1r7HX",
+      "camera": "fixed",
+      "frame": 5767,
+      "truth": "held",
+      "matched": false,
+      "method": "semantic_history",
+      "prediction": "missing_food",
+      "correct": false,
+      "food_iou": null,
+      "detail": null
+    },
+    {
+      "episode": "fixed_pink_slices_to_bowl",
+      "video": "BV1684y1r7HX",
+      "camera": "fixed",
+      "frame": 5771,
+      "truth": "held",
+      "matched": false,
+      "method": "whole_geometry",
+      "prediction": "missing_food",
+      "correct": false,
+      "food_iou": null,
+      "detail": null
+    },
+    {
+      "episode": "fixed_pink_slices_to_bowl",
+      "video": "BV1684y1r7HX",
+      "camera": "fixed",
+      "frame": 5771,
+      "truth": "held",
+      "matched": false,
+      "method": "local_geometry",
+      "prediction": "missing_food",
+      "correct": false,
+      "food_iou": null,
+      "detail": null
+    },
+    {
+      "episode": "fixed_pink_slices_to_bowl",
+      "video": "BV1684y1r7HX",
+      "camera": "fixed",
+      "frame": 5771,
+      "truth": "held",
+      "matched": false,
+      "method": "semantic_current",
+      "prediction": "missing_food",
+      "correct": false,
+      "food_iou": null,
+      "detail": null
+    },
+    {
+      "episode": "fixed_pink_slices_to_bowl",
+      "video": "BV1684y1r7HX",
+      "camera": "fixed",
+      "frame": 5771,
+      "truth": "held",
+      "matched": false,
+      "method": "semantic_history",
+      "prediction": "missing_food",
+      "correct": false,
+      "food_iou": null,
+      "detail": null
+    },
+    {
+      "episode": "fixed_pink_slices_to_bowl",
+      "video": "BV1684y1r7HX",
+      "camera": "fixed",
+      "frame": 5790,
+      "truth": "unknown",
+      "matched": false,
+      "method": "whole_geometry",
+      "prediction": "missing_food",
+      "correct": false,
+      "food_iou": null,
+      "detail": null
+    },
+    {
+      "episode": "fixed_pink_slices_to_bowl",
+      "video": "BV1684y1r7HX",
+      "camera": "fixed",
+      "frame": 5790,
+      "truth": "unknown",
+      "matched": false,
+      "method": "local_geometry",
+      "prediction": "missing_food",
+      "correct": false,
+      "food_iou": null,
+      "detail": null
+    },
+    {
+      "episode": "fixed_pink_slices_to_bowl",
+      "video": "BV1684y1r7HX",
+      "camera": "fixed",
+      "frame": 5790,
+      "truth": "unknown",
+      "matched": false,
+      "method": "semantic_current",
+      "prediction": "missing_food",
+      "correct": false,
+      "food_iou": null,
+      "detail": null
+    },
+    {
+      "episode": "fixed_pink_slices_to_bowl",
+      "video": "BV1684y1r7HX",
+      "camera": "fixed",
+      "frame": 5790,
+      "truth": "unknown",
+      "matched": false,
+      "method": "semantic_history",
+      "prediction": "missing_food",
+      "correct": false,
+      "food_iou": null,
+      "detail": null
+    },
+    {
+      "episode": "fixed_pink_slices_to_bowl",
+      "video": "BV1684y1r7HX",
+      "camera": "fixed",
+      "frame": 5862,
+      "truth": "container",
+      "matched": true,
+      "method": "whole_geometry",
+      "prediction": "container",
+      "correct": true,
+      "food_iou": 0.7459339976412598,
+      "detail": {
+        "location": "container_candidate",
+        "container_fraction": 1.0,
+        "board_fraction": 0.11627906976744165,
+        "location_reason": "mostly_inside_container_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      }
+    },
+    {
+      "episode": "fixed_pink_slices_to_bowl",
+      "video": "BV1684y1r7HX",
+      "camera": "fixed",
+      "frame": 5862,
+      "truth": "container",
+      "matched": true,
+      "method": "local_geometry",
+      "prediction": "container",
+      "correct": true,
+      "food_iou": 0.7459339976412598,
+      "detail": {
+        "location": "container_candidate",
+        "container_fraction": 1.0,
+        "board_fraction": 0.11627906976744165,
+        "location_reason": "mostly_inside_container_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false,
+        "local_support_roi_xyxy": [
+          165.6,
+          657.0624,
+          266.4,
+          701.0255999999999
+        ],
+        "local_board_fraction": 0.0,
+        "local_container_fraction": 1.0
+      }
+    },
+    {
+      "episode": "fixed_pink_slices_to_bowl",
+      "video": "BV1684y1r7HX",
+      "camera": "fixed",
+      "frame": 5862,
+      "truth": "container",
+      "matched": true,
+      "method": "semantic_current",
+      "prediction": "unknown",
+      "correct": false,
+      "food_iou": 0.7459339976412598,
+      "detail": {
+        "cue": null,
+        "history_frames": []
+      }
+    },
+    {
+      "episode": "fixed_pink_slices_to_bowl",
+      "video": "BV1684y1r7HX",
+      "camera": "fixed",
+      "frame": 5862,
+      "truth": "container",
+      "matched": true,
+      "method": "semantic_history",
+      "prediction": "unknown",
+      "correct": false,
+      "food_iou": 0.7459339976412598,
+      "detail": {
+        "cue": null,
+        "history_frames": [
+          5847,
+          5854
+        ]
+      }
+    },
+    {
+      "episode": "moving_brown_cube",
+      "video": "BV1dHckzwEBA",
+      "camera": "moving",
+      "frame": 16573,
+      "truth": "held",
+      "matched": false,
+      "method": "whole_geometry",
+      "prediction": "missing_food",
+      "correct": false,
+      "food_iou": null,
+      "detail": null
+    },
+    {
+      "episode": "moving_brown_cube",
+      "video": "BV1dHckzwEBA",
+      "camera": "moving",
+      "frame": 16573,
+      "truth": "held",
+      "matched": false,
+      "method": "local_geometry",
+      "prediction": "missing_food",
+      "correct": false,
+      "food_iou": null,
+      "detail": null
+    },
+    {
+      "episode": "moving_brown_cube",
+      "video": "BV1dHckzwEBA",
+      "camera": "moving",
+      "frame": 16573,
+      "truth": "held",
+      "matched": false,
+      "method": "semantic_current",
+      "prediction": "missing_food",
+      "correct": false,
+      "food_iou": null,
+      "detail": null
+    },
+    {
+      "episode": "moving_brown_cube",
+      "video": "BV1dHckzwEBA",
+      "camera": "moving",
+      "frame": 16573,
+      "truth": "held",
+      "matched": false,
+      "method": "semantic_history",
+      "prediction": "missing_food",
+      "correct": false,
+      "food_iou": null,
+      "detail": null
+    },
+    {
+      "episode": "moving_brown_cube",
+      "video": "BV1dHckzwEBA",
+      "camera": "moving",
+      "frame": 16589,
+      "truth": "held",
+      "matched": false,
+      "method": "whole_geometry",
+      "prediction": "missing_food",
+      "correct": false,
+      "food_iou": null,
+      "detail": null
+    },
+    {
+      "episode": "moving_brown_cube",
+      "video": "BV1dHckzwEBA",
+      "camera": "moving",
+      "frame": 16589,
+      "truth": "held",
+      "matched": false,
+      "method": "local_geometry",
+      "prediction": "missing_food",
+      "correct": false,
+      "food_iou": null,
+      "detail": null
+    },
+    {
+      "episode": "moving_brown_cube",
+      "video": "BV1dHckzwEBA",
+      "camera": "moving",
+      "frame": 16589,
+      "truth": "held",
+      "matched": false,
+      "method": "semantic_current",
+      "prediction": "missing_food",
+      "correct": false,
+      "food_iou": null,
+      "detail": null
+    },
+    {
+      "episode": "moving_brown_cube",
+      "video": "BV1dHckzwEBA",
+      "camera": "moving",
+      "frame": 16589,
+      "truth": "held",
+      "matched": false,
+      "method": "semantic_history",
+      "prediction": "missing_food",
+      "correct": false,
+      "food_iou": null,
+      "detail": null
+    },
+    {
+      "episode": "moving_brown_cube",
+      "video": "BV1dHckzwEBA",
+      "camera": "moving",
+      "frame": 16613,
+      "truth": "board",
+      "matched": true,
+      "method": "whole_geometry",
+      "prediction": "board",
+      "correct": true,
+      "food_iou": 0.7396019392702218,
+      "detail": {
+        "location": "board_candidate",
+        "container_fraction": 0.0,
+        "board_fraction": 1.0,
+        "location_reason": "mostly_inside_board_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      }
+    },
+    {
+      "episode": "moving_brown_cube",
+      "video": "BV1dHckzwEBA",
+      "camera": "moving",
+      "frame": 16613,
+      "truth": "board",
+      "matched": true,
+      "method": "local_geometry",
+      "prediction": "board",
+      "correct": true,
+      "food_iou": 0.7396019392702218,
+      "detail": {
+        "location": "board_candidate",
+        "container_fraction": 0.0,
+        "board_fraction": 1.0,
+        "location_reason": "mostly_inside_board_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false,
+        "local_support_roi_xyxy": [
+          305.664,
+          110.88,
+          364.416,
+          132.48
+        ],
+        "local_board_fraction": 1.0,
+        "local_container_fraction": 0.0
+      }
+    },
+    {
+      "episode": "moving_brown_cube",
+      "video": "BV1dHckzwEBA",
+      "camera": "moving",
+      "frame": 16613,
+      "truth": "board",
+      "matched": true,
+      "method": "semantic_current",
+      "prediction": "unknown",
+      "correct": false,
+      "food_iou": 0.7396019392702218,
+      "detail": {
+        "cue": null,
+        "history_frames": []
+      }
+    },
+    {
+      "episode": "moving_brown_cube",
+      "video": "BV1dHckzwEBA",
+      "camera": "moving",
+      "frame": 16613,
+      "truth": "board",
+      "matched": true,
+      "method": "semantic_history",
+      "prediction": "unknown",
+      "correct": false,
+      "food_iou": 0.7396019392702218,
+      "detail": {
+        "cue": null,
+        "history_frames": [
+          16598,
+          16605
+        ]
+      }
+    },
+    {
+      "episode": "moving_brown_cube",
+      "video": "BV1dHckzwEBA",
+      "camera": "moving",
+      "frame": 17240,
+      "truth": "board",
+      "matched": true,
+      "method": "whole_geometry",
+      "prediction": "board",
+      "correct": true,
+      "food_iou": 0.8076570079979025,
+      "detail": {
+        "location": "board_candidate",
+        "container_fraction": 0.0,
+        "board_fraction": 1.0,
+        "location_reason": "mostly_inside_board_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false
+      }
+    },
+    {
+      "episode": "moving_brown_cube",
+      "video": "BV1dHckzwEBA",
+      "camera": "moving",
+      "frame": 17240,
+      "truth": "board",
+      "matched": true,
+      "method": "local_geometry",
+      "prediction": "board",
+      "correct": true,
+      "food_iou": 0.8076570079979025,
+      "detail": {
+        "location": "board_candidate",
+        "container_fraction": 0.0,
+        "board_fraction": 1.0,
+        "location_reason": "mostly_inside_board_box",
+        "board_position_usable": true,
+        "geometry_only": true,
+        "status": "needs_review",
+        "physical_contact_verified": false,
+        "compliance_determined": false,
+        "local_support_roi_xyxy": [
+          315.904,
+          119.952,
+          366.976,
+          140.688
+        ],
+        "local_board_fraction": 1.0,
+        "local_container_fraction": 0.0
+      }
+    },
+    {
+      "episode": "moving_brown_cube",
+      "video": "BV1dHckzwEBA",
+      "camera": "moving",
+      "frame": 17240,
+      "truth": "board",
+      "matched": true,
+      "method": "semantic_current",
+      "prediction": "unknown",
+      "correct": false,
+      "food_iou": 0.8076570079979025,
+      "detail": {
+        "cue": null,
+        "history_frames": []
+      }
+    },
+    {
+      "episode": "moving_brown_cube",
+      "video": "BV1dHckzwEBA",
+      "camera": "moving",
+      "frame": 17240,
+      "truth": "board",
+      "matched": true,
+      "method": "semantic_history",
+      "prediction": "unknown",
+      "correct": false,
+      "food_iou": 0.8076570079979025,
+      "detail": {
+        "cue": null,
+        "history_frames": [
+          17225,
+          17232
+        ]
+      }
+    },
+    {
+      "episode": "moving_brown_cube",
+      "video": "BV1dHckzwEBA",
+      "camera": "moving",
+      "frame": 17292,
+      "truth": "container",
+      "matched": false,
+      "method": "whole_geometry",
+      "prediction": "missing_food",
+      "correct": false,
+      "food_iou": null,
+      "detail": null
+    },
+    {
+      "episode": "moving_brown_cube",
+      "video": "BV1dHckzwEBA",
+      "camera": "moving",
+      "frame": 17292,
+      "truth": "container",
+      "matched": false,
+      "method": "local_geometry",
+      "prediction": "missing_food",
+      "correct": false,
+      "food_iou": null,
+      "detail": null
+    },
+    {
+      "episode": "moving_brown_cube",
+      "video": "BV1dHckzwEBA",
+      "camera": "moving",
+      "frame": 17292,
+      "truth": "container",
+      "matched": false,
+      "method": "semantic_current",
+      "prediction": "missing_food",
+      "correct": false,
+      "food_iou": null,
+      "detail": null
+    },
+    {
+      "episode": "moving_brown_cube",
+      "video": "BV1dHckzwEBA",
+      "camera": "moving",
+      "frame": 17292,
+      "truth": "container",
+      "matched": false,
+      "method": "semantic_history",
+      "prediction": "missing_food",
+      "correct": false,
+      "food_iou": null,
+      "detail": null
+    },
+    {
+      "episode": "moving_pale_chunks",
+      "video": "BV1UALG6XEPE",
+      "camera": "moving",
+      "frame": 4065,
+      "truth": "board",
+      "matched": false,
+      "method": "whole_geometry",
+      "prediction": "missing_food",
+      "correct": false,
+      "food_iou": null,
+      "detail": null
+    },
+    {
+      "episode": "moving_pale_chunks",
+      "video": "BV1UALG6XEPE",
+      "camera": "moving",
+      "frame": 4065,
+      "truth": "board",
+      "matched": false,
+      "method": "local_geometry",
+      "prediction": "missing_food",
+      "correct": false,
+      "food_iou": null,
+      "detail": null
+    },
+    {
+      "episode": "moving_pale_chunks",
+      "video": "BV1UALG6XEPE",
+      "camera": "moving",
+      "frame": 4065,
+      "truth": "board",
+      "matched": false,
+      "method": "semantic_current",
+      "prediction": "missing_food",
+      "correct": false,
+      "food_iou": null,
+      "detail": null
+    },
+    {
+      "episode": "moving_pale_chunks",
+      "video": "BV1UALG6XEPE",
+      "camera": "moving",
+      "frame": 4065,
+      "truth": "board",
+      "matched": false,
+      "method": "semantic_history",
+      "prediction": "missing_food",
+      "correct": false,
+      "food_iou": null,
+      "detail": null
+    },
+    {
+      "episode": "moving_pale_chunks",
+      "video": "BV1UALG6XEPE",
+      "camera": "moving",
+      "frame": 4077,
+      "truth": "unknown",
+      "matched": false,
+      "method": "whole_geometry",
+      "prediction": "missing_food",
+      "correct": false,
+      "food_iou": null,
+      "detail": null
+    },
+    {
+      "episode": "moving_pale_chunks",
+      "video": "BV1UALG6XEPE",
+      "camera": "moving",
+      "frame": 4077,
+      "truth": "unknown",
+      "matched": false,
+      "method": "local_geometry",
+      "prediction": "missing_food",
+      "correct": false,
+      "food_iou": null,
+      "detail": null
+    },
+    {
+      "episode": "moving_pale_chunks",
+      "video": "BV1UALG6XEPE",
+      "camera": "moving",
+      "frame": 4077,
+      "truth": "unknown",
+      "matched": false,
+      "method": "semantic_current",
+      "prediction": "missing_food",
+      "correct": false,
+      "food_iou": null,
+      "detail": null
+    },
+    {
+      "episode": "moving_pale_chunks",
+      "video": "BV1UALG6XEPE",
+      "camera": "moving",
+      "frame": 4077,
+      "truth": "unknown",
+      "matched": false,
+      "method": "semantic_history",
+      "prediction": "missing_food",
+      "correct": false,
+      "food_iou": null,
+      "detail": null
+    },
+    {
+      "episode": "moving_pale_chunks",
+      "video": "BV1UALG6XEPE",
+      "camera": "moving",
+      "frame": 4098,
+      "truth": "held",
+      "matched": false,
+      "method": "whole_geometry",
+      "prediction": "missing_food",
+      "correct": false,
+      "food_iou": null,
+      "detail": null
+    },
+    {
+      "episode": "moving_pale_chunks",
+      "video": "BV1UALG6XEPE",
+      "camera": "moving",
+      "frame": 4098,
+      "truth": "held",
+      "matched": false,
+      "method": "local_geometry",
+      "prediction": "missing_food",
+      "correct": false,
+      "food_iou": null,
+      "detail": null
+    },
+    {
+      "episode": "moving_pale_chunks",
+      "video": "BV1UALG6XEPE",
+      "camera": "moving",
+      "frame": 4098,
+      "truth": "held",
+      "matched": false,
+      "method": "semantic_current",
+      "prediction": "missing_food",
+      "correct": false,
+      "food_iou": null,
+      "detail": null
+    },
+    {
+      "episode": "moving_pale_chunks",
+      "video": "BV1UALG6XEPE",
+      "camera": "moving",
+      "frame": 4098,
+      "truth": "held",
+      "matched": false,
+      "method": "semantic_history",
+      "prediction": "missing_food",
+      "correct": false,
+      "food_iou": null,
+      "detail": null
+    },
+    {
+      "episode": "moving_pale_chunks",
+      "video": "BV1UALG6XEPE",
+      "camera": "moving",
+      "frame": 4106,
+      "truth": "container",
+      "matched": false,
+      "method": "whole_geometry",
+      "prediction": "missing_food",
+      "correct": false,
+      "food_iou": null,
+      "detail": null
+    },
+    {
+      "episode": "moving_pale_chunks",
+      "video": "BV1UALG6XEPE",
+      "camera": "moving",
+      "frame": 4106,
+      "truth": "container",
+      "matched": false,
+      "method": "local_geometry",
+      "prediction": "missing_food",
+      "correct": false,
+      "food_iou": null,
+      "detail": null
+    },
+    {
+      "episode": "moving_pale_chunks",
+      "video": "BV1UALG6XEPE",
+      "camera": "moving",
+      "frame": 4106,
+      "truth": "container",
+      "matched": false,
+      "method": "semantic_current",
+      "prediction": "missing_food",
+      "correct": false,
+      "food_iou": null,
+      "detail": null
+    },
+    {
+      "episode": "moving_pale_chunks",
+      "video": "BV1UALG6XEPE",
+      "camera": "moving",
+      "frame": 4106,
+      "truth": "container",
+      "matched": false,
+      "method": "semantic_history",
+      "prediction": "missing_food",
+      "correct": false,
+      "food_iou": null,
+      "detail": null
+    }
+  ],
+  "per_transition": [
+    {
+      "episode": "fixed_red_pepper_to_box",
+      "camera": "fixed",
+      "method": "whole_geometry",
+      "frames": [
+        3290,
+        3372
+      ],
+      "truth": [
+        "board",
+        "held"
+      ],
+      "prediction": [
+        "board",
+        "unknown"
+      ],
+      "correct": false,
+      "intervening_unknown_anchors": 0
+    },
+    {
+      "episode": "fixed_red_pepper_to_box",
+      "camera": "fixed",
+      "method": "local_geometry",
+      "frames": [
+        3290,
+        3372
+      ],
+      "truth": [
+        "board",
+        "held"
+      ],
+      "prediction": [
+        "board",
+        "board"
+      ],
+      "correct": false,
+      "intervening_unknown_anchors": 0
+    },
+    {
+      "episode": "fixed_red_pepper_to_box",
+      "camera": "fixed",
+      "method": "semantic_current",
+      "frames": [
+        3290,
+        3372
+      ],
+      "truth": [
+        "board",
+        "held"
+      ],
+      "prediction": [
+        "unknown",
+        "held"
+      ],
+      "correct": false,
+      "intervening_unknown_anchors": 0
+    },
+    {
+      "episode": "fixed_red_pepper_to_box",
+      "camera": "fixed",
+      "method": "semantic_history",
+      "frames": [
+        3290,
+        3372
+      ],
+      "truth": [
+        "board",
+        "held"
+      ],
+      "prediction": [
+        "board",
+        "unknown"
+      ],
+      "correct": false,
+      "intervening_unknown_anchors": 0
+    },
+    {
+      "episode": "fixed_pink_slices_to_bowl",
+      "camera": "fixed",
+      "method": "whole_geometry",
+      "frames": [
+        5715,
+        5767
+      ],
+      "truth": [
+        "board",
+        "held"
+      ],
+      "prediction": [
+        "board",
+        "missing_food"
+      ],
+      "correct": false,
+      "intervening_unknown_anchors": 0
+    },
+    {
+      "episode": "fixed_pink_slices_to_bowl",
+      "camera": "fixed",
+      "method": "local_geometry",
+      "frames": [
+        5715,
+        5767
+      ],
+      "truth": [
+        "board",
+        "held"
+      ],
+      "prediction": [
+        "board",
+        "missing_food"
+      ],
+      "correct": false,
+      "intervening_unknown_anchors": 0
+    },
+    {
+      "episode": "fixed_pink_slices_to_bowl",
+      "camera": "fixed",
+      "method": "semantic_current",
+      "frames": [
+        5715,
+        5767
+      ],
+      "truth": [
+        "board",
+        "held"
+      ],
+      "prediction": [
+        "unknown",
+        "missing_food"
+      ],
+      "correct": false,
+      "intervening_unknown_anchors": 0
+    },
+    {
+      "episode": "fixed_pink_slices_to_bowl",
+      "camera": "fixed",
+      "method": "semantic_history",
+      "frames": [
+        5715,
+        5767
+      ],
+      "truth": [
+        "board",
+        "held"
+      ],
+      "prediction": [
+        "unknown",
+        "missing_food"
+      ],
+      "correct": false,
+      "intervening_unknown_anchors": 0
+    },
+    {
+      "episode": "moving_brown_cube",
+      "camera": "moving",
+      "method": "whole_geometry",
+      "frames": [
+        16589,
+        16613
+      ],
+      "truth": [
+        "held",
+        "board"
+      ],
+      "prediction": [
+        "missing_food",
+        "board"
+      ],
+      "correct": false,
+      "intervening_unknown_anchors": 0
+    },
+    {
+      "episode": "moving_brown_cube",
+      "camera": "moving",
+      "method": "local_geometry",
+      "frames": [
+        16589,
+        16613
+      ],
+      "truth": [
+        "held",
+        "board"
+      ],
+      "prediction": [
+        "missing_food",
+        "board"
+      ],
+      "correct": false,
+      "intervening_unknown_anchors": 0
+    },
+    {
+      "episode": "moving_brown_cube",
+      "camera": "moving",
+      "method": "semantic_current",
+      "frames": [
+        16589,
+        16613
+      ],
+      "truth": [
+        "held",
+        "board"
+      ],
+      "prediction": [
+        "missing_food",
+        "unknown"
+      ],
+      "correct": false,
+      "intervening_unknown_anchors": 0
+    },
+    {
+      "episode": "moving_brown_cube",
+      "camera": "moving",
+      "method": "semantic_history",
+      "frames": [
+        16589,
+        16613
+      ],
+      "truth": [
+        "held",
+        "board"
+      ],
+      "prediction": [
+        "missing_food",
+        "unknown"
+      ],
+      "correct": false,
+      "intervening_unknown_anchors": 0
+    },
+    {
+      "episode": "moving_brown_cube",
+      "camera": "moving",
+      "method": "whole_geometry",
+      "frames": [
+        17240,
+        17292
+      ],
+      "truth": [
+        "board",
+        "container"
+      ],
+      "prediction": [
+        "board",
+        "missing_food"
+      ],
+      "correct": false,
+      "intervening_unknown_anchors": 0
+    },
+    {
+      "episode": "moving_brown_cube",
+      "camera": "moving",
+      "method": "local_geometry",
+      "frames": [
+        17240,
+        17292
+      ],
+      "truth": [
+        "board",
+        "container"
+      ],
+      "prediction": [
+        "board",
+        "missing_food"
+      ],
+      "correct": false,
+      "intervening_unknown_anchors": 0
+    },
+    {
+      "episode": "moving_brown_cube",
+      "camera": "moving",
+      "method": "semantic_current",
+      "frames": [
+        17240,
+        17292
+      ],
+      "truth": [
+        "board",
+        "container"
+      ],
+      "prediction": [
+        "unknown",
+        "missing_food"
+      ],
+      "correct": false,
+      "intervening_unknown_anchors": 0
+    },
+    {
+      "episode": "moving_brown_cube",
+      "camera": "moving",
+      "method": "semantic_history",
+      "frames": [
+        17240,
+        17292
+      ],
+      "truth": [
+        "board",
+        "container"
+      ],
+      "prediction": [
+        "unknown",
+        "missing_food"
+      ],
+      "correct": false,
+      "intervening_unknown_anchors": 0
+    },
+    {
+      "episode": "moving_pale_chunks",
+      "camera": "moving",
+      "method": "whole_geometry",
+      "frames": [
+        4098,
+        4106
+      ],
+      "truth": [
+        "held",
+        "container"
+      ],
+      "prediction": [
+        "missing_food",
+        "missing_food"
+      ],
+      "correct": false,
+      "intervening_unknown_anchors": 0
+    },
+    {
+      "episode": "moving_pale_chunks",
+      "camera": "moving",
+      "method": "local_geometry",
+      "frames": [
+        4098,
+        4106
+      ],
+      "truth": [
+        "held",
+        "container"
+      ],
+      "prediction": [
+        "missing_food",
+        "missing_food"
+      ],
+      "correct": false,
+      "intervening_unknown_anchors": 0
+    },
+    {
+      "episode": "moving_pale_chunks",
+      "camera": "moving",
+      "method": "semantic_current",
+      "frames": [
+        4098,
+        4106
+      ],
+      "truth": [
+        "held",
+        "container"
+      ],
+      "prediction": [
+        "missing_food",
+        "missing_food"
+      ],
+      "correct": false,
+      "intervening_unknown_anchors": 0
+    },
+    {
+      "episode": "moving_pale_chunks",
+      "camera": "moving",
+      "method": "semantic_history",
+      "frames": [
+        4098,
+        4106
+      ],
+      "truth": [
+        "held",
+        "container"
+      ],
+      "prediction": [
+        "missing_food",
+        "missing_food"
+      ],
+      "correct": false,
+      "intervening_unknown_anchors": 0
+    }
+  ],
+  "per_known_endpoint_pair": [
+    {
+      "episode": "fixed_red_pepper_to_box",
+      "camera": "fixed",
+      "method": "whole_geometry",
+      "frames": [
+        3290,
+        3372
+      ],
+      "truth": [
+        "board",
+        "held"
+      ],
+      "prediction": [
+        "board",
+        "unknown"
+      ],
+      "correct": false,
+      "intervening_unknown_anchors": 0
+    },
+    {
+      "episode": "fixed_red_pepper_to_box",
+      "camera": "fixed",
+      "method": "local_geometry",
+      "frames": [
+        3290,
+        3372
+      ],
+      "truth": [
+        "board",
+        "held"
+      ],
+      "prediction": [
+        "board",
+        "board"
+      ],
+      "correct": false,
+      "intervening_unknown_anchors": 0
+    },
+    {
+      "episode": "fixed_red_pepper_to_box",
+      "camera": "fixed",
+      "method": "semantic_current",
+      "frames": [
+        3290,
+        3372
+      ],
+      "truth": [
+        "board",
+        "held"
+      ],
+      "prediction": [
+        "unknown",
+        "held"
+      ],
+      "correct": false,
+      "intervening_unknown_anchors": 0
+    },
+    {
+      "episode": "fixed_red_pepper_to_box",
+      "camera": "fixed",
+      "method": "semantic_history",
+      "frames": [
+        3290,
+        3372
+      ],
+      "truth": [
+        "board",
+        "held"
+      ],
+      "prediction": [
+        "board",
+        "unknown"
+      ],
+      "correct": false,
+      "intervening_unknown_anchors": 0
+    },
+    {
+      "episode": "fixed_red_pepper_to_box",
+      "camera": "fixed",
+      "method": "whole_geometry",
+      "frames": [
+        3375,
+        3415
+      ],
+      "truth": [
+        "held",
+        "container"
+      ],
+      "prediction": [
+        "unknown",
+        "container"
+      ],
+      "correct": false,
+      "intervening_unknown_anchors": 1
+    },
+    {
+      "episode": "fixed_red_pepper_to_box",
+      "camera": "fixed",
+      "method": "local_geometry",
+      "frames": [
+        3375,
+        3415
+      ],
+      "truth": [
+        "held",
+        "container"
+      ],
+      "prediction": [
+        "board",
+        "container"
+      ],
+      "correct": false,
+      "intervening_unknown_anchors": 1
+    },
+    {
+      "episode": "fixed_red_pepper_to_box",
+      "camera": "fixed",
+      "method": "semantic_current",
+      "frames": [
+        3375,
+        3415
+      ],
+      "truth": [
+        "held",
+        "container"
+      ],
+      "prediction": [
+        "unknown",
+        "unknown"
+      ],
+      "correct": false,
+      "intervening_unknown_anchors": 1
+    },
+    {
+      "episode": "fixed_red_pepper_to_box",
+      "camera": "fixed",
+      "method": "semantic_history",
+      "frames": [
+        3375,
+        3415
+      ],
+      "truth": [
+        "held",
+        "container"
+      ],
+      "prediction": [
+        "unknown",
+        "container"
+      ],
+      "correct": false,
+      "intervening_unknown_anchors": 1
+    },
+    {
+      "episode": "fixed_pink_slices_to_bowl",
+      "camera": "fixed",
+      "method": "whole_geometry",
+      "frames": [
+        5715,
+        5767
+      ],
+      "truth": [
+        "board",
+        "held"
+      ],
+      "prediction": [
+        "board",
+        "missing_food"
+      ],
+      "correct": false,
+      "intervening_unknown_anchors": 0
+    },
+    {
+      "episode": "fixed_pink_slices_to_bowl",
+      "camera": "fixed",
+      "method": "local_geometry",
+      "frames": [
+        5715,
+        5767
+      ],
+      "truth": [
+        "board",
+        "held"
+      ],
+      "prediction": [
+        "board",
+        "missing_food"
+      ],
+      "correct": false,
+      "intervening_unknown_anchors": 0
+    },
+    {
+      "episode": "fixed_pink_slices_to_bowl",
+      "camera": "fixed",
+      "method": "semantic_current",
+      "frames": [
+        5715,
+        5767
+      ],
+      "truth": [
+        "board",
+        "held"
+      ],
+      "prediction": [
+        "unknown",
+        "missing_food"
+      ],
+      "correct": false,
+      "intervening_unknown_anchors": 0
+    },
+    {
+      "episode": "fixed_pink_slices_to_bowl",
+      "camera": "fixed",
+      "method": "semantic_history",
+      "frames": [
+        5715,
+        5767
+      ],
+      "truth": [
+        "board",
+        "held"
+      ],
+      "prediction": [
+        "unknown",
+        "missing_food"
+      ],
+      "correct": false,
+      "intervening_unknown_anchors": 0
+    },
+    {
+      "episode": "fixed_pink_slices_to_bowl",
+      "camera": "fixed",
+      "method": "whole_geometry",
+      "frames": [
+        5771,
+        5862
+      ],
+      "truth": [
+        "held",
+        "container"
+      ],
+      "prediction": [
+        "missing_food",
+        "container"
+      ],
+      "correct": false,
+      "intervening_unknown_anchors": 1
+    },
+    {
+      "episode": "fixed_pink_slices_to_bowl",
+      "camera": "fixed",
+      "method": "local_geometry",
+      "frames": [
+        5771,
+        5862
+      ],
+      "truth": [
+        "held",
+        "container"
+      ],
+      "prediction": [
+        "missing_food",
+        "container"
+      ],
+      "correct": false,
+      "intervening_unknown_anchors": 1
+    },
+    {
+      "episode": "fixed_pink_slices_to_bowl",
+      "camera": "fixed",
+      "method": "semantic_current",
+      "frames": [
+        5771,
+        5862
+      ],
+      "truth": [
+        "held",
+        "container"
+      ],
+      "prediction": [
+        "missing_food",
+        "unknown"
+      ],
+      "correct": false,
+      "intervening_unknown_anchors": 1
+    },
+    {
+      "episode": "fixed_pink_slices_to_bowl",
+      "camera": "fixed",
+      "method": "semantic_history",
+      "frames": [
+        5771,
+        5862
+      ],
+      "truth": [
+        "held",
+        "container"
+      ],
+      "prediction": [
+        "missing_food",
+        "unknown"
+      ],
+      "correct": false,
+      "intervening_unknown_anchors": 1
+    },
+    {
+      "episode": "moving_brown_cube",
+      "camera": "moving",
+      "method": "whole_geometry",
+      "frames": [
+        16589,
+        16613
+      ],
+      "truth": [
+        "held",
+        "board"
+      ],
+      "prediction": [
+        "missing_food",
+        "board"
+      ],
+      "correct": false,
+      "intervening_unknown_anchors": 0
+    },
+    {
+      "episode": "moving_brown_cube",
+      "camera": "moving",
+      "method": "local_geometry",
+      "frames": [
+        16589,
+        16613
+      ],
+      "truth": [
+        "held",
+        "board"
+      ],
+      "prediction": [
+        "missing_food",
+        "board"
+      ],
+      "correct": false,
+      "intervening_unknown_anchors": 0
+    },
+    {
+      "episode": "moving_brown_cube",
+      "camera": "moving",
+      "method": "semantic_current",
+      "frames": [
+        16589,
+        16613
+      ],
+      "truth": [
+        "held",
+        "board"
+      ],
+      "prediction": [
+        "missing_food",
+        "unknown"
+      ],
+      "correct": false,
+      "intervening_unknown_anchors": 0
+    },
+    {
+      "episode": "moving_brown_cube",
+      "camera": "moving",
+      "method": "semantic_history",
+      "frames": [
+        16589,
+        16613
+      ],
+      "truth": [
+        "held",
+        "board"
+      ],
+      "prediction": [
+        "missing_food",
+        "unknown"
+      ],
+      "correct": false,
+      "intervening_unknown_anchors": 0
+    },
+    {
+      "episode": "moving_brown_cube",
+      "camera": "moving",
+      "method": "whole_geometry",
+      "frames": [
+        17240,
+        17292
+      ],
+      "truth": [
+        "board",
+        "container"
+      ],
+      "prediction": [
+        "board",
+        "missing_food"
+      ],
+      "correct": false,
+      "intervening_unknown_anchors": 0
+    },
+    {
+      "episode": "moving_brown_cube",
+      "camera": "moving",
+      "method": "local_geometry",
+      "frames": [
+        17240,
+        17292
+      ],
+      "truth": [
+        "board",
+        "container"
+      ],
+      "prediction": [
+        "board",
+        "missing_food"
+      ],
+      "correct": false,
+      "intervening_unknown_anchors": 0
+    },
+    {
+      "episode": "moving_brown_cube",
+      "camera": "moving",
+      "method": "semantic_current",
+      "frames": [
+        17240,
+        17292
+      ],
+      "truth": [
+        "board",
+        "container"
+      ],
+      "prediction": [
+        "unknown",
+        "missing_food"
+      ],
+      "correct": false,
+      "intervening_unknown_anchors": 0
+    },
+    {
+      "episode": "moving_brown_cube",
+      "camera": "moving",
+      "method": "semantic_history",
+      "frames": [
+        17240,
+        17292
+      ],
+      "truth": [
+        "board",
+        "container"
+      ],
+      "prediction": [
+        "unknown",
+        "missing_food"
+      ],
+      "correct": false,
+      "intervening_unknown_anchors": 0
+    },
+    {
+      "episode": "moving_pale_chunks",
+      "camera": "moving",
+      "method": "whole_geometry",
+      "frames": [
+        4065,
+        4098
+      ],
+      "truth": [
+        "board",
+        "held"
+      ],
+      "prediction": [
+        "missing_food",
+        "missing_food"
+      ],
+      "correct": false,
+      "intervening_unknown_anchors": 1
+    },
+    {
+      "episode": "moving_pale_chunks",
+      "camera": "moving",
+      "method": "local_geometry",
+      "frames": [
+        4065,
+        4098
+      ],
+      "truth": [
+        "board",
+        "held"
+      ],
+      "prediction": [
+        "missing_food",
+        "missing_food"
+      ],
+      "correct": false,
+      "intervening_unknown_anchors": 1
+    },
+    {
+      "episode": "moving_pale_chunks",
+      "camera": "moving",
+      "method": "semantic_current",
+      "frames": [
+        4065,
+        4098
+      ],
+      "truth": [
+        "board",
+        "held"
+      ],
+      "prediction": [
+        "missing_food",
+        "missing_food"
+      ],
+      "correct": false,
+      "intervening_unknown_anchors": 1
+    },
+    {
+      "episode": "moving_pale_chunks",
+      "camera": "moving",
+      "method": "semantic_history",
+      "frames": [
+        4065,
+        4098
+      ],
+      "truth": [
+        "board",
+        "held"
+      ],
+      "prediction": [
+        "missing_food",
+        "missing_food"
+      ],
+      "correct": false,
+      "intervening_unknown_anchors": 1
+    },
+    {
+      "episode": "moving_pale_chunks",
+      "camera": "moving",
+      "method": "whole_geometry",
+      "frames": [
+        4098,
+        4106
+      ],
+      "truth": [
+        "held",
+        "container"
+      ],
+      "prediction": [
+        "missing_food",
+        "missing_food"
+      ],
+      "correct": false,
+      "intervening_unknown_anchors": 0
+    },
+    {
+      "episode": "moving_pale_chunks",
+      "camera": "moving",
+      "method": "local_geometry",
+      "frames": [
+        4098,
+        4106
+      ],
+      "truth": [
+        "held",
+        "container"
+      ],
+      "prediction": [
+        "missing_food",
+        "missing_food"
+      ],
+      "correct": false,
+      "intervening_unknown_anchors": 0
+    },
+    {
+      "episode": "moving_pale_chunks",
+      "camera": "moving",
+      "method": "semantic_current",
+      "frames": [
+        4098,
+        4106
+      ],
+      "truth": [
+        "held",
+        "container"
+      ],
+      "prediction": [
+        "missing_food",
+        "missing_food"
+      ],
+      "correct": false,
+      "intervening_unknown_anchors": 0
+    },
+    {
+      "episode": "moving_pale_chunks",
+      "camera": "moving",
+      "method": "semantic_history",
+      "frames": [
+        4098,
+        4106
+      ],
+      "truth": [
+        "held",
+        "container"
+      ],
+      "prediction": [
+        "missing_food",
+        "missing_food"
+      ],
+      "correct": false,
+      "intervening_unknown_anchors": 0
+    }
+  ],
+  "strict_matching_misses": [
+    {
+      "episode": "fixed_red_pepper_to_box",
+      "video": "BV1j441157px",
+      "camera": "fixed",
+      "frame": 3383,
+      "truth": "unknown",
+      "matched": false,
+      "source_box_count": 2,
+      "max_iou": 0.0,
+      "grouped_match_possible": false,
+      "food_box_quality": null
+    },
+    {
+      "episode": "fixed_pink_slices_to_bowl",
+      "video": "BV1684y1r7HX",
+      "camera": "fixed",
+      "frame": 5767,
+      "truth": "held",
+      "matched": false,
+      "source_box_count": 4,
+      "max_iou": 0.0,
+      "grouped_match_possible": false,
+      "food_box_quality": null
+    },
+    {
+      "episode": "fixed_pink_slices_to_bowl",
+      "video": "BV1684y1r7HX",
+      "camera": "fixed",
+      "frame": 5771,
+      "truth": "held",
+      "matched": false,
+      "source_box_count": 3,
+      "max_iou": 0.0,
+      "grouped_match_possible": false,
+      "food_box_quality": null
+    },
+    {
+      "episode": "moving_brown_cube",
+      "video": "BV1dHckzwEBA",
+      "camera": "moving",
+      "frame": 16573,
+      "truth": "held",
+      "matched": false,
+      "source_box_count": 0,
+      "max_iou": 0.0,
+      "grouped_match_possible": false,
+      "food_box_quality": "tight_visible"
+    },
+    {
+      "episode": "moving_brown_cube",
+      "video": "BV1dHckzwEBA",
+      "camera": "moving",
+      "frame": 16589,
+      "truth": "held",
+      "matched": false,
+      "source_box_count": 2,
+      "max_iou": 0.0,
+      "grouped_match_possible": false,
+      "food_box_quality": "tight_visible"
+    },
+    {
+      "episode": "moving_brown_cube",
+      "video": "BV1dHckzwEBA",
+      "camera": "moving",
+      "frame": 17292,
+      "truth": "container",
+      "matched": false,
+      "source_box_count": 2,
+      "max_iou": 0.24527015862524787,
+      "grouped_match_possible": false,
+      "food_box_quality": "new_subgroup_after_merge"
+    },
+    {
+      "episode": "moving_pale_chunks",
+      "video": "BV1UALG6XEPE",
+      "camera": "moving",
+      "frame": 4065,
+      "truth": "board",
+      "matched": false,
+      "source_box_count": 4,
+      "max_iou": 0.11616607803169882,
+      "grouped_match_possible": false,
+      "food_box_quality": "tight_visible"
+    },
+    {
+      "episode": "moving_pale_chunks",
+      "video": "BV1UALG6XEPE",
+      "camera": "moving",
+      "frame": 4077,
+      "truth": "unknown",
+      "matched": false,
+      "source_box_count": 4,
+      "max_iou": 0.0,
+      "grouped_match_possible": false,
+      "food_box_quality": "tight_visible"
+    },
+    {
+      "episode": "moving_pale_chunks",
+      "video": "BV1UALG6XEPE",
+      "camera": "moving",
+      "frame": 4098,
+      "truth": "held",
+      "matched": false,
+      "source_box_count": 2,
+      "max_iou": 0.04720747746008314,
+      "grouped_match_possible": false,
+      "food_box_quality": "tight_visible"
+    },
+    {
+      "episode": "moving_pale_chunks",
+      "video": "BV1UALG6XEPE",
+      "camera": "moving",
+      "frame": 4106,
+      "truth": "container",
+      "matched": false,
+      "source_box_count": 3,
+      "max_iou": 0.152251556245138,
+      "grouped_match_possible": false,
+      "food_box_quality": "new_subgroup_after_merge"
+    }
+  ],
+  "posthoc_explicit_enum_diagnostic": {
+    "scope": "Diagnostic only. Exact state/cue enum tokens in either field; reject conflicts. This does not validate a cue.",
+    "rows": [
+      {
+        "episode": "fixed_red_pepper_to_box",
+        "video": "BV1j441157px",
+        "camera": "fixed",
+        "frame": 3290,
+        "truth": "board",
+        "matched": true,
+        "method": "semantic_current",
+        "strict_prediction": "unknown",
+        "explicit_token_prediction": "board",
+        "strict_json_failure": true,
+        "strict_cue_rejected": false
+      },
+      {
+        "episode": "fixed_red_pepper_to_box",
+        "video": "BV1j441157px",
+        "camera": "fixed",
+        "frame": 3290,
+        "truth": "board",
+        "matched": true,
+        "method": "semantic_history",
+        "strict_prediction": "board",
+        "explicit_token_prediction": "board",
+        "strict_json_failure": false,
+        "strict_cue_rejected": false
+      },
+      {
+        "episode": "fixed_red_pepper_to_box",
+        "video": "BV1j441157px",
+        "camera": "fixed",
+        "frame": 3372,
+        "truth": "held",
+        "matched": true,
+        "method": "semantic_current",
+        "strict_prediction": "held",
+        "explicit_token_prediction": "held",
+        "strict_json_failure": false,
+        "strict_cue_rejected": false
+      },
+      {
+        "episode": "fixed_red_pepper_to_box",
+        "video": "BV1j441157px",
+        "camera": "fixed",
+        "frame": 3372,
+        "truth": "held",
+        "matched": true,
+        "method": "semantic_history",
+        "strict_prediction": "unknown",
+        "explicit_token_prediction": "board",
+        "strict_json_failure": true,
+        "strict_cue_rejected": false
+      },
+      {
+        "episode": "fixed_red_pepper_to_box",
+        "video": "BV1j441157px",
+        "camera": "fixed",
+        "frame": 3375,
+        "truth": "held",
+        "matched": true,
+        "method": "semantic_current",
+        "strict_prediction": "unknown",
+        "explicit_token_prediction": "held",
+        "strict_json_failure": true,
+        "strict_cue_rejected": false
+      },
+      {
+        "episode": "fixed_red_pepper_to_box",
+        "video": "BV1j441157px",
+        "camera": "fixed",
+        "frame": 3375,
+        "truth": "held",
+        "matched": true,
+        "method": "semantic_history",
+        "strict_prediction": "unknown",
+        "explicit_token_prediction": "held",
+        "strict_json_failure": true,
+        "strict_cue_rejected": false
+      },
+      {
+        "episode": "fixed_red_pepper_to_box",
+        "video": "BV1j441157px",
+        "camera": "fixed",
+        "frame": 3415,
+        "truth": "container",
+        "matched": true,
+        "method": "semantic_current",
+        "strict_prediction": "unknown",
+        "explicit_token_prediction": "container",
+        "strict_json_failure": true,
+        "strict_cue_rejected": false
+      },
+      {
+        "episode": "fixed_red_pepper_to_box",
+        "video": "BV1j441157px",
+        "camera": "fixed",
+        "frame": 3415,
+        "truth": "container",
+        "matched": true,
+        "method": "semantic_history",
+        "strict_prediction": "container",
+        "explicit_token_prediction": "container",
+        "strict_json_failure": false,
+        "strict_cue_rejected": false
+      },
+      {
+        "episode": "fixed_pink_slices_to_bowl",
+        "video": "BV1684y1r7HX",
+        "camera": "fixed",
+        "frame": 5715,
+        "truth": "board",
+        "matched": true,
+        "method": "semantic_current",
+        "strict_prediction": "unknown",
+        "explicit_token_prediction": "board",
+        "strict_json_failure": true,
+        "strict_cue_rejected": false
+      },
+      {
+        "episode": "fixed_pink_slices_to_bowl",
+        "video": "BV1684y1r7HX",
+        "camera": "fixed",
+        "frame": 5715,
+        "truth": "board",
+        "matched": true,
+        "method": "semantic_history",
+        "strict_prediction": "unknown",
+        "explicit_token_prediction": "board",
+        "strict_json_failure": true,
+        "strict_cue_rejected": false
+      },
+      {
+        "episode": "fixed_pink_slices_to_bowl",
+        "video": "BV1684y1r7HX",
+        "camera": "fixed",
+        "frame": 5862,
+        "truth": "container",
+        "matched": true,
+        "method": "semantic_current",
+        "strict_prediction": "unknown",
+        "explicit_token_prediction": "container",
+        "strict_json_failure": true,
+        "strict_cue_rejected": false
+      },
+      {
+        "episode": "fixed_pink_slices_to_bowl",
+        "video": "BV1684y1r7HX",
+        "camera": "fixed",
+        "frame": 5862,
+        "truth": "container",
+        "matched": true,
+        "method": "semantic_history",
+        "strict_prediction": "unknown",
+        "explicit_token_prediction": "container",
+        "strict_json_failure": true,
+        "strict_cue_rejected": false
+      },
+      {
+        "episode": "moving_brown_cube",
+        "video": "BV1dHckzwEBA",
+        "camera": "moving",
+        "frame": 16613,
+        "truth": "board",
+        "matched": true,
+        "method": "semantic_current",
+        "strict_prediction": "unknown",
+        "explicit_token_prediction": "board",
+        "strict_json_failure": true,
+        "strict_cue_rejected": false
+      },
+      {
+        "episode": "moving_brown_cube",
+        "video": "BV1dHckzwEBA",
+        "camera": "moving",
+        "frame": 16613,
+        "truth": "board",
+        "matched": true,
+        "method": "semantic_history",
+        "strict_prediction": "unknown",
+        "explicit_token_prediction": "board",
+        "strict_json_failure": true,
+        "strict_cue_rejected": false
+      },
+      {
+        "episode": "moving_brown_cube",
+        "video": "BV1dHckzwEBA",
+        "camera": "moving",
+        "frame": 17240,
+        "truth": "board",
+        "matched": true,
+        "method": "semantic_current",
+        "strict_prediction": "unknown",
+        "explicit_token_prediction": "board",
+        "strict_json_failure": true,
+        "strict_cue_rejected": false
+      },
+      {
+        "episode": "moving_brown_cube",
+        "video": "BV1dHckzwEBA",
+        "camera": "moving",
+        "frame": 17240,
+        "truth": "board",
+        "matched": true,
+        "method": "semantic_history",
+        "strict_prediction": "unknown",
+        "explicit_token_prediction": "board",
+        "strict_json_failure": true,
+        "strict_cue_rejected": false
+      }
+    ]
+  }
+}

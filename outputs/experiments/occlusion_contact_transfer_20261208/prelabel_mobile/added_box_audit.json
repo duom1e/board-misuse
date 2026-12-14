@@ -1,0 +1,14 @@
+[
+  {
+    "extra_id": "BV12a41187Ja-F3891-E01",
+    "visual": "not_food",
+    "supported_region": false,
+    "observation": "粉框框住固定在后侧厨具架的棕色螺纹木柄。前后帧显示其与该架保持相对位置。它与台上整菇、红篮里的食材分离，容器内食材判断缺乏视觉支持。"
+  },
+  {
+    "extra_id": "BV1dHckzwEBA-F14100-E01",
+    "visual": "duplicate_food",
+    "supported_region": false,
+    "observation": "粉框包含已被既有 Qwen 框定位的同组棕色切块，且扩展覆盖了大片木板及部分刀。切块直接落在木板面，左上透明盒与该食材分离，容器内食材判断被画面否定。"
+  }
+]

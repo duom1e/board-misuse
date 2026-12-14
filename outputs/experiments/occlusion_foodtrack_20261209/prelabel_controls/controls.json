@@ -1,0 +1,143 @@
+{
+  "format_version": 1,
+  "controls": [
+    {
+      "episode": "fixed_red_pepper_to_box",
+      "source_id": "BV1j441157px",
+      "frame": 3485,
+      "kind": "out_of_view_or_removed",
+      "same_shot": true,
+      "age_from_container_anchor_seconds": 2.8,
+      "control_seed": {
+        "frame": 3415,
+        "food_box": [
+          0,
+          12,
+          83,
+          105
+        ],
+        "state": "container",
+        "decoded_bgr_sha256": "9dc241255ae4519a361b3170009b315e8cb4f263cae6c269434ffddd77c9415f"
+      },
+      "decoded_bgr_sha256": "728832bd475261d7c63f5c851e3bb4e1d0da39120a536fafbbb1ae00cde6a437",
+      "observation": "画面左侧蓝扣盒被操作者带出画面；盒中的目标椒片已随盒移走。板上的两个孤立椒片和散籽不在预标批次内。"
+    },
+    {
+      "episode": "fixed_pink_slices_to_bowl",
+      "source_id": "BV1684y1r7HX",
+      "frame": 5986,
+      "kind": "merged_or_unidentifiable",
+      "same_shot": true,
+      "age_from_container_anchor_seconds": 4.133333,
+      "control_seed": {
+        "frame": 5862,
+        "food_box": [
+          120,
+          525,
+          288,
+          695
+        ],
+        "state": "container",
+        "decoded_bgr_sha256": "e71de70aa83fee659dcd0f43f238eda825b65d0f8317565c459d49c41fea23ec"
+      },
+      "decoded_bgr_sha256": "d25d9e4c039f0b37a62f51413e31c22929707427510b03bb17ef9523c41bea46",
+      "observation": "第二趟把同色余片装入同一白碗并用手整理。仍可辨认碗内粉色食材，但第一趟与第二趟的薄片重叠，不能确定原批次的边界。"
+    },
+    {
+      "episode": "moving_brown_cube",
+      "source_id": "BV1dHckzwEBA",
+      "frame": 17306,
+      "kind": "occluded_unknown",
+      "same_shot": true,
+      "age_from_container_anchor_seconds": 0.466667,
+      "control_seed": {
+        "frame": 17292,
+        "food_box": [
+          168,
+          81,
+          263,
+          162
+        ],
+        "state": "container",
+        "decoded_bgr_sha256": "7bea03ac737c184cff9aa81452fc1bf7eb40ac925db5d88f54c5177f5202de2d"
+      },
+      "decoded_bgr_sha256": "1e7a73a11e2e8efd5a45f8b522ea250ea2f9e20d59613ac853aaf19e7d70168e",
+      "observation": "手臂经过左侧透明盒，遮挡一部分原批次与相邻条块。盒及部分棕色条块仍在，无法从这一帧确认原批次的完整范围，不作缺失计分。"
+    },
+    {
+      "episode": "moving_pale_chunks",
+      "source_id": "BV1UALG6XEPE",
+      "frame": 4127,
+      "kind": "merged_or_unidentifiable",
+      "same_shot": true,
+      "age_from_container_anchor_seconds": 0.7,
+      "control_seed": {
+        "frame": 4106,
+        "food_box": [
+          382,
+          130,
+          522,
+          234
+        ],
+        "state": "container",
+        "decoded_bgr_sha256": "6b4a7c7f17bc95a29b3d1bcf3b30f07185b6a0fa97109ca12db343ddc9098f25"
+      },
+      "decoded_bgr_sha256": "4560c54c9b65000140068ef83d471dabe85b9737d4f4647ebc4f7aab11f0e864",
+      "observation": "新加入的浅棕白切块经手整理后与原有白篮内的同形食材混合，一些区域还有刀挡。看得见篮内同类食材，无法建立原目标批次的独立框。"
+    },
+    {
+      "episode": "moving_pale_chunks",
+      "source_id": "BV1UALG6XEPE",
+      "frame": 4141,
+      "kind": "out_of_view_or_removed",
+      "same_shot": false,
+      "age_from_container_anchor_seconds": 1.166667,
+      "control_seed": {
+        "frame": 4106,
+        "food_box": [
+          382,
+          130,
+          522,
+          234
+        ],
+        "state": "container",
+        "decoded_bgr_sha256": "6b4a7c7f17bc95a29b3d1bcf3b30f07185b6a0fa97109ca12db343ddc9098f25"
+      },
+      "decoded_bgr_sha256": "660e31dcbcd470ed084f6a6ffdd8184f76b243253604bbec5aac4a9bf70eedb6",
+      "observation": "F4138仍是案板和白篮，F4139已剪切到灶台和锅具。原目标食材、篮子及案板均不在画面。"
+    }
+  ],
+  "seeds": [
+    {
+      "episode": "fixed_pink_slices_to_bowl",
+      "source_id": "BV1684y1r7HX",
+      "frame": 5724,
+      "state": "board",
+      "food_box": [
+        25,
+        259,
+        180,
+        465
+      ],
+      "decoded_bgr_sha256": "e382303af87b95c4d86a38d4f601a8d8ca26d04956f405e9d4a2c10ceddcda44",
+      "same_shot_as_existing_anchors": true,
+      "observation": "画面左侧第一趟要移出的粉片还在板面，手正向左侧收拢，右下被手遮挡；框是当前暴露部分的近似范围，排除右侧散片。"
+    },
+    {
+      "episode": "moving_pale_chunks",
+      "source_id": "BV1UALG6XEPE",
+      "frame": 4058,
+      "state": "board",
+      "food_box": [
+        39,
+        138,
+        211,
+        247
+      ],
+      "decoded_bgr_sha256": "645218793086ab1a9fac09661d31f2f2c93e33c972c3707961e4e11daf7446e6",
+      "same_shot_as_existing_anchors": true,
+      "observation": "圆木板左缘沿对角线排列的最后一小组浅色切块尚未被铲起，手此刻在这组切块右侧，排除篮子内的其他食材。"
+    }
+  ],
+  "scope": "Manually selected on native video before reviewing current tracker or detector results. Original container anchors serve only as optional conditional reference inputs. Mixed/unidentifiable follows batch identity; it does not label existing food absent. Occluded-unknown is not a confirmed disappearance."
+}

@@ -1,0 +1,641 @@
+{
+  "scope": "Frozen full image diagnostic with archived annotated frames and actual fixed-budget matched candidate selection for interpreting gains. Review results are offline, targeted checks.",
+  "scores_sha256": "89a53dcfaa66cd11097b3851549944785a62c5b144dd109032b81a4c92b97f3b",
+  "rows": [
+    {
+      "video": "BV1264y1F7a6",
+      "frame": 780,
+      "camera": "fixed",
+      "seconds": 22.696443099994212,
+      "reply": "{\n  \"boards\": [\n    [67, 102, 947, 998]\n  ],\n  \"containers\": [],\n  \"food\": [\n    [480, 158, 740, 781],\n    [547, 0, 1000, 408]\n  ]\n}",
+      "regions": {
+        "boards": [
+          [
+            85.76,
+            73.44,
+            1212.16,
+            718.56
+          ]
+        ],
+        "containers": [],
+        "food": [
+          [
+            614.4,
+            113.76,
+            947.2,
+            562.32
+          ],
+          [
+            700.16,
+            0.0,
+            1280.0,
+            293.76
+          ]
+        ]
+      },
+      "assignments": {
+        "held_chicken_piece": {
+          "state": "held",
+          "proposal": {
+            "box": [
+              614.4,
+              113.76,
+              947.2,
+              562.32
+            ],
+            "score": 1.0
+          }
+        }
+      },
+      "negatives": []
+    },
+    {
+      "video": "BV1264y1F7a6",
+      "frame": 1980,
+      "camera": "fixed",
+      "seconds": 4.338682899979176,
+      "reply": "{\n  \"boards\": [\n    [\n      71,\n      0,\n      938,\n      1000\n    ]\n  ],\n  \"containers\": [\n    [\n      117,\n      0,\n      300,\n      100\n    ]\n  ],\n  \"food\": []\n}",
+      "regions": {
+        "boards": [
+          [
+            90.88,
+            0.0,
+            1200.64,
+            720.0
+          ]
+        ],
+        "containers": [
+          [
+            149.76,
+            0.0,
+            384.0,
+            72.0
+          ]
+        ],
+        "food": []
+      },
+      "assignments": {},
+      "negatives": [
+        {
+          "id": "bare_wood_board",
+          "kind": "bare_board",
+          "max_iou": 0.0
+        },
+        {
+          "id": "clean_cleaver",
+          "kind": "tool",
+          "max_iou": 0.0
+        }
+      ]
+    },
+    {
+      "video": "BV1264y1F7a6",
+      "frame": 2700,
+      "camera": "fixed",
+      "seconds": 14.817756100004772,
+      "reply": "{\n  \"boards\": [\n    [\n      75,\n      0,\n      1000,\n      999\n    ]\n  ],\n  \"containers\": [],\n  \"food\": [\n    [\n      517, 688, 640, 970\n    ],\n    [\n      400, 688, 517, 910\n    ],\n    [\n      462, 550, 575, 700\n    ],\n    [\n      675, 478, 828, 650\n    ],\n    [\n      625, 150, 735, 300\n    ]\n  ]\n}",
+      "regions": {
+        "boards": [
+          [
+            96.0,
+            0.0,
+            1280.0,
+            719.28
+          ]
+        ],
+        "containers": [],
+        "food": [
+          [
+            661.76,
+            495.36,
+            819.2,
+            698.4
+          ],
+          [
+            512.0,
+            495.36,
+            661.76,
+            655.2
+          ],
+          [
+            591.36,
+            396.0,
+            736.0,
+            504.0
+          ],
+          [
+            864.0,
+            344.16,
+            1059.84,
+            468.0
+          ],
+          [
+            800.0,
+            108.0,
+            940.8,
+            216.0
+          ]
+        ]
+      },
+      "assignments": {
+        "palm_small_chicken": {
+          "state": "held",
+          "proposal": {
+            "box": [
+              864.0,
+              344.16,
+              1059.84,
+              468.0
+            ],
+            "score": 1.0
+          }
+        },
+        "cut_chicken_on_board": {
+          "state": "board",
+          "proposal": null
+        }
+      },
+      "negatives": [
+        {
+          "id": "foreground_cleaver",
+          "kind": "tool",
+          "max_iou": 0.0
+        }
+      ]
+    },
+    {
+      "video": "BV1264y1F7a6",
+      "frame": 2940,
+      "camera": "fixed",
+      "seconds": 7.518351000006078,
+      "reply": "{\n  \"boards\": [\n    [84, 0, 1000, 800]\n  ],\n  \"containers\": [],\n  \"food\": [\n    [304, 516, 437, 700],\n    [444, 520, 599, 716],\n    [444, 338, 569, 500],\n    [412, 250, 500, 370]\n  ]\n}",
+      "regions": {
+        "boards": [
+          [
+            107.52,
+            0.0,
+            1280.0,
+            576.0
+          ]
+        ],
+        "containers": [],
+        "food": [
+          [
+            389.12,
+            371.52,
+            559.36,
+            504.0
+          ],
+          [
+            568.32,
+            374.4,
+            766.72,
+            515.52
+          ],
+          [
+            568.32,
+            243.36,
+            728.32,
+            360.0
+          ],
+          [
+            527.36,
+            180.0,
+            640.0,
+            266.4
+          ]
+        ]
+      },
+      "assignments": {
+        "board_chicken_group": {
+          "state": "board",
+          "proposal": null
+        }
+      },
+      "negatives": [
+        {
+          "id": "bright_cleaver_blade",
+          "kind": "tool",
+          "max_iou": 0.0
+        }
+      ]
+    },
+    {
+      "video": "BV1Gz4y1y7UH",
+      "frame": 2892,
+      "camera": "moving",
+      "seconds": 15.78573969998979,
+      "reply": "{\n  \"boards\": [],\n  \"containers\": [\n    [0, 456, 100, 606],\n    [0, 506, 100, 656],\n    [0, 556, 100, 706],\n    [0, 606, 100, 756],\n    [0, 656, 100, 806],\n    [0, 706, 100, 856],\n    [0, 756, 100, 906],\n    [0, 806, 100, 956],\n    [0, 856, 100, 1000],\n    [0, 406, 100, 556],\n    [0, 356, 100, 506],\n    [0, 306, 100, 456],\n    [0, 256, 100, 406],\n    [0, 206, 100, 356],\n    [0, 156, 100, 306],\n    [0",
+      "parse_error": "Expecting ',' delimiter: line 19 column 7 (char 403)",
+      "assignments": {
+        "partly_occluded_held_greens": {
+          "state": "held",
+          "proposal": null
+        }
+      },
+      "negatives": []
+    },
+    {
+      "video": "BV1Gz4y1y7UH",
+      "frame": 2984,
+      "camera": "moving",
+      "seconds": 5.382096899993485,
+      "reply": "{\n  \"boards\": [],\n  \"containers\": [\n    [210, 328, 775, 900],\n    [515, 0, 1000, 367]\n  ],\n  \"food\": [\n    [297, 267, 738, 830],\n    [547, 0, 967, 150]\n  ]\n}",
+      "regions": {
+        "boards": [],
+        "containers": [
+          [
+            177.66,
+            157.44,
+            655.65,
+            432.0
+          ],
+          [
+            435.69,
+            0.0,
+            846.0,
+            176.16
+          ]
+        ],
+        "food": [
+          [
+            251.262,
+            128.16,
+            624.348,
+            398.4
+          ],
+          [
+            462.762,
+            0.0,
+            818.082,
+            72.0
+          ]
+        ]
+      },
+      "assignments": {
+        "plated_greens": {
+          "state": "container",
+          "proposal": {
+            "box": [
+              251.262,
+              128.16,
+              624.348,
+              398.4
+            ],
+            "score": 1.0
+          }
+        }
+      },
+      "negatives": []
+    },
+    {
+      "video": "BV1Gz4y1y7UH",
+      "frame": 5750,
+      "camera": "moving",
+      "seconds": 19.095364800014067,
+      "reply": "{\n  \"boards\": [],\n  \"containers\": [\n    [0, 747, 127, 1000],\n    [688, 430, 797, 530],\n    [797, 430, 860, 520],\n    [897, 590, 1000, 730],\n    [900, 730, 1000, 830],\n    [900, 830, 1000, 930]\n  ],\n  \"food\": [\n    [187, 170, 807, 890],\n    [300, 170, 577, 570]\n  ]\n}",
+      "regions": {
+        "boards": [],
+        "containers": [
+          [
+            0.0,
+            358.56,
+            107.442,
+            480.0
+          ],
+          [
+            582.048,
+            206.4,
+            674.262,
+            254.4
+          ],
+          [
+            674.262,
+            206.4,
+            727.56,
+            249.6
+          ],
+          [
+            758.862,
+            283.2,
+            846.0,
+            350.4
+          ],
+          [
+            761.4,
+            350.4,
+            846.0,
+            398.4
+          ],
+          [
+            761.4,
+            398.4,
+            846.0,
+            446.4
+          ]
+        ],
+        "food": [
+          [
+            158.202,
+            81.6,
+            682.722,
+            427.2
+          ],
+          [
+            253.8,
+            81.6,
+            488.142,
+            273.6
+          ]
+        ]
+      },
+      "assignments": {
+        "ladle_top_food": {
+          "state": "held",
+          "proposal": {
+            "box": [
+              253.8,
+              81.6,
+              488.142,
+              273.6
+            ],
+            "score": 1.0
+          }
+        }
+      },
+      "negatives": []
+    },
+    {
+      "video": "BV1yz4y1d7iF",
+      "frame": 2160,
+      "camera": "fixed",
+      "seconds": 14.094559700024547,
+      "reply": "{\n  \"boards\": [\n    [\n      0,\n      0,\n      1000,\n      1000\n    ]\n  ],\n  \"containers\": [],\n  \"food\": [\n    [\n      197,\n      456,\n      437, \n      668\n    ],\n    [\n      447, \n      328, \n      567, \n      638\n    ],\n    [\n      570, \n      178, \n      762, \n      668\n    ],\n    [\n      283, \n      28, \n      487, \n      328\n    ],\n    [\n      357, \n      256, \n      517, \n      456\n    ],\n    [\n      487, \n      256, \n      570, \n      456\n    ]\n  ]\n}",
+      "regions": {
+        "boards": [
+          [
+            0.0,
+            0.0,
+            1280.0,
+            720.0
+          ]
+        ],
+        "containers": [],
+        "food": [
+          [
+            252.16,
+            328.32,
+            559.36,
+            480.96
+          ],
+          [
+            572.16,
+            236.16,
+            725.76,
+            459.36
+          ],
+          [
+            729.6,
+            128.16,
+            975.36,
+            480.96
+          ],
+          [
+            362.24,
+            20.16,
+            623.36,
+            236.16
+          ],
+          [
+            456.96,
+            184.32,
+            661.76,
+            328.32
+          ],
+          [
+            623.36,
+            184.32,
+            729.6,
+            328.32
+          ]
+        ]
+      },
+      "assignments": {
+        "held_carrot_slices": {
+          "state": "held",
+          "proposal": null
+        }
+      },
+      "negatives": []
+    }
+  ],
+  "selective_reviews": [
+    {
+      "video": "BV1264y1F7a6",
+      "frame": 2700,
+      "target_id": "cut_chicken_on_board",
+      "state": "board",
+      "proposal": {
+        "box": [
+          522.229736328125,
+          486.509033203125,
+          823.53955078125,
+          681.761474609375
+        ],
+        "score": 0.06366463750600815,
+        "category": 1,
+        "model": "foodseg",
+        "view": "center",
+        "crop_edge": false
+      },
+      "presence": {
+        "label": "food",
+        "logits": {
+          "A": 58.0,
+          "B": 36.25,
+          "C": 35.75
+        },
+        "ms": 242.113
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 55.0,
+          "B": 36.25,
+          "C": 36.25
+        },
+        "ms": 121.244
+      },
+      "support": {
+        "label": "board",
+        "logits": {
+          "A": 37.25,
+          "B": 44.25,
+          "C": 29.625,
+          "D": 30.5
+        },
+        "ms": 158.651
+      }
+    },
+    {
+      "video": "BV1Gz4y1y7UH",
+      "frame": 2984,
+      "target_id": "plated_greens",
+      "state": "container",
+      "proposal": {
+        "box": [
+          254.5262451171875,
+          121.96893310546875,
+          587.499267578125,
+          397.2477722167969
+        ],
+        "score": 0.602636992931366,
+        "category": 1,
+        "model": "foodseg",
+        "view": "whole",
+        "crop_edge": false,
+        "within_model_rank": 1,
+        "filtered": false,
+        "trace": {
+          "support": [
+            {
+              "model": "foodseg",
+              "score": 0.602636992931366,
+              "within_model_rank": 1,
+              "iou": 1.0
+            },
+            {
+              "model": "vegetable",
+              "score": 0.5163052678108215,
+              "within_model_rank": 1,
+              "iou": 0.9221981750554469
+            }
+          ],
+          "support_count": 2,
+          "extent_matches": []
+        }
+      },
+      "presence": {
+        "label": "food",
+        "logits": {
+          "A": 62.75,
+          "B": 35.75,
+          "C": 37.0
+        },
+        "ms": 121.988
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 56.5,
+          "B": 36.0,
+          "C": 35.75
+        },
+        "ms": 127.553
+      },
+      "support": {
+        "label": "container",
+        "logits": {
+          "A": 36.25,
+          "B": 36.25,
+          "C": 51.5,
+          "D": 31.375
+        },
+        "ms": 159.149
+      }
+    },
+    {
+      "video": "BV1Gz4y1y7UH",
+      "frame": 5750,
+      "target_id": "ladle_top_food",
+      "state": "held",
+      "proposal": {
+        "box": [
+          256.9959411621094,
+          88.93701934814453,
+          472.68792724609375,
+          270.72796630859375
+        ],
+        "score": 0.15868225693702698,
+        "category": 1,
+        "model": "foodseg",
+        "view": "whole",
+        "crop_edge": false,
+        "within_model_rank": 1,
+        "filtered": false,
+        "trace": {
+          "support": [
+            {
+              "model": "foodseg",
+              "score": 0.15868225693702698,
+              "within_model_rank": 1,
+              "iou": 1.0
+            },
+            {
+              "model": "vegetable",
+              "score": 0.29250243306159973,
+              "within_model_rank": 1,
+              "iou": 0.5660593393550574
+            }
+          ],
+          "support_count": 2,
+          "extent_matches": []
+        }
+      },
+      "presence": {
+        "label": "food",
+        "logits": {
+          "A": 58.25,
+          "B": 36.25,
+          "C": 36.25
+        },
+        "ms": 138.635
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 49.5,
+          "B": 35.25,
+          "C": 34.25
+        },
+        "ms": 143.102
+      },
+      "support": {
+        "label": "held",
+        "logits": {
+          "A": 44.5,
+          "B": 31.625,
+          "C": 34.75,
+          "D": 33.0
+        },
+        "ms": 158.848
+      }
+    }
+  ],
+  "summary": {
+    "group_matches": [
+      {
+        "state": "board",
+        "matched": false,
+        "n": 2
+      },
+      {
+        "state": "container",
+        "matched": true,
+        "n": 1
+      },
+      {
+        "state": "held",
+        "matched": false,
+        "n": 2
+      },
+      {
+        "state": "held",
+        "matched": true,
+        "n": 3
+      }
+    ],
+    "annotated_negative_hits": 0,
+    "parse_failures": 1
+  }
+}

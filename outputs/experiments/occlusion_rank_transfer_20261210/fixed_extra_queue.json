@@ -1,0 +1,1469 @@
+{
+  "inputs_sha256": "eee9fb78fe82ad8658e4e6181773af3ce01c1e23f3d4711e07c6f7f0e7671b53",
+  "protocol_sha256": "f88879c73d5852c490008a39694a61e8568c25911a135aedb6d20b93a6a4ef0e",
+  "ranker_sha256": "909ce49b0b9dca35751b4348c1168c8c194b1751117f04c99beaf83d9723a1bd",
+  "light_sha256": "635666b17d42736056bc134aa794f3f69cb725e0e25da8d5a91173c16274b5fd",
+  "context_sha256": "4ff19945cb07dae1311f7e1937009c015d8dff705b09b1d7ef0e8449f532749e",
+  "frames": [
+    {
+      "video": "BV1ux411g7tW",
+      "frame": 8866,
+      "arms": {
+        "foodseg_confidence": [
+          {
+            "candidate_id": "BV1ux411g7tW-F8866-P001",
+            "video": "BV1ux411g7tW",
+            "frame": 8866,
+            "box": [
+              627.1054077148438,
+              4.5164666175842285,
+              851.8117065429688,
+              382.7284240722656
+            ],
+            "score": 0.0634399801492691,
+            "class_id": 1,
+            "model": "foodseg"
+          }
+        ],
+        "vegetable_confidence": [
+          {
+            "candidate_id": "BV1ux411g7tW-F8866-P002",
+            "video": "BV1ux411g7tW",
+            "frame": 8866,
+            "box": [
+              386.8211669921875,
+              244.203369140625,
+              701.65673828125,
+              419.7591247558594
+            ],
+            "score": 0.38716813921928406,
+            "class_id": 0,
+            "model": "vegetable"
+          },
+          {
+            "candidate_id": "BV1ux411g7tW-F8866-P003",
+            "video": "BV1ux411g7tW",
+            "frame": 8866,
+            "box": [
+              653.9622802734375,
+              2.500577688217163,
+              851.1748657226562,
+              267.761474609375
+            ],
+            "score": 0.21716846525669098,
+            "class_id": 0,
+            "model": "vegetable"
+          },
+          {
+            "candidate_id": "BV1ux411g7tW-F8866-P004",
+            "video": "BV1ux411g7tW",
+            "frame": 8866,
+            "box": [
+              65.3583755493164,
+              98.02030181884766,
+              198.00387573242188,
+              226.16729736328125
+            ],
+            "score": 0.1942274123430252,
+            "class_id": 0,
+            "model": "vegetable"
+          }
+        ],
+        "interleave": [
+          {
+            "candidate_id": "BV1ux411g7tW-F8866-P001",
+            "video": "BV1ux411g7tW",
+            "frame": 8866,
+            "box": [
+              627.1054077148438,
+              4.5164666175842285,
+              851.8117065429688,
+              382.7284240722656
+            ],
+            "score": 0.0634399801492691,
+            "class_id": 1,
+            "model": "foodseg",
+            "within_model_rank": 1,
+            "filtered": false,
+            "trace": {
+              "support": [
+                {
+                  "model": "foodseg",
+                  "score": 0.0634399801492691,
+                  "within_model_rank": 1,
+                  "iou": 1.0
+                },
+                {
+                  "model": "vegetable",
+                  "score": 0.21716846525669098,
+                  "within_model_rank": 2,
+                  "iou": 0.6080193784205218
+                }
+              ],
+              "support_count": 2,
+              "extent_matches": []
+            }
+          },
+          {
+            "candidate_id": "BV1ux411g7tW-F8866-P002",
+            "video": "BV1ux411g7tW",
+            "frame": 8866,
+            "box": [
+              386.8211669921875,
+              244.203369140625,
+              701.65673828125,
+              419.7591247558594
+            ],
+            "score": 0.38716813921928406,
+            "class_id": 0,
+            "model": "vegetable",
+            "within_model_rank": 1,
+            "filtered": false,
+            "trace": {
+              "support": [
+                {
+                  "model": "vegetable",
+                  "score": 0.38716813921928406,
+                  "within_model_rank": 1,
+                  "iou": 1.0
+                }
+              ],
+              "support_count": 1,
+              "extent_matches": []
+            }
+          },
+          {
+            "candidate_id": "BV1ux411g7tW-F8866-P004",
+            "video": "BV1ux411g7tW",
+            "frame": 8866,
+            "box": [
+              65.3583755493164,
+              98.02030181884766,
+              198.00387573242188,
+              226.16729736328125
+            ],
+            "score": 0.1942274123430252,
+            "class_id": 0,
+            "model": "vegetable",
+            "within_model_rank": 3,
+            "filtered": false,
+            "trace": {
+              "support": [
+                {
+                  "model": "vegetable",
+                  "score": 0.1942274123430252,
+                  "within_model_rank": 3,
+                  "iou": 1.0
+                }
+              ],
+              "support_count": 1,
+              "extent_matches": []
+            }
+          }
+        ],
+        "agreement": [
+          {
+            "candidate_id": "BV1ux411g7tW-F8866-P001",
+            "video": "BV1ux411g7tW",
+            "frame": 8866,
+            "box": [
+              627.1054077148438,
+              4.5164666175842285,
+              851.8117065429688,
+              382.7284240722656
+            ],
+            "score": 0.0634399801492691,
+            "class_id": 1,
+            "model": "foodseg",
+            "within_model_rank": 1,
+            "filtered": false,
+            "trace": {
+              "support": [
+                {
+                  "model": "foodseg",
+                  "score": 0.0634399801492691,
+                  "within_model_rank": 1,
+                  "iou": 1.0
+                },
+                {
+                  "model": "vegetable",
+                  "score": 0.21716846525669098,
+                  "within_model_rank": 2,
+                  "iou": 0.6080193784205218
+                }
+              ],
+              "support_count": 2,
+              "extent_matches": []
+            }
+          },
+          {
+            "candidate_id": "BV1ux411g7tW-F8866-P002",
+            "video": "BV1ux411g7tW",
+            "frame": 8866,
+            "box": [
+              386.8211669921875,
+              244.203369140625,
+              701.65673828125,
+              419.7591247558594
+            ],
+            "score": 0.38716813921928406,
+            "class_id": 0,
+            "model": "vegetable",
+            "within_model_rank": 1,
+            "filtered": false,
+            "trace": {
+              "support": [
+                {
+                  "model": "vegetable",
+                  "score": 0.38716813921928406,
+                  "within_model_rank": 1,
+                  "iou": 1.0
+                }
+              ],
+              "support_count": 1,
+              "extent_matches": []
+            }
+          },
+          {
+            "candidate_id": "BV1ux411g7tW-F8866-P004",
+            "video": "BV1ux411g7tW",
+            "frame": 8866,
+            "box": [
+              65.3583755493164,
+              98.02030181884766,
+              198.00387573242188,
+              226.16729736328125
+            ],
+            "score": 0.1942274123430252,
+            "class_id": 0,
+            "model": "vegetable",
+            "within_model_rank": 3,
+            "filtered": false,
+            "trace": {
+              "support": [
+                {
+                  "model": "vegetable",
+                  "score": 0.1942274123430252,
+                  "within_model_rank": 3,
+                  "iou": 1.0
+                }
+              ],
+              "support_count": 1,
+              "extent_matches": []
+            }
+          }
+        ],
+        "agreement_context": [
+          {
+            "candidate_id": "BV1ux411g7tW-F8866-P001",
+            "video": "BV1ux411g7tW",
+            "frame": 8866,
+            "box": [
+              627.1054077148438,
+              4.5164666175842285,
+              851.8117065429688,
+              382.7284240722656
+            ],
+            "score": 0.0634399801492691,
+            "class_id": 1,
+            "model": "foodseg",
+            "within_model_rank": 1,
+            "filtered": false,
+            "trace": {
+              "support": [
+                {
+                  "model": "foodseg",
+                  "score": 0.0634399801492691,
+                  "within_model_rank": 1,
+                  "iou": 1.0
+                },
+                {
+                  "model": "vegetable",
+                  "score": 0.21716846525669098,
+                  "within_model_rank": 2,
+                  "iou": 0.6080193784205218
+                }
+              ],
+              "support_count": 2,
+              "extent_matches": []
+            }
+          },
+          {
+            "candidate_id": "BV1ux411g7tW-F8866-P002",
+            "video": "BV1ux411g7tW",
+            "frame": 8866,
+            "box": [
+              386.8211669921875,
+              244.203369140625,
+              701.65673828125,
+              419.7591247558594
+            ],
+            "score": 0.38716813921928406,
+            "class_id": 0,
+            "model": "vegetable",
+            "within_model_rank": 1,
+            "filtered": true,
+            "trace": {
+              "support": [
+                {
+                  "model": "vegetable",
+                  "score": 0.38716813921928406,
+                  "within_model_rank": 1,
+                  "iou": 1.0
+                }
+              ],
+              "support_count": 1,
+              "extent_matches": [
+                {
+                  "region": "containers",
+                  "context_index": 0,
+                  "iou": 0.9223589513420007,
+                  "candidate_covered": 0.9870520895035774,
+                  "context_covered": 0.9336555122671044
+                }
+              ]
+            }
+          },
+          {
+            "candidate_id": "BV1ux411g7tW-F8866-P004",
+            "video": "BV1ux411g7tW",
+            "frame": 8866,
+            "box": [
+              65.3583755493164,
+              98.02030181884766,
+              198.00387573242188,
+              226.16729736328125
+            ],
+            "score": 0.1942274123430252,
+            "class_id": 0,
+            "model": "vegetable",
+            "within_model_rank": 3,
+            "filtered": false,
+            "trace": {
+              "support": [
+                {
+                  "model": "vegetable",
+                  "score": 0.1942274123430252,
+                  "within_model_rank": 3,
+                  "iou": 1.0
+                }
+              ],
+              "support_count": 1,
+              "extent_matches": []
+            }
+          }
+        ],
+        "food_type_control": [
+          {
+            "candidate_id": "BV1ux411g7tW-F8866-P005",
+            "video": "BV1ux411g7tW",
+            "frame": 8866,
+            "box": [
+              377.1885986328125,
+              242.39517211914062,
+              701.809814453125,
+              427.1432800292969
+            ],
+            "score": 0.8700639009475708,
+            "class_id": 1,
+            "model": "food_type"
+          },
+          {
+            "candidate_id": "BV1ux411g7tW-F8866-P006",
+            "video": "BV1ux411g7tW",
+            "frame": 8866,
+            "box": [
+              41.225032806396484,
+              117.96038055419922,
+              749.0479736328125,
+              454.61981201171875
+            ],
+            "score": 0.16732823848724365,
+            "class_id": 1,
+            "model": "food_type"
+          },
+          {
+            "candidate_id": "BV1ux411g7tW-F8866-P007",
+            "video": "BV1ux411g7tW",
+            "frame": 8866,
+            "box": [
+              832.170166015625,
+              431.9841613769531,
+              852.0,
+              480.0
+            ],
+            "score": 0.09510686248540878,
+            "class_id": 1,
+            "model": "food_type"
+          }
+        ],
+        "food_type_context": [
+          {
+            "candidate_id": "BV1ux411g7tW-F8866-P005",
+            "video": "BV1ux411g7tW",
+            "frame": 8866,
+            "box": [
+              377.1885986328125,
+              242.39517211914062,
+              701.809814453125,
+              427.1432800292969
+            ],
+            "score": 0.8700639009475708,
+            "class_id": 1,
+            "model": "food_type",
+            "within_model_rank": 1,
+            "filtered": true,
+            "trace": {
+              "support": [
+                {
+                  "model": "food_type",
+                  "score": 0.8700639009475708,
+                  "within_model_rank": 1,
+                  "iou": 1.0
+                }
+              ],
+              "support_count": 1,
+              "extent_matches": [
+                {
+                  "region": "containers",
+                  "context_index": 0,
+                  "iou": 0.9606843882764451,
+                  "candidate_covered": 0.9673586210671331,
+                  "context_covered": 0.9928694136619332
+                }
+              ]
+            }
+          },
+          {
+            "candidate_id": "BV1ux411g7tW-F8866-P006",
+            "video": "BV1ux411g7tW",
+            "frame": 8866,
+            "box": [
+              41.225032806396484,
+              117.96038055419922,
+              749.0479736328125,
+              454.61981201171875
+            ],
+            "score": 0.16732823848724365,
+            "class_id": 1,
+            "model": "food_type",
+            "within_model_rank": 2,
+            "filtered": false,
+            "trace": {
+              "support": [
+                {
+                  "model": "food_type",
+                  "score": 0.16732823848724365,
+                  "within_model_rank": 2,
+                  "iou": 1.0
+                }
+              ],
+              "support_count": 1,
+              "extent_matches": []
+            }
+          },
+          {
+            "candidate_id": "BV1ux411g7tW-F8866-P007",
+            "video": "BV1ux411g7tW",
+            "frame": 8866,
+            "box": [
+              832.170166015625,
+              431.9841613769531,
+              852.0,
+              480.0
+            ],
+            "score": 0.09510686248540878,
+            "class_id": 1,
+            "model": "food_type",
+            "within_model_rank": 3,
+            "filtered": false,
+            "trace": {
+              "support": [
+                {
+                  "model": "food_type",
+                  "score": 0.09510686248540878,
+                  "within_model_rank": 3,
+                  "iou": 1.0
+                }
+              ],
+              "support_count": 1,
+              "extent_matches": []
+            }
+          }
+        ]
+      },
+      "context_valid": true,
+      "all_candidate_pools": {
+        "foodseg": [
+          {
+            "box": [
+              627.1054077148438,
+              4.5164666175842285,
+              851.8117065429688,
+              382.7284240722656
+            ],
+            "score": 0.0634399801492691,
+            "class_id": 1
+          }
+        ],
+        "vegetable": [
+          {
+            "box": [
+              386.8211669921875,
+              244.203369140625,
+              701.65673828125,
+              419.7591247558594
+            ],
+            "score": 0.38716813921928406,
+            "class_id": 0
+          },
+          {
+            "box": [
+              653.9622802734375,
+              2.500577688217163,
+              851.1748657226562,
+              267.761474609375
+            ],
+            "score": 0.21716846525669098,
+            "class_id": 0
+          },
+          {
+            "box": [
+              65.3583755493164,
+              98.02030181884766,
+              198.00387573242188,
+              226.16729736328125
+            ],
+            "score": 0.1942274123430252,
+            "class_id": 0
+          },
+          {
+            "box": [
+              635.406005859375,
+              0.0,
+              803.8134765625,
+              277.5151672363281
+            ],
+            "score": 0.17377851903438568,
+            "class_id": 0
+          },
+          {
+            "box": [
+              637.3704833984375,
+              0.0,
+              852.0,
+              355.1439514160156
+            ],
+            "score": 0.11698829382658005,
+            "class_id": 0
+          },
+          {
+            "box": [
+              474.34490966796875,
+              250.05792236328125,
+              697.1639404296875,
+              410.5318603515625
+            ],
+            "score": 0.10290353745222092,
+            "class_id": 0
+          },
+          {
+            "box": [
+              703.9432983398438,
+              136.51515197753906,
+              851.6585083007812,
+              382.6725158691406
+            ],
+            "score": 0.09653772413730621,
+            "class_id": 0
+          },
+          {
+            "box": [
+              382.6717529296875,
+              175.25515747070312,
+              709.7462768554688,
+              314.843994140625
+            ],
+            "score": 0.070416159927845,
+            "class_id": 0
+          },
+          {
+            "box": [
+              380.3083190917969,
+              244.2829132080078,
+              707.849853515625,
+              480.0
+            ],
+            "score": 0.056101832538843155,
+            "class_id": 0
+          }
+        ],
+        "food_type": [
+          {
+            "box": [
+              377.1885986328125,
+              242.39517211914062,
+              701.809814453125,
+              427.1432800292969
+            ],
+            "score": 0.8700639009475708,
+            "class_id": 1
+          },
+          {
+            "box": [
+              41.225032806396484,
+              117.96038055419922,
+              749.0479736328125,
+              454.61981201171875
+            ],
+            "score": 0.16732823848724365,
+            "class_id": 1
+          },
+          {
+            "box": [
+              832.170166015625,
+              431.9841613769531,
+              852.0,
+              480.0
+            ],
+            "score": 0.09510686248540878,
+            "class_id": 1
+          },
+          {
+            "box": [
+              55.03837585449219,
+              115.86695098876953,
+              798.5032348632812,
+              345.1308288574219
+            ],
+            "score": 0.07910951972007751,
+            "class_id": 1
+          }
+        ]
+      },
+      "qwen_food": [
+        [
+          76.68,
+          99.36,
+          195.96,
+          219.36
+        ],
+        [
+          255.6,
+          323.04,
+          374.88,
+          411.36
+        ]
+      ]
+    },
+    {
+      "video": "BV1ux411g7tW",
+      "frame": 8877,
+      "arms": {
+        "foodseg_confidence": [
+          {
+            "candidate_id": "BV1ux411g7tW-F8877-P008",
+            "video": "BV1ux411g7tW",
+            "frame": 8877,
+            "box": [
+              484.9757995605469,
+              2.5029757022857666,
+              851.5279541015625,
+              375.49273681640625
+            ],
+            "score": 0.22204037010669708,
+            "class_id": 1,
+            "model": "foodseg"
+          }
+        ],
+        "vegetable_confidence": [
+          {
+            "candidate_id": "BV1ux411g7tW-F8877-P009",
+            "video": "BV1ux411g7tW",
+            "frame": 8877,
+            "box": [
+              650.2669677734375,
+              0.0,
+              843.4385375976562,
+              373.97589111328125
+            ],
+            "score": 0.2699042558670044,
+            "class_id": 0,
+            "model": "vegetable"
+          },
+          {
+            "candidate_id": "BV1ux411g7tW-F8877-P010",
+            "video": "BV1ux411g7tW",
+            "frame": 8877,
+            "box": [
+              285.8773498535156,
+              118.2963638305664,
+              428.8364562988281,
+              209.31948852539062
+            ],
+            "score": 0.2309533953666687,
+            "class_id": 0,
+            "model": "vegetable"
+          },
+          {
+            "candidate_id": "BV1ux411g7tW-F8877-P011",
+            "video": "BV1ux411g7tW",
+            "frame": 8877,
+            "box": [
+              373.04693603515625,
+              247.14212036132812,
+              665.5833740234375,
+              386.60406494140625
+            ],
+            "score": 0.21508198976516724,
+            "class_id": 0,
+            "model": "vegetable"
+          }
+        ],
+        "interleave": [
+          {
+            "candidate_id": "BV1ux411g7tW-F8877-P008",
+            "video": "BV1ux411g7tW",
+            "frame": 8877,
+            "box": [
+              484.9757995605469,
+              2.5029757022857666,
+              851.5279541015625,
+              375.49273681640625
+            ],
+            "score": 0.22204037010669708,
+            "class_id": 1,
+            "model": "foodseg",
+            "within_model_rank": 1,
+            "filtered": false,
+            "trace": {
+              "support": [
+                {
+                  "model": "foodseg",
+                  "score": 0.22204037010669708,
+                  "within_model_rank": 1,
+                  "iou": 1.0
+                },
+                {
+                  "model": "vegetable",
+                  "score": 0.2699042558670044,
+                  "within_model_rank": 1,
+                  "iou": 0.5230034173002549
+                }
+              ],
+              "support_count": 2,
+              "extent_matches": []
+            }
+          },
+          {
+            "candidate_id": "BV1ux411g7tW-F8877-P010",
+            "video": "BV1ux411g7tW",
+            "frame": 8877,
+            "box": [
+              285.8773498535156,
+              118.2963638305664,
+              428.8364562988281,
+              209.31948852539062
+            ],
+            "score": 0.2309533953666687,
+            "class_id": 0,
+            "model": "vegetable",
+            "within_model_rank": 2,
+            "filtered": false,
+            "trace": {
+              "support": [
+                {
+                  "model": "vegetable",
+                  "score": 0.2309533953666687,
+                  "within_model_rank": 2,
+                  "iou": 1.0
+                }
+              ],
+              "support_count": 1,
+              "extent_matches": []
+            }
+          },
+          {
+            "candidate_id": "BV1ux411g7tW-F8877-P011",
+            "video": "BV1ux411g7tW",
+            "frame": 8877,
+            "box": [
+              373.04693603515625,
+              247.14212036132812,
+              665.5833740234375,
+              386.60406494140625
+            ],
+            "score": 0.21508198976516724,
+            "class_id": 0,
+            "model": "vegetable",
+            "within_model_rank": 3,
+            "filtered": false,
+            "trace": {
+              "support": [
+                {
+                  "model": "vegetable",
+                  "score": 0.21508198976516724,
+                  "within_model_rank": 3,
+                  "iou": 1.0
+                }
+              ],
+              "support_count": 1,
+              "extent_matches": []
+            }
+          }
+        ],
+        "agreement": [
+          {
+            "candidate_id": "BV1ux411g7tW-F8877-P008",
+            "video": "BV1ux411g7tW",
+            "frame": 8877,
+            "box": [
+              484.9757995605469,
+              2.5029757022857666,
+              851.5279541015625,
+              375.49273681640625
+            ],
+            "score": 0.22204037010669708,
+            "class_id": 1,
+            "model": "foodseg",
+            "within_model_rank": 1,
+            "filtered": false,
+            "trace": {
+              "support": [
+                {
+                  "model": "foodseg",
+                  "score": 0.22204037010669708,
+                  "within_model_rank": 1,
+                  "iou": 1.0
+                },
+                {
+                  "model": "vegetable",
+                  "score": 0.2699042558670044,
+                  "within_model_rank": 1,
+                  "iou": 0.5230034173002549
+                }
+              ],
+              "support_count": 2,
+              "extent_matches": []
+            }
+          },
+          {
+            "candidate_id": "BV1ux411g7tW-F8877-P010",
+            "video": "BV1ux411g7tW",
+            "frame": 8877,
+            "box": [
+              285.8773498535156,
+              118.2963638305664,
+              428.8364562988281,
+              209.31948852539062
+            ],
+            "score": 0.2309533953666687,
+            "class_id": 0,
+            "model": "vegetable",
+            "within_model_rank": 2,
+            "filtered": false,
+            "trace": {
+              "support": [
+                {
+                  "model": "vegetable",
+                  "score": 0.2309533953666687,
+                  "within_model_rank": 2,
+                  "iou": 1.0
+                }
+              ],
+              "support_count": 1,
+              "extent_matches": []
+            }
+          },
+          {
+            "candidate_id": "BV1ux411g7tW-F8877-P011",
+            "video": "BV1ux411g7tW",
+            "frame": 8877,
+            "box": [
+              373.04693603515625,
+              247.14212036132812,
+              665.5833740234375,
+              386.60406494140625
+            ],
+            "score": 0.21508198976516724,
+            "class_id": 0,
+            "model": "vegetable",
+            "within_model_rank": 3,
+            "filtered": false,
+            "trace": {
+              "support": [
+                {
+                  "model": "vegetable",
+                  "score": 0.21508198976516724,
+                  "within_model_rank": 3,
+                  "iou": 1.0
+                }
+              ],
+              "support_count": 1,
+              "extent_matches": []
+            }
+          }
+        ],
+        "agreement_context": [
+          {
+            "candidate_id": "BV1ux411g7tW-F8877-P008",
+            "video": "BV1ux411g7tW",
+            "frame": 8877,
+            "box": [
+              484.9757995605469,
+              2.5029757022857666,
+              851.5279541015625,
+              375.49273681640625
+            ],
+            "score": 0.22204037010669708,
+            "class_id": 1,
+            "model": "foodseg",
+            "within_model_rank": 1,
+            "filtered": false,
+            "trace": {
+              "support": [
+                {
+                  "model": "foodseg",
+                  "score": 0.22204037010669708,
+                  "within_model_rank": 1,
+                  "iou": 1.0
+                },
+                {
+                  "model": "vegetable",
+                  "score": 0.2699042558670044,
+                  "within_model_rank": 1,
+                  "iou": 0.5230034173002549
+                }
+              ],
+              "support_count": 2,
+              "extent_matches": []
+            }
+          },
+          {
+            "candidate_id": "BV1ux411g7tW-F8877-P010",
+            "video": "BV1ux411g7tW",
+            "frame": 8877,
+            "box": [
+              285.8773498535156,
+              118.2963638305664,
+              428.8364562988281,
+              209.31948852539062
+            ],
+            "score": 0.2309533953666687,
+            "class_id": 0,
+            "model": "vegetable",
+            "within_model_rank": 2,
+            "filtered": false,
+            "trace": {
+              "support": [
+                {
+                  "model": "vegetable",
+                  "score": 0.2309533953666687,
+                  "within_model_rank": 2,
+                  "iou": 1.0
+                }
+              ],
+              "support_count": 1,
+              "extent_matches": []
+            }
+          },
+          {
+            "candidate_id": "BV1ux411g7tW-F8877-P011",
+            "video": "BV1ux411g7tW",
+            "frame": 8877,
+            "box": [
+              373.04693603515625,
+              247.14212036132812,
+              665.5833740234375,
+              386.60406494140625
+            ],
+            "score": 0.21508198976516724,
+            "class_id": 0,
+            "model": "vegetable",
+            "within_model_rank": 3,
+            "filtered": false,
+            "trace": {
+              "support": [
+                {
+                  "model": "vegetable",
+                  "score": 0.21508198976516724,
+                  "within_model_rank": 3,
+                  "iou": 1.0
+                }
+              ],
+              "support_count": 1,
+              "extent_matches": []
+            }
+          }
+        ],
+        "food_type_control": [
+          {
+            "candidate_id": "BV1ux411g7tW-F8877-P012",
+            "video": "BV1ux411g7tW",
+            "frame": 8877,
+            "box": [
+              369.34332275390625,
+              240.3512420654297,
+              668.9229125976562,
+              425.9657897949219
+            ],
+            "score": 0.735088586807251,
+            "class_id": 1,
+            "model": "food_type"
+          },
+          {
+            "candidate_id": "BV1ux411g7tW-F8877-P013",
+            "video": "BV1ux411g7tW",
+            "frame": 8877,
+            "box": [
+              0.2816002070903778,
+              38.71519088745117,
+              39.790626525878906,
+              144.3537139892578
+            ],
+            "score": 0.08816366642713547,
+            "class_id": 0,
+            "model": "food_type"
+          },
+          {
+            "candidate_id": "BV1ux411g7tW-F8877-P014",
+            "video": "BV1ux411g7tW",
+            "frame": 8877,
+            "box": [
+              832.2535400390625,
+              431.08056640625,
+              852.0,
+              480.0
+            ],
+            "score": 0.08686647564172745,
+            "class_id": 1,
+            "model": "food_type"
+          }
+        ],
+        "food_type_context": [
+          {
+            "candidate_id": "BV1ux411g7tW-F8877-P012",
+            "video": "BV1ux411g7tW",
+            "frame": 8877,
+            "box": [
+              369.34332275390625,
+              240.3512420654297,
+              668.9229125976562,
+              425.9657897949219
+            ],
+            "score": 0.735088586807251,
+            "class_id": 1,
+            "model": "food_type",
+            "within_model_rank": 1,
+            "filtered": true,
+            "trace": {
+              "support": [
+                {
+                  "model": "food_type",
+                  "score": 0.735088586807251,
+                  "within_model_rank": 1,
+                  "iou": 1.0
+                }
+              ],
+              "support_count": 1,
+              "extent_matches": [
+                {
+                  "region": "containers",
+                  "context_index": 0,
+                  "iou": 0.9219626394401478,
+                  "candidate_covered": 0.943979478323783,
+                  "context_covered": 0.9753265912402281
+                }
+              ]
+            }
+          },
+          {
+            "candidate_id": "BV1ux411g7tW-F8877-P013",
+            "video": "BV1ux411g7tW",
+            "frame": 8877,
+            "box": [
+              0.2816002070903778,
+              38.71519088745117,
+              39.790626525878906,
+              144.3537139892578
+            ],
+            "score": 0.08816366642713547,
+            "class_id": 0,
+            "model": "food_type",
+            "within_model_rank": 2,
+            "filtered": false,
+            "trace": {
+              "support": [
+                {
+                  "model": "food_type",
+                  "score": 0.08816366642713547,
+                  "within_model_rank": 2,
+                  "iou": 1.0
+                }
+              ],
+              "support_count": 1,
+              "extent_matches": []
+            }
+          },
+          {
+            "candidate_id": "BV1ux411g7tW-F8877-P014",
+            "video": "BV1ux411g7tW",
+            "frame": 8877,
+            "box": [
+              832.2535400390625,
+              431.08056640625,
+              852.0,
+              480.0
+            ],
+            "score": 0.08686647564172745,
+            "class_id": 1,
+            "model": "food_type",
+            "within_model_rank": 3,
+            "filtered": false,
+            "trace": {
+              "support": [
+                {
+                  "model": "food_type",
+                  "score": 0.08686647564172745,
+                  "within_model_rank": 3,
+                  "iou": 1.0
+                }
+              ],
+              "support_count": 1,
+              "extent_matches": []
+            }
+          }
+        ]
+      },
+      "context_valid": true,
+      "all_candidate_pools": {
+        "foodseg": [
+          {
+            "box": [
+              484.9757995605469,
+              2.5029757022857666,
+              851.5279541015625,
+              375.49273681640625
+            ],
+            "score": 0.22204037010669708,
+            "class_id": 1
+          }
+        ],
+        "vegetable": [
+          {
+            "box": [
+              650.2669677734375,
+              0.0,
+              843.4385375976562,
+              373.97589111328125
+            ],
+            "score": 0.2699042558670044,
+            "class_id": 0
+          },
+          {
+            "box": [
+              285.8773498535156,
+              118.2963638305664,
+              428.8364562988281,
+              209.31948852539062
+            ],
+            "score": 0.2309533953666687,
+            "class_id": 0
+          },
+          {
+            "box": [
+              373.04693603515625,
+              247.14212036132812,
+              665.5833740234375,
+              386.60406494140625
+            ],
+            "score": 0.21508198976516724,
+            "class_id": 0
+          },
+          {
+            "box": [
+              481.93572998046875,
+              0.0,
+              852.0,
+              387.6058349609375
+            ],
+            "score": 0.2034633457660675,
+            "class_id": 0
+          },
+          {
+            "box": [
+              0.0,
+              0.0,
+              54.42439270019531,
+              43.50651550292969
+            ],
+            "score": 0.11775768548250198,
+            "class_id": 0
+          },
+          {
+            "box": [
+              291.9546813964844,
+              119.98031616210938,
+              456.94586181640625,
+              222.60797119140625
+            ],
+            "score": 0.0814494863152504,
+            "class_id": 0
+          },
+          {
+            "box": [
+              508.7546691894531,
+              10.292869567871094,
+              662.4578247070312,
+              242.61708068847656
+            ],
+            "score": 0.05999424308538437,
+            "class_id": 0
+          },
+          {
+            "box": [
+              527.0276489257812,
+              4.962029457092285,
+              797.798583984375,
+              289.7542724609375
+            ],
+            "score": 0.05726788938045502,
+            "class_id": 0
+          },
+          {
+            "box": [
+              646.013427734375,
+              96.42669677734375,
+              852.0,
+              366.5899963378906
+            ],
+            "score": 0.05505997687578201,
+            "class_id": 0
+          }
+        ],
+        "food_type": [
+          {
+            "box": [
+              369.34332275390625,
+              240.3512420654297,
+              668.9229125976562,
+              425.9657897949219
+            ],
+            "score": 0.735088586807251,
+            "class_id": 1
+          },
+          {
+            "box": [
+              0.2816002070903778,
+              38.71519088745117,
+              39.790626525878906,
+              144.3537139892578
+            ],
+            "score": 0.08816366642713547,
+            "class_id": 0
+          },
+          {
+            "box": [
+              832.2535400390625,
+              431.08056640625,
+              852.0,
+              480.0
+            ],
+            "score": 0.08686647564172745,
+            "class_id": 1
+          },
+          {
+            "box": [
+              623.9072265625,
+              131.67787170410156,
+              692.95068359375,
+              205.3070068359375
+            ],
+            "score": 0.07443948835134506,
+            "class_id": 1
+          },
+          {
+            "box": [
+              0.0,
+              0.0,
+              53.1612548828125,
+              43.32958221435547
+            ],
+            "score": 0.06360269337892532,
+            "class_id": 0
+          }
+        ]
+      },
+      "qwen_food": [
+        [
+          296.496,
+          120.0,
+          443.04,
+          216.0
+        ],
+        [
+          255.6,
+          324.0,
+          374.88,
+          412.8
+        ]
+      ]
+    }
+  ],
+  "unique_candidates": [
+    {
+      "candidate_id": "BV1ux411g7tW-F8866-P001",
+      "video": "BV1ux411g7tW",
+      "frame": 8866,
+      "box": [
+        627.1054077148438,
+        4.5164666175842285,
+        851.8117065429688,
+        382.7284240722656
+      ]
+    },
+    {
+      "candidate_id": "BV1ux411g7tW-F8866-P002",
+      "video": "BV1ux411g7tW",
+      "frame": 8866,
+      "box": [
+        386.8211669921875,
+        244.203369140625,
+        701.65673828125,
+        419.7591247558594
+      ]
+    },
+    {
+      "candidate_id": "BV1ux411g7tW-F8866-P003",
+      "video": "BV1ux411g7tW",
+      "frame": 8866,
+      "box": [
+        653.9622802734375,
+        2.500577688217163,
+        851.1748657226562,
+        267.761474609375
+      ]
+    },
+    {
+      "candidate_id": "BV1ux411g7tW-F8866-P004",
+      "video": "BV1ux411g7tW",
+      "frame": 8866,
+      "box": [
+        65.3583755493164,
+        98.02030181884766,
+        198.00387573242188,
+        226.16729736328125
+      ]
+    },
+    {
+      "candidate_id": "BV1ux411g7tW-F8866-P005",
+      "video": "BV1ux411g7tW",
+      "frame": 8866,
+      "box": [
+        377.1885986328125,
+        242.39517211914062,
+        701.809814453125,
+        427.1432800292969
+      ]
+    },
+    {
+      "candidate_id": "BV1ux411g7tW-F8866-P006",
+      "video": "BV1ux411g7tW",
+      "frame": 8866,
+      "box": [
+        41.225032806396484,
+        117.96038055419922,
+        749.0479736328125,
+        454.61981201171875
+      ]
+    },
+    {
+      "candidate_id": "BV1ux411g7tW-F8866-P007",
+      "video": "BV1ux411g7tW",
+      "frame": 8866,
+      "box": [
+        832.170166015625,
+        431.9841613769531,
+        852.0,
+        480.0
+      ]
+    },
+    {
+      "candidate_id": "BV1ux411g7tW-F8877-P008",
+      "video": "BV1ux411g7tW",
+      "frame": 8877,
+      "box": [
+        484.9757995605469,
+        2.5029757022857666,
+        851.5279541015625,
+        375.49273681640625
+      ]
+    },
+    {
+      "candidate_id": "BV1ux411g7tW-F8877-P009",
+      "video": "BV1ux411g7tW",
+      "frame": 8877,
+      "box": [
+        650.2669677734375,
+        0.0,
+        843.4385375976562,
+        373.97589111328125
+      ]
+    },
+    {
+      "candidate_id": "BV1ux411g7tW-F8877-P010",
+      "video": "BV1ux411g7tW",
+      "frame": 8877,
+      "box": [
+        285.8773498535156,
+        118.2963638305664,
+        428.8364562988281,
+        209.31948852539062
+      ]
+    },
+    {
+      "candidate_id": "BV1ux411g7tW-F8877-P011",
+      "video": "BV1ux411g7tW",
+      "frame": 8877,
+      "box": [
+        373.04693603515625,
+        247.14212036132812,
+        665.5833740234375,
+        386.60406494140625
+      ]
+    },
+    {
+      "candidate_id": "BV1ux411g7tW-F8877-P012",
+      "video": "BV1ux411g7tW",
+      "frame": 8877,
+      "box": [
+        369.34332275390625,
+        240.3512420654297,
+        668.9229125976562,
+        425.9657897949219
+      ]
+    },
+    {
+      "candidate_id": "BV1ux411g7tW-F8877-P013",
+      "video": "BV1ux411g7tW",
+      "frame": 8877,
+      "box": [
+        0.2816002070903778,
+        38.71519088745117,
+        39.790626525878906,
+        144.3537139892578
+      ]
+    },
+    {
+      "candidate_id": "BV1ux411g7tW-F8877-P014",
+      "video": "BV1ux411g7tW",
+      "frame": 8877,
+      "box": [
+        832.2535400390625,
+        431.08056640625,
+        852.0,
+        480.0
+      ]
+    }
+  ]
+}

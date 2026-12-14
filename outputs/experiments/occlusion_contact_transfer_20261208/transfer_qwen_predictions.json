@@ -1,0 +1,505 @@
+{
+  "manifest_sha256": "57df4ecadba047ca616d9a86e6896386eb36a254ba2675c0d7c85ce222ac0276",
+  "prompt": "Ignore subtitles. Locate visible cutting boards, food containers (bowls, plates, jars, processor bowls), and visible food groups. Return JSON only with keys boards, containers, food; each value is a list of bounding boxes [x1,y1,x2,y2]. Coordinates must be normalized integers 0 to 1000 relative to the whole image. Do not include hands or knives as food. Empty lists if absent. Use separate boxes for separate groups; food in containers still needs a food box. Maximum 6 boxes per category.",
+  "synthetic_or_training": false,
+  "thumbnail": 512,
+  "max_new_tokens": 300,
+  "do_sample": false,
+  "dtype": "bfloat16",
+  "torch": "2.11.0+cu128",
+  "transformers": "4.57.6",
+  "model_download_recorded_revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+  "model_configuration_sha256": "edac7703329133edfc53e46ac0081835144c99d7eebf28b71c732694d435224d",
+  "stage": "complete",
+  "rows": [
+    {
+      "case": "BV1684y1r7HX",
+      "frame": 2400,
+      "answer": "{\n  \"boards\": [\n    [\n      0,\n      247,\n      1000,\n      688\n    ]\n  ],\n  \"containers\": [\n    [\n      158,\n      697,\n      550,\n      907\n    ],\n    [\n      458, 875, 688, 1000\n    ],\n    [\n      678, 807, 998, 1000\n    ],\n    [\n      258, 917, 488, 1000\n    ]\n  ],\n  \"food\": [\n    [\n      138, 270, 578, 550\n    ],\n    [\n      258, 720, 478, 857\n    ],\n    [\n      0, 807, 158, 875\n    ],\n    [\n      0, 907, 188, 1000\n    ]\n  ]\n}",
+      "elapsed_s": 14.582,
+      "pixel_boxes": {
+        "boards": [
+          [
+            0.0,
+            210.444,
+            480.0,
+            586.176
+          ]
+        ],
+        "containers": [
+          [
+            75.84,
+            593.844,
+            264.0,
+            772.764
+          ],
+          [
+            219.84,
+            745.5,
+            330.24,
+            852.0
+          ],
+          [
+            325.44,
+            687.564,
+            479.04,
+            852.0
+          ],
+          [
+            123.84,
+            781.284,
+            234.24,
+            852.0
+          ]
+        ],
+        "food": [
+          [
+            66.24,
+            230.04,
+            277.44,
+            468.6
+          ],
+          [
+            123.84,
+            613.44,
+            229.44,
+            730.164
+          ],
+          [
+            0.0,
+            687.564,
+            75.84,
+            745.5
+          ],
+          [
+            0.0,
+            772.764,
+            90.24,
+            852.0
+          ]
+        ]
+      }
+    },
+    {
+      "case": "BV1684y1r7HX",
+      "frame": 3210,
+      "answer": "{\n  \"boards\": [],\n  \"containers\": [\n    [148, 688, 548, 912]\n  ],\n  \"food\": [\n    [248, 738, 438, 857]\n  ]\n}",
+      "elapsed_s": 3.435,
+      "pixel_boxes": {
+        "boards": [],
+        "containers": [
+          [
+            71.04,
+            586.176,
+            263.04,
+            777.024
+          ]
+        ],
+        "food": [
+          [
+            119.04,
+            628.776,
+            210.24,
+            730.164
+          ]
+        ]
+      }
+    },
+    {
+      "case": "BV1684y1r7HX",
+      "frame": 7800,
+      "answer": "{\n  \"boards\": [\n    [\n      0,\n      177,\n      1000,\n      650\n    ]\n  ],\n  \"containers\": [\n    [\n      100,\n      727,\n      517,\n      950\n    ],\n    [\n      448, 877, 677, 1000\n    ],\n    [\n      677, 807, 998, 1000\n    ]\n  ],\n  \"food\": [\n    [\n      130, 730, 500, 940\n    ],\n    [\n      0, 807, 130, 877\n    ],\n    [\n      0, 900, 180, 1000\n    ]\n  ]\n}",
+      "elapsed_s": 10.772,
+      "pixel_boxes": {
+        "boards": [
+          [
+            0.0,
+            150.804,
+            480.0,
+            553.8
+          ]
+        ],
+        "containers": [
+          [
+            48.0,
+            619.404,
+            248.16,
+            809.4
+          ],
+          [
+            215.04,
+            747.204,
+            324.96,
+            852.0
+          ],
+          [
+            324.96,
+            687.564,
+            479.04,
+            852.0
+          ]
+        ],
+        "food": [
+          [
+            62.4,
+            621.96,
+            240.0,
+            800.88
+          ],
+          [
+            0.0,
+            687.564,
+            62.4,
+            747.204
+          ],
+          [
+            0.0,
+            766.8,
+            86.4,
+            852.0
+          ]
+        ]
+      }
+    },
+    {
+      "case": "BV1j441157px",
+      "frame": 175,
+      "answer": "{\n  \"boards\": [\n    [\n      99, 198,\n      915, 888\n    ]\n  ],\n  \"containers\": [],\n  \"food\": []\n}",
+      "elapsed_s": 2.611,
+      "pixel_boxes": {
+        "boards": [
+          [
+            84.348,
+            95.04,
+            779.58,
+            426.24
+          ]
+        ],
+        "containers": [],
+        "food": []
+      }
+    },
+    {
+      "case": "BV1j441157px",
+      "frame": 2500,
+      "answer": "{\n  \"boards\": [\n    [\n      100,\n      200,\n      917,\n      888\n    ]\n  ],\n  \"containers\": [],\n  \"food\": [\n    [\n      359,\n      298,\n      757,\n      750\n    ]\n  ]\n}",
+      "elapsed_s": 4.188,
+      "pixel_boxes": {
+        "boards": [
+          [
+            85.2,
+            96.0,
+            781.284,
+            426.24
+          ]
+        ],
+        "containers": [],
+        "food": [
+          [
+            305.868,
+            143.04,
+            644.964,
+            360.0
+          ]
+        ]
+      }
+    },
+    {
+      "case": "BV1j441157px",
+      "frame": 3475,
+      "answer": "{\n  \"boards\": [\n    [\n      99,\n      183,\n      917,\n      888\n    ]\n  ],\n  \"containers\": [\n    [\n      0,\n      78,\n      160,\n      505\n    ]\n  ],\n  \"food\": [\n    [\n      408,\n      638,\n      483,\n      738\n    ],\n    [\n      638,\n      328,\n      741,\n      428\n    ]\n  ]\n}",
+      "elapsed_s": 7.186,
+      "pixel_boxes": {
+        "boards": [
+          [
+            84.348,
+            87.84,
+            781.284,
+            426.24
+          ]
+        ],
+        "containers": [
+          [
+            0.0,
+            37.44,
+            136.32,
+            242.4
+          ]
+        ],
+        "food": [
+          [
+            347.616,
+            306.24,
+            411.516,
+            354.24
+          ],
+          [
+            543.576,
+            157.44,
+            631.332,
+            205.44
+          ]
+        ]
+      }
+    },
+    {
+      "case": "BV1j441157px",
+      "frame": 6400,
+      "answer": "{\n  \"boards\": [\n    [\n      99,\n      200,\n      917,\n      900\n    ]\n  ],\n  \"containers\": [],\n  \"food\": [\n    [\n      253,\n      0,\n      909,\n      788\n    ],\n    [\n      145, 375, 230, 475\n    ]\n  ]\n}",
+      "elapsed_s": 5.763,
+      "pixel_boxes": {
+        "boards": [
+          [
+            84.348,
+            96.0,
+            781.284,
+            432.0
+          ]
+        ],
+        "containers": [],
+        "food": [
+          [
+            215.556,
+            0.0,
+            774.468,
+            378.24
+          ],
+          [
+            123.54,
+            180.0,
+            195.96,
+            228.0
+          ]
+        ]
+      }
+    },
+    {
+      "case": "BV1dHckzwEBA",
+      "frame": 300,
+      "answer": "{\n  \"boards\": [\n    [207, 208, 587, 857]\n  ],\n  \"containers\": [\n    [378, 148, 587, 520],\n    [597, 168, 907, 770],\n    [387, 0, 627, 138],\n    [207, 120, 337, 338]\n  ],\n  \"food\": [\n    [387, 148, 587, 520],\n    [597, 168, 907, 770]\n  ]\n}",
+      "elapsed_s": 9.076,
+      "pixel_boxes": {
+        "boards": [
+          [
+            132.48,
+            74.88,
+            375.68,
+            308.52
+          ]
+        ],
+        "containers": [
+          [
+            241.92,
+            53.28,
+            375.68,
+            187.2
+          ],
+          [
+            382.08,
+            60.48,
+            580.48,
+            277.2
+          ],
+          [
+            247.68,
+            0.0,
+            401.28,
+            49.68
+          ],
+          [
+            132.48,
+            43.2,
+            215.68,
+            121.68
+          ]
+        ],
+        "food": [
+          [
+            247.68,
+            53.28,
+            375.68,
+            187.2
+          ],
+          [
+            382.08,
+            60.48,
+            580.48,
+            277.2
+          ]
+        ]
+      }
+    },
+    {
+      "case": "BV1dHckzwEBA",
+      "frame": 8700,
+      "answer": "{\n  \"boards\": [],\n  \"containers\": [\n    [300, 0, 675, 700],\n    [700, 0, 1000, 420],\n    [675, 0, 1000, 420]\n  ],\n  \"food\": [\n    [325, 30, 625, 650]\n  ]\n}",
+      "elapsed_s": 5.724,
+      "pixel_boxes": {
+        "boards": [],
+        "containers": [
+          [
+            192.0,
+            0.0,
+            432.0,
+            252.0
+          ],
+          [
+            448.0,
+            0.0,
+            640.0,
+            151.2
+          ],
+          [
+            432.0,
+            0.0,
+            640.0,
+            151.2
+          ]
+        ],
+        "food": [
+          [
+            208.0,
+            10.8,
+            400.0,
+            234.0
+          ]
+        ]
+      }
+    },
+    {
+      "case": "BV1dHckzwEBA",
+      "frame": 14100,
+      "answer": "{\n  \"boards\": [],\n  \"containers\": [\n    [270, 98, 660, 727]\n  ],\n  \"food\": [\n    [377, 310, 492, 488]\n  ]\n}",
+      "elapsed_s": 3.483,
+      "pixel_boxes": {
+        "boards": [],
+        "containers": [
+          [
+            172.8,
+            35.28,
+            422.4,
+            261.72
+          ]
+        ],
+        "food": [
+          [
+            241.28,
+            111.6,
+            314.88,
+            175.68
+          ]
+        ]
+      }
+    },
+    {
+      "case": "BV1dHckzwEBA",
+      "frame": 21000,
+      "answer": "{\n  \"boards\": [],\n  \"containers\": [],\n  \"food\": []\n}",
+      "elapsed_s": 1.121,
+      "pixel_boxes": {
+        "boards": [],
+        "containers": [],
+        "food": []
+      }
+    },
+    {
+      "case": "BV12a41187Ja",
+      "frame": 1497,
+      "answer": "{\n  \"boards\": [\n    [\n      46, 148, 890, 997\n    ]\n  ],\n  \"containers\": [],\n  \"food\": [\n    [\n      138, 148, 660, 657\n    ]\n  ]\n}",
+      "elapsed_s": 3.917,
+      "pixel_boxes": {
+        "boards": [
+          [
+            58.88,
+            106.56,
+            1139.2,
+            717.84
+          ]
+        ],
+        "containers": [],
+        "food": [
+          [
+            176.64,
+            106.56,
+            844.8,
+            473.04
+          ]
+        ]
+      }
+    },
+    {
+      "case": "BV12a41187Ja",
+      "frame": 3891,
+      "answer": "{\n  \"boards\": [\n    [328, 278, 665, 728]\n  ],\n  \"containers\": [\n    [210, 138, 425, 438],\n    [138, 28, 250, 158],\n    [625, 538, 1000, 998],\n    [438, 10, 650, 328]\n  ],\n  \"food\": [\n    [398, 278, 600, 478],\n    [688, 688, 950, 878]\n  ]\n}",
+      "elapsed_s": 9.382,
+      "pixel_boxes": {
+        "boards": [
+          [
+            419.84,
+            200.16,
+            851.2,
+            524.16
+          ]
+        ],
+        "containers": [
+          [
+            268.8,
+            99.36,
+            544.0,
+            315.36
+          ],
+          [
+            176.64,
+            20.16,
+            320.0,
+            113.76
+          ],
+          [
+            800.0,
+            387.36,
+            1280.0,
+            718.56
+          ],
+          [
+            560.64,
+            7.2,
+            832.0,
+            236.16
+          ]
+        ],
+        "food": [
+          [
+            509.44,
+            200.16,
+            768.0,
+            344.16
+          ],
+          [
+            880.64,
+            495.36,
+            1216.0,
+            632.16
+          ]
+        ]
+      }
+    },
+    {
+      "case": "BV1Mg411U7SV",
+      "frame": 1440,
+      "answer": "{\n  \"boards\": [],\n  \"containers\": [],\n  \"food\": [\n    [\n      0,\n      0,\n      1000,\n      1000\n    ]\n  ]\n}",
+      "elapsed_s": 2.504,
+      "pixel_boxes": {
+        "boards": [],
+        "containers": [],
+        "food": [
+          [
+            0.0,
+            0.0,
+            1280.0,
+            720.0
+          ]
+        ]
+      }
+    }
+  ]
+}

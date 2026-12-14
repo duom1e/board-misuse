@@ -1,0 +1,34 @@
+{
+  "inputs": [
+    {
+      "video": "BV1ux411g7tW",
+      "frame": 8866,
+      "decoded_bgr_sha256": "25ae700853f98adea72bd8d99d15a94685b877ebb3fa93d40b18280fc342e563",
+      "size": [
+        852,
+        480
+      ],
+      "image": "inputs/BV1ux411g7tW/8866.jpg",
+      "sha256": "d58bb24aeb49a1104ed424a250851c448ac95bb1482285ba795495871016feb2"
+    },
+    {
+      "video": "BV1ux411g7tW",
+      "frame": 8877,
+      "decoded_bgr_sha256": "29918501e14eeca14546bef6dcf3026bcc55257332214bf834257a5f7d5e3ff5",
+      "size": [
+        852,
+        480
+      ],
+      "image": "inputs/BV1ux411g7tW/8877.jpg",
+      "sha256": "c33572de97c3ef98f6fdf8b92f83662d5f133aec7c1c57c135889b9f061143ac"
+    }
+  ],
+  "prelabel_sha256": "04c1891f13164a070e3fb4315df4c047ec0f27d121333bf60124bd5468c2b9da",
+  "truth_sha256": "5a5ffa1e0f3c9de2bcd16a5a8b40b6e658d7d8d9de664950ecf718281941ec69",
+  "protocol_sha256": "f88879c73d5852c490008a39694a61e8568c25911a135aedb6d20b93a6a4ef0e",
+  "prior_bvid_use": {
+    "BV1ux411g7tW": [
+      "support_truth.json"
+    ]
+  }
+}

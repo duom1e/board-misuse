@@ -1,0 +1,300 @@
+{
+  "sources": {
+    "BV1ux411g7tW": {
+      "project_relative_path": "待导入视频/餐厅主厨展示基本刀工技巧 [BV1ux411g7tW].mp4",
+      "source_sha256": "48e4fa08670041bb70e72ed15b4469d20ede08fea20b4e21dce124bd185682c3",
+      "fps": 29.97002997002997,
+      "native_wh": [
+        852,
+        480
+      ],
+      "camera": "fixed"
+    },
+    "BV1dh41187N8": {
+      "project_relative_path": "待导入视频/中式烹调基础刀工演示课《银针丝》，有一点难度需要一定功底，分享给大家。 [BV1dh41187N8].mp4",
+      "source_sha256": "62b850f31ba1cefe57e1643cc023e22b9a827c09e5826c4e6c66faafe60abb67",
+      "fps": 30.0,
+      "native_wh": [
+        480,
+        846
+      ],
+      "camera": "fixed"
+    },
+    "BV1nm4y1Z7qs": {
+      "project_relative_path": "待导入视频/厨房江湖绝技，看大厨秀刀工，切土豆丝。从削皮的到切丝一气呵成 [BV1nm4y1Z7qs].mp4",
+      "source_sha256": "88157b0758390eef4ef224274ff01d03ed9b6c8a5b3347dfb5b2b530e9a3e1b1",
+      "fps": 30.0,
+      "native_wh": [
+        640,
+        360
+      ],
+      "camera": "fixed"
+    }
+  },
+  "frames": [
+    {
+      "video": "BV1ux411g7tW",
+      "frame": 2607,
+      "decoded_bgr_sha256": "b79d5d7961fe3a5c8205c36703096df803aad26a2f9a722bb9d16f79a28e6480",
+      "observation": "手示范扶板动作，板上没有食材，刀斜放。背景与前后静止。",
+      "targets": [],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F2607:knife",
+          "kind": "tool",
+          "box": [
+            64,
+            54,
+            175,
+            470
+          ],
+          "details": "刀柄和刀身，刀面有反光。"
+        },
+        {
+          "id": "BV1ux411g7tW:F2607:wooden_board",
+          "kind": "bare_board",
+          "box": [
+            0,
+            96,
+            852,
+            480
+          ],
+          "details": "可见空木板；画面右部有手遮挡，边缘部分出画。"
+        }
+      ]
+    },
+    {
+      "video": "BV1ux411g7tW",
+      "frame": 8913,
+      "decoded_bgr_sha256": "f3caa2b7ed592f10044814aebb64bbcda6cc1bfde78a7d4f33325b6ea4878f12",
+      "observation": "白浅碟中有蒜末，碟左另有独立一组蒜末直接在木板上。相邻帧同机位。",
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F8913:garlic_in_dish",
+          "state": "container",
+          "box": [
+            460,
+            302,
+            691,
+            390
+          ],
+          "details": "主体是浅碟里浅黄色蒜末，不含碟的边缘。"
+        },
+        {
+          "id": "BV1ux411g7tW:F8913:garlic_on_board",
+          "state": "board",
+          "box": [
+            253,
+            320,
+            400,
+            414
+          ],
+          "details": "碟左较连贯的蒜末堆，忽略上方零散粒。"
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F8913:knife_edge",
+          "kind": "tool",
+          "box": [
+            0,
+            358,
+            192,
+            480
+          ],
+          "details": "左下斜入画面的厨刀刀身，没有与目标蒜末重合。"
+        }
+      ]
+    },
+    {
+      "video": "BV1ux411g7tW",
+      "frame": 10800,
+      "decoded_bgr_sha256": "95ad8c6d636b54a60ca73dd933d814a3cd9dc743d7f298b3131b4792ad050e58",
+      "observation": "绿甜椒切半后放在木板上，底部实接触。机位在该近景段稳定。",
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F10800:green_pepper",
+          "state": "board",
+          "box": [
+            155,
+            24,
+            790,
+            349
+          ],
+          "details": "贴木板的绿椒片，不含背景手。"
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "video": "BV1ux411g7tW",
+      "frame": 11483,
+      "decoded_bgr_sha256": "2fab1be6298bd506b02e7f13bf46f404d71dd09eb073472ccab443327280aa84",
+      "observation": "演示者在面前举着一小块带浅棕色皮的食材；后方柜和水池在相邻帧不动。",
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F11483:raised_ginger_piece",
+          "state": "held",
+          "box": [
+            473,
+            103,
+            503,
+            124
+          ],
+          "details": "食材被拇指和指尖夹住，与台面无接触，目标较小，仅框露出部分。"
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F11483:small_spoon",
+          "kind": "tool",
+          "box": [
+            383,
+            80,
+            404,
+            123
+          ],
+          "details": "左侧另一只手高举小银匙，勺上无清晰食材。"
+        }
+      ]
+    },
+    {
+      "video": "BV1dh41187N8",
+      "frame": 1350,
+      "decoded_bgr_sha256": "1e4e6d166d0f8e5ace9cab5ac3131bf81c8067b0240b9e6e51144a1d9e3cfcbe",
+      "observation": "固定俯拍刀工教学，后侧厨房金属台位置稳定。白色切片在白色板中央。",
+      "targets": [
+        {
+          "id": "BV1dh41187N8:F1350:stacked_white_slices",
+          "state": "board",
+          "box": [
+            249,
+            467,
+            396,
+            613
+          ],
+          "details": "案板中央整齐的一叠白切片，独立于刀边的另一片。"
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1dh41187N8:F1350:parked_knife",
+          "kind": "tool",
+          "box": [
+            284,
+            185,
+            480,
+            256
+          ],
+          "details": "上方台面闲置的第二把刀，右端裁出。"
+        }
+      ]
+    },
+    {
+      "video": "BV1dh41187N8",
+      "frame": 13320,
+      "decoded_bgr_sha256": "5362510c078c975ce37274530b760120c00e8c62301d9dfb101cdd599c304a79",
+      "observation": "教师双手托住白色细丝展示，台面和刀柄在相邻帧稳定。细丝与板面之间有清楚间隙。",
+      "targets": [
+        {
+          "id": "BV1dh41187N8:F13320:raised_white_shreds",
+          "state": "held",
+          "box": [
+            307,
+            325,
+            480,
+            563
+          ],
+          "details": "白色主体和最长可见下垂的白丝，右端被画面裁切。"
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "video": "BV1dh41187N8",
+      "frame": 13950,
+      "decoded_bgr_sha256": "16ebdb6e22fe7b0ecd3f65cdefbf0187ccc00bb7133c303fe8be4f1ca69bbe2e",
+      "observation": "相隔 21 秒的第二段展示，镜头对准同一工作台。板上另有一小堆白丝。",
+      "targets": [
+        {
+          "id": "BV1dh41187N8:F13950:raised_white_shreds",
+          "state": "held",
+          "box": [
+            204,
+            232,
+            365,
+            350
+          ],
+          "details": "夹在两手中并下垂的白色细丝，和板上那组分开。"
+        },
+        {
+          "id": "BV1dh41187N8:F13950:board_white_shreds",
+          "state": "board",
+          "box": [
+            175,
+            484,
+            324,
+            592
+          ],
+          "details": "板面中心的浅白细丝堆，低对比，框覆盖可见边缘。"
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1dh41187N8:F13950:parked_cleaver",
+          "kind": "tool",
+          "box": [
+            0,
+            711,
+            232,
+            846
+          ],
+          "details": "画面下缘的刀柄和部分刀面，无食材与之重合。"
+        }
+      ]
+    },
+    {
+      "video": "BV1nm4y1Z7qs",
+      "frame": 450,
+      "decoded_bgr_sha256": "776ecd4b5d429d835f215c4ff822859d81707c494876ae40313b8ad376a729ab",
+      "observation": "首个削皮段落内钢盘、台面和地砖的边缘在前后各 0.6 秒位置稳定。土豆由手托在托盘上方。",
+      "targets": [
+        {
+          "id": "BV1nm4y1Z7qs:F450:raised_potato",
+          "state": "held",
+          "box": [
+            286,
+            54,
+            408,
+            193
+          ],
+          "details": "手托且与盘面分离的黄色土豆，当前可看到没有接触托盘。"
+        },
+        {
+          "id": "BV1nm4y1Z7qs:F450:tray_peeled_potato",
+          "state": "container",
+          "box": [
+            142,
+            205,
+            209,
+            290
+          ],
+          "details": "托盘左侧独立黄色已剥皮土豆，下面接触钢盘。"
+        },
+        {
+          "id": "BV1nm4y1Z7qs:F450:tray_unpeeled_potato",
+          "state": "container",
+          "box": [
+            211,
+            205,
+            302,
+            275
+          ],
+          "details": "黄色土豆右侧的独立带皮土豆，下面接触钢盘。"
+        }
+      ],
+      "distractors": []
+    }
+  ],
+  "scope": "Frame and ROI membership locked from original pixels before model inference. Only marked food groups and nonfood objects are evaluated. Fixed class refers to selected segment and adjacent frames."
+}

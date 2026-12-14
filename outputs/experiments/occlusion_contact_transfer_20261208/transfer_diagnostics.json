@@ -1,0 +1,494 @@
+{
+  "scores_sha256": "d08e78dbd913d0648cc518a01e3cd3ecd3bda8d47546dac1727794901f3eca7b",
+  "audits_sha256": {
+    "prelabel_mobile/added_box_audit.json": "30e0f634271190521aedeecb60547e0cdf34804a25a4fd70a2abae4f0a9555dd"
+  },
+  "scope": "Counterfactual replay for diagnosis only. Manual boxes enter once for each scored target. Removing all container boxes is a negative ablation; it cannot output container_candidate.",
+  "methods_by_truth_and_outcome": {
+    "current": {
+      "direct:abstained": 3,
+      "container_beside_board:correct_candidate": 3,
+      "direct:correct_candidate": 3,
+      "container_board_out_of_view:correct_candidate": 1,
+      "container_board_out_of_view:abstained": 1,
+      "container_over_board:correct_candidate": 2,
+      "direct:wrong_container_candidate": 1,
+      "container_beside_board:missing_food": 1
+    },
+    "replace_board": {
+      "direct:correct_candidate": 4,
+      "direct:abstained": 2,
+      "container_beside_board:correct_candidate": 3,
+      "container_board_out_of_view:correct_candidate": 1,
+      "container_board_out_of_view:abstained": 1,
+      "container_over_board:correct_candidate": 2,
+      "direct:wrong_container_candidate": 1,
+      "container_beside_board:missing_food": 1
+    },
+    "ignore_containers": {
+      "direct:abstained": 3,
+      "direct:correct_candidate": 4,
+      "container_beside_board:abstained": 3,
+      "container_board_out_of_view:abstained": 2,
+      "container_over_board:wrong_board_candidate": 1,
+      "container_over_board:abstained": 1,
+      "container_beside_board:missing_food": 1
+    },
+    "replace_board_ignore_containers": {
+      "direct:correct_candidate": 6,
+      "container_beside_board:abstained": 3,
+      "container_board_out_of_view:abstained": 2,
+      "container_over_board:wrong_board_candidate": 1,
+      "container_over_board:abstained": 1,
+      "container_beside_board:missing_food": 1,
+      "direct:abstained": 1
+    },
+    "human_rois_no_containers": {
+      "direct:correct_candidate": 6,
+      "container_beside_board:abstained": 4,
+      "container_board_out_of_view:abstained": 2,
+      "container_over_board:wrong_board_candidate": 1,
+      "container_over_board:abstained": 1,
+      "direct:abstained": 1
+    }
+  },
+  "baseline_failure_modes": [
+    {
+      "source_id": "BV12a41187Ja",
+      "frame": 1497,
+      "label_id": "BV12a41187Ja-f1497-t1",
+      "relation": "direct",
+      "food_matched_iou": 0.5470868331070913,
+      "raw_board_sizes": [
+        {
+          "area_fraction": 0.7165559999999999,
+          "short_side_fraction": 0.849,
+          "usable": false
+        }
+      ],
+      "max_container_iou_with_manual_board": 0.0,
+      "modes": {
+        "current": {
+          "location": "uncertain",
+          "container_fraction": 0,
+          "board_fraction": 0,
+          "location_reason": "insufficient_board_box_coverage",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false,
+          "outcome": "abstained"
+        },
+        "replace_board": {
+          "location": "board_candidate",
+          "container_fraction": 0,
+          "board_fraction": 1.0,
+          "location_reason": "mostly_inside_board_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false,
+          "outcome": "correct_candidate"
+        },
+        "ignore_containers": {
+          "location": "uncertain",
+          "container_fraction": 0,
+          "board_fraction": 0,
+          "location_reason": "insufficient_board_box_coverage",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false,
+          "outcome": "abstained"
+        },
+        "replace_board_ignore_containers": {
+          "location": "board_candidate",
+          "container_fraction": 0,
+          "board_fraction": 1.0,
+          "location_reason": "mostly_inside_board_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false,
+          "outcome": "correct_candidate"
+        },
+        "human_rois_no_containers": {
+          "location": "board_candidate",
+          "container_fraction": 0,
+          "board_fraction": 1.0,
+          "location_reason": "mostly_inside_board_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false,
+          "outcome": "correct_candidate"
+        }
+      }
+    },
+    {
+      "source_id": "BV12a41187Ja",
+      "frame": 3891,
+      "label_id": "BV12a41187Ja-f3891-t1",
+      "relation": "direct",
+      "food_matched_iou": 0.7736736043904887,
+      "raw_board_sizes": [
+        {
+          "area_fraction": 0.15165,
+          "short_side_fraction": 0.45,
+          "usable": true
+        }
+      ],
+      "max_container_iou_with_manual_board": 0.04795182136058982,
+      "modes": {
+        "current": {
+          "location": "uncertain",
+          "container_fraction": 0.20049504950495048,
+          "board_fraction": 1.0,
+          "location_reason": "partial_container_overlap",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false,
+          "outcome": "abstained"
+        },
+        "replace_board": {
+          "location": "uncertain",
+          "container_fraction": 0.20049504950495048,
+          "board_fraction": 0.9455555555555556,
+          "location_reason": "partial_container_overlap",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false,
+          "outcome": "abstained"
+        },
+        "ignore_containers": {
+          "location": "board_candidate",
+          "container_fraction": 0,
+          "board_fraction": 1.0,
+          "location_reason": "mostly_inside_board_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false,
+          "outcome": "correct_candidate"
+        },
+        "replace_board_ignore_containers": {
+          "location": "board_candidate",
+          "container_fraction": 0,
+          "board_fraction": 0.9455555555555556,
+          "location_reason": "mostly_inside_board_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false,
+          "outcome": "correct_candidate"
+        },
+        "human_rois_no_containers": {
+          "location": "board_candidate",
+          "container_fraction": 0,
+          "board_fraction": 0.8814814814814815,
+          "location_reason": "mostly_inside_board_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false,
+          "outcome": "correct_candidate"
+        }
+      }
+    },
+    {
+      "source_id": "BV1Mg411U7SV",
+      "frame": 1440,
+      "label_id": "BV1Mg411U7SV-f1440-t1",
+      "relation": "container_board_out_of_view",
+      "food_matched_iou": 0.934375,
+      "raw_board_sizes": [],
+      "max_container_iou_with_manual_board": null,
+      "modes": {
+        "current": {
+          "location": "uncertain",
+          "container_fraction": 0,
+          "board_fraction": 0,
+          "location_reason": "insufficient_board_box_coverage",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false,
+          "outcome": "abstained"
+        },
+        "replace_board": {
+          "location": "uncertain",
+          "container_fraction": 0,
+          "board_fraction": 0,
+          "location_reason": "insufficient_board_box_coverage",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false,
+          "outcome": "abstained"
+        },
+        "ignore_containers": {
+          "location": "uncertain",
+          "container_fraction": 0,
+          "board_fraction": 0,
+          "location_reason": "insufficient_board_box_coverage",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false,
+          "outcome": "abstained"
+        },
+        "replace_board_ignore_containers": {
+          "location": "uncertain",
+          "container_fraction": 0,
+          "board_fraction": 0,
+          "location_reason": "insufficient_board_box_coverage",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false,
+          "outcome": "abstained"
+        },
+        "human_rois_no_containers": {
+          "location": "uncertain",
+          "container_fraction": 0,
+          "board_fraction": 0,
+          "location_reason": "insufficient_board_box_coverage",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false,
+          "outcome": "abstained"
+        }
+      }
+    },
+    {
+      "source_id": "BV1dHckzwEBA",
+      "frame": 14100,
+      "label_id": "BV1dHckzwEBA-f14100-t1",
+      "relation": "direct",
+      "food_matched_iou": 0.6887987642020718,
+      "raw_board_sizes": [],
+      "max_container_iou_with_manual_board": 0.9068425391591097,
+      "modes": {
+        "current": {
+          "location": "container_candidate",
+          "container_fraction": 1.0,
+          "board_fraction": 0,
+          "location_reason": "mostly_inside_container_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false,
+          "outcome": "wrong_container_candidate"
+        },
+        "replace_board": {
+          "location": "container_candidate",
+          "container_fraction": 1.0,
+          "board_fraction": 1.0,
+          "location_reason": "mostly_inside_container_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false,
+          "outcome": "wrong_container_candidate"
+        },
+        "ignore_containers": {
+          "location": "uncertain",
+          "container_fraction": 0,
+          "board_fraction": 0,
+          "location_reason": "insufficient_board_box_coverage",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false,
+          "outcome": "abstained"
+        },
+        "replace_board_ignore_containers": {
+          "location": "board_candidate",
+          "container_fraction": 0,
+          "board_fraction": 1.0,
+          "location_reason": "mostly_inside_board_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false,
+          "outcome": "correct_candidate"
+        },
+        "human_rois_no_containers": {
+          "location": "board_candidate",
+          "container_fraction": 0,
+          "board_fraction": 1.0,
+          "location_reason": "mostly_inside_board_box",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false,
+          "outcome": "correct_candidate"
+        }
+      }
+    },
+    {
+      "source_id": "BV1j441157px",
+      "frame": 3475,
+      "label_id": "BV1j441157px-f3475-t1",
+      "relation": "container_beside_board",
+      "food_matched_iou": null,
+      "raw_board_sizes": [
+        {
+          "area_fraction": 0.5766899999999999,
+          "short_side_fraction": 0.705,
+          "usable": true
+        }
+      ],
+      "max_container_iou_with_manual_board": 0.031348803407631666,
+      "modes": {
+        "current": {
+          "location": "missing",
+          "outcome": "missing_food"
+        },
+        "replace_board": {
+          "location": "missing",
+          "outcome": "missing_food"
+        },
+        "ignore_containers": {
+          "location": "missing",
+          "outcome": "missing_food"
+        },
+        "replace_board_ignore_containers": {
+          "location": "missing",
+          "outcome": "missing_food"
+        },
+        "human_rois_no_containers": {
+          "location": "uncertain",
+          "container_fraction": 0,
+          "board_fraction": 0.0,
+          "location_reason": "insufficient_board_box_coverage",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false,
+          "outcome": "abstained"
+        }
+      }
+    },
+    {
+      "source_id": "BV1j441157px",
+      "frame": 6400,
+      "label_id": "BV1j441157px-f6400-t1",
+      "relation": "direct",
+      "food_matched_iou": 0.9890609423554674,
+      "raw_board_sizes": [
+        {
+          "area_fraction": 0.5726,
+          "short_side_fraction": 0.7,
+          "usable": true
+        }
+      ],
+      "max_container_iou_with_manual_board": 0.0,
+      "modes": {
+        "current": {
+          "location": "uncertain",
+          "container_fraction": 0,
+          "board_fraction": 0.7461928934010152,
+          "location_reason": "insufficient_board_box_coverage",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false,
+          "outcome": "abstained"
+        },
+        "replace_board": {
+          "location": "uncertain",
+          "container_fraction": 0,
+          "board_fraction": 0.7356175972927241,
+          "location_reason": "insufficient_board_box_coverage",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false,
+          "outcome": "abstained"
+        },
+        "ignore_containers": {
+          "location": "uncertain",
+          "container_fraction": 0,
+          "board_fraction": 0.7461928934010152,
+          "location_reason": "insufficient_board_box_coverage",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false,
+          "outcome": "abstained"
+        },
+        "replace_board_ignore_containers": {
+          "location": "uncertain",
+          "container_fraction": 0,
+          "board_fraction": 0.7356175972927241,
+          "location_reason": "insufficient_board_box_coverage",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false,
+          "outcome": "abstained"
+        },
+        "human_rois_no_containers": {
+          "location": "uncertain",
+          "container_fraction": 0,
+          "board_fraction": 0.7375328083989501,
+          "location_reason": "insufficient_board_box_coverage",
+          "board_position_usable": true,
+          "geometry_only": true,
+          "status": "needs_review",
+          "physical_contact_verified": false,
+          "compliance_determined": false,
+          "outcome": "abstained"
+        }
+      }
+    }
+  ],
+  "extra_box_counts": {
+    "not_food": 1,
+    "duplicate_food": 1
+  },
+  "extra_boxes_with_visual_support": 0,
+  "extra_box_audit": [
+    {
+      "extra_id": "BV12a41187Ja-F3891-E01",
+      "visual": "not_food",
+      "supported_region": false,
+      "observation": "粉框框住固定在后侧厨具架的棕色螺纹木柄。前后帧显示其与该架保持相对位置。它与台上整菇、红篮里的食材分离，容器内食材判断缺乏视觉支持。"
+    },
+    {
+      "extra_id": "BV1dHckzwEBA-F14100-E01",
+      "visual": "duplicate_food",
+      "supported_region": false,
+      "observation": "粉框包含已被既有 Qwen 框定位的同组棕色切块，且扩展覆盖了大片木板及部分刀。切块直接落在木板面，左上透明盒与该食材分离，容器内食材判断被画面否定。"
+    }
+  ]
+}

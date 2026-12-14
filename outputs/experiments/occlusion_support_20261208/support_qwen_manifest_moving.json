@@ -1,0 +1,75 @@
+{
+  "labels_sha256": "d8e9830feff4151733e3fc2bc5696fe8491684a5fd0bc81ff700e555f0c44d73",
+  "protocol_sha256": "1c45f1817249d42be6264caf6f71acdd665f6e72026a02c39a3c05a6e01e8446",
+  "runner_sha256": "9a92b765d15cdfa4b70307483282dc0b346383e4af573e36a6e0d5f5a7812546",
+  "sets": {
+    "BV1Vc411b7ov": {
+      "keyframes": [
+        {
+          "frame": 13840,
+          "image": "inputs/BV1Vc411b7ov/13840.jpg",
+          "image_sha256": "0404d2f0cbd791e50c7e71267b23c274cd54ed42c9e08e52d6b9ad9f22814fa0",
+          "role": "history"
+        },
+        {
+          "frame": 13860,
+          "image": "inputs/BV1Vc411b7ov/13860.jpg",
+          "image_sha256": "291f8ad1a9a5cbaa49cce7117048028f8a01478435224390b219bc96305d1b30",
+          "role": "anchor"
+        },
+        {
+          "frame": 13895,
+          "image": "inputs/BV1Vc411b7ov/13895.jpg",
+          "image_sha256": "b1a68f7fa5f8fa1387c2de0b2a51a5150ab6bda34a034c01beeb80e6757beaae",
+          "role": "history"
+        },
+        {
+          "frame": 13928,
+          "image": "inputs/BV1Vc411b7ov/13928.jpg",
+          "image_sha256": "3a834322cf7490ab89230a7d4c7d864104817531f35e593d470807a82bbcb1a5",
+          "role": "anchor"
+        },
+        {
+          "frame": 15699,
+          "image": "inputs/BV1Vc411b7ov/15699.jpg",
+          "image_sha256": "f557121ce20670d1914e9eef3e07f6628e95c99a4d6f23680daa42eae3bdf79f",
+          "role": "history"
+        },
+        {
+          "frame": 15720,
+          "image": "inputs/BV1Vc411b7ov/15720.jpg",
+          "image_sha256": "827fbe2012441214ea43406cd0526f14c1c6bbb5f597742519a7b18f8ee344a4",
+          "role": "anchor"
+        },
+        {
+          "frame": 15744,
+          "image": "inputs/BV1Vc411b7ov/15744.jpg",
+          "image_sha256": "b2b74962989abb73d8f67c4368e3e3c9a0bf083d97b86197252a0d0e887eae61",
+          "role": "anchor"
+        }
+      ]
+    },
+    "BV1Zq4y1j7mm": {
+      "keyframes": [
+        {
+          "frame": 734,
+          "image": "inputs/BV1Zq4y1j7mm/734.jpg",
+          "image_sha256": "c867810f305ff74ef111d40fb8a27f732765d9ea1e2d5fdb4c54811a0969be7d",
+          "role": "history"
+        },
+        {
+          "frame": 755,
+          "image": "inputs/BV1Zq4y1j7mm/755.jpg",
+          "image_sha256": "4d831a6eb64aad324122a218beedec9430db118b149fa6d5b8ef2d6a76fd9e57",
+          "role": "anchor"
+        },
+        {
+          "frame": 777,
+          "image": "inputs/BV1Zq4y1j7mm/777.jpg",
+          "image_sha256": "f8748c26384d1f73541206d69d228c368c48675cf2c2eeb3db75e86c6b20af55",
+          "role": "anchor"
+        }
+      ]
+    }
+  }
+}

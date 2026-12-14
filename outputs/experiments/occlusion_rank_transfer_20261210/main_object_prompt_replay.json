@@ -1,0 +1,8314 @@
+{
+  "scope": "Posthoc full-frame prompt crossover on locked model candidates. No model ranking changes, no refill.",
+  "prompt": "This is a crop. Judge only the main object enclosed by the magenta box. A: clearly visible edible ingredient or food group. B: the box mainly frames a bowl, plate, board, hand, knife, or other nonfood item; a few crumbs or an unrelated food group do not make the object food. C: unsure, or not enough visible evidence to distinguish. Return only A, B or C.\nAnswer:",
+  "input_sha256": {
+    "fixed": {
+      "queue": "c390e8f1eb830456c5b830a8d124dbb5431a3d7048c693a1cbe47637fe3b1bf2",
+      "review": "58aa88e94b62d6720ed847cafddab138e11317536ba17294f9feec71d530cb1e"
+    },
+    "moving": {
+      "queue": "274c91f9b2329c5137764e7852bad58e9827c771f56433faffd19875faf17ae2",
+      "review": "98e396df925b35f611cfe48e54e07ecdf104ddaa6ade1b6423b31474a62b9507"
+    },
+    "fixed_extra": {
+      "queue": "d1b106df4342ef38fc9fbf5b4b72123b0315643febd6898341c6d585847fbeea",
+      "review": "1b6d062b1381e2df4e7057232a2376d475d2bc78ca579ac53d8decd869b7dcca"
+    }
+  },
+  "comparisons": [
+    {
+      "batch": "fixed",
+      "video": "BV1dh41187N8",
+      "frame": 1350,
+      "arm": "foodseg_confidence",
+      "prompt": "prior",
+      "retained": 0,
+      "targets": [
+        {
+          "id": "BV1dh41187N8:F1350:stacked_white_slices",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1dh41187N8:F1350:parked_knife",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1dh41187N8",
+      "frame": 1350,
+      "arm": "foodseg_confidence",
+      "prompt": "main_object",
+      "retained": 0,
+      "targets": [
+        {
+          "id": "BV1dh41187N8:F1350:stacked_white_slices",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1dh41187N8:F1350:parked_knife",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1dh41187N8",
+      "frame": 1350,
+      "arm": "vegetable_confidence",
+      "prompt": "prior",
+      "retained": 0,
+      "targets": [
+        {
+          "id": "BV1dh41187N8:F1350:stacked_white_slices",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1dh41187N8:F1350:parked_knife",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1dh41187N8",
+      "frame": 1350,
+      "arm": "vegetable_confidence",
+      "prompt": "main_object",
+      "retained": 1,
+      "targets": [
+        {
+          "id": "BV1dh41187N8:F1350:stacked_white_slices",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1dh41187N8:F1350:parked_knife",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1dh41187N8",
+      "frame": 1350,
+      "arm": "interleave",
+      "prompt": "prior",
+      "retained": 0,
+      "targets": [
+        {
+          "id": "BV1dh41187N8:F1350:stacked_white_slices",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1dh41187N8:F1350:parked_knife",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1dh41187N8",
+      "frame": 1350,
+      "arm": "interleave",
+      "prompt": "main_object",
+      "retained": 1,
+      "targets": [
+        {
+          "id": "BV1dh41187N8:F1350:stacked_white_slices",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1dh41187N8:F1350:parked_knife",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1dh41187N8",
+      "frame": 1350,
+      "arm": "agreement",
+      "prompt": "prior",
+      "retained": 0,
+      "targets": [
+        {
+          "id": "BV1dh41187N8:F1350:stacked_white_slices",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1dh41187N8:F1350:parked_knife",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1dh41187N8",
+      "frame": 1350,
+      "arm": "agreement",
+      "prompt": "main_object",
+      "retained": 1,
+      "targets": [
+        {
+          "id": "BV1dh41187N8:F1350:stacked_white_slices",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1dh41187N8:F1350:parked_knife",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1dh41187N8",
+      "frame": 1350,
+      "arm": "agreement_context",
+      "prompt": "prior",
+      "retained": 0,
+      "targets": [
+        {
+          "id": "BV1dh41187N8:F1350:stacked_white_slices",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1dh41187N8:F1350:parked_knife",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1dh41187N8",
+      "frame": 1350,
+      "arm": "agreement_context",
+      "prompt": "main_object",
+      "retained": 1,
+      "targets": [
+        {
+          "id": "BV1dh41187N8:F1350:stacked_white_slices",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1dh41187N8:F1350:parked_knife",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1dh41187N8",
+      "frame": 1350,
+      "arm": "food_type_control",
+      "prompt": "prior",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1dh41187N8:F1350:stacked_white_slices",
+          "state": "board",
+          "matched": true
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1dh41187N8:F1350:parked_knife",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1dh41187N8",
+      "frame": 1350,
+      "arm": "food_type_control",
+      "prompt": "main_object",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1dh41187N8:F1350:stacked_white_slices",
+          "state": "board",
+          "matched": true
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1dh41187N8:F1350:parked_knife",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1dh41187N8",
+      "frame": 13320,
+      "arm": "foodseg_confidence",
+      "prompt": "prior",
+      "retained": 1,
+      "targets": [
+        {
+          "id": "BV1dh41187N8:F13320:raised_white_shreds",
+          "state": "held",
+          "matched": false
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1dh41187N8",
+      "frame": 13320,
+      "arm": "foodseg_confidence",
+      "prompt": "main_object",
+      "retained": 1,
+      "targets": [
+        {
+          "id": "BV1dh41187N8:F13320:raised_white_shreds",
+          "state": "held",
+          "matched": false
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1dh41187N8",
+      "frame": 13320,
+      "arm": "vegetable_confidence",
+      "prompt": "prior",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1dh41187N8:F13320:raised_white_shreds",
+          "state": "held",
+          "matched": false
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1dh41187N8",
+      "frame": 13320,
+      "arm": "vegetable_confidence",
+      "prompt": "main_object",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1dh41187N8:F13320:raised_white_shreds",
+          "state": "held",
+          "matched": false
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1dh41187N8",
+      "frame": 13320,
+      "arm": "interleave",
+      "prompt": "prior",
+      "retained": 1,
+      "targets": [
+        {
+          "id": "BV1dh41187N8:F13320:raised_white_shreds",
+          "state": "held",
+          "matched": false
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1dh41187N8",
+      "frame": 13320,
+      "arm": "interleave",
+      "prompt": "main_object",
+      "retained": 1,
+      "targets": [
+        {
+          "id": "BV1dh41187N8:F13320:raised_white_shreds",
+          "state": "held",
+          "matched": false
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1dh41187N8",
+      "frame": 13320,
+      "arm": "agreement",
+      "prompt": "prior",
+      "retained": 1,
+      "targets": [
+        {
+          "id": "BV1dh41187N8:F13320:raised_white_shreds",
+          "state": "held",
+          "matched": false
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1dh41187N8",
+      "frame": 13320,
+      "arm": "agreement",
+      "prompt": "main_object",
+      "retained": 1,
+      "targets": [
+        {
+          "id": "BV1dh41187N8:F13320:raised_white_shreds",
+          "state": "held",
+          "matched": false
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1dh41187N8",
+      "frame": 13320,
+      "arm": "agreement_context",
+      "prompt": "prior",
+      "retained": 1,
+      "targets": [
+        {
+          "id": "BV1dh41187N8:F13320:raised_white_shreds",
+          "state": "held",
+          "matched": false
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1dh41187N8",
+      "frame": 13320,
+      "arm": "agreement_context",
+      "prompt": "main_object",
+      "retained": 1,
+      "targets": [
+        {
+          "id": "BV1dh41187N8:F13320:raised_white_shreds",
+          "state": "held",
+          "matched": false
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1dh41187N8",
+      "frame": 13320,
+      "arm": "food_type_control",
+      "prompt": "prior",
+      "retained": 1,
+      "targets": [
+        {
+          "id": "BV1dh41187N8:F13320:raised_white_shreds",
+          "state": "held",
+          "matched": false
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1dh41187N8",
+      "frame": 13320,
+      "arm": "food_type_control",
+      "prompt": "main_object",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1dh41187N8:F13320:raised_white_shreds",
+          "state": "held",
+          "matched": false
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1dh41187N8",
+      "frame": 13950,
+      "arm": "foodseg_confidence",
+      "prompt": "prior",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1dh41187N8:F13950:raised_white_shreds",
+          "state": "held",
+          "matched": false
+        },
+        {
+          "id": "BV1dh41187N8:F13950:board_white_shreds",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1dh41187N8:F13950:parked_cleaver",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1dh41187N8",
+      "frame": 13950,
+      "arm": "foodseg_confidence",
+      "prompt": "main_object",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1dh41187N8:F13950:raised_white_shreds",
+          "state": "held",
+          "matched": false
+        },
+        {
+          "id": "BV1dh41187N8:F13950:board_white_shreds",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1dh41187N8:F13950:parked_cleaver",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1dh41187N8",
+      "frame": 13950,
+      "arm": "vegetable_confidence",
+      "prompt": "prior",
+      "retained": 1,
+      "targets": [
+        {
+          "id": "BV1dh41187N8:F13950:raised_white_shreds",
+          "state": "held",
+          "matched": false
+        },
+        {
+          "id": "BV1dh41187N8:F13950:board_white_shreds",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1dh41187N8:F13950:parked_cleaver",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1dh41187N8",
+      "frame": 13950,
+      "arm": "vegetable_confidence",
+      "prompt": "main_object",
+      "retained": 1,
+      "targets": [
+        {
+          "id": "BV1dh41187N8:F13950:raised_white_shreds",
+          "state": "held",
+          "matched": false
+        },
+        {
+          "id": "BV1dh41187N8:F13950:board_white_shreds",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1dh41187N8:F13950:parked_cleaver",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1dh41187N8",
+      "frame": 13950,
+      "arm": "interleave",
+      "prompt": "prior",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1dh41187N8:F13950:raised_white_shreds",
+          "state": "held",
+          "matched": false
+        },
+        {
+          "id": "BV1dh41187N8:F13950:board_white_shreds",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1dh41187N8:F13950:parked_cleaver",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1dh41187N8",
+      "frame": 13950,
+      "arm": "interleave",
+      "prompt": "main_object",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1dh41187N8:F13950:raised_white_shreds",
+          "state": "held",
+          "matched": false
+        },
+        {
+          "id": "BV1dh41187N8:F13950:board_white_shreds",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1dh41187N8:F13950:parked_cleaver",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1dh41187N8",
+      "frame": 13950,
+      "arm": "agreement",
+      "prompt": "prior",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1dh41187N8:F13950:raised_white_shreds",
+          "state": "held",
+          "matched": false
+        },
+        {
+          "id": "BV1dh41187N8:F13950:board_white_shreds",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1dh41187N8:F13950:parked_cleaver",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1dh41187N8",
+      "frame": 13950,
+      "arm": "agreement",
+      "prompt": "main_object",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1dh41187N8:F13950:raised_white_shreds",
+          "state": "held",
+          "matched": false
+        },
+        {
+          "id": "BV1dh41187N8:F13950:board_white_shreds",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1dh41187N8:F13950:parked_cleaver",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1dh41187N8",
+      "frame": 13950,
+      "arm": "agreement_context",
+      "prompt": "prior",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1dh41187N8:F13950:raised_white_shreds",
+          "state": "held",
+          "matched": false
+        },
+        {
+          "id": "BV1dh41187N8:F13950:board_white_shreds",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1dh41187N8:F13950:parked_cleaver",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1dh41187N8",
+      "frame": 13950,
+      "arm": "agreement_context",
+      "prompt": "main_object",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1dh41187N8:F13950:raised_white_shreds",
+          "state": "held",
+          "matched": false
+        },
+        {
+          "id": "BV1dh41187N8:F13950:board_white_shreds",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1dh41187N8:F13950:parked_cleaver",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1dh41187N8",
+      "frame": 13950,
+      "arm": "food_type_control",
+      "prompt": "prior",
+      "retained": 0,
+      "targets": [
+        {
+          "id": "BV1dh41187N8:F13950:raised_white_shreds",
+          "state": "held",
+          "matched": false
+        },
+        {
+          "id": "BV1dh41187N8:F13950:board_white_shreds",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1dh41187N8:F13950:parked_cleaver",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1dh41187N8",
+      "frame": 13950,
+      "arm": "food_type_control",
+      "prompt": "main_object",
+      "retained": 0,
+      "targets": [
+        {
+          "id": "BV1dh41187N8:F13950:raised_white_shreds",
+          "state": "held",
+          "matched": false
+        },
+        {
+          "id": "BV1dh41187N8:F13950:board_white_shreds",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1dh41187N8:F13950:parked_cleaver",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1nm4y1Z7qs",
+      "frame": 450,
+      "arm": "foodseg_confidence",
+      "prompt": "prior",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1nm4y1Z7qs:F450:raised_potato",
+          "state": "held",
+          "matched": true
+        },
+        {
+          "id": "BV1nm4y1Z7qs:F450:tray_peeled_potato",
+          "state": "container",
+          "matched": true
+        },
+        {
+          "id": "BV1nm4y1Z7qs:F450:tray_unpeeled_potato",
+          "state": "container",
+          "matched": false
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1nm4y1Z7qs",
+      "frame": 450,
+      "arm": "foodseg_confidence",
+      "prompt": "main_object",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1nm4y1Z7qs:F450:raised_potato",
+          "state": "held",
+          "matched": true
+        },
+        {
+          "id": "BV1nm4y1Z7qs:F450:tray_peeled_potato",
+          "state": "container",
+          "matched": true
+        },
+        {
+          "id": "BV1nm4y1Z7qs:F450:tray_unpeeled_potato",
+          "state": "container",
+          "matched": false
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1nm4y1Z7qs",
+      "frame": 450,
+      "arm": "vegetable_confidence",
+      "prompt": "prior",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1nm4y1Z7qs:F450:raised_potato",
+          "state": "held",
+          "matched": true
+        },
+        {
+          "id": "BV1nm4y1Z7qs:F450:tray_peeled_potato",
+          "state": "container",
+          "matched": true
+        },
+        {
+          "id": "BV1nm4y1Z7qs:F450:tray_unpeeled_potato",
+          "state": "container",
+          "matched": false
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1nm4y1Z7qs",
+      "frame": 450,
+      "arm": "vegetable_confidence",
+      "prompt": "main_object",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1nm4y1Z7qs:F450:raised_potato",
+          "state": "held",
+          "matched": true
+        },
+        {
+          "id": "BV1nm4y1Z7qs:F450:tray_peeled_potato",
+          "state": "container",
+          "matched": true
+        },
+        {
+          "id": "BV1nm4y1Z7qs:F450:tray_unpeeled_potato",
+          "state": "container",
+          "matched": false
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1nm4y1Z7qs",
+      "frame": 450,
+      "arm": "interleave",
+      "prompt": "prior",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1nm4y1Z7qs:F450:raised_potato",
+          "state": "held",
+          "matched": true
+        },
+        {
+          "id": "BV1nm4y1Z7qs:F450:tray_peeled_potato",
+          "state": "container",
+          "matched": true
+        },
+        {
+          "id": "BV1nm4y1Z7qs:F450:tray_unpeeled_potato",
+          "state": "container",
+          "matched": false
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1nm4y1Z7qs",
+      "frame": 450,
+      "arm": "interleave",
+      "prompt": "main_object",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1nm4y1Z7qs:F450:raised_potato",
+          "state": "held",
+          "matched": true
+        },
+        {
+          "id": "BV1nm4y1Z7qs:F450:tray_peeled_potato",
+          "state": "container",
+          "matched": true
+        },
+        {
+          "id": "BV1nm4y1Z7qs:F450:tray_unpeeled_potato",
+          "state": "container",
+          "matched": false
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1nm4y1Z7qs",
+      "frame": 450,
+      "arm": "agreement",
+      "prompt": "prior",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1nm4y1Z7qs:F450:raised_potato",
+          "state": "held",
+          "matched": true
+        },
+        {
+          "id": "BV1nm4y1Z7qs:F450:tray_peeled_potato",
+          "state": "container",
+          "matched": true
+        },
+        {
+          "id": "BV1nm4y1Z7qs:F450:tray_unpeeled_potato",
+          "state": "container",
+          "matched": false
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1nm4y1Z7qs",
+      "frame": 450,
+      "arm": "agreement",
+      "prompt": "main_object",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1nm4y1Z7qs:F450:raised_potato",
+          "state": "held",
+          "matched": true
+        },
+        {
+          "id": "BV1nm4y1Z7qs:F450:tray_peeled_potato",
+          "state": "container",
+          "matched": true
+        },
+        {
+          "id": "BV1nm4y1Z7qs:F450:tray_unpeeled_potato",
+          "state": "container",
+          "matched": false
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1nm4y1Z7qs",
+      "frame": 450,
+      "arm": "agreement_context",
+      "prompt": "prior",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1nm4y1Z7qs:F450:raised_potato",
+          "state": "held",
+          "matched": true
+        },
+        {
+          "id": "BV1nm4y1Z7qs:F450:tray_peeled_potato",
+          "state": "container",
+          "matched": true
+        },
+        {
+          "id": "BV1nm4y1Z7qs:F450:tray_unpeeled_potato",
+          "state": "container",
+          "matched": false
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1nm4y1Z7qs",
+      "frame": 450,
+      "arm": "agreement_context",
+      "prompt": "main_object",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1nm4y1Z7qs:F450:raised_potato",
+          "state": "held",
+          "matched": true
+        },
+        {
+          "id": "BV1nm4y1Z7qs:F450:tray_peeled_potato",
+          "state": "container",
+          "matched": true
+        },
+        {
+          "id": "BV1nm4y1Z7qs:F450:tray_unpeeled_potato",
+          "state": "container",
+          "matched": false
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1nm4y1Z7qs",
+      "frame": 450,
+      "arm": "food_type_control",
+      "prompt": "prior",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1nm4y1Z7qs:F450:raised_potato",
+          "state": "held",
+          "matched": true
+        },
+        {
+          "id": "BV1nm4y1Z7qs:F450:tray_peeled_potato",
+          "state": "container",
+          "matched": true
+        },
+        {
+          "id": "BV1nm4y1Z7qs:F450:tray_unpeeled_potato",
+          "state": "container",
+          "matched": false
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1nm4y1Z7qs",
+      "frame": 450,
+      "arm": "food_type_control",
+      "prompt": "main_object",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1nm4y1Z7qs:F450:raised_potato",
+          "state": "held",
+          "matched": true
+        },
+        {
+          "id": "BV1nm4y1Z7qs:F450:tray_peeled_potato",
+          "state": "container",
+          "matched": true
+        },
+        {
+          "id": "BV1nm4y1Z7qs:F450:tray_unpeeled_potato",
+          "state": "container",
+          "matched": false
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1ux411g7tW",
+      "frame": 2607,
+      "arm": "foodseg_confidence",
+      "prompt": "prior",
+      "retained": 0,
+      "targets": [],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F2607:knife",
+          "kind": "tool",
+          "hit": false
+        },
+        {
+          "id": "BV1ux411g7tW:F2607:wooden_board",
+          "kind": "bare_board",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1ux411g7tW",
+      "frame": 2607,
+      "arm": "foodseg_confidence",
+      "prompt": "main_object",
+      "retained": 0,
+      "targets": [],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F2607:knife",
+          "kind": "tool",
+          "hit": false
+        },
+        {
+          "id": "BV1ux411g7tW:F2607:wooden_board",
+          "kind": "bare_board",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1ux411g7tW",
+      "frame": 2607,
+      "arm": "vegetable_confidence",
+      "prompt": "prior",
+      "retained": 0,
+      "targets": [],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F2607:knife",
+          "kind": "tool",
+          "hit": false
+        },
+        {
+          "id": "BV1ux411g7tW:F2607:wooden_board",
+          "kind": "bare_board",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1ux411g7tW",
+      "frame": 2607,
+      "arm": "vegetable_confidence",
+      "prompt": "main_object",
+      "retained": 0,
+      "targets": [],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F2607:knife",
+          "kind": "tool",
+          "hit": false
+        },
+        {
+          "id": "BV1ux411g7tW:F2607:wooden_board",
+          "kind": "bare_board",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1ux411g7tW",
+      "frame": 2607,
+      "arm": "interleave",
+      "prompt": "prior",
+      "retained": 0,
+      "targets": [],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F2607:knife",
+          "kind": "tool",
+          "hit": false
+        },
+        {
+          "id": "BV1ux411g7tW:F2607:wooden_board",
+          "kind": "bare_board",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1ux411g7tW",
+      "frame": 2607,
+      "arm": "interleave",
+      "prompt": "main_object",
+      "retained": 0,
+      "targets": [],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F2607:knife",
+          "kind": "tool",
+          "hit": false
+        },
+        {
+          "id": "BV1ux411g7tW:F2607:wooden_board",
+          "kind": "bare_board",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1ux411g7tW",
+      "frame": 2607,
+      "arm": "agreement",
+      "prompt": "prior",
+      "retained": 0,
+      "targets": [],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F2607:knife",
+          "kind": "tool",
+          "hit": false
+        },
+        {
+          "id": "BV1ux411g7tW:F2607:wooden_board",
+          "kind": "bare_board",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1ux411g7tW",
+      "frame": 2607,
+      "arm": "agreement",
+      "prompt": "main_object",
+      "retained": 0,
+      "targets": [],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F2607:knife",
+          "kind": "tool",
+          "hit": false
+        },
+        {
+          "id": "BV1ux411g7tW:F2607:wooden_board",
+          "kind": "bare_board",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1ux411g7tW",
+      "frame": 2607,
+      "arm": "agreement_context",
+      "prompt": "prior",
+      "retained": 0,
+      "targets": [],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F2607:knife",
+          "kind": "tool",
+          "hit": false
+        },
+        {
+          "id": "BV1ux411g7tW:F2607:wooden_board",
+          "kind": "bare_board",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1ux411g7tW",
+      "frame": 2607,
+      "arm": "agreement_context",
+      "prompt": "main_object",
+      "retained": 0,
+      "targets": [],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F2607:knife",
+          "kind": "tool",
+          "hit": false
+        },
+        {
+          "id": "BV1ux411g7tW:F2607:wooden_board",
+          "kind": "bare_board",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1ux411g7tW",
+      "frame": 2607,
+      "arm": "food_type_control",
+      "prompt": "prior",
+      "retained": 0,
+      "targets": [],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F2607:knife",
+          "kind": "tool",
+          "hit": false
+        },
+        {
+          "id": "BV1ux411g7tW:F2607:wooden_board",
+          "kind": "bare_board",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1ux411g7tW",
+      "frame": 2607,
+      "arm": "food_type_control",
+      "prompt": "main_object",
+      "retained": 0,
+      "targets": [],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F2607:knife",
+          "kind": "tool",
+          "hit": false
+        },
+        {
+          "id": "BV1ux411g7tW:F2607:wooden_board",
+          "kind": "bare_board",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1ux411g7tW",
+      "frame": 8913,
+      "arm": "foodseg_confidence",
+      "prompt": "prior",
+      "retained": 0,
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F8913:garlic_in_dish",
+          "state": "container",
+          "matched": false
+        },
+        {
+          "id": "BV1ux411g7tW:F8913:garlic_on_board",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F8913:knife_edge",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1ux411g7tW",
+      "frame": 8913,
+      "arm": "foodseg_confidence",
+      "prompt": "main_object",
+      "retained": 0,
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F8913:garlic_in_dish",
+          "state": "container",
+          "matched": false
+        },
+        {
+          "id": "BV1ux411g7tW:F8913:garlic_on_board",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F8913:knife_edge",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1ux411g7tW",
+      "frame": 8913,
+      "arm": "vegetable_confidence",
+      "prompt": "prior",
+      "retained": 1,
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F8913:garlic_in_dish",
+          "state": "container",
+          "matched": false
+        },
+        {
+          "id": "BV1ux411g7tW:F8913:garlic_on_board",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F8913:knife_edge",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1ux411g7tW",
+      "frame": 8913,
+      "arm": "vegetable_confidence",
+      "prompt": "main_object",
+      "retained": 1,
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F8913:garlic_in_dish",
+          "state": "container",
+          "matched": false
+        },
+        {
+          "id": "BV1ux411g7tW:F8913:garlic_on_board",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F8913:knife_edge",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1ux411g7tW",
+      "frame": 8913,
+      "arm": "interleave",
+      "prompt": "prior",
+      "retained": 1,
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F8913:garlic_in_dish",
+          "state": "container",
+          "matched": false
+        },
+        {
+          "id": "BV1ux411g7tW:F8913:garlic_on_board",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F8913:knife_edge",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1ux411g7tW",
+      "frame": 8913,
+      "arm": "interleave",
+      "prompt": "main_object",
+      "retained": 1,
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F8913:garlic_in_dish",
+          "state": "container",
+          "matched": false
+        },
+        {
+          "id": "BV1ux411g7tW:F8913:garlic_on_board",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F8913:knife_edge",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1ux411g7tW",
+      "frame": 8913,
+      "arm": "agreement",
+      "prompt": "prior",
+      "retained": 1,
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F8913:garlic_in_dish",
+          "state": "container",
+          "matched": false
+        },
+        {
+          "id": "BV1ux411g7tW:F8913:garlic_on_board",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F8913:knife_edge",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1ux411g7tW",
+      "frame": 8913,
+      "arm": "agreement",
+      "prompt": "main_object",
+      "retained": 1,
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F8913:garlic_in_dish",
+          "state": "container",
+          "matched": false
+        },
+        {
+          "id": "BV1ux411g7tW:F8913:garlic_on_board",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F8913:knife_edge",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1ux411g7tW",
+      "frame": 8913,
+      "arm": "agreement_context",
+      "prompt": "prior",
+      "retained": 1,
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F8913:garlic_in_dish",
+          "state": "container",
+          "matched": false
+        },
+        {
+          "id": "BV1ux411g7tW:F8913:garlic_on_board",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F8913:knife_edge",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1ux411g7tW",
+      "frame": 8913,
+      "arm": "agreement_context",
+      "prompt": "main_object",
+      "retained": 1,
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F8913:garlic_in_dish",
+          "state": "container",
+          "matched": false
+        },
+        {
+          "id": "BV1ux411g7tW:F8913:garlic_on_board",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F8913:knife_edge",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1ux411g7tW",
+      "frame": 8913,
+      "arm": "food_type_control",
+      "prompt": "prior",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F8913:garlic_in_dish",
+          "state": "container",
+          "matched": false
+        },
+        {
+          "id": "BV1ux411g7tW:F8913:garlic_on_board",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F8913:knife_edge",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1ux411g7tW",
+      "frame": 8913,
+      "arm": "food_type_control",
+      "prompt": "main_object",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F8913:garlic_in_dish",
+          "state": "container",
+          "matched": false
+        },
+        {
+          "id": "BV1ux411g7tW:F8913:garlic_on_board",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F8913:knife_edge",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1ux411g7tW",
+      "frame": 10800,
+      "arm": "foodseg_confidence",
+      "prompt": "prior",
+      "retained": 1,
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F10800:green_pepper",
+          "state": "board",
+          "matched": true
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1ux411g7tW",
+      "frame": 10800,
+      "arm": "foodseg_confidence",
+      "prompt": "main_object",
+      "retained": 1,
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F10800:green_pepper",
+          "state": "board",
+          "matched": true
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1ux411g7tW",
+      "frame": 10800,
+      "arm": "vegetable_confidence",
+      "prompt": "prior",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F10800:green_pepper",
+          "state": "board",
+          "matched": true
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1ux411g7tW",
+      "frame": 10800,
+      "arm": "vegetable_confidence",
+      "prompt": "main_object",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F10800:green_pepper",
+          "state": "board",
+          "matched": true
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1ux411g7tW",
+      "frame": 10800,
+      "arm": "interleave",
+      "prompt": "prior",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F10800:green_pepper",
+          "state": "board",
+          "matched": true
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1ux411g7tW",
+      "frame": 10800,
+      "arm": "interleave",
+      "prompt": "main_object",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F10800:green_pepper",
+          "state": "board",
+          "matched": true
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1ux411g7tW",
+      "frame": 10800,
+      "arm": "agreement",
+      "prompt": "prior",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F10800:green_pepper",
+          "state": "board",
+          "matched": true
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1ux411g7tW",
+      "frame": 10800,
+      "arm": "agreement",
+      "prompt": "main_object",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F10800:green_pepper",
+          "state": "board",
+          "matched": true
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1ux411g7tW",
+      "frame": 10800,
+      "arm": "agreement_context",
+      "prompt": "prior",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F10800:green_pepper",
+          "state": "board",
+          "matched": true
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1ux411g7tW",
+      "frame": 10800,
+      "arm": "agreement_context",
+      "prompt": "main_object",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F10800:green_pepper",
+          "state": "board",
+          "matched": true
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1ux411g7tW",
+      "frame": 10800,
+      "arm": "food_type_control",
+      "prompt": "prior",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F10800:green_pepper",
+          "state": "board",
+          "matched": true
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1ux411g7tW",
+      "frame": 10800,
+      "arm": "food_type_control",
+      "prompt": "main_object",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F10800:green_pepper",
+          "state": "board",
+          "matched": true
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1ux411g7tW",
+      "frame": 11483,
+      "arm": "foodseg_confidence",
+      "prompt": "prior",
+      "retained": 0,
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F11483:raised_ginger_piece",
+          "state": "held",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F11483:small_spoon",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1ux411g7tW",
+      "frame": 11483,
+      "arm": "foodseg_confidence",
+      "prompt": "main_object",
+      "retained": 0,
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F11483:raised_ginger_piece",
+          "state": "held",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F11483:small_spoon",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1ux411g7tW",
+      "frame": 11483,
+      "arm": "vegetable_confidence",
+      "prompt": "prior",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F11483:raised_ginger_piece",
+          "state": "held",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F11483:small_spoon",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1ux411g7tW",
+      "frame": 11483,
+      "arm": "vegetable_confidence",
+      "prompt": "main_object",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F11483:raised_ginger_piece",
+          "state": "held",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F11483:small_spoon",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1ux411g7tW",
+      "frame": 11483,
+      "arm": "interleave",
+      "prompt": "prior",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F11483:raised_ginger_piece",
+          "state": "held",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F11483:small_spoon",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1ux411g7tW",
+      "frame": 11483,
+      "arm": "interleave",
+      "prompt": "main_object",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F11483:raised_ginger_piece",
+          "state": "held",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F11483:small_spoon",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1ux411g7tW",
+      "frame": 11483,
+      "arm": "agreement",
+      "prompt": "prior",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F11483:raised_ginger_piece",
+          "state": "held",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F11483:small_spoon",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1ux411g7tW",
+      "frame": 11483,
+      "arm": "agreement",
+      "prompt": "main_object",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F11483:raised_ginger_piece",
+          "state": "held",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F11483:small_spoon",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1ux411g7tW",
+      "frame": 11483,
+      "arm": "agreement_context",
+      "prompt": "prior",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F11483:raised_ginger_piece",
+          "state": "held",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F11483:small_spoon",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1ux411g7tW",
+      "frame": 11483,
+      "arm": "agreement_context",
+      "prompt": "main_object",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F11483:raised_ginger_piece",
+          "state": "held",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F11483:small_spoon",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1ux411g7tW",
+      "frame": 11483,
+      "arm": "food_type_control",
+      "prompt": "prior",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F11483:raised_ginger_piece",
+          "state": "held",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F11483:small_spoon",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed",
+      "video": "BV1ux411g7tW",
+      "frame": 11483,
+      "arm": "food_type_control",
+      "prompt": "main_object",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F11483:raised_ginger_piece",
+          "state": "held",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F11483:small_spoon",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Mg411U7SV",
+      "frame": 2000,
+      "arm": "foodseg_confidence",
+      "prompt": "prior",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1Mg411U7SV:F2000:raised_pork_strip",
+          "state": "held",
+          "matched": true
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Mg411U7SV",
+      "frame": 2000,
+      "arm": "foodseg_confidence",
+      "prompt": "main_object",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1Mg411U7SV:F2000:raised_pork_strip",
+          "state": "held",
+          "matched": true
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Mg411U7SV",
+      "frame": 2000,
+      "arm": "vegetable_confidence",
+      "prompt": "prior",
+      "retained": 0,
+      "targets": [
+        {
+          "id": "BV1Mg411U7SV:F2000:raised_pork_strip",
+          "state": "held",
+          "matched": false
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Mg411U7SV",
+      "frame": 2000,
+      "arm": "vegetable_confidence",
+      "prompt": "main_object",
+      "retained": 0,
+      "targets": [
+        {
+          "id": "BV1Mg411U7SV:F2000:raised_pork_strip",
+          "state": "held",
+          "matched": false
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Mg411U7SV",
+      "frame": 2000,
+      "arm": "interleave",
+      "prompt": "prior",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1Mg411U7SV:F2000:raised_pork_strip",
+          "state": "held",
+          "matched": true
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Mg411U7SV",
+      "frame": 2000,
+      "arm": "interleave",
+      "prompt": "main_object",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1Mg411U7SV:F2000:raised_pork_strip",
+          "state": "held",
+          "matched": true
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Mg411U7SV",
+      "frame": 2000,
+      "arm": "agreement",
+      "prompt": "prior",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1Mg411U7SV:F2000:raised_pork_strip",
+          "state": "held",
+          "matched": true
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Mg411U7SV",
+      "frame": 2000,
+      "arm": "agreement",
+      "prompt": "main_object",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1Mg411U7SV:F2000:raised_pork_strip",
+          "state": "held",
+          "matched": true
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Mg411U7SV",
+      "frame": 2000,
+      "arm": "agreement_context",
+      "prompt": "prior",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1Mg411U7SV:F2000:raised_pork_strip",
+          "state": "held",
+          "matched": true
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Mg411U7SV",
+      "frame": 2000,
+      "arm": "agreement_context",
+      "prompt": "main_object",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1Mg411U7SV:F2000:raised_pork_strip",
+          "state": "held",
+          "matched": true
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Mg411U7SV",
+      "frame": 2000,
+      "arm": "food_type_control",
+      "prompt": "prior",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1Mg411U7SV:F2000:raised_pork_strip",
+          "state": "held",
+          "matched": true
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Mg411U7SV",
+      "frame": 2000,
+      "arm": "food_type_control",
+      "prompt": "main_object",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1Mg411U7SV:F2000:raised_pork_strip",
+          "state": "held",
+          "matched": true
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Mg411U7SV",
+      "frame": 2160,
+      "arm": "foodseg_confidence",
+      "prompt": "prior",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1Mg411U7SV:F2160:pork_cube_heap",
+          "state": "container",
+          "matched": true
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Mg411U7SV",
+      "frame": 2160,
+      "arm": "foodseg_confidence",
+      "prompt": "main_object",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1Mg411U7SV:F2160:pork_cube_heap",
+          "state": "container",
+          "matched": true
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Mg411U7SV",
+      "frame": 2160,
+      "arm": "vegetable_confidence",
+      "prompt": "prior",
+      "retained": 0,
+      "targets": [
+        {
+          "id": "BV1Mg411U7SV:F2160:pork_cube_heap",
+          "state": "container",
+          "matched": false
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Mg411U7SV",
+      "frame": 2160,
+      "arm": "vegetable_confidence",
+      "prompt": "main_object",
+      "retained": 0,
+      "targets": [
+        {
+          "id": "BV1Mg411U7SV:F2160:pork_cube_heap",
+          "state": "container",
+          "matched": false
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Mg411U7SV",
+      "frame": 2160,
+      "arm": "interleave",
+      "prompt": "prior",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1Mg411U7SV:F2160:pork_cube_heap",
+          "state": "container",
+          "matched": true
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Mg411U7SV",
+      "frame": 2160,
+      "arm": "interleave",
+      "prompt": "main_object",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1Mg411U7SV:F2160:pork_cube_heap",
+          "state": "container",
+          "matched": true
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Mg411U7SV",
+      "frame": 2160,
+      "arm": "agreement",
+      "prompt": "prior",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1Mg411U7SV:F2160:pork_cube_heap",
+          "state": "container",
+          "matched": true
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Mg411U7SV",
+      "frame": 2160,
+      "arm": "agreement",
+      "prompt": "main_object",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1Mg411U7SV:F2160:pork_cube_heap",
+          "state": "container",
+          "matched": true
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Mg411U7SV",
+      "frame": 2160,
+      "arm": "agreement_context",
+      "prompt": "prior",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1Mg411U7SV:F2160:pork_cube_heap",
+          "state": "container",
+          "matched": true
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Mg411U7SV",
+      "frame": 2160,
+      "arm": "agreement_context",
+      "prompt": "main_object",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1Mg411U7SV:F2160:pork_cube_heap",
+          "state": "container",
+          "matched": true
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Mg411U7SV",
+      "frame": 2160,
+      "arm": "food_type_control",
+      "prompt": "prior",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1Mg411U7SV:F2160:pork_cube_heap",
+          "state": "container",
+          "matched": false
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Mg411U7SV",
+      "frame": 2160,
+      "arm": "food_type_control",
+      "prompt": "main_object",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1Mg411U7SV:F2160:pork_cube_heap",
+          "state": "container",
+          "matched": false
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Vc411b7ov",
+      "frame": 10189,
+      "arm": "foodseg_confidence",
+      "prompt": "prior",
+      "retained": 0,
+      "targets": [
+        {
+          "id": "BV1Vc411b7ov:F10189:yolk_right",
+          "state": "container",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1Vc411b7ov:F10189:empty_white_bowl",
+          "kind": "empty_container",
+          "hit": false
+        },
+        {
+          "id": "BV1Vc411b7ov:F10189:steel_knife",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Vc411b7ov",
+      "frame": 10189,
+      "arm": "foodseg_confidence",
+      "prompt": "main_object",
+      "retained": 0,
+      "targets": [
+        {
+          "id": "BV1Vc411b7ov:F10189:yolk_right",
+          "state": "container",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1Vc411b7ov:F10189:empty_white_bowl",
+          "kind": "empty_container",
+          "hit": false
+        },
+        {
+          "id": "BV1Vc411b7ov:F10189:steel_knife",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Vc411b7ov",
+      "frame": 10189,
+      "arm": "vegetable_confidence",
+      "prompt": "prior",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1Vc411b7ov:F10189:yolk_right",
+          "state": "container",
+          "matched": true
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1Vc411b7ov:F10189:empty_white_bowl",
+          "kind": "empty_container",
+          "hit": false
+        },
+        {
+          "id": "BV1Vc411b7ov:F10189:steel_knife",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Vc411b7ov",
+      "frame": 10189,
+      "arm": "vegetable_confidence",
+      "prompt": "main_object",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1Vc411b7ov:F10189:yolk_right",
+          "state": "container",
+          "matched": true
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1Vc411b7ov:F10189:empty_white_bowl",
+          "kind": "empty_container",
+          "hit": false
+        },
+        {
+          "id": "BV1Vc411b7ov:F10189:steel_knife",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Vc411b7ov",
+      "frame": 10189,
+      "arm": "interleave",
+      "prompt": "prior",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1Vc411b7ov:F10189:yolk_right",
+          "state": "container",
+          "matched": true
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1Vc411b7ov:F10189:empty_white_bowl",
+          "kind": "empty_container",
+          "hit": false
+        },
+        {
+          "id": "BV1Vc411b7ov:F10189:steel_knife",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Vc411b7ov",
+      "frame": 10189,
+      "arm": "interleave",
+      "prompt": "main_object",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1Vc411b7ov:F10189:yolk_right",
+          "state": "container",
+          "matched": true
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1Vc411b7ov:F10189:empty_white_bowl",
+          "kind": "empty_container",
+          "hit": false
+        },
+        {
+          "id": "BV1Vc411b7ov:F10189:steel_knife",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Vc411b7ov",
+      "frame": 10189,
+      "arm": "agreement",
+      "prompt": "prior",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1Vc411b7ov:F10189:yolk_right",
+          "state": "container",
+          "matched": true
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1Vc411b7ov:F10189:empty_white_bowl",
+          "kind": "empty_container",
+          "hit": false
+        },
+        {
+          "id": "BV1Vc411b7ov:F10189:steel_knife",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Vc411b7ov",
+      "frame": 10189,
+      "arm": "agreement",
+      "prompt": "main_object",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1Vc411b7ov:F10189:yolk_right",
+          "state": "container",
+          "matched": true
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1Vc411b7ov:F10189:empty_white_bowl",
+          "kind": "empty_container",
+          "hit": false
+        },
+        {
+          "id": "BV1Vc411b7ov:F10189:steel_knife",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Vc411b7ov",
+      "frame": 10189,
+      "arm": "agreement_context",
+      "prompt": "prior",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1Vc411b7ov:F10189:yolk_right",
+          "state": "container",
+          "matched": true
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1Vc411b7ov:F10189:empty_white_bowl",
+          "kind": "empty_container",
+          "hit": false
+        },
+        {
+          "id": "BV1Vc411b7ov:F10189:steel_knife",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Vc411b7ov",
+      "frame": 10189,
+      "arm": "agreement_context",
+      "prompt": "main_object",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1Vc411b7ov:F10189:yolk_right",
+          "state": "container",
+          "matched": true
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1Vc411b7ov:F10189:empty_white_bowl",
+          "kind": "empty_container",
+          "hit": false
+        },
+        {
+          "id": "BV1Vc411b7ov:F10189:steel_knife",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Vc411b7ov",
+      "frame": 10189,
+      "arm": "food_type_control",
+      "prompt": "prior",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1Vc411b7ov:F10189:yolk_right",
+          "state": "container",
+          "matched": true
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1Vc411b7ov:F10189:empty_white_bowl",
+          "kind": "empty_container",
+          "hit": false
+        },
+        {
+          "id": "BV1Vc411b7ov:F10189:steel_knife",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Vc411b7ov",
+      "frame": 10189,
+      "arm": "food_type_control",
+      "prompt": "main_object",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1Vc411b7ov:F10189:yolk_right",
+          "state": "container",
+          "matched": true
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1Vc411b7ov:F10189:empty_white_bowl",
+          "kind": "empty_container",
+          "hit": false
+        },
+        {
+          "id": "BV1Vc411b7ov:F10189:steel_knife",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Vc411b7ov",
+      "frame": 13860,
+      "arm": "foodseg_confidence",
+      "prompt": "prior",
+      "retained": 0,
+      "targets": [
+        {
+          "id": "BV1Vc411b7ov:F13860:lifted_poultry",
+          "state": "held",
+          "matched": false
+        },
+        {
+          "id": "BV1Vc411b7ov:F13860:spice_in_shallow_bowl",
+          "state": "container",
+          "matched": false
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Vc411b7ov",
+      "frame": 13860,
+      "arm": "foodseg_confidence",
+      "prompt": "main_object",
+      "retained": 0,
+      "targets": [
+        {
+          "id": "BV1Vc411b7ov:F13860:lifted_poultry",
+          "state": "held",
+          "matched": false
+        },
+        {
+          "id": "BV1Vc411b7ov:F13860:spice_in_shallow_bowl",
+          "state": "container",
+          "matched": false
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Vc411b7ov",
+      "frame": 13860,
+      "arm": "vegetable_confidence",
+      "prompt": "prior",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1Vc411b7ov:F13860:lifted_poultry",
+          "state": "held",
+          "matched": false
+        },
+        {
+          "id": "BV1Vc411b7ov:F13860:spice_in_shallow_bowl",
+          "state": "container",
+          "matched": false
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Vc411b7ov",
+      "frame": 13860,
+      "arm": "vegetable_confidence",
+      "prompt": "main_object",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1Vc411b7ov:F13860:lifted_poultry",
+          "state": "held",
+          "matched": false
+        },
+        {
+          "id": "BV1Vc411b7ov:F13860:spice_in_shallow_bowl",
+          "state": "container",
+          "matched": false
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Vc411b7ov",
+      "frame": 13860,
+      "arm": "interleave",
+      "prompt": "prior",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1Vc411b7ov:F13860:lifted_poultry",
+          "state": "held",
+          "matched": false
+        },
+        {
+          "id": "BV1Vc411b7ov:F13860:spice_in_shallow_bowl",
+          "state": "container",
+          "matched": false
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Vc411b7ov",
+      "frame": 13860,
+      "arm": "interleave",
+      "prompt": "main_object",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1Vc411b7ov:F13860:lifted_poultry",
+          "state": "held",
+          "matched": false
+        },
+        {
+          "id": "BV1Vc411b7ov:F13860:spice_in_shallow_bowl",
+          "state": "container",
+          "matched": false
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Vc411b7ov",
+      "frame": 13860,
+      "arm": "agreement",
+      "prompt": "prior",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1Vc411b7ov:F13860:lifted_poultry",
+          "state": "held",
+          "matched": false
+        },
+        {
+          "id": "BV1Vc411b7ov:F13860:spice_in_shallow_bowl",
+          "state": "container",
+          "matched": false
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Vc411b7ov",
+      "frame": 13860,
+      "arm": "agreement",
+      "prompt": "main_object",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1Vc411b7ov:F13860:lifted_poultry",
+          "state": "held",
+          "matched": false
+        },
+        {
+          "id": "BV1Vc411b7ov:F13860:spice_in_shallow_bowl",
+          "state": "container",
+          "matched": false
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Vc411b7ov",
+      "frame": 13860,
+      "arm": "agreement_context",
+      "prompt": "prior",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1Vc411b7ov:F13860:lifted_poultry",
+          "state": "held",
+          "matched": false
+        },
+        {
+          "id": "BV1Vc411b7ov:F13860:spice_in_shallow_bowl",
+          "state": "container",
+          "matched": false
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Vc411b7ov",
+      "frame": 13860,
+      "arm": "agreement_context",
+      "prompt": "main_object",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1Vc411b7ov:F13860:lifted_poultry",
+          "state": "held",
+          "matched": false
+        },
+        {
+          "id": "BV1Vc411b7ov:F13860:spice_in_shallow_bowl",
+          "state": "container",
+          "matched": false
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Vc411b7ov",
+      "frame": 13860,
+      "arm": "food_type_control",
+      "prompt": "prior",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1Vc411b7ov:F13860:lifted_poultry",
+          "state": "held",
+          "matched": true
+        },
+        {
+          "id": "BV1Vc411b7ov:F13860:spice_in_shallow_bowl",
+          "state": "container",
+          "matched": false
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Vc411b7ov",
+      "frame": 13860,
+      "arm": "food_type_control",
+      "prompt": "main_object",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1Vc411b7ov:F13860:lifted_poultry",
+          "state": "held",
+          "matched": true
+        },
+        {
+          "id": "BV1Vc411b7ov:F13860:spice_in_shallow_bowl",
+          "state": "container",
+          "matched": false
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Vc411b7ov",
+      "frame": 13928,
+      "arm": "foodseg_confidence",
+      "prompt": "prior",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1Vc411b7ov:F13928:poultry_row",
+          "state": "board",
+          "matched": true
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Vc411b7ov",
+      "frame": 13928,
+      "arm": "foodseg_confidence",
+      "prompt": "main_object",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1Vc411b7ov:F13928:poultry_row",
+          "state": "board",
+          "matched": true
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Vc411b7ov",
+      "frame": 13928,
+      "arm": "vegetable_confidence",
+      "prompt": "prior",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1Vc411b7ov:F13928:poultry_row",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Vc411b7ov",
+      "frame": 13928,
+      "arm": "vegetable_confidence",
+      "prompt": "main_object",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1Vc411b7ov:F13928:poultry_row",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Vc411b7ov",
+      "frame": 13928,
+      "arm": "interleave",
+      "prompt": "prior",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1Vc411b7ov:F13928:poultry_row",
+          "state": "board",
+          "matched": true
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Vc411b7ov",
+      "frame": 13928,
+      "arm": "interleave",
+      "prompt": "main_object",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1Vc411b7ov:F13928:poultry_row",
+          "state": "board",
+          "matched": true
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Vc411b7ov",
+      "frame": 13928,
+      "arm": "agreement",
+      "prompt": "prior",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1Vc411b7ov:F13928:poultry_row",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Vc411b7ov",
+      "frame": 13928,
+      "arm": "agreement",
+      "prompt": "main_object",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1Vc411b7ov:F13928:poultry_row",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Vc411b7ov",
+      "frame": 13928,
+      "arm": "agreement_context",
+      "prompt": "prior",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1Vc411b7ov:F13928:poultry_row",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Vc411b7ov",
+      "frame": 13928,
+      "arm": "agreement_context",
+      "prompt": "main_object",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1Vc411b7ov:F13928:poultry_row",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Vc411b7ov",
+      "frame": 13928,
+      "arm": "food_type_control",
+      "prompt": "prior",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1Vc411b7ov:F13928:poultry_row",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Vc411b7ov",
+      "frame": 13928,
+      "arm": "food_type_control",
+      "prompt": "main_object",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1Vc411b7ov:F13928:poultry_row",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Vc411b7ov",
+      "frame": 27732,
+      "arm": "foodseg_confidence",
+      "prompt": "prior",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1Vc411b7ov:F27732:yellow_spoonful",
+          "state": "held",
+          "matched": true
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Vc411b7ov",
+      "frame": 27732,
+      "arm": "foodseg_confidence",
+      "prompt": "main_object",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1Vc411b7ov:F27732:yellow_spoonful",
+          "state": "held",
+          "matched": true
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Vc411b7ov",
+      "frame": 27732,
+      "arm": "vegetable_confidence",
+      "prompt": "prior",
+      "retained": 1,
+      "targets": [
+        {
+          "id": "BV1Vc411b7ov:F27732:yellow_spoonful",
+          "state": "held",
+          "matched": true
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Vc411b7ov",
+      "frame": 27732,
+      "arm": "vegetable_confidence",
+      "prompt": "main_object",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1Vc411b7ov:F27732:yellow_spoonful",
+          "state": "held",
+          "matched": true
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Vc411b7ov",
+      "frame": 27732,
+      "arm": "interleave",
+      "prompt": "prior",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1Vc411b7ov:F27732:yellow_spoonful",
+          "state": "held",
+          "matched": true
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Vc411b7ov",
+      "frame": 27732,
+      "arm": "interleave",
+      "prompt": "main_object",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1Vc411b7ov:F27732:yellow_spoonful",
+          "state": "held",
+          "matched": true
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Vc411b7ov",
+      "frame": 27732,
+      "arm": "agreement",
+      "prompt": "prior",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1Vc411b7ov:F27732:yellow_spoonful",
+          "state": "held",
+          "matched": true
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Vc411b7ov",
+      "frame": 27732,
+      "arm": "agreement",
+      "prompt": "main_object",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1Vc411b7ov:F27732:yellow_spoonful",
+          "state": "held",
+          "matched": true
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Vc411b7ov",
+      "frame": 27732,
+      "arm": "agreement_context",
+      "prompt": "prior",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1Vc411b7ov:F27732:yellow_spoonful",
+          "state": "held",
+          "matched": true
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Vc411b7ov",
+      "frame": 27732,
+      "arm": "agreement_context",
+      "prompt": "main_object",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1Vc411b7ov:F27732:yellow_spoonful",
+          "state": "held",
+          "matched": true
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Vc411b7ov",
+      "frame": 27732,
+      "arm": "food_type_control",
+      "prompt": "prior",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1Vc411b7ov:F27732:yellow_spoonful",
+          "state": "held",
+          "matched": false
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Vc411b7ov",
+      "frame": 27732,
+      "arm": "food_type_control",
+      "prompt": "main_object",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1Vc411b7ov:F27732:yellow_spoonful",
+          "state": "held",
+          "matched": false
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Zq4y1j7mm",
+      "frame": 755,
+      "arm": "foodseg_confidence",
+      "prompt": "prior",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1Zq4y1j7mm:F755:sliced_onion_pile",
+          "state": "board",
+          "matched": true
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1Zq4y1j7mm:F755:knife_blade",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Zq4y1j7mm",
+      "frame": 755,
+      "arm": "foodseg_confidence",
+      "prompt": "main_object",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1Zq4y1j7mm:F755:sliced_onion_pile",
+          "state": "board",
+          "matched": true
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1Zq4y1j7mm:F755:knife_blade",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Zq4y1j7mm",
+      "frame": 755,
+      "arm": "vegetable_confidence",
+      "prompt": "prior",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1Zq4y1j7mm:F755:sliced_onion_pile",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1Zq4y1j7mm:F755:knife_blade",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Zq4y1j7mm",
+      "frame": 755,
+      "arm": "vegetable_confidence",
+      "prompt": "main_object",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1Zq4y1j7mm:F755:sliced_onion_pile",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1Zq4y1j7mm:F755:knife_blade",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Zq4y1j7mm",
+      "frame": 755,
+      "arm": "interleave",
+      "prompt": "prior",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1Zq4y1j7mm:F755:sliced_onion_pile",
+          "state": "board",
+          "matched": true
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1Zq4y1j7mm:F755:knife_blade",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Zq4y1j7mm",
+      "frame": 755,
+      "arm": "interleave",
+      "prompt": "main_object",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1Zq4y1j7mm:F755:sliced_onion_pile",
+          "state": "board",
+          "matched": true
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1Zq4y1j7mm:F755:knife_blade",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Zq4y1j7mm",
+      "frame": 755,
+      "arm": "agreement",
+      "prompt": "prior",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1Zq4y1j7mm:F755:sliced_onion_pile",
+          "state": "board",
+          "matched": true
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1Zq4y1j7mm:F755:knife_blade",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Zq4y1j7mm",
+      "frame": 755,
+      "arm": "agreement",
+      "prompt": "main_object",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1Zq4y1j7mm:F755:sliced_onion_pile",
+          "state": "board",
+          "matched": true
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1Zq4y1j7mm:F755:knife_blade",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Zq4y1j7mm",
+      "frame": 755,
+      "arm": "agreement_context",
+      "prompt": "prior",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1Zq4y1j7mm:F755:sliced_onion_pile",
+          "state": "board",
+          "matched": true
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1Zq4y1j7mm:F755:knife_blade",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Zq4y1j7mm",
+      "frame": 755,
+      "arm": "agreement_context",
+      "prompt": "main_object",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1Zq4y1j7mm:F755:sliced_onion_pile",
+          "state": "board",
+          "matched": true
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1Zq4y1j7mm:F755:knife_blade",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Zq4y1j7mm",
+      "frame": 755,
+      "arm": "food_type_control",
+      "prompt": "prior",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1Zq4y1j7mm:F755:sliced_onion_pile",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1Zq4y1j7mm:F755:knife_blade",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Zq4y1j7mm",
+      "frame": 755,
+      "arm": "food_type_control",
+      "prompt": "main_object",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1Zq4y1j7mm:F755:sliced_onion_pile",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1Zq4y1j7mm:F755:knife_blade",
+          "kind": "tool",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Zq4y1j7mm",
+      "frame": 777,
+      "arm": "foodseg_confidence",
+      "prompt": "prior",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1Zq4y1j7mm:F777:burger_in_tray",
+          "state": "container",
+          "matched": true
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Zq4y1j7mm",
+      "frame": 777,
+      "arm": "foodseg_confidence",
+      "prompt": "main_object",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1Zq4y1j7mm:F777:burger_in_tray",
+          "state": "container",
+          "matched": true
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Zq4y1j7mm",
+      "frame": 777,
+      "arm": "vegetable_confidence",
+      "prompt": "prior",
+      "retained": 0,
+      "targets": [
+        {
+          "id": "BV1Zq4y1j7mm:F777:burger_in_tray",
+          "state": "container",
+          "matched": false
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Zq4y1j7mm",
+      "frame": 777,
+      "arm": "vegetable_confidence",
+      "prompt": "main_object",
+      "retained": 0,
+      "targets": [
+        {
+          "id": "BV1Zq4y1j7mm:F777:burger_in_tray",
+          "state": "container",
+          "matched": false
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Zq4y1j7mm",
+      "frame": 777,
+      "arm": "interleave",
+      "prompt": "prior",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1Zq4y1j7mm:F777:burger_in_tray",
+          "state": "container",
+          "matched": true
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Zq4y1j7mm",
+      "frame": 777,
+      "arm": "interleave",
+      "prompt": "main_object",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1Zq4y1j7mm:F777:burger_in_tray",
+          "state": "container",
+          "matched": true
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Zq4y1j7mm",
+      "frame": 777,
+      "arm": "agreement",
+      "prompt": "prior",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1Zq4y1j7mm:F777:burger_in_tray",
+          "state": "container",
+          "matched": true
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Zq4y1j7mm",
+      "frame": 777,
+      "arm": "agreement",
+      "prompt": "main_object",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1Zq4y1j7mm:F777:burger_in_tray",
+          "state": "container",
+          "matched": true
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Zq4y1j7mm",
+      "frame": 777,
+      "arm": "agreement_context",
+      "prompt": "prior",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1Zq4y1j7mm:F777:burger_in_tray",
+          "state": "container",
+          "matched": true
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Zq4y1j7mm",
+      "frame": 777,
+      "arm": "agreement_context",
+      "prompt": "main_object",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1Zq4y1j7mm:F777:burger_in_tray",
+          "state": "container",
+          "matched": true
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Zq4y1j7mm",
+      "frame": 777,
+      "arm": "food_type_control",
+      "prompt": "prior",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1Zq4y1j7mm:F777:burger_in_tray",
+          "state": "container",
+          "matched": true
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "moving",
+      "video": "BV1Zq4y1j7mm",
+      "frame": 777,
+      "arm": "food_type_control",
+      "prompt": "main_object",
+      "retained": 3,
+      "targets": [
+        {
+          "id": "BV1Zq4y1j7mm:F777:burger_in_tray",
+          "state": "container",
+          "matched": true
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "batch": "fixed_extra",
+      "video": "BV1ux411g7tW",
+      "frame": 8866,
+      "arm": "foodseg_confidence",
+      "prompt": "prior",
+      "retained": 0,
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F8866:garlic_carried_by_knife",
+          "state": "held",
+          "matched": false
+        },
+        {
+          "id": "BV1ux411g7tW:F8866:garlic_on_board",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F8866:empty_white_dish",
+          "kind": "empty_container",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed_extra",
+      "video": "BV1ux411g7tW",
+      "frame": 8866,
+      "arm": "foodseg_confidence",
+      "prompt": "main_object",
+      "retained": 0,
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F8866:garlic_carried_by_knife",
+          "state": "held",
+          "matched": false
+        },
+        {
+          "id": "BV1ux411g7tW:F8866:garlic_on_board",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F8866:empty_white_dish",
+          "kind": "empty_container",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed_extra",
+      "video": "BV1ux411g7tW",
+      "frame": 8866,
+      "arm": "vegetable_confidence",
+      "prompt": "prior",
+      "retained": 1,
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F8866:garlic_carried_by_knife",
+          "state": "held",
+          "matched": true
+        },
+        {
+          "id": "BV1ux411g7tW:F8866:garlic_on_board",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F8866:empty_white_dish",
+          "kind": "empty_container",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed_extra",
+      "video": "BV1ux411g7tW",
+      "frame": 8866,
+      "arm": "vegetable_confidence",
+      "prompt": "main_object",
+      "retained": 1,
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F8866:garlic_carried_by_knife",
+          "state": "held",
+          "matched": true
+        },
+        {
+          "id": "BV1ux411g7tW:F8866:garlic_on_board",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F8866:empty_white_dish",
+          "kind": "empty_container",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed_extra",
+      "video": "BV1ux411g7tW",
+      "frame": 8866,
+      "arm": "interleave",
+      "prompt": "prior",
+      "retained": 1,
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F8866:garlic_carried_by_knife",
+          "state": "held",
+          "matched": true
+        },
+        {
+          "id": "BV1ux411g7tW:F8866:garlic_on_board",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F8866:empty_white_dish",
+          "kind": "empty_container",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed_extra",
+      "video": "BV1ux411g7tW",
+      "frame": 8866,
+      "arm": "interleave",
+      "prompt": "main_object",
+      "retained": 1,
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F8866:garlic_carried_by_knife",
+          "state": "held",
+          "matched": true
+        },
+        {
+          "id": "BV1ux411g7tW:F8866:garlic_on_board",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F8866:empty_white_dish",
+          "kind": "empty_container",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed_extra",
+      "video": "BV1ux411g7tW",
+      "frame": 8866,
+      "arm": "agreement",
+      "prompt": "prior",
+      "retained": 1,
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F8866:garlic_carried_by_knife",
+          "state": "held",
+          "matched": true
+        },
+        {
+          "id": "BV1ux411g7tW:F8866:garlic_on_board",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F8866:empty_white_dish",
+          "kind": "empty_container",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed_extra",
+      "video": "BV1ux411g7tW",
+      "frame": 8866,
+      "arm": "agreement",
+      "prompt": "main_object",
+      "retained": 1,
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F8866:garlic_carried_by_knife",
+          "state": "held",
+          "matched": true
+        },
+        {
+          "id": "BV1ux411g7tW:F8866:garlic_on_board",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F8866:empty_white_dish",
+          "kind": "empty_container",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed_extra",
+      "video": "BV1ux411g7tW",
+      "frame": 8866,
+      "arm": "agreement_context",
+      "prompt": "prior",
+      "retained": 1,
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F8866:garlic_carried_by_knife",
+          "state": "held",
+          "matched": true
+        },
+        {
+          "id": "BV1ux411g7tW:F8866:garlic_on_board",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F8866:empty_white_dish",
+          "kind": "empty_container",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed_extra",
+      "video": "BV1ux411g7tW",
+      "frame": 8866,
+      "arm": "agreement_context",
+      "prompt": "main_object",
+      "retained": 1,
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F8866:garlic_carried_by_knife",
+          "state": "held",
+          "matched": true
+        },
+        {
+          "id": "BV1ux411g7tW:F8866:garlic_on_board",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F8866:empty_white_dish",
+          "kind": "empty_container",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed_extra",
+      "video": "BV1ux411g7tW",
+      "frame": 8866,
+      "arm": "food_type_control",
+      "prompt": "prior",
+      "retained": 1,
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F8866:garlic_carried_by_knife",
+          "state": "held",
+          "matched": false
+        },
+        {
+          "id": "BV1ux411g7tW:F8866:garlic_on_board",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F8866:empty_white_dish",
+          "kind": "empty_container",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed_extra",
+      "video": "BV1ux411g7tW",
+      "frame": 8866,
+      "arm": "food_type_control",
+      "prompt": "main_object",
+      "retained": 1,
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F8866:garlic_carried_by_knife",
+          "state": "held",
+          "matched": false
+        },
+        {
+          "id": "BV1ux411g7tW:F8866:garlic_on_board",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F8866:empty_white_dish",
+          "kind": "empty_container",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed_extra",
+      "video": "BV1ux411g7tW",
+      "frame": 8877,
+      "arm": "foodseg_confidence",
+      "prompt": "prior",
+      "retained": 0,
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F8877:garlic_carried_by_knife",
+          "state": "held",
+          "matched": false
+        },
+        {
+          "id": "BV1ux411g7tW:F8877:garlic_on_board",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F8877:empty_white_dish",
+          "kind": "empty_container",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed_extra",
+      "video": "BV1ux411g7tW",
+      "frame": 8877,
+      "arm": "foodseg_confidence",
+      "prompt": "main_object",
+      "retained": 0,
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F8877:garlic_carried_by_knife",
+          "state": "held",
+          "matched": false
+        },
+        {
+          "id": "BV1ux411g7tW:F8877:garlic_on_board",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F8877:empty_white_dish",
+          "kind": "empty_container",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed_extra",
+      "video": "BV1ux411g7tW",
+      "frame": 8877,
+      "arm": "vegetable_confidence",
+      "prompt": "prior",
+      "retained": 1,
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F8877:garlic_carried_by_knife",
+          "state": "held",
+          "matched": true
+        },
+        {
+          "id": "BV1ux411g7tW:F8877:garlic_on_board",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F8877:empty_white_dish",
+          "kind": "empty_container",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed_extra",
+      "video": "BV1ux411g7tW",
+      "frame": 8877,
+      "arm": "vegetable_confidence",
+      "prompt": "main_object",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F8877:garlic_carried_by_knife",
+          "state": "held",
+          "matched": true
+        },
+        {
+          "id": "BV1ux411g7tW:F8877:garlic_on_board",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F8877:empty_white_dish",
+          "kind": "empty_container",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed_extra",
+      "video": "BV1ux411g7tW",
+      "frame": 8877,
+      "arm": "interleave",
+      "prompt": "prior",
+      "retained": 1,
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F8877:garlic_carried_by_knife",
+          "state": "held",
+          "matched": true
+        },
+        {
+          "id": "BV1ux411g7tW:F8877:garlic_on_board",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F8877:empty_white_dish",
+          "kind": "empty_container",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed_extra",
+      "video": "BV1ux411g7tW",
+      "frame": 8877,
+      "arm": "interleave",
+      "prompt": "main_object",
+      "retained": 1,
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F8877:garlic_carried_by_knife",
+          "state": "held",
+          "matched": true
+        },
+        {
+          "id": "BV1ux411g7tW:F8877:garlic_on_board",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F8877:empty_white_dish",
+          "kind": "empty_container",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed_extra",
+      "video": "BV1ux411g7tW",
+      "frame": 8877,
+      "arm": "agreement",
+      "prompt": "prior",
+      "retained": 1,
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F8877:garlic_carried_by_knife",
+          "state": "held",
+          "matched": true
+        },
+        {
+          "id": "BV1ux411g7tW:F8877:garlic_on_board",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F8877:empty_white_dish",
+          "kind": "empty_container",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed_extra",
+      "video": "BV1ux411g7tW",
+      "frame": 8877,
+      "arm": "agreement",
+      "prompt": "main_object",
+      "retained": 1,
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F8877:garlic_carried_by_knife",
+          "state": "held",
+          "matched": true
+        },
+        {
+          "id": "BV1ux411g7tW:F8877:garlic_on_board",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F8877:empty_white_dish",
+          "kind": "empty_container",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed_extra",
+      "video": "BV1ux411g7tW",
+      "frame": 8877,
+      "arm": "agreement_context",
+      "prompt": "prior",
+      "retained": 1,
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F8877:garlic_carried_by_knife",
+          "state": "held",
+          "matched": true
+        },
+        {
+          "id": "BV1ux411g7tW:F8877:garlic_on_board",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F8877:empty_white_dish",
+          "kind": "empty_container",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed_extra",
+      "video": "BV1ux411g7tW",
+      "frame": 8877,
+      "arm": "agreement_context",
+      "prompt": "main_object",
+      "retained": 1,
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F8877:garlic_carried_by_knife",
+          "state": "held",
+          "matched": true
+        },
+        {
+          "id": "BV1ux411g7tW:F8877:garlic_on_board",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F8877:empty_white_dish",
+          "kind": "empty_container",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed_extra",
+      "video": "BV1ux411g7tW",
+      "frame": 8877,
+      "arm": "food_type_control",
+      "prompt": "prior",
+      "retained": 0,
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F8877:garlic_carried_by_knife",
+          "state": "held",
+          "matched": false
+        },
+        {
+          "id": "BV1ux411g7tW:F8877:garlic_on_board",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F8877:empty_white_dish",
+          "kind": "empty_container",
+          "hit": false
+        }
+      ]
+    },
+    {
+      "batch": "fixed_extra",
+      "video": "BV1ux411g7tW",
+      "frame": 8877,
+      "arm": "food_type_control",
+      "prompt": "main_object",
+      "retained": 2,
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F8877:garlic_carried_by_knife",
+          "state": "held",
+          "matched": false
+        },
+        {
+          "id": "BV1ux411g7tW:F8877:garlic_on_board",
+          "state": "board",
+          "matched": false
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F8877:empty_white_dish",
+          "kind": "empty_container",
+          "hit": false
+        }
+      ]
+    }
+  ],
+  "predictions": [
+    {
+      "camera": "fixed",
+      "candidate_id": "BV1dh41187N8-F1350-P001",
+      "video": "BV1dh41187N8",
+      "frame": 1350,
+      "box": [
+        304.7095031738281,
+        13.866065979003906,
+        363.7885437011719,
+        138.276611328125
+      ],
+      "prior": {
+        "label": "non_food",
+        "logits": {
+          "A": 38.25,
+          "B": 41.0,
+          "C": 31.5
+        },
+        "ms": 146.905
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 37.5,
+          "B": 35.5,
+          "C": 30.625
+        },
+        "ms": 17751.205
+      }
+    },
+    {
+      "camera": "fixed",
+      "candidate_id": "BV1dh41187N8-F1350-P002",
+      "video": "BV1dh41187N8",
+      "frame": 1350,
+      "box": [
+        126.45932006835938,
+        134.46896362304688,
+        275.5577087402344,
+        280.5619812011719
+      ],
+      "prior": {
+        "label": "non_food",
+        "logits": {
+          "A": 37.75,
+          "B": 45.5,
+          "C": 32.25
+        },
+        "ms": 131.055
+      },
+      "main_object": {
+        "label": "non_food",
+        "logits": {
+          "A": 36.5,
+          "B": 39.75,
+          "C": 30.875
+        },
+        "ms": 123.691
+      }
+    },
+    {
+      "camera": "fixed",
+      "candidate_id": "BV1dh41187N8-F1350-P003",
+      "video": "BV1dh41187N8",
+      "frame": 1350,
+      "box": [
+        438.5888977050781,
+        70.27894592285156,
+        479.38177490234375,
+        123.09329223632812
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 41.0,
+          "B": 38.5,
+          "C": 31.375
+        },
+        "ms": 138.135
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 40.25,
+          "B": 36.25,
+          "C": 31.5
+        },
+        "ms": 135.554
+      }
+    },
+    {
+      "camera": "fixed",
+      "candidate_id": "BV1dh41187N8-F1350-P004",
+      "video": "BV1dh41187N8",
+      "frame": 1350,
+      "box": [
+        93.91770935058594,
+        334.3185729980469,
+        477.7728576660156,
+        676.4962158203125
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 55.75,
+          "B": 36.75,
+          "C": 36.25
+        },
+        "ms": 138.298
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 45.0,
+          "B": 36.0,
+          "C": 31.875
+        },
+        "ms": 140.04
+      }
+    },
+    {
+      "camera": "fixed",
+      "candidate_id": "BV1dh41187N8-F1350-P005",
+      "video": "BV1dh41187N8",
+      "frame": 1350,
+      "box": [
+        258.5964050292969,
+        464.5972595214844,
+        399.6758728027344,
+        607.2451782226562
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 56.5,
+          "B": 36.75,
+          "C": 35.5
+        },
+        "ms": 142.181
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 51.0,
+          "B": 36.75,
+          "C": 34.5
+        },
+        "ms": 140.213
+      }
+    },
+    {
+      "camera": "fixed",
+      "candidate_id": "BV1dh41187N8-F13320-P006",
+      "video": "BV1dh41187N8",
+      "frame": 13320,
+      "box": [
+        0.0,
+        222.2227020263672,
+        476.1173095703125,
+        536.4818725585938
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 45.75,
+          "B": 40.0,
+          "C": 33.75
+        },
+        "ms": 132.105
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 42.25,
+          "B": 38.5,
+          "C": 33.5
+        },
+        "ms": 133.663
+      }
+    },
+    {
+      "camera": "fixed",
+      "candidate_id": "BV1dh41187N8-F13320-P007",
+      "video": "BV1dh41187N8",
+      "frame": 13320,
+      "box": [
+        5.762386322021484,
+        318.3304443359375,
+        443.57696533203125,
+        533.0400390625
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 48.5,
+          "B": 38.25,
+          "C": 33.5
+        },
+        "ms": 132.133
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 46.5,
+          "B": 36.0,
+          "C": 34.25
+        },
+        "ms": 137.533
+      }
+    },
+    {
+      "camera": "fixed",
+      "candidate_id": "BV1dh41187N8-F13320-P008",
+      "video": "BV1dh41187N8",
+      "frame": 13320,
+      "box": [
+        1.245412826538086,
+        310.6074523925781,
+        454.2423095703125,
+        608.7844848632812
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 49.0,
+          "B": 37.75,
+          "C": 34.5
+        },
+        "ms": 149.945
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 46.25,
+          "B": 35.25,
+          "C": 34.75
+        },
+        "ms": 148.619
+      }
+    },
+    {
+      "camera": "fixed",
+      "candidate_id": "BV1dh41187N8-F13320-P009",
+      "video": "BV1dh41187N8",
+      "frame": 13320,
+      "box": [
+        322.53790283203125,
+        248.87464904785156,
+        413.6636657714844,
+        308.91961669921875
+      ],
+      "prior": {
+        "label": "non_food",
+        "logits": {
+          "A": 38.5,
+          "B": 44.25,
+          "C": 33.75
+        },
+        "ms": 157.439
+      },
+      "main_object": {
+        "label": "non_food",
+        "logits": {
+          "A": 38.25,
+          "B": 39.75,
+          "C": 33.0
+        },
+        "ms": 140.596
+      }
+    },
+    {
+      "camera": "fixed",
+      "candidate_id": "BV1dh41187N8-F13320-P010",
+      "video": "BV1dh41187N8",
+      "frame": 13320,
+      "box": [
+        4.816591739654541,
+        328.1035461425781,
+        421.2818603515625,
+        460.8269958496094
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 44.5,
+          "B": 39.5,
+          "C": 32.25
+        },
+        "ms": 130.973
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 43.75,
+          "B": 38.0,
+          "C": 33.25
+        },
+        "ms": 135.999
+      }
+    },
+    {
+      "camera": "fixed",
+      "candidate_id": "BV1dh41187N8-F13320-P011",
+      "video": "BV1dh41187N8",
+      "frame": 13320,
+      "box": [
+        177.76939392089844,
+        315.6397705078125,
+        350.9768371582031,
+        397.7608337402344
+      ],
+      "prior": {
+        "label": "non_food",
+        "logits": {
+          "A": 41.5,
+          "B": 44.0,
+          "C": 34.0
+        },
+        "ms": 134.361
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 41.25,
+          "B": 39.0,
+          "C": 33.75
+        },
+        "ms": 143.117
+      }
+    },
+    {
+      "camera": "fixed",
+      "candidate_id": "BV1dh41187N8-F13320-P012",
+      "video": "BV1dh41187N8",
+      "frame": 13320,
+      "box": [
+        261.5699462890625,
+        247.25640869140625,
+        416.5297546386719,
+        351.5050964355469
+      ],
+      "prior": {
+        "label": "non_food",
+        "logits": {
+          "A": 38.25,
+          "B": 49.0,
+          "C": 34.5
+        },
+        "ms": 140.101
+      },
+      "main_object": {
+        "label": "non_food",
+        "logits": {
+          "A": 39.25,
+          "B": 43.0,
+          "C": 33.5
+        },
+        "ms": 139.302
+      }
+    },
+    {
+      "camera": "fixed",
+      "candidate_id": "BV1dh41187N8-F13950-P013",
+      "video": "BV1dh41187N8",
+      "frame": 13950,
+      "box": [
+        0.0,
+        37.97784423828125,
+        329.8786926269531,
+        411.73291015625
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 46.0,
+          "B": 37.25,
+          "C": 32.5
+        },
+        "ms": 127.882
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 42.0,
+          "B": 35.25,
+          "C": 32.0
+        },
+        "ms": 138.264
+      }
+    },
+    {
+      "camera": "fixed",
+      "candidate_id": "BV1dh41187N8-F13950-P014",
+      "video": "BV1dh41187N8",
+      "frame": 13950,
+      "box": [
+        207.51409912109375,
+        277.1270446777344,
+        286.9320373535156,
+        340.3468933105469
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 47.5,
+          "B": 37.5,
+          "C": 33.25
+        },
+        "ms": 126.491
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 44.0,
+          "B": 35.5,
+          "C": 33.25
+        },
+        "ms": 148.207
+      }
+    },
+    {
+      "camera": "fixed",
+      "candidate_id": "BV1dh41187N8-F13950-P015",
+      "video": "BV1dh41187N8",
+      "frame": 13950,
+      "box": [
+        0.0,
+        200.73733520507812,
+        220.5702667236328,
+        393.8782653808594
+      ],
+      "prior": {
+        "label": "non_food",
+        "logits": {
+          "A": 39.75,
+          "B": 42.25,
+          "C": 30.25
+        },
+        "ms": 133.483
+      },
+      "main_object": {
+        "label": "non_food",
+        "logits": {
+          "A": 37.5,
+          "B": 38.0,
+          "C": 31.25
+        },
+        "ms": 149.805
+      }
+    },
+    {
+      "camera": "fixed",
+      "candidate_id": "BV1dh41187N8-F13950-P016",
+      "video": "BV1dh41187N8",
+      "frame": 13950,
+      "box": [
+        86.91120147705078,
+        44.558555603027344,
+        325.3056335449219,
+        243.62603759765625
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 45.75,
+          "B": 37.75,
+          "C": 31.875
+        },
+        "ms": 134.083
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 41.75,
+          "B": 36.0,
+          "C": 31.5
+        },
+        "ms": 144.81
+      }
+    },
+    {
+      "camera": "fixed",
+      "candidate_id": "BV1dh41187N8-F13950-P017",
+      "video": "BV1dh41187N8",
+      "frame": 13950,
+      "box": [
+        1.962265133857727,
+        199.9602508544922,
+        214.85121154785156,
+        296.4015808105469
+      ],
+      "prior": {
+        "label": "non_food",
+        "logits": {
+          "A": 39.0,
+          "B": 45.75,
+          "C": 32.5
+        },
+        "ms": 134.35
+      },
+      "main_object": {
+        "label": "non_food",
+        "logits": {
+          "A": 37.5,
+          "B": 38.5,
+          "C": 32.0
+        },
+        "ms": 128.023
+      }
+    },
+    {
+      "camera": "fixed",
+      "candidate_id": "BV1nm4y1Z7qs-F450-P018",
+      "video": "BV1nm4y1Z7qs",
+      "frame": 450,
+      "box": [
+        288.7509765625,
+        50.94439697265625,
+        408.14019775390625,
+        194.26699829101562
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 57.0,
+          "B": 37.0,
+          "C": 37.0
+        },
+        "ms": 128.043
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 57.5,
+          "B": 35.75,
+          "C": 34.5
+        },
+        "ms": 145.732
+      }
+    },
+    {
+      "camera": "fixed",
+      "candidate_id": "BV1nm4y1Z7qs-F450-P019",
+      "video": "BV1nm4y1Z7qs",
+      "frame": 450,
+      "box": [
+        142.41748046875,
+        205.4794921875,
+        208.44305419921875,
+        288.71258544921875
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 59.5,
+          "B": 37.0,
+          "C": 37.5
+        },
+        "ms": 132.197
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 59.0,
+          "B": 36.5,
+          "C": 34.75
+        },
+        "ms": 132.217
+      }
+    },
+    {
+      "camera": "fixed",
+      "candidate_id": "BV1nm4y1Z7qs-F450-P020",
+      "video": "BV1nm4y1Z7qs",
+      "frame": 450,
+      "box": [
+        142.34100341796875,
+        205.42408752441406,
+        362.74517822265625,
+        360.0
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 60.75,
+          "B": 36.5,
+          "C": 37.5
+        },
+        "ms": 127.753
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 55.0,
+          "B": 36.0,
+          "C": 35.0
+        },
+        "ms": 137.252
+      }
+    },
+    {
+      "camera": "fixed",
+      "candidate_id": "BV1nm4y1Z7qs-F450-P021",
+      "video": "BV1nm4y1Z7qs",
+      "frame": 450,
+      "box": [
+        141.58560180664062,
+        205.16928100585938,
+        208.2978515625,
+        288.318359375
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 59.5,
+          "B": 37.0,
+          "C": 37.5
+        },
+        "ms": 128.884
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 59.0,
+          "B": 36.5,
+          "C": 34.75
+        },
+        "ms": 150.668
+      }
+    },
+    {
+      "camera": "fixed",
+      "candidate_id": "BV1nm4y1Z7qs-F450-P022",
+      "video": "BV1nm4y1Z7qs",
+      "frame": 450,
+      "box": [
+        289.7872314453125,
+        53.91282653808594,
+        411.1558532714844,
+        194.37469482421875
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 56.25,
+          "B": 36.75,
+          "C": 36.75
+        },
+        "ms": 129.14
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 58.25,
+          "B": 36.0,
+          "C": 34.75
+        },
+        "ms": 135.018
+      }
+    },
+    {
+      "camera": "fixed",
+      "candidate_id": "BV1nm4y1Z7qs-F450-P023",
+      "video": "BV1nm4y1Z7qs",
+      "frame": 450,
+      "box": [
+        237.935546875,
+        319.7994384765625,
+        337.66998291015625,
+        359.86309814453125
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 54.0,
+          "B": 36.25,
+          "C": 37.0
+        },
+        "ms": 133.714
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 54.5,
+          "B": 36.0,
+          "C": 35.0
+        },
+        "ms": 144.878
+      }
+    },
+    {
+      "camera": "fixed",
+      "candidate_id": "BV1nm4y1Z7qs-F450-P024",
+      "video": "BV1nm4y1Z7qs",
+      "frame": 450,
+      "box": [
+        285.44183349609375,
+        52.283843994140625,
+        409.88397216796875,
+        192.87960815429688
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 56.5,
+          "B": 37.25,
+          "C": 37.0
+        },
+        "ms": 132.4
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 57.0,
+          "B": 36.0,
+          "C": 34.5
+        },
+        "ms": 143.913
+      }
+    },
+    {
+      "camera": "fixed",
+      "candidate_id": "BV1nm4y1Z7qs-F450-P025",
+      "video": "BV1nm4y1Z7qs",
+      "frame": 450,
+      "box": [
+        142.4580078125,
+        203.85829162597656,
+        210.8426513671875,
+        287.058837890625
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 58.75,
+          "B": 36.5,
+          "C": 37.0
+        },
+        "ms": 140.064
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 58.25,
+          "B": 36.25,
+          "C": 34.5
+        },
+        "ms": 139.509
+      }
+    },
+    {
+      "camera": "fixed",
+      "candidate_id": "BV1nm4y1Z7qs-F450-P026",
+      "video": "BV1nm4y1Z7qs",
+      "frame": 450,
+      "box": [
+        387.18377685546875,
+        241.1976318359375,
+        407.45428466796875,
+        264.51898193359375
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 43.0,
+          "B": 40.25,
+          "C": 36.25
+        },
+        "ms": 130.084
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 42.5,
+          "B": 35.0,
+          "C": 34.0
+        },
+        "ms": 138.845
+      }
+    },
+    {
+      "camera": "fixed",
+      "candidate_id": "BV1ux411g7tW-F2607-P027",
+      "video": "BV1ux411g7tW",
+      "frame": 2607,
+      "box": [
+        274.2203369140625,
+        0.0,
+        604.0364379882812,
+        480.0
+      ],
+      "prior": {
+        "label": "non_food",
+        "logits": {
+          "A": 36.0,
+          "B": 58.0,
+          "C": 39.0
+        },
+        "ms": 128.657
+      },
+      "main_object": {
+        "label": "non_food",
+        "logits": {
+          "A": 38.75,
+          "B": 54.25,
+          "C": 35.75
+        },
+        "ms": 148.588
+      }
+    },
+    {
+      "camera": "fixed",
+      "candidate_id": "BV1ux411g7tW-F2607-P028",
+      "video": "BV1ux411g7tW",
+      "frame": 2607,
+      "box": [
+        322.94073486328125,
+        1.7084248065948486,
+        591.584228515625,
+        392.0982666015625
+      ],
+      "prior": {
+        "label": "non_food",
+        "logits": {
+          "A": 36.75,
+          "B": 60.25,
+          "C": 39.0
+        },
+        "ms": 131.542
+      },
+      "main_object": {
+        "label": "non_food",
+        "logits": {
+          "A": 37.75,
+          "B": 55.0,
+          "C": 35.25
+        },
+        "ms": 144.84
+      }
+    },
+    {
+      "camera": "fixed",
+      "candidate_id": "BV1ux411g7tW-F2607-P029",
+      "video": "BV1ux411g7tW",
+      "frame": 2607,
+      "box": [
+        278.0511779785156,
+        89.73069763183594,
+        470.65179443359375,
+        398.9544982910156
+      ],
+      "prior": {
+        "label": "non_food",
+        "logits": {
+          "A": 36.75,
+          "B": 60.0,
+          "C": 39.5
+        },
+        "ms": 126.351
+      },
+      "main_object": {
+        "label": "non_food",
+        "logits": {
+          "A": 37.75,
+          "B": 55.0,
+          "C": 35.75
+        },
+        "ms": 145.985
+      }
+    },
+    {
+      "camera": "fixed",
+      "candidate_id": "BV1ux411g7tW-F2607-P030",
+      "video": "BV1ux411g7tW",
+      "frame": 2607,
+      "box": [
+        272.4619445800781,
+        0.0,
+        852.0,
+        414.9157409667969
+      ],
+      "prior": {
+        "label": "non_food",
+        "logits": {
+          "A": 35.5,
+          "B": 57.25,
+          "C": 38.75
+        },
+        "ms": 131.74
+      },
+      "main_object": {
+        "label": "non_food",
+        "logits": {
+          "A": 37.5,
+          "B": 54.0,
+          "C": 35.5
+        },
+        "ms": 140.019
+      }
+    },
+    {
+      "camera": "fixed",
+      "candidate_id": "BV1ux411g7tW-F2607-P031",
+      "video": "BV1ux411g7tW",
+      "frame": 2607,
+      "box": [
+        65.15625762939453,
+        195.4552001953125,
+        168.21080017089844,
+        464.1964111328125
+      ],
+      "prior": {
+        "label": "non_food",
+        "logits": {
+          "A": 37.5,
+          "B": 54.75,
+          "C": 36.75
+        },
+        "ms": 137.156
+      },
+      "main_object": {
+        "label": "non_food",
+        "logits": {
+          "A": 39.25,
+          "B": 54.25,
+          "C": 34.5
+        },
+        "ms": 132.207
+      }
+    },
+    {
+      "camera": "fixed",
+      "candidate_id": "BV1ux411g7tW-F2607-P032",
+      "video": "BV1ux411g7tW",
+      "frame": 2607,
+      "box": [
+        697.5138549804688,
+        0.0,
+        851.3847045898438,
+        107.53239440917969
+      ],
+      "prior": {
+        "label": "non_food",
+        "logits": {
+          "A": 35.25,
+          "B": 52.5,
+          "C": 38.25
+        },
+        "ms": 147.309
+      },
+      "main_object": {
+        "label": "non_food",
+        "logits": {
+          "A": 37.5,
+          "B": 45.75,
+          "C": 34.25
+        },
+        "ms": 139.937
+      }
+    },
+    {
+      "camera": "fixed",
+      "candidate_id": "BV1ux411g7tW-F8913-P033",
+      "video": "BV1ux411g7tW",
+      "frame": 8913,
+      "box": [
+        452.54840087890625,
+        248.1669464111328,
+        764.8609619140625,
+        395.3774719238281
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 59.75,
+          "B": 37.25,
+          "C": 37.0
+        },
+        "ms": 131.011
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 53.0,
+          "B": 36.5,
+          "C": 35.5
+        },
+        "ms": 149.678
+      }
+    },
+    {
+      "camera": "fixed",
+      "candidate_id": "BV1ux411g7tW-F8913-P034",
+      "video": "BV1ux411g7tW",
+      "frame": 8913,
+      "box": [
+        610.1495361328125,
+        80.53158569335938,
+        823.9722290039062,
+        214.46910095214844
+      ],
+      "prior": {
+        "label": "non_food",
+        "logits": {
+          "A": 35.75,
+          "B": 49.0,
+          "C": 35.75
+        },
+        "ms": 132.302
+      },
+      "main_object": {
+        "label": "non_food",
+        "logits": {
+          "A": 36.5,
+          "B": 39.5,
+          "C": 33.5
+        },
+        "ms": 146.836
+      }
+    },
+    {
+      "camera": "fixed",
+      "candidate_id": "BV1ux411g7tW-F8913-P035",
+      "video": "BV1ux411g7tW",
+      "frame": 8913,
+      "box": [
+        508.944091796875,
+        6.298665523529053,
+        645.8543701171875,
+        231.4968719482422
+      ],
+      "prior": {
+        "label": "non_food",
+        "logits": {
+          "A": 36.5,
+          "B": 49.0,
+          "C": 34.0
+        },
+        "ms": 135.963
+      },
+      "main_object": {
+        "label": "non_food",
+        "logits": {
+          "A": 39.75,
+          "B": 41.25,
+          "C": 31.75
+        },
+        "ms": 142.399
+      }
+    },
+    {
+      "camera": "fixed",
+      "candidate_id": "BV1ux411g7tW-F8913-P036",
+      "video": "BV1ux411g7tW",
+      "frame": 8913,
+      "box": [
+        447.1826477050781,
+        248.17074584960938,
+        773.1715087890625,
+        422.15789794921875
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 59.0,
+          "B": 37.0,
+          "C": 36.75
+        },
+        "ms": 130.26
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 52.75,
+          "B": 36.0,
+          "C": 35.0
+        },
+        "ms": 144.38
+      }
+    },
+    {
+      "camera": "fixed",
+      "candidate_id": "BV1ux411g7tW-F8913-P037",
+      "video": "BV1ux411g7tW",
+      "frame": 8913,
+      "box": [
+        604.0291137695312,
+        69.47525024414062,
+        807.0938720703125,
+        224.63803100585938
+      ],
+      "prior": {
+        "label": "non_food",
+        "logits": {
+          "A": 36.0,
+          "B": 46.5,
+          "C": 34.0
+        },
+        "ms": 135.673
+      },
+      "main_object": {
+        "label": "non_food",
+        "logits": {
+          "A": 36.75,
+          "B": 37.75,
+          "C": 32.75
+        },
+        "ms": 145.658
+      }
+    },
+    {
+      "camera": "fixed",
+      "candidate_id": "BV1ux411g7tW-F8913-P038",
+      "video": "BV1ux411g7tW",
+      "frame": 8913,
+      "box": [
+        2.128098487854004,
+        117.15093994140625,
+        822.0535278320312,
+        439.55108642578125
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 50.75,
+          "B": 36.25,
+          "C": 34.75
+        },
+        "ms": 132.893
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 40.25,
+          "B": 35.75,
+          "C": 30.75
+        },
+        "ms": 142.833
+      }
+    },
+    {
+      "camera": "fixed",
+      "candidate_id": "BV1ux411g7tW-F10800-P039",
+      "video": "BV1ux411g7tW",
+      "frame": 10800,
+      "box": [
+        160.46591186523438,
+        23.28522300720215,
+        796.9069213867188,
+        347.2283935546875
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 60.5,
+          "B": 37.0,
+          "C": 37.75
+        },
+        "ms": 135.655
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 59.25,
+          "B": 35.25,
+          "C": 36.25
+        },
+        "ms": 153.531
+      }
+    },
+    {
+      "camera": "fixed",
+      "candidate_id": "BV1ux411g7tW-F10800-P040",
+      "video": "BV1ux411g7tW",
+      "frame": 10800,
+      "box": [
+        220.06591796875,
+        11.82275104522705,
+        668.5960693359375,
+        356.1298522949219
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 62.0,
+          "B": 36.5,
+          "C": 37.75
+        },
+        "ms": 127.586
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 59.5,
+          "B": 35.0,
+          "C": 36.0
+        },
+        "ms": 130.701
+      }
+    },
+    {
+      "camera": "fixed",
+      "candidate_id": "BV1ux411g7tW-F10800-P041",
+      "video": "BV1ux411g7tW",
+      "frame": 10800,
+      "box": [
+        296.025146484375,
+        14.910782814025879,
+        773.2821655273438,
+        355.45587158203125
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 60.5,
+          "B": 36.75,
+          "C": 37.75
+        },
+        "ms": 134.248
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 58.0,
+          "B": 35.5,
+          "C": 36.25
+        },
+        "ms": 136.632
+      }
+    },
+    {
+      "camera": "fixed",
+      "candidate_id": "BV1ux411g7tW-F10800-P042",
+      "video": "BV1ux411g7tW",
+      "frame": 10800,
+      "box": [
+        424.19720458984375,
+        132.14236450195312,
+        789.0777587890625,
+        319.1039733886719
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 56.25,
+          "B": 36.5,
+          "C": 37.5
+        },
+        "ms": 132.336
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 48.25,
+          "B": 35.25,
+          "C": 35.0
+        },
+        "ms": 135.363
+      }
+    },
+    {
+      "camera": "fixed",
+      "candidate_id": "BV1ux411g7tW-F10800-P043",
+      "video": "BV1ux411g7tW",
+      "frame": 10800,
+      "box": [
+        156.38165283203125,
+        24.496408462524414,
+        784.3792114257812,
+        350.4822692871094
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 61.0,
+          "B": 36.75,
+          "C": 37.75
+        },
+        "ms": 143.024
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 59.0,
+          "B": 35.75,
+          "C": 36.0
+        },
+        "ms": 141.572
+      }
+    },
+    {
+      "camera": "fixed",
+      "candidate_id": "BV1ux411g7tW-F10800-P044",
+      "video": "BV1ux411g7tW",
+      "frame": 10800,
+      "box": [
+        725.658447265625,
+        0.0,
+        850.6038818359375,
+        75.11905670166016
+      ],
+      "prior": {
+        "label": "non_food",
+        "logits": {
+          "A": 36.25,
+          "B": 43.0,
+          "C": 35.0
+        },
+        "ms": 139.581
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 38.25,
+          "B": 35.25,
+          "C": 35.25
+        },
+        "ms": 146.797
+      }
+    },
+    {
+      "camera": "fixed",
+      "candidate_id": "BV1ux411g7tW-F10800-P045",
+      "video": "BV1ux411g7tW",
+      "frame": 10800,
+      "box": [
+        434.4563293457031,
+        134.4726104736328,
+        796.684326171875,
+        239.0067138671875
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 52.25,
+          "B": 35.5,
+          "C": 36.25
+        },
+        "ms": 133.349
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 47.0,
+          "B": 35.0,
+          "C": 34.25
+        },
+        "ms": 127.29
+      }
+    },
+    {
+      "camera": "fixed",
+      "candidate_id": "BV1ux411g7tW-F11483-P046",
+      "video": "BV1ux411g7tW",
+      "frame": 11483,
+      "box": [
+        140.40390014648438,
+        393.8567810058594,
+        162.71385192871094,
+        419.7124328613281
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 37.75,
+          "B": 37.0,
+          "C": 31.125
+        },
+        "ms": 134.131
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 41.0,
+          "B": 35.0,
+          "C": 32.5
+        },
+        "ms": 134.92
+      }
+    },
+    {
+      "camera": "fixed",
+      "candidate_id": "BV1ux411g7tW-F11483-P047",
+      "video": "BV1ux411g7tW",
+      "frame": 11483,
+      "box": [
+        175.16110229492188,
+        424.082275390625,
+        226.31980895996094,
+        448.2194519042969
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 44.5,
+          "B": 35.0,
+          "C": 32.75
+        },
+        "ms": 130.683
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 41.75,
+          "B": 34.5,
+          "C": 31.875
+        },
+        "ms": 137.835
+      }
+    },
+    {
+      "camera": "fixed",
+      "candidate_id": "BV1ux411g7tW-F11483-P048",
+      "video": "BV1ux411g7tW",
+      "frame": 11483,
+      "box": [
+        112.32940673828125,
+        386.474853515625,
+        138.5499267578125,
+        406.8582458496094
+      ],
+      "prior": {
+        "label": "non_food",
+        "logits": {
+          "A": 37.25,
+          "B": 38.0,
+          "C": 33.0
+        },
+        "ms": 128.888
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 36.25,
+          "B": 34.0,
+          "C": 32.75
+        },
+        "ms": 140.537
+      }
+    },
+    {
+      "camera": "fixed",
+      "candidate_id": "BV1ux411g7tW-F11483-P049",
+      "video": "BV1ux411g7tW",
+      "frame": 11483,
+      "box": [
+        113.67906951904297,
+        384.8376770019531,
+        136.935791015625,
+        405.642822265625
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 38.0,
+          "B": 38.0,
+          "C": 33.25
+        },
+        "ms": 131.714
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 39.25,
+          "B": 35.5,
+          "C": 32.75
+        },
+        "ms": 140.879
+      }
+    },
+    {
+      "camera": "fixed",
+      "candidate_id": "BV1ux411g7tW-F11483-P050",
+      "video": "BV1ux411g7tW",
+      "frame": 11483,
+      "box": [
+        115.312255859375,
+        404.0563659667969,
+        145.45782470703125,
+        421.6558532714844
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 40.5,
+          "B": 38.5,
+          "C": 32.75
+        },
+        "ms": 134.818
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 42.25,
+          "B": 35.75,
+          "C": 33.25
+        },
+        "ms": 136.037
+      }
+    },
+    {
+      "camera": "fixed",
+      "candidate_id": "BV1ux411g7tW-F11483-P051",
+      "video": "BV1ux411g7tW",
+      "frame": 11483,
+      "box": [
+        260.5928039550781,
+        404.1482849121094,
+        523.5245971679688,
+        480.0
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 49.5,
+          "B": 49.25,
+          "C": 39.5
+        },
+        "ms": 134.075
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 46.5,
+          "B": 45.0,
+          "C": 34.25
+        },
+        "ms": 135.528
+      }
+    },
+    {
+      "camera": "moving",
+      "candidate_id": "BV1Mg411U7SV-F2000-P001",
+      "video": "BV1Mg411U7SV",
+      "frame": 2000,
+      "box": [
+        201.3541259765625,
+        345.774658203125,
+        809.165771484375,
+        699.9215087890625
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 56.75,
+          "B": 37.25,
+          "C": 37.25
+        },
+        "ms": 151.815
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 51.5,
+          "B": 35.25,
+          "C": 35.25
+        },
+        "ms": 134.648
+      }
+    },
+    {
+      "camera": "moving",
+      "candidate_id": "BV1Mg411U7SV-F2000-P002",
+      "video": "BV1Mg411U7SV",
+      "frame": 2000,
+      "box": [
+        0.350830078125,
+        2.117950439453125,
+        1097.282470703125,
+        446.4005432128906
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 57.5,
+          "B": 36.5,
+          "C": 37.25
+        },
+        "ms": 117.673
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 53.25,
+          "B": 35.0,
+          "C": 35.5
+        },
+        "ms": 149.506
+      }
+    },
+    {
+      "camera": "moving",
+      "candidate_id": "BV1Mg411U7SV-F2000-P003",
+      "video": "BV1Mg411U7SV",
+      "frame": 2000,
+      "box": [
+        400.6651306152344,
+        1.484130859375,
+        1090.6124267578125,
+        446.49505615234375
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 56.25,
+          "B": 36.0,
+          "C": 36.75
+        },
+        "ms": 162.372
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 51.75,
+          "B": 34.75,
+          "C": 34.75
+        },
+        "ms": 128.108
+      }
+    },
+    {
+      "camera": "moving",
+      "candidate_id": "BV1Mg411U7SV-F2000-P004",
+      "video": "BV1Mg411U7SV",
+      "frame": 2000,
+      "box": [
+        27.076171875,
+        0.0,
+        1084.750732421875,
+        433.8443298339844
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 59.0,
+          "B": 36.75,
+          "C": 37.25
+        },
+        "ms": 114.83
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 55.0,
+          "B": 35.25,
+          "C": 36.0
+        },
+        "ms": 121.634
+      }
+    },
+    {
+      "camera": "moving",
+      "candidate_id": "BV1Mg411U7SV-F2000-P005",
+      "video": "BV1Mg411U7SV",
+      "frame": 2000,
+      "box": [
+        0.0,
+        7.36956787109375,
+        1228.738037109375,
+        684.0927124023438
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 50.5,
+          "B": 36.0,
+          "C": 35.75
+        },
+        "ms": 119.476
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 46.0,
+          "B": 33.25,
+          "C": 33.75
+        },
+        "ms": 140.803
+      }
+    },
+    {
+      "camera": "moving",
+      "candidate_id": "BV1Mg411U7SV-F2000-P006",
+      "video": "BV1Mg411U7SV",
+      "frame": 2000,
+      "box": [
+        87.89306640625,
+        412.994140625,
+        376.45361328125,
+        701.3197021484375
+      ],
+      "prior": {
+        "label": "non_food",
+        "logits": {
+          "A": 39.25,
+          "B": 42.5,
+          "C": 34.0
+        },
+        "ms": 121.079
+      },
+      "main_object": {
+        "label": "non_food",
+        "logits": {
+          "A": 38.5,
+          "B": 39.5,
+          "C": 32.0
+        },
+        "ms": 127.756
+      }
+    },
+    {
+      "camera": "moving",
+      "candidate_id": "BV1Mg411U7SV-F2160-P007",
+      "video": "BV1Mg411U7SV",
+      "frame": 2160,
+      "box": [
+        173.2655029296875,
+        0.0,
+        1190.7481689453125,
+        712.872802734375
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 62.0,
+          "B": 35.25,
+          "C": 35.5
+        },
+        "ms": 118.58
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 55.75,
+          "B": 34.75,
+          "C": 36.25
+        },
+        "ms": 138.436
+      }
+    },
+    {
+      "camera": "moving",
+      "candidate_id": "BV1Mg411U7SV-F2160-P008",
+      "video": "BV1Mg411U7SV",
+      "frame": 2160,
+      "box": [
+        1094.521240234375,
+        2.8752975463867188,
+        1170.6630859375,
+        54.18257141113281
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 49.25,
+          "B": 37.25,
+          "C": 35.75
+        },
+        "ms": 139.447
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 46.5,
+          "B": 34.25,
+          "C": 34.0
+        },
+        "ms": 134.75
+      }
+    },
+    {
+      "camera": "moving",
+      "candidate_id": "BV1Mg411U7SV-F2160-P009",
+      "video": "BV1Mg411U7SV",
+      "frame": 2160,
+      "box": [
+        468.9263916015625,
+        107.6583251953125,
+        623.1019287109375,
+        250.69781494140625
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 61.25,
+          "B": 35.5,
+          "C": 36.0
+        },
+        "ms": 120.495
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 57.75,
+          "B": 35.25,
+          "C": 36.0
+        },
+        "ms": 134.974
+      }
+    },
+    {
+      "camera": "moving",
+      "candidate_id": "BV1Mg411U7SV-F2160-P010",
+      "video": "BV1Mg411U7SV",
+      "frame": 2160,
+      "box": [
+        931.352294921875,
+        457.2508850097656,
+        1080.7869873046875,
+        600.6307373046875
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 61.5,
+          "B": 36.0,
+          "C": 36.75
+        },
+        "ms": 121.51
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 57.5,
+          "B": 36.0,
+          "C": 36.0
+        },
+        "ms": 146.081
+      }
+    },
+    {
+      "camera": "moving",
+      "candidate_id": "BV1Mg411U7SV-F2160-P011",
+      "video": "BV1Mg411U7SV",
+      "frame": 2160,
+      "box": [
+        558.5098876953125,
+        232.92120361328125,
+        812.1527099609375,
+        382.24127197265625
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 61.0,
+          "B": 35.5,
+          "C": 36.0
+        },
+        "ms": 119.634
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 58.25,
+          "B": 35.25,
+          "C": 36.25
+        },
+        "ms": 133.64
+      }
+    },
+    {
+      "camera": "moving",
+      "candidate_id": "BV1Vc411b7ov-F10189-P012",
+      "video": "BV1Vc411b7ov",
+      "frame": 10189,
+      "box": [
+        0.3842388987541199,
+        100.84451293945312,
+        78.37582397460938,
+        159.7337188720703
+      ],
+      "prior": {
+        "label": "non_food",
+        "logits": {
+          "A": 40.5,
+          "B": 42.75,
+          "C": 32.75
+        },
+        "ms": 120.398
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 38.5,
+          "B": 37.0,
+          "C": 31.875
+        },
+        "ms": 137.81
+      }
+    },
+    {
+      "camera": "moving",
+      "candidate_id": "BV1Vc411b7ov-F10189-P013",
+      "video": "BV1Vc411b7ov",
+      "frame": 10189,
+      "box": [
+        169.68296813964844,
+        205.41571044921875,
+        213.02247619628906,
+        235.3822479248047
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 52.25,
+          "B": 36.75,
+          "C": 35.5
+        },
+        "ms": 128.682
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 51.25,
+          "B": 35.75,
+          "C": 35.25
+        },
+        "ms": 150.837
+      }
+    },
+    {
+      "camera": "moving",
+      "candidate_id": "BV1Vc411b7ov-F10189-P014",
+      "video": "BV1Vc411b7ov",
+      "frame": 10189,
+      "box": [
+        426.9844665527344,
+        231.5323028564453,
+        461.102294921875,
+        257.61151123046875
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 48.75,
+          "B": 37.25,
+          "C": 35.75
+        },
+        "ms": 122.349
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 49.5,
+          "B": 35.5,
+          "C": 35.5
+        },
+        "ms": 154.776
+      }
+    },
+    {
+      "camera": "moving",
+      "candidate_id": "BV1Vc411b7ov-F10189-P015",
+      "video": "BV1Vc411b7ov",
+      "frame": 10189,
+      "box": [
+        425.2743225097656,
+        229.87950134277344,
+        461.3249816894531,
+        260.089111328125
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 55.0,
+          "B": 36.75,
+          "C": 36.5
+        },
+        "ms": 123.728
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 53.5,
+          "B": 35.75,
+          "C": 36.25
+        },
+        "ms": 152.856
+      }
+    },
+    {
+      "camera": "moving",
+      "candidate_id": "BV1Vc411b7ov-F10189-P016",
+      "video": "BV1Vc411b7ov",
+      "frame": 10189,
+      "box": [
+        0.0,
+        98.36351013183594,
+        77.15725708007812,
+        158.94752502441406
+      ],
+      "prior": {
+        "label": "non_food",
+        "logits": {
+          "A": 41.0,
+          "B": 43.75,
+          "C": 33.25
+        },
+        "ms": 135.078
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 39.0,
+          "B": 38.0,
+          "C": 32.25
+        },
+        "ms": 132.999
+      }
+    },
+    {
+      "camera": "moving",
+      "candidate_id": "BV1Vc411b7ov-F10189-P017",
+      "video": "BV1Vc411b7ov",
+      "frame": 10189,
+      "box": [
+        0.3811580538749695,
+        147.38494873046875,
+        243.8111114501953,
+        326.5946350097656
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 50.25,
+          "B": 37.25,
+          "C": 34.5
+        },
+        "ms": 121.957
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 45.0,
+          "B": 34.25,
+          "C": 32.75
+        },
+        "ms": 147.413
+      }
+    },
+    {
+      "camera": "moving",
+      "candidate_id": "BV1Vc411b7ov-F13860-P018",
+      "video": "BV1Vc411b7ov",
+      "frame": 13860,
+      "box": [
+        408.1437683105469,
+        310.4703063964844,
+        487.446533203125,
+        381.2589111328125
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 55.5,
+          "B": 36.25,
+          "C": 37.0
+        },
+        "ms": 123.032
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 51.75,
+          "B": 35.5,
+          "C": 35.0
+        },
+        "ms": 125.478
+      }
+    },
+    {
+      "camera": "moving",
+      "candidate_id": "BV1Vc411b7ov-F13860-P019",
+      "video": "BV1Vc411b7ov",
+      "frame": 13860,
+      "box": [
+        299.333251953125,
+        330.02978515625,
+        385.6575927734375,
+        370.91815185546875
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 54.25,
+          "B": 36.0,
+          "C": 36.5
+        },
+        "ms": 124.678
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 51.25,
+          "B": 35.0,
+          "C": 34.75
+        },
+        "ms": 137.569
+      }
+    },
+    {
+      "camera": "moving",
+      "candidate_id": "BV1Vc411b7ov-F13860-P020",
+      "video": "BV1Vc411b7ov",
+      "frame": 13860,
+      "box": [
+        397.4267883300781,
+        99.50062561035156,
+        564.2852172851562,
+        223.6697235107422
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 57.75,
+          "B": 36.25,
+          "C": 37.0
+        },
+        "ms": 121.17
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 54.75,
+          "B": 35.75,
+          "C": 35.5
+        },
+        "ms": 144.539
+      }
+    },
+    {
+      "camera": "moving",
+      "candidate_id": "BV1Vc411b7ov-F13860-P021",
+      "video": "BV1Vc411b7ov",
+      "frame": 13860,
+      "box": [
+        381.67938232421875,
+        97.93243408203125,
+        649.6756591796875,
+        267.6124572753906
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 57.5,
+          "B": 36.5,
+          "C": 36.75
+        },
+        "ms": 121.465
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 52.25,
+          "B": 35.0,
+          "C": 34.75
+        },
+        "ms": 146.714
+      }
+    },
+    {
+      "camera": "moving",
+      "candidate_id": "BV1Vc411b7ov-F13860-P022",
+      "video": "BV1Vc411b7ov",
+      "frame": 13860,
+      "box": [
+        166.59628295898438,
+        319.87542724609375,
+        293.3211364746094,
+        386.61126708984375
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 56.25,
+          "B": 36.0,
+          "C": 37.25
+        },
+        "ms": 122.772
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 54.75,
+          "B": 35.5,
+          "C": 35.5
+        },
+        "ms": 147.879
+      }
+    },
+    {
+      "camera": "moving",
+      "candidate_id": "BV1Vc411b7ov-F13860-P023",
+      "video": "BV1Vc411b7ov",
+      "frame": 13860,
+      "box": [
+        165.61036682128906,
+        319.28900146484375,
+        379.9150085449219,
+        388.7398376464844
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 57.25,
+          "B": 35.75,
+          "C": 36.5
+        },
+        "ms": 127.156
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 52.5,
+          "B": 35.0,
+          "C": 35.0
+        },
+        "ms": 136.372
+      }
+    },
+    {
+      "camera": "moving",
+      "candidate_id": "BV1Vc411b7ov-F13928-P024",
+      "video": "BV1Vc411b7ov",
+      "frame": 13928,
+      "box": [
+        379.3845520019531,
+        255.55006408691406,
+        671.951416015625,
+        397.766845703125
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 56.0,
+          "B": 36.25,
+          "C": 37.25
+        },
+        "ms": 129.06
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 49.5,
+          "B": 35.0,
+          "C": 35.0
+        },
+        "ms": 133.754
+      }
+    },
+    {
+      "camera": "moving",
+      "candidate_id": "BV1Vc411b7ov-F13928-P025",
+      "video": "BV1Vc411b7ov",
+      "frame": 13928,
+      "box": [
+        170.03965759277344,
+        139.3097686767578,
+        819.209716796875,
+        400.8585510253906
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 58.25,
+          "B": 35.75,
+          "C": 36.75
+        },
+        "ms": 128.259
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 53.5,
+          "B": 35.5,
+          "C": 35.5
+        },
+        "ms": 147.799
+      }
+    },
+    {
+      "camera": "moving",
+      "candidate_id": "BV1Vc411b7ov-F13928-P026",
+      "video": "BV1Vc411b7ov",
+      "frame": 13928,
+      "box": [
+        584.7296752929688,
+        276.6191101074219,
+        686.0640258789062,
+        334.87042236328125
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 53.25,
+          "B": 35.25,
+          "C": 36.75
+        },
+        "ms": 125.339
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 49.5,
+          "B": 34.25,
+          "C": 33.75
+        },
+        "ms": 137.547
+      }
+    },
+    {
+      "camera": "moving",
+      "candidate_id": "BV1Vc411b7ov-F13928-P027",
+      "video": "BV1Vc411b7ov",
+      "frame": 13928,
+      "box": [
+        743.414306640625,
+        248.3155517578125,
+        842.5744018554688,
+        321.0931091308594
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 53.0,
+          "B": 35.0,
+          "C": 36.75
+        },
+        "ms": 122.624
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 51.25,
+          "B": 34.5,
+          "C": 34.5
+        },
+        "ms": 137.366
+      }
+    },
+    {
+      "camera": "moving",
+      "candidate_id": "BV1Vc411b7ov-F13928-P028",
+      "video": "BV1Vc411b7ov",
+      "frame": 13928,
+      "box": [
+        729.6790161132812,
+        304.5404052734375,
+        841.4988403320312,
+        360.7966003417969
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 54.5,
+          "B": 36.0,
+          "C": 37.5
+        },
+        "ms": 125.972
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 47.0,
+          "B": 34.0,
+          "C": 33.5
+        },
+        "ms": 148.443
+      }
+    },
+    {
+      "camera": "moving",
+      "candidate_id": "BV1Vc411b7ov-F13928-P029",
+      "video": "BV1Vc411b7ov",
+      "frame": 13928,
+      "box": [
+        587.3021240234375,
+        270.9452819824219,
+        684.7494506835938,
+        335.2828674316406
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 52.5,
+          "B": 35.5,
+          "C": 36.5
+        },
+        "ms": 129.296
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 50.5,
+          "B": 34.75,
+          "C": 34.25
+        },
+        "ms": 132.581
+      }
+    },
+    {
+      "camera": "moving",
+      "candidate_id": "BV1Vc411b7ov-F13928-P030",
+      "video": "BV1Vc411b7ov",
+      "frame": 13928,
+      "box": [
+        411.68011474609375,
+        256.2535705566406,
+        548.921875,
+        356.3302307128906
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 55.75,
+          "B": 35.75,
+          "C": 37.25
+        },
+        "ms": 127.92
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 53.75,
+          "B": 35.0,
+          "C": 35.0
+        },
+        "ms": 142.511
+      }
+    },
+    {
+      "camera": "moving",
+      "candidate_id": "BV1Vc411b7ov-F13928-P031",
+      "video": "BV1Vc411b7ov",
+      "frame": 13928,
+      "box": [
+        742.1881713867188,
+        246.4643096923828,
+        845.29052734375,
+        331.2515869140625
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 54.0,
+          "B": 34.75,
+          "C": 36.5
+        },
+        "ms": 124.141
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 51.25,
+          "B": 34.5,
+          "C": 34.0
+        },
+        "ms": 131.493
+      }
+    },
+    {
+      "camera": "moving",
+      "candidate_id": "BV1Vc411b7ov-F13928-P032",
+      "video": "BV1Vc411b7ov",
+      "frame": 13928,
+      "box": [
+        729.55810546875,
+        305.8177185058594,
+        839.5445556640625,
+        362.36328125
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 53.5,
+          "B": 35.25,
+          "C": 37.0
+        },
+        "ms": 126.54
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 46.5,
+          "B": 33.75,
+          "C": 33.25
+        },
+        "ms": 138.0
+      }
+    },
+    {
+      "camera": "moving",
+      "candidate_id": "BV1Vc411b7ov-F27732-P033",
+      "video": "BV1Vc411b7ov",
+      "frame": 27732,
+      "box": [
+        342.80889892578125,
+        157.54690551757812,
+        818.139404296875,
+        457.691162109375
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 46.0,
+          "B": 40.25,
+          "C": 34.0
+        },
+        "ms": 126.269
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 48.75,
+          "B": 37.0,
+          "C": 35.0
+        },
+        "ms": 130.873
+      }
+    },
+    {
+      "camera": "moving",
+      "candidate_id": "BV1Vc411b7ov-F27732-P034",
+      "video": "BV1Vc411b7ov",
+      "frame": 27732,
+      "box": [
+        340.09283447265625,
+        12.102693557739258,
+        847.5228271484375,
+        480.0
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 48.25,
+          "B": 38.25,
+          "C": 36.25
+        },
+        "ms": 128.328
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 42.0,
+          "B": 35.5,
+          "C": 33.75
+        },
+        "ms": 143.75
+      }
+    },
+    {
+      "camera": "moving",
+      "candidate_id": "BV1Vc411b7ov-F27732-P035",
+      "video": "BV1Vc411b7ov",
+      "frame": 27732,
+      "box": [
+        359.57244873046875,
+        24.902896881103516,
+        470.503173828125,
+        165.82496643066406
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 56.0,
+          "B": 36.5,
+          "C": 36.75
+        },
+        "ms": 125.043
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 49.75,
+          "B": 34.75,
+          "C": 36.5
+        },
+        "ms": 136.316
+      }
+    },
+    {
+      "camera": "moving",
+      "candidate_id": "BV1Vc411b7ov-F27732-P036",
+      "video": "BV1Vc411b7ov",
+      "frame": 27732,
+      "box": [
+        342.5587463378906,
+        151.51634216308594,
+        760.7913818359375,
+        314.158447265625
+      ],
+      "prior": {
+        "label": "non_food",
+        "logits": {
+          "A": 41.5,
+          "B": 45.5,
+          "C": 34.75
+        },
+        "ms": 125.781
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 48.0,
+          "B": 39.5,
+          "C": 35.0
+        },
+        "ms": 141.876
+      }
+    },
+    {
+      "camera": "moving",
+      "candidate_id": "BV1Vc411b7ov-F27732-P037",
+      "video": "BV1Vc411b7ov",
+      "frame": 27732,
+      "box": [
+        358.63287353515625,
+        46.948917388916016,
+        477.05584716796875,
+        162.43380737304688
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 51.0,
+          "B": 36.0,
+          "C": 35.5
+        },
+        "ms": 127.688
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 45.75,
+          "B": 34.5,
+          "C": 35.5
+        },
+        "ms": 131.939
+      }
+    },
+    {
+      "camera": "moving",
+      "candidate_id": "BV1Vc411b7ov-F27732-P038",
+      "video": "BV1Vc411b7ov",
+      "frame": 27732,
+      "box": [
+        284.2850341796875,
+        143.27053833007812,
+        772.2027587890625,
+        452.828369140625
+      ],
+      "prior": {
+        "label": "non_food",
+        "logits": {
+          "A": 42.0,
+          "B": 43.25,
+          "C": 33.75
+        },
+        "ms": 123.023
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 48.5,
+          "B": 40.5,
+          "C": 35.75
+        },
+        "ms": 132.622
+      }
+    },
+    {
+      "camera": "moving",
+      "candidate_id": "BV1Vc411b7ov-F27732-P039",
+      "video": "BV1Vc411b7ov",
+      "frame": 27732,
+      "box": [
+        341.0448913574219,
+        158.69241333007812,
+        799.1713256835938,
+        385.5902099609375
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 44.25,
+          "B": 40.75,
+          "C": 33.25
+        },
+        "ms": 126.312
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 49.0,
+          "B": 37.5,
+          "C": 34.75
+        },
+        "ms": 130.18
+      }
+    },
+    {
+      "camera": "moving",
+      "candidate_id": "BV1Vc411b7ov-F27732-P040",
+      "video": "BV1Vc411b7ov",
+      "frame": 27732,
+      "box": [
+        0.23861989378929138,
+        276.05657958984375,
+        240.09701538085938,
+        435.2814636230469
+      ],
+      "prior": {
+        "label": "non_food",
+        "logits": {
+          "A": 38.75,
+          "B": 46.25,
+          "C": 37.25
+        },
+        "ms": 124.096
+      },
+      "main_object": {
+        "label": "non_food",
+        "logits": {
+          "A": 38.5,
+          "B": 40.5,
+          "C": 36.75
+        },
+        "ms": 130.906
+      }
+    },
+    {
+      "camera": "moving",
+      "candidate_id": "BV1Vc411b7ov-F27732-P041",
+      "video": "BV1Vc411b7ov",
+      "frame": 27732,
+      "box": [
+        338.66668701171875,
+        156.01377868652344,
+        798.8764038085938,
+        343.849853515625
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 45.25,
+          "B": 41.75,
+          "C": 34.0
+        },
+        "ms": 124.718
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 49.75,
+          "B": 38.25,
+          "C": 35.5
+        },
+        "ms": 137.724
+      }
+    },
+    {
+      "camera": "moving",
+      "candidate_id": "BV1Zq4y1j7mm-F755-P042",
+      "video": "BV1Zq4y1j7mm",
+      "frame": 755,
+      "box": [
+        976.846435546875,
+        240.44451904296875,
+        1280.0,
+        699.1195068359375
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 53.75,
+          "B": 38.25,
+          "C": 36.0
+        },
+        "ms": 122.568
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 51.0,
+          "B": 37.0,
+          "C": 34.75
+        },
+        "ms": 153.571
+      }
+    },
+    {
+      "camera": "moving",
+      "candidate_id": "BV1Zq4y1j7mm-F755-P043",
+      "video": "BV1Zq4y1j7mm",
+      "frame": 755,
+      "box": [
+        1087.220458984375,
+        380.7251892089844,
+        1280.0,
+        676.0113525390625
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 58.5,
+          "B": 37.25,
+          "C": 37.5
+        },
+        "ms": 128.281
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 54.0,
+          "B": 37.0,
+          "C": 36.0
+        },
+        "ms": 137.54
+      }
+    },
+    {
+      "camera": "moving",
+      "candidate_id": "BV1Zq4y1j7mm-F755-P044",
+      "video": "BV1Zq4y1j7mm",
+      "frame": 755,
+      "box": [
+        976.702392578125,
+        236.65509033203125,
+        1278.696533203125,
+        558.4147338867188
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 49.75,
+          "B": 38.75,
+          "C": 34.0
+        },
+        "ms": 126.516
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 49.75,
+          "B": 37.75,
+          "C": 34.5
+        },
+        "ms": 142.633
+      }
+    },
+    {
+      "camera": "moving",
+      "candidate_id": "BV1Zq4y1j7mm-F755-P045",
+      "video": "BV1Zq4y1j7mm",
+      "frame": 755,
+      "box": [
+        974.703857421875,
+        232.93600463867188,
+        1121.9146728515625,
+        412.73480224609375
+      ],
+      "prior": {
+        "label": "non_food",
+        "logits": {
+          "A": 42.0,
+          "B": 43.5,
+          "C": 32.25
+        },
+        "ms": 124.976
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 43.25,
+          "B": 40.5,
+          "C": 31.375
+        },
+        "ms": 136.669
+      }
+    },
+    {
+      "camera": "moving",
+      "candidate_id": "BV1Zq4y1j7mm-F755-P046",
+      "video": "BV1Zq4y1j7mm",
+      "frame": 755,
+      "box": [
+        372.03070068359375,
+        221.13485717773438,
+        690.6573486328125,
+        382.29638671875
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 50.25,
+          "B": 37.5,
+          "C": 35.25
+        },
+        "ms": 122.228
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 49.5,
+          "B": 36.0,
+          "C": 35.0
+        },
+        "ms": 129.724
+      }
+    },
+    {
+      "camera": "moving",
+      "candidate_id": "BV1Zq4y1j7mm-F755-P047",
+      "video": "BV1Zq4y1j7mm",
+      "frame": 755,
+      "box": [
+        1178.2464599609375,
+        295.51275634765625,
+        1279.6015625,
+        400.4234619140625
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 47.75,
+          "B": 38.75,
+          "C": 34.25
+        },
+        "ms": 125.824
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 47.75,
+          "B": 37.25,
+          "C": 34.0
+        },
+        "ms": 133.634
+      }
+    },
+    {
+      "camera": "moving",
+      "candidate_id": "BV1Zq4y1j7mm-F755-P048",
+      "video": "BV1Zq4y1j7mm",
+      "frame": 755,
+      "box": [
+        482.8623962402344,
+        1.7425994873046875,
+        921.9788818359375,
+        230.5258331298828
+      ],
+      "prior": {
+        "label": "non_food",
+        "logits": {
+          "A": 37.0,
+          "B": 51.5,
+          "C": 36.5
+        },
+        "ms": 124.997
+      },
+      "main_object": {
+        "label": "non_food",
+        "logits": {
+          "A": 36.0,
+          "B": 47.0,
+          "C": 33.5
+        },
+        "ms": 146.487
+      }
+    },
+    {
+      "camera": "moving",
+      "candidate_id": "BV1Zq4y1j7mm-F755-P049",
+      "video": "BV1Zq4y1j7mm",
+      "frame": 755,
+      "box": [
+        381.06396484375,
+        216.11294555664062,
+        688.4310302734375,
+        349.7781066894531
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 53.5,
+          "B": 37.25,
+          "C": 36.5
+        },
+        "ms": 124.86
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 50.5,
+          "B": 35.75,
+          "C": 34.75
+        },
+        "ms": 133.858
+      }
+    },
+    {
+      "camera": "moving",
+      "candidate_id": "BV1Zq4y1j7mm-F755-P050",
+      "video": "BV1Zq4y1j7mm",
+      "frame": 755,
+      "box": [
+        380.50689697265625,
+        214.2094268798828,
+        689.0936889648438,
+        351.84161376953125
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 54.0,
+          "B": 37.25,
+          "C": 36.5
+        },
+        "ms": 125.718
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 51.25,
+          "B": 36.25,
+          "C": 35.5
+        },
+        "ms": 142.246
+      }
+    },
+    {
+      "camera": "moving",
+      "candidate_id": "BV1Zq4y1j7mm-F777-P051",
+      "video": "BV1Zq4y1j7mm",
+      "frame": 777,
+      "box": [
+        381.788818359375,
+        228.794189453125,
+        839.4404296875,
+        519.6502685546875
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 60.25,
+          "B": 36.25,
+          "C": 36.75
+        },
+        "ms": 129.298
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 54.75,
+          "B": 36.0,
+          "C": 36.25
+        },
+        "ms": 151.132
+      }
+    },
+    {
+      "camera": "moving",
+      "candidate_id": "BV1Zq4y1j7mm-F777-P052",
+      "video": "BV1Zq4y1j7mm",
+      "frame": 777,
+      "box": [
+        399.661865234375,
+        361.00244140625,
+        858.268798828125,
+        513.1455078125
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 60.0,
+          "B": 36.25,
+          "C": 36.75
+        },
+        "ms": 123.404
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 52.25,
+          "B": 34.75,
+          "C": 35.5
+        },
+        "ms": 137.752
+      }
+    },
+    {
+      "camera": "moving",
+      "candidate_id": "BV1Zq4y1j7mm-F777-P053",
+      "video": "BV1Zq4y1j7mm",
+      "frame": 777,
+      "box": [
+        495.46636962890625,
+        320.7347412109375,
+        622.0997924804688,
+        407.449462890625
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 57.0,
+          "B": 37.0,
+          "C": 37.25
+        },
+        "ms": 123.406
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 46.75,
+          "B": 33.5,
+          "C": 33.75
+        },
+        "ms": 134.243
+      }
+    },
+    {
+      "camera": "moving",
+      "candidate_id": "BV1Zq4y1j7mm-F777-P054",
+      "video": "BV1Zq4y1j7mm",
+      "frame": 777,
+      "box": [
+        463.4622497558594,
+        581.7313232421875,
+        1176.656005859375,
+        713.3994140625
+      ],
+      "prior": {
+        "label": "non_food",
+        "logits": {
+          "A": 36.75,
+          "B": 48.5,
+          "C": 34.5
+        },
+        "ms": 123.223
+      },
+      "main_object": {
+        "label": "non_food",
+        "logits": {
+          "A": 38.75,
+          "B": 44.5,
+          "C": 33.25
+        },
+        "ms": 149.791
+      }
+    },
+    {
+      "camera": "moving",
+      "candidate_id": "BV1Zq4y1j7mm-F777-P055",
+      "video": "BV1Zq4y1j7mm",
+      "frame": 777,
+      "box": [
+        566.3665161132812,
+        600.9840698242188,
+        1138.9691162109375,
+        720.0
+      ],
+      "prior": {
+        "label": "non_food",
+        "logits": {
+          "A": 36.75,
+          "B": 47.0,
+          "C": 34.75
+        },
+        "ms": 127.171
+      },
+      "main_object": {
+        "label": "non_food",
+        "logits": {
+          "A": 37.0,
+          "B": 42.0,
+          "C": 34.75
+        },
+        "ms": 133.517
+      }
+    },
+    {
+      "camera": "moving",
+      "candidate_id": "BV1Zq4y1j7mm-F777-P056",
+      "video": "BV1Zq4y1j7mm",
+      "frame": 777,
+      "box": [
+        441.70379638671875,
+        560.326171875,
+        1038.178955078125,
+        700.6341552734375
+      ],
+      "prior": {
+        "label": "non_food",
+        "logits": {
+          "A": 36.5,
+          "B": 49.0,
+          "C": 35.0
+        },
+        "ms": 125.182
+      },
+      "main_object": {
+        "label": "non_food",
+        "logits": {
+          "A": 38.25,
+          "B": 44.25,
+          "C": 33.25
+        },
+        "ms": 130.094
+      }
+    },
+    {
+      "camera": "moving",
+      "candidate_id": "BV1Zq4y1j7mm-F777-P057",
+      "video": "BV1Zq4y1j7mm",
+      "frame": 777,
+      "box": [
+        405.4246826171875,
+        209.4287109375,
+        832.873291015625,
+        553.370849609375
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 60.75,
+          "B": 36.5,
+          "C": 36.75
+        },
+        "ms": 128.655
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 54.25,
+          "B": 35.75,
+          "C": 36.0
+        },
+        "ms": 140.601
+      }
+    },
+    {
+      "camera": "moving",
+      "candidate_id": "BV1Zq4y1j7mm-F777-P058",
+      "video": "BV1Zq4y1j7mm",
+      "frame": 777,
+      "box": [
+        379.9907531738281,
+        97.36526489257812,
+        700.332275390625,
+        329.1470947265625
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 51.0,
+          "B": 36.25,
+          "C": 35.0
+        },
+        "ms": 122.913
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 45.25,
+          "B": 34.25,
+          "C": 33.25
+        },
+        "ms": 144.484
+      }
+    },
+    {
+      "camera": "moving",
+      "candidate_id": "BV1Zq4y1j7mm-F777-P059",
+      "video": "BV1Zq4y1j7mm",
+      "frame": 777,
+      "box": [
+        396.4132995605469,
+        210.9696044921875,
+        1036.89599609375,
+        558.8291015625
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 60.0,
+          "B": 36.5,
+          "C": 37.25
+        },
+        "ms": 123.948
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 51.25,
+          "B": 35.25,
+          "C": 35.0
+        },
+        "ms": 135.602
+      }
+    },
+    {
+      "camera": "fixed_extra",
+      "candidate_id": "BV1ux411g7tW-F8866-P001",
+      "video": "BV1ux411g7tW",
+      "frame": 8866,
+      "box": [
+        627.1054077148438,
+        4.5164666175842285,
+        851.8117065429688,
+        382.7284240722656
+      ],
+      "prior": {
+        "label": "non_food",
+        "logits": {
+          "A": 36.75,
+          "B": 50.5,
+          "C": 35.75
+        },
+        "ms": 176.179
+      },
+      "main_object": {
+        "label": "non_food",
+        "logits": {
+          "A": 43.0,
+          "B": 45.0,
+          "C": 33.0
+        },
+        "ms": 148.179
+      }
+    },
+    {
+      "camera": "fixed_extra",
+      "candidate_id": "BV1ux411g7tW-F8866-P002",
+      "video": "BV1ux411g7tW",
+      "frame": 8866,
+      "box": [
+        386.8211669921875,
+        244.203369140625,
+        701.65673828125,
+        419.7591247558594
+      ],
+      "prior": {
+        "label": "non_food",
+        "logits": {
+          "A": 44.25,
+          "B": 46.0,
+          "C": 33.5
+        },
+        "ms": 135.845
+      },
+      "main_object": {
+        "label": "non_food",
+        "logits": {
+          "A": 39.75,
+          "B": 45.75,
+          "C": 32.0
+        },
+        "ms": 145.656
+      }
+    },
+    {
+      "camera": "fixed_extra",
+      "candidate_id": "BV1ux411g7tW-F8866-P003",
+      "video": "BV1ux411g7tW",
+      "frame": 8866,
+      "box": [
+        653.9622802734375,
+        2.500577688217163,
+        851.1748657226562,
+        267.761474609375
+      ],
+      "prior": {
+        "label": "non_food",
+        "logits": {
+          "A": 36.5,
+          "B": 50.0,
+          "C": 35.0
+        },
+        "ms": 157.733
+      },
+      "main_object": {
+        "label": "non_food",
+        "logits": {
+          "A": 43.5,
+          "B": 46.25,
+          "C": 33.75
+        },
+        "ms": 147.245
+      }
+    },
+    {
+      "camera": "fixed_extra",
+      "candidate_id": "BV1ux411g7tW-F8866-P004",
+      "video": "BV1ux411g7tW",
+      "frame": 8866,
+      "box": [
+        65.3583755493164,
+        98.02030181884766,
+        198.00387573242188,
+        226.16729736328125
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 53.25,
+          "B": 35.75,
+          "C": 35.75
+        },
+        "ms": 115.987
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 53.25,
+          "B": 35.0,
+          "C": 35.0
+        },
+        "ms": 126.485
+      }
+    },
+    {
+      "camera": "fixed_extra",
+      "candidate_id": "BV1ux411g7tW-F8866-P005",
+      "video": "BV1ux411g7tW",
+      "frame": 8866,
+      "box": [
+        377.1885986328125,
+        242.39517211914062,
+        701.809814453125,
+        427.1432800292969
+      ],
+      "prior": {
+        "label": "non_food",
+        "logits": {
+          "A": 44.5,
+          "B": 47.0,
+          "C": 33.75
+        },
+        "ms": 234.646
+      },
+      "main_object": {
+        "label": "non_food",
+        "logits": {
+          "A": 40.5,
+          "B": 45.25,
+          "C": 31.875
+        },
+        "ms": 159.002
+      }
+    },
+    {
+      "camera": "fixed_extra",
+      "candidate_id": "BV1ux411g7tW-F8866-P006",
+      "video": "BV1ux411g7tW",
+      "frame": 8866,
+      "box": [
+        41.225032806396484,
+        117.96038055419922,
+        749.0479736328125,
+        454.61981201171875
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 46.5,
+          "B": 35.75,
+          "C": 33.75
+        },
+        "ms": 128.962
+      },
+      "main_object": {
+        "label": "non_food",
+        "logits": {
+          "A": 36.5,
+          "B": 36.75,
+          "C": 31.375
+        },
+        "ms": 148.879
+      }
+    },
+    {
+      "camera": "fixed_extra",
+      "candidate_id": "BV1ux411g7tW-F8866-P007",
+      "video": "BV1ux411g7tW",
+      "frame": 8866,
+      "box": [
+        832.170166015625,
+        431.9841613769531,
+        852.0,
+        480.0
+      ],
+      "prior": {
+        "label": "non_food",
+        "logits": {
+          "A": 39.25,
+          "B": 42.0,
+          "C": 33.5
+        },
+        "ms": 139.035
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 38.0,
+          "B": 37.25,
+          "C": 35.0
+        },
+        "ms": 150.278
+      }
+    },
+    {
+      "camera": "fixed_extra",
+      "candidate_id": "BV1ux411g7tW-F8877-P008",
+      "video": "BV1ux411g7tW",
+      "frame": 8877,
+      "box": [
+        484.9757995605469,
+        2.5029757022857666,
+        851.5279541015625,
+        375.49273681640625
+      ],
+      "prior": {
+        "label": "non_food",
+        "logits": {
+          "A": 35.75,
+          "B": 44.75,
+          "C": 33.0
+        },
+        "ms": 162.396
+      },
+      "main_object": {
+        "label": "non_food",
+        "logits": {
+          "A": 38.75,
+          "B": 40.75,
+          "C": 30.875
+        },
+        "ms": 149.252
+      }
+    },
+    {
+      "camera": "fixed_extra",
+      "candidate_id": "BV1ux411g7tW-F8877-P009",
+      "video": "BV1ux411g7tW",
+      "frame": 8877,
+      "box": [
+        650.2669677734375,
+        0.0,
+        843.4385375976562,
+        373.97589111328125
+      ],
+      "prior": {
+        "label": "non_food",
+        "logits": {
+          "A": 37.5,
+          "B": 50.5,
+          "C": 35.25
+        },
+        "ms": 244.053
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 44.5,
+          "B": 44.5,
+          "C": 33.25
+        },
+        "ms": 190.46
+      }
+    },
+    {
+      "camera": "fixed_extra",
+      "candidate_id": "BV1ux411g7tW-F8877-P010",
+      "video": "BV1ux411g7tW",
+      "frame": 8877,
+      "box": [
+        285.8773498535156,
+        118.2963638305664,
+        428.8364562988281,
+        209.31948852539062
+      ],
+      "prior": {
+        "label": "food",
+        "logits": {
+          "A": 57.75,
+          "B": 36.5,
+          "C": 36.25
+        },
+        "ms": 136.484
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 56.0,
+          "B": 36.5,
+          "C": 36.25
+        },
+        "ms": 136.176
+      }
+    },
+    {
+      "camera": "fixed_extra",
+      "candidate_id": "BV1ux411g7tW-F8877-P011",
+      "video": "BV1ux411g7tW",
+      "frame": 8877,
+      "box": [
+        373.04693603515625,
+        247.14212036132812,
+        665.5833740234375,
+        386.60406494140625
+      ],
+      "prior": {
+        "label": "non_food",
+        "logits": {
+          "A": 43.0,
+          "B": 47.25,
+          "C": 33.0
+        },
+        "ms": 252.893
+      },
+      "main_object": {
+        "label": "non_food",
+        "logits": {
+          "A": 39.75,
+          "B": 44.0,
+          "C": 31.625
+        },
+        "ms": 143.633
+      }
+    },
+    {
+      "camera": "fixed_extra",
+      "candidate_id": "BV1ux411g7tW-F8877-P012",
+      "video": "BV1ux411g7tW",
+      "frame": 8877,
+      "box": [
+        369.34332275390625,
+        240.3512420654297,
+        668.9229125976562,
+        425.9657897949219
+      ],
+      "prior": {
+        "label": "non_food",
+        "logits": {
+          "A": 44.5,
+          "B": 46.0,
+          "C": 33.0
+        },
+        "ms": 143.203
+      },
+      "main_object": {
+        "label": "non_food",
+        "logits": {
+          "A": 41.25,
+          "B": 43.5,
+          "C": 31.75
+        },
+        "ms": 227.343
+      }
+    },
+    {
+      "camera": "fixed_extra",
+      "candidate_id": "BV1ux411g7tW-F8877-P013",
+      "video": "BV1ux411g7tW",
+      "frame": 8877,
+      "box": [
+        0.2816002070903778,
+        38.71519088745117,
+        39.790626525878906,
+        144.3537139892578
+      ],
+      "prior": {
+        "label": "non_food",
+        "logits": {
+          "A": 37.0,
+          "B": 41.0,
+          "C": 31.125
+        },
+        "ms": 243.629
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 38.0,
+          "B": 36.75,
+          "C": 32.5
+        },
+        "ms": 155.295
+      }
+    },
+    {
+      "camera": "fixed_extra",
+      "candidate_id": "BV1ux411g7tW-F8877-P014",
+      "video": "BV1ux411g7tW",
+      "frame": 8877,
+      "box": [
+        832.2535400390625,
+        431.08056640625,
+        852.0,
+        480.0
+      ],
+      "prior": {
+        "label": "non_food",
+        "logits": {
+          "A": 39.25,
+          "B": 41.75,
+          "C": 32.75
+        },
+        "ms": 140.519
+      },
+      "main_object": {
+        "label": "food",
+        "logits": {
+          "A": 37.75,
+          "B": 36.25,
+          "C": 35.5
+        },
+        "ms": 300.211
+      }
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "purpose": "Test crop proposal generation for small and handheld food. Fixed reference and different-video transfer measured independently.",
+  "excluded_transfer": [
+    "BV1ux411g7tW",
+    "BV1dh41187N8",
+    "BV1nm4y1Z7qs",
+    "BV1Vc411b7ov",
+    "BV1Mg411U7SV",
+    "BV1Zq4y1j7mm",
+    "BV1j441157px",
+    "BV1684y1r7HX",
+    "BV1dHckzwEBA",
+    "BV1UALG6XEPE",
+    "BV1pq4y147jk",
+    "BV12a41187Ja"
+  ],
+  "models": {
+    "foodseg": 640,
+    "vegetable": 960
+  },
+  "confidence_floor": 0.01,
+  "score_threshold": 0.05,
+  "nms_iou": 0.7,
+  "dedup_iou": 0.5,
+  "views": "Same frozen input pixels and inference size per model. Four overlapping outer crops at 74% of native width/height, then a center crop of 90%. Reject duplicate crop regions if image size makes them equal. Discard proposals touching an interior crop edge within 2 pixels; keep original-image edge.",
+  "ablations": "Full frame, center crop alone added, four corner crops alone added, all five added. Whole-frame proposals always precede additions. Crop-only contributions sorted by model confidence within model, then interleaved by model (FoodSeg first), distinct across views. Any-box match and budgeted K=3. Primary K=3 variant reserves 2 original interleaved proposals and 1 genuinely new tile proposal if present (falls back to original third when none); report net matched and pairwise gains/losses.",
+  "metrics": "One-to-one native IoU >=.50, known targets only, list unmatched candidates as workload. Annotated targeted distractors are counted if reached by at least one candidate at IoU >=.50. Score initial budget and unlimited for all known/held/fixed/moving and note actual scope.",
+  "diagnostic": "Four-choice/food verification only after localization or crop shortlist; if run, targeted replay is scored separately and does not demonstrate live throughput.",
+  "timing": "Sequential warmed inference, prerecorded source and per-view time. Report total per-frame wall time and detector-call counts, no realtime concurrency."
+}

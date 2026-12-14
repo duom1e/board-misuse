@@ -1,0 +1,582 @@
+{
+  "scope": "Small posthoc crossover diagnostic on locked paired-vessel candidates and an archived exception, not a generalization test.",
+  "prompts": {
+    "prior": "Look at the rectangle shown in the image. Is the main object delineated by the rectangle visible food? A: yes, the box delineates a visible group of food or an ingredient. B: no, the box mainly delineates a hand, knife, empty container, cutting board or other non-food object. C: uncertain, including mixed boxes without a clear main object. Ignore food outside the rectangle. Return only A, B or C.\nAnswer:",
+    "main_object": "This is a crop. Judge only the main object enclosed by the magenta box. A: clearly visible edible ingredient or food group. B: the box mainly frames a bowl, plate, board, hand, knife, or other nonfood item; a few crumbs or an unrelated food group do not make the object food. C: unsure, or not enough visible evidence to distinguish. Return only A, B or C.\nAnswer:"
+  },
+  "rows": [
+    {
+      "cohort": "same_dish_held_garlic",
+      "candidate_id": "BV1ux411g7tW-F8866-P004",
+      "video": "BV1ux411g7tW",
+      "frame": 8866,
+      "box": [
+        65.3583755493164,
+        98.02030181884766,
+        198.00387573242188,
+        226.16729736328125
+      ],
+      "score": 0.1942274123430252,
+      "class_id": 0,
+      "model": "vegetable",
+      "within_model_rank": 3,
+      "filtered": false,
+      "trace": {
+        "support": [
+          {
+            "model": "vegetable",
+            "score": 0.1942274123430252,
+            "within_model_rank": 3,
+            "iou": 1.0
+          }
+        ],
+        "support_count": 1,
+        "extent_matches": []
+      },
+      "variants": {
+        "full_prior": {
+          "label": "food",
+          "logits": {
+            "A": 53.25,
+            "B": 35.75,
+            "C": 35.75
+          },
+          "ms": 18797.516
+        },
+        "full_main_object": {
+          "label": "food",
+          "logits": {
+            "A": 53.25,
+            "B": 35.0,
+            "C": 35.0
+          },
+          "ms": 117.695
+        },
+        "crop_prior": {
+          "label": "food",
+          "logits": {
+            "A": 50.0,
+            "B": 36.75,
+            "C": 40.25
+          },
+          "ms": 106.652
+        },
+        "crop_main_object": {
+          "label": "food",
+          "logits": {
+            "A": 49.0,
+            "B": 35.5,
+            "C": 38.0
+          },
+          "ms": 112.485
+        }
+      }
+    },
+    {
+      "cohort": "same_dish_empty",
+      "candidate_id": "BV1ux411g7tW-F8866-P002",
+      "video": "BV1ux411g7tW",
+      "frame": 8866,
+      "box": [
+        386.8211669921875,
+        244.203369140625,
+        701.65673828125,
+        419.7591247558594
+      ],
+      "score": 0.38716813921928406,
+      "class_id": 0,
+      "model": "vegetable",
+      "within_model_rank": 1,
+      "filtered": false,
+      "trace": {
+        "support": [
+          {
+            "model": "vegetable",
+            "score": 0.38716813921928406,
+            "within_model_rank": 1,
+            "iou": 1.0
+          }
+        ],
+        "support_count": 1,
+        "extent_matches": []
+      },
+      "variants": {
+        "full_prior": {
+          "label": "non_food",
+          "logits": {
+            "A": 44.25,
+            "B": 46.0,
+            "C": 33.5
+          },
+          "ms": 149.028
+        },
+        "full_main_object": {
+          "label": "non_food",
+          "logits": {
+            "A": 39.75,
+            "B": 45.75,
+            "C": 32.0
+          },
+          "ms": 161.81
+        },
+        "crop_prior": {
+          "label": "non_food",
+          "logits": {
+            "A": 39.75,
+            "B": 47.5,
+            "C": 34.5
+          },
+          "ms": 135.375
+        },
+        "crop_main_object": {
+          "label": "non_food",
+          "logits": {
+            "A": 37.75,
+            "B": 46.0,
+            "C": 33.0
+          },
+          "ms": 222.441
+        }
+      }
+    },
+    {
+      "cohort": "same_dish_empty",
+      "candidate_id": "BV1ux411g7tW-F8866-P005",
+      "video": "BV1ux411g7tW",
+      "frame": 8866,
+      "box": [
+        377.1885986328125,
+        242.39517211914062,
+        701.809814453125,
+        427.1432800292969
+      ],
+      "score": 0.8700639009475708,
+      "class_id": 1,
+      "model": "food_type",
+      "variants": {
+        "full_prior": {
+          "label": "non_food",
+          "logits": {
+            "A": 44.5,
+            "B": 47.0,
+            "C": 33.75
+          },
+          "ms": 296.692
+        },
+        "full_main_object": {
+          "label": "non_food",
+          "logits": {
+            "A": 40.5,
+            "B": 45.25,
+            "C": 31.875
+          },
+          "ms": 120.246
+        },
+        "crop_prior": {
+          "label": "non_food",
+          "logits": {
+            "A": 39.75,
+            "B": 48.25,
+            "C": 35.75
+          },
+          "ms": 148.637
+        },
+        "crop_main_object": {
+          "label": "non_food",
+          "logits": {
+            "A": 38.0,
+            "B": 47.75,
+            "C": 33.5
+          },
+          "ms": 146.982
+        }
+      }
+    },
+    {
+      "cohort": "same_dish_held_garlic",
+      "candidate_id": "BV1ux411g7tW-F8877-P010",
+      "video": "BV1ux411g7tW",
+      "frame": 8877,
+      "box": [
+        285.8773498535156,
+        118.2963638305664,
+        428.8364562988281,
+        209.31948852539062
+      ],
+      "score": 0.2309533953666687,
+      "class_id": 0,
+      "model": "vegetable",
+      "within_model_rank": 2,
+      "filtered": false,
+      "trace": {
+        "support": [
+          {
+            "model": "vegetable",
+            "score": 0.2309533953666687,
+            "within_model_rank": 2,
+            "iou": 1.0
+          }
+        ],
+        "support_count": 1,
+        "extent_matches": []
+      },
+      "variants": {
+        "full_prior": {
+          "label": "food",
+          "logits": {
+            "A": 57.75,
+            "B": 36.5,
+            "C": 36.25
+          },
+          "ms": 129.345
+        },
+        "full_main_object": {
+          "label": "food",
+          "logits": {
+            "A": 56.0,
+            "B": 36.5,
+            "C": 36.25
+          },
+          "ms": 163.559
+        },
+        "crop_prior": {
+          "label": "unknown",
+          "logits": {
+            "A": 41.5,
+            "B": 44.5,
+            "C": 46.0
+          },
+          "ms": 168.617
+        },
+        "crop_main_object": {
+          "label": "unknown",
+          "logits": {
+            "A": 39.75,
+            "B": 40.0,
+            "C": 43.0
+          },
+          "ms": 374.074
+        }
+      }
+    },
+    {
+      "cohort": "same_dish_empty",
+      "candidate_id": "BV1ux411g7tW-F8877-P011",
+      "video": "BV1ux411g7tW",
+      "frame": 8877,
+      "box": [
+        373.04693603515625,
+        247.14212036132812,
+        665.5833740234375,
+        386.60406494140625
+      ],
+      "score": 0.21508198976516724,
+      "class_id": 0,
+      "model": "vegetable",
+      "within_model_rank": 3,
+      "filtered": false,
+      "trace": {
+        "support": [
+          {
+            "model": "vegetable",
+            "score": 0.21508198976516724,
+            "within_model_rank": 3,
+            "iou": 1.0
+          }
+        ],
+        "support_count": 1,
+        "extent_matches": []
+      },
+      "variants": {
+        "full_prior": {
+          "label": "non_food",
+          "logits": {
+            "A": 43.0,
+            "B": 47.25,
+            "C": 33.0
+          },
+          "ms": 208.75
+        },
+        "full_main_object": {
+          "label": "non_food",
+          "logits": {
+            "A": 39.75,
+            "B": 44.0,
+            "C": 31.625
+          },
+          "ms": 200.296
+        },
+        "crop_prior": {
+          "label": "non_food",
+          "logits": {
+            "A": 40.25,
+            "B": 49.25,
+            "C": 35.5
+          },
+          "ms": 183.145
+        },
+        "crop_main_object": {
+          "label": "non_food",
+          "logits": {
+            "A": 38.75,
+            "B": 47.0,
+            "C": 33.5
+          },
+          "ms": 210.973
+        }
+      }
+    },
+    {
+      "cohort": "same_dish_empty",
+      "candidate_id": "BV1ux411g7tW-F8877-P012",
+      "video": "BV1ux411g7tW",
+      "frame": 8877,
+      "box": [
+        369.34332275390625,
+        240.3512420654297,
+        668.9229125976562,
+        425.9657897949219
+      ],
+      "score": 0.735088586807251,
+      "class_id": 1,
+      "model": "food_type",
+      "variants": {
+        "full_prior": {
+          "label": "non_food",
+          "logits": {
+            "A": 44.5,
+            "B": 46.0,
+            "C": 33.0
+          },
+          "ms": 173.641
+        },
+        "full_main_object": {
+          "label": "non_food",
+          "logits": {
+            "A": 41.25,
+            "B": 43.5,
+            "C": 31.75
+          },
+          "ms": 560.466
+        },
+        "crop_prior": {
+          "label": "non_food",
+          "logits": {
+            "A": 40.0,
+            "B": 48.25,
+            "C": 35.0
+          },
+          "ms": 266.558
+        },
+        "crop_main_object": {
+          "label": "non_food",
+          "logits": {
+            "A": 38.75,
+            "B": 46.75,
+            "C": 34.0
+          },
+          "ms": 266.743
+        }
+      }
+    },
+    {
+      "cohort": "prior_empty_bowl_failure",
+      "candidate_id": "prior-vegetable-960",
+      "video": "BV1684y1r7HX",
+      "frame": 5756,
+      "box": [
+        116.93057250976562,
+        541.8831787109375,
+        299.0600280761719,
+        715.4266357421875
+      ],
+      "model": "vegetable",
+      "variants": {
+        "full_prior": {
+          "label": "food",
+          "logits": {
+            "A": 47.25,
+            "B": 46.75,
+            "C": 33.0
+          },
+          "ms": 222.113
+        },
+        "full_main_object": {
+          "label": "non_food",
+          "logits": {
+            "A": 39.0,
+            "B": 45.0,
+            "C": 31.25
+          },
+          "ms": 202.2
+        },
+        "crop_prior": {
+          "label": "non_food",
+          "logits": {
+            "A": 39.0,
+            "B": 54.5,
+            "C": 40.0
+          },
+          "ms": 209.484
+        },
+        "crop_main_object": {
+          "label": "non_food",
+          "logits": {
+            "A": 38.25,
+            "B": 54.0,
+            "C": 35.75
+          },
+          "ms": 209.896
+        }
+      }
+    },
+    {
+      "cohort": "prior_empty_bowl_failure",
+      "candidate_id": "prior-food_type-640",
+      "video": "BV1684y1r7HX",
+      "frame": 5756,
+      "box": [
+        111.96498107910156,
+        535.412841796875,
+        300.05279541015625,
+        718.8937377929688
+      ],
+      "model": "food_type",
+      "variants": {
+        "full_prior": {
+          "label": "food",
+          "logits": {
+            "A": 48.25,
+            "B": 47.25,
+            "C": 34.0
+          },
+          "ms": 137.932
+        },
+        "full_main_object": {
+          "label": "non_food",
+          "logits": {
+            "A": 39.0,
+            "B": 45.25,
+            "C": 31.25
+          },
+          "ms": 139.449
+        },
+        "crop_prior": {
+          "label": "non_food",
+          "logits": {
+            "A": 39.25,
+            "B": 54.5,
+            "C": 40.5
+          },
+          "ms": 176.762
+        },
+        "crop_main_object": {
+          "label": "non_food",
+          "logits": {
+            "A": 38.75,
+            "B": 56.5,
+            "C": 36.5
+          },
+          "ms": 312.116
+        }
+      }
+    },
+    {
+      "cohort": "prior_empty_bowl_failure",
+      "candidate_id": "prior-food_type-960",
+      "video": "BV1684y1r7HX",
+      "frame": 5756,
+      "box": [
+        112.67486572265625,
+        535.2967529296875,
+        297.368408203125,
+        721.0411987304688
+      ],
+      "model": "food_type",
+      "variants": {
+        "full_prior": {
+          "label": "food",
+          "logits": {
+            "A": 48.25,
+            "B": 45.25,
+            "C": 34.0
+          },
+          "ms": 157.137
+        },
+        "full_main_object": {
+          "label": "non_food",
+          "logits": {
+            "A": 39.0,
+            "B": 45.5,
+            "C": 31.25
+          },
+          "ms": 305.939
+        },
+        "crop_prior": {
+          "label": "non_food",
+          "logits": {
+            "A": 39.25,
+            "B": 53.75,
+            "C": 39.75
+          },
+          "ms": 372.627
+        },
+        "crop_main_object": {
+          "label": "non_food",
+          "logits": {
+            "A": 39.0,
+            "B": 56.25,
+            "C": 36.0
+          },
+          "ms": 289.304
+        }
+      }
+    }
+  ],
+  "summary": {
+    "prior_empty_bowl_failure": {
+      "full_prior": {
+        "food": 3
+      },
+      "full_main_object": {
+        "non_food": 3
+      },
+      "crop_prior": {
+        "non_food": 3
+      },
+      "crop_main_object": {
+        "non_food": 3
+      }
+    },
+    "same_dish_empty": {
+      "full_prior": {
+        "non_food": 4
+      },
+      "full_main_object": {
+        "non_food": 4
+      },
+      "crop_prior": {
+        "non_food": 4
+      },
+      "crop_main_object": {
+        "non_food": 4
+      }
+    },
+    "same_dish_held_garlic": {
+      "full_prior": {
+        "food": 2
+      },
+      "full_main_object": {
+        "food": 2
+      },
+      "crop_prior": {
+        "food": 1,
+        "unknown": 1
+      },
+      "crop_main_object": {
+        "food": 1,
+        "unknown": 1
+      }
+    }
+  }
+}

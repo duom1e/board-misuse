@@ -1,0 +1,6024 @@
+{
+  "input_sha256": "495a75e7790435ecb84e485daf77e67f8e52deba960ae0dd1fcbadffbefae9a9",
+  "protocol_sha256": "947692f6c3ac68d1373c23535fc94122b3d9ecfad22dcdec79524b383add5c97",
+  "extra_box_sha256": "2bf17d23bacbcda9ad50fe37a9d1a492b95e6ee107e003b4d1a076a790252f2a",
+  "tracker_source_sha256": "f8d27d806827adf49774b005f1adae217fddac6fe32b52228907fb9bcb1eba3c",
+  "opencv": "5.0.0",
+  "intermediate_seeds": [
+    {
+      "episode": "fixed_pink_slices_to_bowl",
+      "frame": 5724,
+      "seed_match": {
+        "box": [
+          24.0,
+          268.38,
+          177.6,
+          468.6
+        ],
+        "iou": 0.9181333419829752
+      }
+    },
+    {
+      "episode": "moving_pale_chunks",
+      "frame": 4058,
+      "seed_match": null
+    }
+  ],
+  "rows": [
+    {
+      "episode": "fixed_red_pepper_to_box",
+      "video": "BV1j441157px",
+      "camera": "fixed",
+      "cohort": "development",
+      "frame": 3290,
+      "state": "board",
+      "control": null,
+      "same_shot_as_episode": null,
+      "food_box": [
+        309,
+        143,
+        601,
+        303
+      ],
+      "decisions": {
+        "qwen_anchor": {
+          "box": [
+            304.164,
+            133.44,
+            590.436,
+            357.6
+          ],
+          "iou": 0.6837093192031918,
+          "reason": "matched_current_box",
+          "seed_frame": 3290
+        },
+        "hold_075": {
+          "box": [
+            304.164,
+            133.44,
+            590.436,
+            357.6
+          ],
+          "iou": 0.6837093192031918,
+          "reason": "matched_current_box",
+          "seed_frame": 3290
+        },
+        "flow_075": {
+          "box": [
+            304.164,
+            133.44,
+            590.436,
+            357.6
+          ],
+          "iou": 0.6837093192031918,
+          "reason": "matched_current_box",
+          "seed_frame": 3290
+        },
+        "hold_200": {
+          "box": [
+            304.164,
+            133.44,
+            590.436,
+            357.6
+          ],
+          "iou": 0.6837093192031918,
+          "reason": "matched_current_box",
+          "seed_frame": 3290
+        },
+        "flow_200": {
+          "box": [
+            304.164,
+            133.44,
+            590.436,
+            357.6
+          ],
+          "iou": 0.6837093192031918,
+          "reason": "matched_current_box",
+          "seed_frame": 3290
+        },
+        "probe_hold_075": {
+          "box": [
+            304.164,
+            133.44,
+            590.436,
+            357.6
+          ],
+          "iou": 0.6837093192031918,
+          "reason": "matched_current_box",
+          "seed_frame": 3290
+        },
+        "probe_flow_075": {
+          "box": [
+            304.164,
+            133.44,
+            590.436,
+            357.6
+          ],
+          "iou": 0.6837093192031918,
+          "reason": "matched_current_box",
+          "seed_frame": 3290
+        },
+        "probe_hold_200": {
+          "box": [
+            304.164,
+            133.44,
+            590.436,
+            357.6
+          ],
+          "iou": 0.6837093192031918,
+          "reason": "matched_current_box",
+          "seed_frame": 3290
+        },
+        "probe_flow_200": {
+          "box": [
+            304.164,
+            133.44,
+            590.436,
+            357.6
+          ],
+          "iou": 0.6837093192031918,
+          "reason": "matched_current_box",
+          "seed_frame": 3290
+        },
+        "manual_hold_075": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "manual_flow_075": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "manual_hold_200": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "manual_flow_200": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        }
+      }
+    },
+    {
+      "episode": "fixed_red_pepper_to_box",
+      "video": "BV1j441157px",
+      "camera": "fixed",
+      "cohort": "development",
+      "frame": 3372,
+      "state": "held",
+      "control": null,
+      "same_shot_as_episode": null,
+      "food_box": [
+        311,
+        54,
+        563,
+        212
+      ],
+      "decisions": {
+        "qwen_anchor": {
+          "box": [
+            315.24,
+            48.0,
+            558.06,
+            216.0
+          ],
+          "iou": 0.9081852656696067,
+          "reason": "matched_current_box",
+          "seed_frame": 3372
+        },
+        "hold_075": {
+          "box": [
+            315.24,
+            48.0,
+            558.06,
+            216.0
+          ],
+          "iou": 0.9081852656696067,
+          "reason": "matched_current_box",
+          "seed_frame": 3372
+        },
+        "flow_075": {
+          "box": [
+            315.24,
+            48.0,
+            558.06,
+            216.0
+          ],
+          "iou": 0.9081852656696067,
+          "reason": "matched_current_box",
+          "seed_frame": 3372
+        },
+        "hold_200": {
+          "box": [
+            315.24,
+            48.0,
+            558.06,
+            216.0
+          ],
+          "iou": 0.9081852656696067,
+          "reason": "matched_current_box",
+          "seed_frame": 3372
+        },
+        "flow_200": {
+          "box": [
+            315.24,
+            48.0,
+            558.06,
+            216.0
+          ],
+          "iou": 0.9081852656696067,
+          "reason": "matched_current_box",
+          "seed_frame": 3372
+        },
+        "probe_hold_075": {
+          "box": [
+            315.24,
+            48.0,
+            558.06,
+            216.0
+          ],
+          "iou": 0.9081852656696067,
+          "reason": "matched_current_box",
+          "seed_frame": 3372
+        },
+        "probe_flow_075": {
+          "box": [
+            315.24,
+            48.0,
+            558.06,
+            216.0
+          ],
+          "iou": 0.9081852656696067,
+          "reason": "matched_current_box",
+          "seed_frame": 3372
+        },
+        "probe_hold_200": {
+          "box": [
+            315.24,
+            48.0,
+            558.06,
+            216.0
+          ],
+          "iou": 0.9081852656696067,
+          "reason": "matched_current_box",
+          "seed_frame": 3372
+        },
+        "probe_flow_200": {
+          "box": [
+            315.24,
+            48.0,
+            558.06,
+            216.0
+          ],
+          "iou": 0.9081852656696067,
+          "reason": "matched_current_box",
+          "seed_frame": 3372
+        },
+        "manual_hold_075": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 3290,
+          "age_s": 3.28
+        },
+        "manual_flow_075": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 3290,
+          "age_s": 3.28
+        },
+        "manual_hold_200": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 3290,
+          "age_s": 3.28
+        },
+        "manual_flow_200": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 3290,
+          "age_s": 3.28
+        }
+      }
+    },
+    {
+      "episode": "fixed_red_pepper_to_box",
+      "video": "BV1j441157px",
+      "camera": "fixed",
+      "cohort": "development",
+      "frame": 3375,
+      "state": "held",
+      "control": null,
+      "same_shot_as_episode": null,
+      "food_box": [
+        183,
+        3,
+        451,
+        173
+      ],
+      "decisions": {
+        "qwen_anchor": {
+          "box": [
+            194.256,
+            0.0,
+            455.82,
+            164.64
+          ],
+          "iou": 0.8806612153119211,
+          "reason": "matched_current_box",
+          "seed_frame": 3375
+        },
+        "hold_075": {
+          "box": [
+            194.256,
+            0.0,
+            455.82,
+            164.64
+          ],
+          "iou": 0.8806612153119211,
+          "reason": "matched_current_box",
+          "seed_frame": 3375
+        },
+        "flow_075": {
+          "box": [
+            194.256,
+            0.0,
+            455.82,
+            164.64
+          ],
+          "iou": 0.8806612153119211,
+          "reason": "matched_current_box",
+          "seed_frame": 3375
+        },
+        "hold_200": {
+          "box": [
+            194.256,
+            0.0,
+            455.82,
+            164.64
+          ],
+          "iou": 0.8806612153119211,
+          "reason": "matched_current_box",
+          "seed_frame": 3375
+        },
+        "flow_200": {
+          "box": [
+            194.256,
+            0.0,
+            455.82,
+            164.64
+          ],
+          "iou": 0.8806612153119211,
+          "reason": "matched_current_box",
+          "seed_frame": 3375
+        },
+        "probe_hold_075": {
+          "box": [
+            194.256,
+            0.0,
+            455.82,
+            164.64
+          ],
+          "iou": 0.8806612153119211,
+          "reason": "matched_current_box",
+          "seed_frame": 3375
+        },
+        "probe_flow_075": {
+          "box": [
+            194.256,
+            0.0,
+            455.82,
+            164.64
+          ],
+          "iou": 0.8806612153119211,
+          "reason": "matched_current_box",
+          "seed_frame": 3375
+        },
+        "probe_hold_200": {
+          "box": [
+            194.256,
+            0.0,
+            455.82,
+            164.64
+          ],
+          "iou": 0.8806612153119211,
+          "reason": "matched_current_box",
+          "seed_frame": 3375
+        },
+        "probe_flow_200": {
+          "box": [
+            194.256,
+            0.0,
+            455.82,
+            164.64
+          ],
+          "iou": 0.8806612153119211,
+          "reason": "matched_current_box",
+          "seed_frame": 3375
+        },
+        "manual_hold_075": {
+          "box": [
+            311,
+            54,
+            563,
+            212
+          ],
+          "iou": 0.24244717387508005,
+          "seed_frame": 3372,
+          "age_s": 0.12,
+          "reason": "reused_coordinates"
+        },
+        "manual_flow_075": {
+          "box": null,
+          "iou": null,
+          "seed_frame": 3372,
+          "age_s": 0.12,
+          "reason": "insufficient_motion_consensus",
+          "last_frame": 3372,
+          "last_motion": {
+            "seed_points": 56,
+            "previous_points": 56,
+            "forward_backward_points": 51,
+            "appearance_median_ncc": 0.9758254885673523,
+            "appearance_points": 50,
+            "inliers": 22,
+            "inlier_fraction": 0.44,
+            "reason": "insufficient_motion_consensus",
+            "accepted": false
+          },
+          "steps_completed": 0
+        },
+        "manual_hold_200": {
+          "box": [
+            311,
+            54,
+            563,
+            212
+          ],
+          "iou": 0.24244717387508005,
+          "seed_frame": 3372,
+          "age_s": 0.12,
+          "reason": "reused_coordinates"
+        },
+        "manual_flow_200": {
+          "box": null,
+          "iou": null,
+          "seed_frame": 3372,
+          "age_s": 0.12,
+          "reason": "insufficient_motion_consensus",
+          "last_frame": 3372,
+          "last_motion": {
+            "seed_points": 56,
+            "previous_points": 56,
+            "forward_backward_points": 51,
+            "appearance_median_ncc": 0.9758254885673523,
+            "appearance_points": 50,
+            "inliers": 22,
+            "inlier_fraction": 0.44,
+            "reason": "insufficient_motion_consensus",
+            "accepted": false
+          },
+          "steps_completed": 0
+        }
+      }
+    },
+    {
+      "episode": "fixed_red_pepper_to_box",
+      "video": "BV1j441157px",
+      "camera": "fixed",
+      "cohort": "development",
+      "frame": 3383,
+      "state": "unknown",
+      "control": null,
+      "same_shot_as_episode": null,
+      "food_box": [
+        0,
+        0,
+        83,
+        111
+      ],
+      "decisions": {
+        "qwen_anchor": {
+          "box": null,
+          "iou": null,
+          "reason": "no_matched_current_box"
+        },
+        "hold_075": {
+          "box": [
+            194.256,
+            0.0,
+            455.82,
+            164.64
+          ],
+          "iou": 0.0,
+          "seed_frame": 3375,
+          "age_s": 0.32,
+          "reason": "reused_coordinates"
+        },
+        "flow_075": {
+          "box": null,
+          "iou": null,
+          "seed_frame": 3375,
+          "age_s": 0.32,
+          "reason": "insufficient_motion_consensus",
+          "last_frame": 3375,
+          "last_motion": {
+            "seed_points": 37,
+            "previous_points": 37,
+            "forward_backward_points": 28,
+            "appearance_median_ncc": 0.9853749871253967,
+            "appearance_points": 28,
+            "inliers": 11,
+            "inlier_fraction": 0.39285714285714285,
+            "reason": "insufficient_motion_consensus",
+            "accepted": false
+          },
+          "steps_completed": 0
+        },
+        "hold_200": {
+          "box": [
+            194.256,
+            0.0,
+            455.82,
+            164.64
+          ],
+          "iou": 0.0,
+          "seed_frame": 3375,
+          "age_s": 0.32,
+          "reason": "reused_coordinates"
+        },
+        "flow_200": {
+          "box": null,
+          "iou": null,
+          "seed_frame": 3375,
+          "age_s": 0.32,
+          "reason": "insufficient_motion_consensus",
+          "last_frame": 3375,
+          "last_motion": {
+            "seed_points": 37,
+            "previous_points": 37,
+            "forward_backward_points": 28,
+            "appearance_median_ncc": 0.9853749871253967,
+            "appearance_points": 28,
+            "inliers": 11,
+            "inlier_fraction": 0.39285714285714285,
+            "reason": "insufficient_motion_consensus",
+            "accepted": false
+          },
+          "steps_completed": 0
+        },
+        "probe_hold_075": {
+          "box": [
+            194.256,
+            0.0,
+            455.82,
+            164.64
+          ],
+          "iou": 0.0,
+          "seed_frame": 3375,
+          "age_s": 0.32,
+          "reason": "reused_coordinates"
+        },
+        "probe_flow_075": {
+          "box": null,
+          "iou": null,
+          "seed_frame": 3375,
+          "age_s": 0.32,
+          "reason": "insufficient_motion_consensus",
+          "last_frame": 3375,
+          "last_motion": {
+            "seed_points": 37,
+            "previous_points": 37,
+            "forward_backward_points": 28,
+            "appearance_median_ncc": 0.9853749871253967,
+            "appearance_points": 28,
+            "inliers": 11,
+            "inlier_fraction": 0.39285714285714285,
+            "reason": "insufficient_motion_consensus",
+            "accepted": false
+          },
+          "steps_completed": 0
+        },
+        "probe_hold_200": {
+          "box": [
+            194.256,
+            0.0,
+            455.82,
+            164.64
+          ],
+          "iou": 0.0,
+          "seed_frame": 3375,
+          "age_s": 0.32,
+          "reason": "reused_coordinates"
+        },
+        "probe_flow_200": {
+          "box": null,
+          "iou": null,
+          "seed_frame": 3375,
+          "age_s": 0.32,
+          "reason": "insufficient_motion_consensus",
+          "last_frame": 3375,
+          "last_motion": {
+            "seed_points": 37,
+            "previous_points": 37,
+            "forward_backward_points": 28,
+            "appearance_median_ncc": 0.9853749871253967,
+            "appearance_points": 28,
+            "inliers": 11,
+            "inlier_fraction": 0.39285714285714285,
+            "reason": "insufficient_motion_consensus",
+            "accepted": false
+          },
+          "steps_completed": 0
+        },
+        "manual_hold_075": {
+          "box": [
+            183,
+            3,
+            451,
+            173
+          ],
+          "iou": 0.0,
+          "seed_frame": 3375,
+          "age_s": 0.32,
+          "reason": "reused_coordinates"
+        },
+        "manual_flow_075": {
+          "box": null,
+          "iou": null,
+          "seed_frame": 3375,
+          "age_s": 0.32,
+          "reason": "insufficient_motion_consensus",
+          "last_frame": 3375,
+          "last_motion": {
+            "seed_points": 19,
+            "previous_points": 19,
+            "forward_backward_points": 12,
+            "appearance_median_ncc": 0.9889429807662964,
+            "appearance_points": 12,
+            "inliers": 5,
+            "inlier_fraction": 0.4166666666666667,
+            "reason": "insufficient_motion_consensus",
+            "accepted": false
+          },
+          "steps_completed": 0
+        },
+        "manual_hold_200": {
+          "box": [
+            183,
+            3,
+            451,
+            173
+          ],
+          "iou": 0.0,
+          "seed_frame": 3375,
+          "age_s": 0.32,
+          "reason": "reused_coordinates"
+        },
+        "manual_flow_200": {
+          "box": null,
+          "iou": null,
+          "seed_frame": 3375,
+          "age_s": 0.32,
+          "reason": "insufficient_motion_consensus",
+          "last_frame": 3375,
+          "last_motion": {
+            "seed_points": 19,
+            "previous_points": 19,
+            "forward_backward_points": 12,
+            "appearance_median_ncc": 0.9889429807662964,
+            "appearance_points": 12,
+            "inliers": 5,
+            "inlier_fraction": 0.4166666666666667,
+            "reason": "insufficient_motion_consensus",
+            "accepted": false
+          },
+          "steps_completed": 0
+        }
+      }
+    },
+    {
+      "episode": "fixed_red_pepper_to_box",
+      "video": "BV1j441157px",
+      "camera": "fixed",
+      "cohort": "development",
+      "frame": 3415,
+      "state": "container",
+      "control": null,
+      "same_shot_as_episode": null,
+      "food_box": [
+        0,
+        12,
+        83,
+        105
+      ],
+      "decisions": {
+        "qwen_anchor": {
+          "box": [
+            0.0,
+            0.0,
+            85.2,
+            144.0
+          ],
+          "iou": 0.6291568857589983,
+          "reason": "matched_current_box",
+          "seed_frame": 3415
+        },
+        "hold_075": {
+          "box": [
+            0.0,
+            0.0,
+            85.2,
+            144.0
+          ],
+          "iou": 0.6291568857589983,
+          "reason": "matched_current_box",
+          "seed_frame": 3415
+        },
+        "flow_075": {
+          "box": [
+            0.0,
+            0.0,
+            85.2,
+            144.0
+          ],
+          "iou": 0.6291568857589983,
+          "reason": "matched_current_box",
+          "seed_frame": 3415
+        },
+        "hold_200": {
+          "box": [
+            0.0,
+            0.0,
+            85.2,
+            144.0
+          ],
+          "iou": 0.6291568857589983,
+          "reason": "matched_current_box",
+          "seed_frame": 3415
+        },
+        "flow_200": {
+          "box": [
+            0.0,
+            0.0,
+            85.2,
+            144.0
+          ],
+          "iou": 0.6291568857589983,
+          "reason": "matched_current_box",
+          "seed_frame": 3415
+        },
+        "probe_hold_075": {
+          "box": [
+            0.0,
+            0.0,
+            85.2,
+            144.0
+          ],
+          "iou": 0.6291568857589983,
+          "reason": "matched_current_box",
+          "seed_frame": 3415
+        },
+        "probe_flow_075": {
+          "box": [
+            0.0,
+            0.0,
+            85.2,
+            144.0
+          ],
+          "iou": 0.6291568857589983,
+          "reason": "matched_current_box",
+          "seed_frame": 3415
+        },
+        "probe_hold_200": {
+          "box": [
+            0.0,
+            0.0,
+            85.2,
+            144.0
+          ],
+          "iou": 0.6291568857589983,
+          "reason": "matched_current_box",
+          "seed_frame": 3415
+        },
+        "probe_flow_200": {
+          "box": [
+            0.0,
+            0.0,
+            85.2,
+            144.0
+          ],
+          "iou": 0.6291568857589983,
+          "reason": "matched_current_box",
+          "seed_frame": 3415
+        },
+        "manual_hold_075": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 3375,
+          "age_s": 1.6
+        },
+        "manual_flow_075": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 3375,
+          "age_s": 1.6
+        },
+        "manual_hold_200": {
+          "box": [
+            183,
+            3,
+            451,
+            173
+          ],
+          "iou": 0.0,
+          "seed_frame": 3375,
+          "age_s": 1.6,
+          "reason": "reused_coordinates"
+        },
+        "manual_flow_200": {
+          "box": null,
+          "iou": null,
+          "seed_frame": 3375,
+          "age_s": 1.6,
+          "reason": "insufficient_motion_consensus",
+          "last_frame": 3375,
+          "last_motion": {
+            "seed_points": 19,
+            "previous_points": 19,
+            "forward_backward_points": 12,
+            "appearance_median_ncc": 0.9889429807662964,
+            "appearance_points": 12,
+            "inliers": 5,
+            "inlier_fraction": 0.4166666666666667,
+            "reason": "insufficient_motion_consensus",
+            "accepted": false
+          },
+          "steps_completed": 0
+        }
+      }
+    },
+    {
+      "episode": "fixed_red_pepper_to_box",
+      "video": "BV1j441157px",
+      "camera": "fixed",
+      "cohort": "development",
+      "frame": 3485,
+      "state": null,
+      "control": "out_of_view_or_removed",
+      "same_shot_as_episode": true,
+      "food_box": null,
+      "decisions": {
+        "qwen_anchor": {
+          "box": null,
+          "iou": null,
+          "reason": "no_matched_current_box"
+        },
+        "hold_075": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 3415,
+          "age_s": 2.8
+        },
+        "flow_075": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 3415,
+          "age_s": 2.8
+        },
+        "hold_200": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 3415,
+          "age_s": 2.8
+        },
+        "flow_200": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 3415,
+          "age_s": 2.8
+        },
+        "probe_hold_075": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 3415,
+          "age_s": 2.8
+        },
+        "probe_flow_075": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 3415,
+          "age_s": 2.8
+        },
+        "probe_hold_200": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 3415,
+          "age_s": 2.8
+        },
+        "probe_flow_200": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 3415,
+          "age_s": 2.8
+        },
+        "manual_hold_075": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 3415,
+          "age_s": 2.8
+        },
+        "manual_flow_075": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 3415,
+          "age_s": 2.8
+        },
+        "manual_hold_200": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 3415,
+          "age_s": 2.8
+        },
+        "manual_flow_200": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 3415,
+          "age_s": 2.8
+        }
+      }
+    },
+    {
+      "episode": "fixed_pink_slices_to_bowl",
+      "video": "BV1684y1r7HX",
+      "camera": "fixed",
+      "cohort": "development",
+      "frame": 5715,
+      "state": "board",
+      "control": null,
+      "same_shot_as_episode": null,
+      "food_box": [
+        15,
+        260,
+        252,
+        499
+      ],
+      "decisions": {
+        "qwen_anchor": {
+          "box": [
+            24.0,
+            265.824,
+            259.2,
+            511.2
+          ],
+          "iou": 0.8688183082318595,
+          "reason": "matched_current_box",
+          "seed_frame": 5715
+        },
+        "hold_075": {
+          "box": [
+            24.0,
+            265.824,
+            259.2,
+            511.2
+          ],
+          "iou": 0.8688183082318595,
+          "reason": "matched_current_box",
+          "seed_frame": 5715
+        },
+        "flow_075": {
+          "box": [
+            24.0,
+            265.824,
+            259.2,
+            511.2
+          ],
+          "iou": 0.8688183082318595,
+          "reason": "matched_current_box",
+          "seed_frame": 5715
+        },
+        "hold_200": {
+          "box": [
+            24.0,
+            265.824,
+            259.2,
+            511.2
+          ],
+          "iou": 0.8688183082318595,
+          "reason": "matched_current_box",
+          "seed_frame": 5715
+        },
+        "flow_200": {
+          "box": [
+            24.0,
+            265.824,
+            259.2,
+            511.2
+          ],
+          "iou": 0.8688183082318595,
+          "reason": "matched_current_box",
+          "seed_frame": 5715
+        },
+        "probe_hold_075": {
+          "box": [
+            24.0,
+            265.824,
+            259.2,
+            511.2
+          ],
+          "iou": 0.8688183082318595,
+          "reason": "matched_current_box",
+          "seed_frame": 5715
+        },
+        "probe_flow_075": {
+          "box": [
+            24.0,
+            265.824,
+            259.2,
+            511.2
+          ],
+          "iou": 0.8688183082318595,
+          "reason": "matched_current_box",
+          "seed_frame": 5715
+        },
+        "probe_hold_200": {
+          "box": [
+            24.0,
+            265.824,
+            259.2,
+            511.2
+          ],
+          "iou": 0.8688183082318595,
+          "reason": "matched_current_box",
+          "seed_frame": 5715
+        },
+        "probe_flow_200": {
+          "box": [
+            24.0,
+            265.824,
+            259.2,
+            511.2
+          ],
+          "iou": 0.8688183082318595,
+          "reason": "matched_current_box",
+          "seed_frame": 5715
+        },
+        "manual_hold_075": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "manual_flow_075": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "manual_hold_200": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "manual_flow_200": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        }
+      }
+    },
+    {
+      "episode": "fixed_pink_slices_to_bowl",
+      "video": "BV1684y1r7HX",
+      "camera": "fixed",
+      "cohort": "development",
+      "frame": 5767,
+      "state": "held",
+      "control": null,
+      "same_shot_as_episode": null,
+      "food_box": [
+        13,
+        401,
+        191,
+        610
+      ],
+      "decisions": {
+        "qwen_anchor": {
+          "box": null,
+          "iou": null,
+          "reason": "no_matched_current_box"
+        },
+        "hold_075": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 5715,
+          "age_s": 1.7333333333333334
+        },
+        "flow_075": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 5715,
+          "age_s": 1.7333333333333334
+        },
+        "hold_200": {
+          "box": [
+            24.0,
+            265.824,
+            259.2,
+            511.2
+          ],
+          "iou": 0.24053262319472574,
+          "seed_frame": 5715,
+          "age_s": 1.7333333333333334,
+          "reason": "reused_coordinates"
+        },
+        "flow_200": {
+          "box": null,
+          "iou": null,
+          "seed_frame": 5715,
+          "age_s": 1.7333333333333334,
+          "reason": "insufficient_motion_consensus",
+          "last_frame": 5720,
+          "last_motion": {
+            "seed_points": 62,
+            "previous_points": 17,
+            "forward_backward_points": 10,
+            "appearance_median_ncc": 0.9536275267601013,
+            "appearance_points": 10,
+            "inliers": 9,
+            "inlier_fraction": 0.9,
+            "reason": "insufficient_motion_consensus",
+            "accepted": false
+          },
+          "steps_completed": 5
+        },
+        "probe_hold_075": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 5724,
+          "age_s": 1.4333333333333333
+        },
+        "probe_flow_075": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 5724,
+          "age_s": 1.4333333333333333
+        },
+        "probe_hold_200": {
+          "box": [
+            24.0,
+            268.38,
+            177.6,
+            468.6
+          ],
+          "iou": 0.18035298560950147,
+          "seed_frame": 5724,
+          "age_s": 1.4333333333333333,
+          "reason": "reused_coordinates"
+        },
+        "probe_flow_200": {
+          "box": null,
+          "iou": null,
+          "seed_frame": 5724,
+          "age_s": 1.4333333333333333,
+          "reason": "spatially_concentrated_tracks",
+          "last_frame": 5725,
+          "last_motion": {
+            "seed_points": 33,
+            "previous_points": 19,
+            "forward_backward_points": 17,
+            "appearance_median_ncc": 0.8354272842407227,
+            "appearance_points": 14,
+            "inliers": 10,
+            "inlier_fraction": 0.7142857142857143,
+            "inlier_grid_cells": 3,
+            "relative_point_span": [
+              0.4752604166666667,
+              0.2197582659075017
+            ],
+            "reason": "spatially_concentrated_tracks",
+            "accepted": false
+          },
+          "steps_completed": 1
+        },
+        "manual_hold_075": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 5724,
+          "age_s": 1.4333333333333333
+        },
+        "manual_flow_075": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 5724,
+          "age_s": 1.4333333333333333
+        },
+        "manual_hold_200": {
+          "box": [
+            25,
+            259,
+            180,
+            465
+          ],
+          "iou": 0.16753360805242182,
+          "seed_frame": 5724,
+          "age_s": 1.4333333333333333,
+          "reason": "reused_coordinates"
+        },
+        "manual_flow_200": {
+          "box": null,
+          "iou": null,
+          "seed_frame": 5724,
+          "age_s": 1.4333333333333333,
+          "reason": "insufficient_motion_consensus",
+          "last_frame": 5724,
+          "last_motion": {
+            "seed_points": 31,
+            "previous_points": 31,
+            "forward_backward_points": 26,
+            "appearance_median_ncc": 0.9282964468002319,
+            "appearance_points": 25,
+            "inliers": 15,
+            "inlier_fraction": 0.6,
+            "reason": "insufficient_motion_consensus",
+            "accepted": false
+          },
+          "steps_completed": 0
+        }
+      }
+    },
+    {
+      "episode": "fixed_pink_slices_to_bowl",
+      "video": "BV1684y1r7HX",
+      "camera": "fixed",
+      "cohort": "development",
+      "frame": 5771,
+      "state": "held",
+      "control": null,
+      "same_shot_as_episode": null,
+      "food_box": [
+        37,
+        436,
+        210,
+        640
+      ],
+      "decisions": {
+        "qwen_anchor": {
+          "box": null,
+          "iou": null,
+          "reason": "no_matched_current_box"
+        },
+        "hold_075": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 5715,
+          "age_s": 1.8666666666666667
+        },
+        "flow_075": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 5715,
+          "age_s": 1.8666666666666667
+        },
+        "hold_200": {
+          "box": [
+            24.0,
+            265.824,
+            259.2,
+            511.2
+          ],
+          "iou": 0.16263049942504287,
+          "seed_frame": 5715,
+          "age_s": 1.8666666666666667,
+          "reason": "reused_coordinates"
+        },
+        "flow_200": {
+          "box": null,
+          "iou": null,
+          "seed_frame": 5715,
+          "age_s": 1.8666666666666667,
+          "reason": "insufficient_motion_consensus",
+          "last_frame": 5720,
+          "last_motion": {
+            "seed_points": 62,
+            "previous_points": 17,
+            "forward_backward_points": 10,
+            "appearance_median_ncc": 0.9536275267601013,
+            "appearance_points": 10,
+            "inliers": 9,
+            "inlier_fraction": 0.9,
+            "reason": "insufficient_motion_consensus",
+            "accepted": false
+          },
+          "steps_completed": 5
+        },
+        "probe_hold_075": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 5724,
+          "age_s": 1.5666666666666667
+        },
+        "probe_flow_075": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 5724,
+          "age_s": 1.5666666666666667
+        },
+        "probe_hold_200": {
+          "box": [
+            24.0,
+            268.38,
+            177.6,
+            468.6
+          ],
+          "iou": 0.07457522857289015,
+          "seed_frame": 5724,
+          "age_s": 1.5666666666666667,
+          "reason": "reused_coordinates"
+        },
+        "probe_flow_200": {
+          "box": null,
+          "iou": null,
+          "seed_frame": 5724,
+          "age_s": 1.5666666666666667,
+          "reason": "spatially_concentrated_tracks",
+          "last_frame": 5725,
+          "last_motion": {
+            "seed_points": 33,
+            "previous_points": 19,
+            "forward_backward_points": 17,
+            "appearance_median_ncc": 0.8354272842407227,
+            "appearance_points": 14,
+            "inliers": 10,
+            "inlier_fraction": 0.7142857142857143,
+            "inlier_grid_cells": 3,
+            "relative_point_span": [
+              0.4752604166666667,
+              0.2197582659075017
+            ],
+            "reason": "spatially_concentrated_tracks",
+            "accepted": false
+          },
+          "steps_completed": 1
+        },
+        "manual_hold_075": {
+          "box": [
+            13,
+            401,
+            191,
+            610
+          ],
+          "iou": 0.5863713948094008,
+          "seed_frame": 5767,
+          "age_s": 0.13333333333333333,
+          "reason": "reused_coordinates"
+        },
+        "manual_flow_075": {
+          "box": null,
+          "iou": null,
+          "seed_frame": 5767,
+          "age_s": 0.13333333333333333,
+          "reason": "insufficient_motion_consensus",
+          "last_frame": 5770,
+          "last_motion": {
+            "seed_points": 65,
+            "previous_points": 18,
+            "forward_backward_points": 18,
+            "appearance_median_ncc": 0.955650806427002,
+            "appearance_points": 18,
+            "inliers": 12,
+            "inlier_fraction": 0.6666666666666666,
+            "reason": "insufficient_motion_consensus",
+            "accepted": false
+          },
+          "steps_completed": 3
+        },
+        "manual_hold_200": {
+          "box": [
+            13,
+            401,
+            191,
+            610
+          ],
+          "iou": 0.5863713948094008,
+          "seed_frame": 5767,
+          "age_s": 0.13333333333333333,
+          "reason": "reused_coordinates"
+        },
+        "manual_flow_200": {
+          "box": null,
+          "iou": null,
+          "seed_frame": 5767,
+          "age_s": 0.13333333333333333,
+          "reason": "insufficient_motion_consensus",
+          "last_frame": 5770,
+          "last_motion": {
+            "seed_points": 65,
+            "previous_points": 18,
+            "forward_backward_points": 18,
+            "appearance_median_ncc": 0.955650806427002,
+            "appearance_points": 18,
+            "inliers": 12,
+            "inlier_fraction": 0.6666666666666666,
+            "reason": "insufficient_motion_consensus",
+            "accepted": false
+          },
+          "steps_completed": 3
+        }
+      }
+    },
+    {
+      "episode": "fixed_pink_slices_to_bowl",
+      "video": "BV1684y1r7HX",
+      "camera": "fixed",
+      "cohort": "development",
+      "frame": 5790,
+      "state": "unknown",
+      "control": null,
+      "same_shot_as_episode": null,
+      "food_box": null,
+      "decisions": {
+        "qwen_anchor": {
+          "box": null,
+          "iou": null,
+          "reason": "no_matched_current_box"
+        },
+        "hold_075": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 5715,
+          "age_s": 2.5
+        },
+        "flow_075": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 5715,
+          "age_s": 2.5
+        },
+        "hold_200": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 5715,
+          "age_s": 2.5
+        },
+        "flow_200": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 5715,
+          "age_s": 2.5
+        },
+        "probe_hold_075": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 5724,
+          "age_s": 2.2
+        },
+        "probe_flow_075": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 5724,
+          "age_s": 2.2
+        },
+        "probe_hold_200": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 5724,
+          "age_s": 2.2
+        },
+        "probe_flow_200": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 5724,
+          "age_s": 2.2
+        },
+        "manual_hold_075": {
+          "box": [
+            37,
+            436,
+            210,
+            640
+          ],
+          "iou": null,
+          "seed_frame": 5771,
+          "age_s": 0.6333333333333333,
+          "reason": "reused_coordinates"
+        },
+        "manual_flow_075": {
+          "box": null,
+          "iou": null,
+          "seed_frame": 5771,
+          "age_s": 0.6333333333333333,
+          "reason": "insufficient_motion_consensus",
+          "last_frame": 5773,
+          "last_motion": {
+            "seed_points": 64,
+            "previous_points": 40,
+            "forward_backward_points": 39,
+            "appearance_median_ncc": 0.9714769721031189,
+            "appearance_points": 39,
+            "inliers": 19,
+            "inlier_fraction": 0.48717948717948717,
+            "reason": "insufficient_motion_consensus",
+            "accepted": false
+          },
+          "steps_completed": 2
+        },
+        "manual_hold_200": {
+          "box": [
+            37,
+            436,
+            210,
+            640
+          ],
+          "iou": null,
+          "seed_frame": 5771,
+          "age_s": 0.6333333333333333,
+          "reason": "reused_coordinates"
+        },
+        "manual_flow_200": {
+          "box": null,
+          "iou": null,
+          "seed_frame": 5771,
+          "age_s": 0.6333333333333333,
+          "reason": "insufficient_motion_consensus",
+          "last_frame": 5773,
+          "last_motion": {
+            "seed_points": 64,
+            "previous_points": 40,
+            "forward_backward_points": 39,
+            "appearance_median_ncc": 0.9714769721031189,
+            "appearance_points": 39,
+            "inliers": 19,
+            "inlier_fraction": 0.48717948717948717,
+            "reason": "insufficient_motion_consensus",
+            "accepted": false
+          },
+          "steps_completed": 2
+        }
+      }
+    },
+    {
+      "episode": "fixed_pink_slices_to_bowl",
+      "video": "BV1684y1r7HX",
+      "camera": "fixed",
+      "cohort": "development",
+      "frame": 5862,
+      "state": "container",
+      "control": null,
+      "same_shot_as_episode": null,
+      "food_box": [
+        120,
+        525,
+        288,
+        695
+      ],
+      "decisions": {
+        "qwen_anchor": {
+          "box": [
+            132.0,
+            532.5,
+            300.0,
+            715.68
+          ],
+          "iou": 0.7459339976412598,
+          "reason": "matched_current_box",
+          "seed_frame": 5862
+        },
+        "hold_075": {
+          "box": [
+            132.0,
+            532.5,
+            300.0,
+            715.68
+          ],
+          "iou": 0.7459339976412598,
+          "reason": "matched_current_box",
+          "seed_frame": 5862
+        },
+        "flow_075": {
+          "box": [
+            132.0,
+            532.5,
+            300.0,
+            715.68
+          ],
+          "iou": 0.7459339976412598,
+          "reason": "matched_current_box",
+          "seed_frame": 5862
+        },
+        "hold_200": {
+          "box": [
+            132.0,
+            532.5,
+            300.0,
+            715.68
+          ],
+          "iou": 0.7459339976412598,
+          "reason": "matched_current_box",
+          "seed_frame": 5862
+        },
+        "flow_200": {
+          "box": [
+            132.0,
+            532.5,
+            300.0,
+            715.68
+          ],
+          "iou": 0.7459339976412598,
+          "reason": "matched_current_box",
+          "seed_frame": 5862
+        },
+        "probe_hold_075": {
+          "box": [
+            132.0,
+            532.5,
+            300.0,
+            715.68
+          ],
+          "iou": 0.7459339976412598,
+          "reason": "matched_current_box",
+          "seed_frame": 5862
+        },
+        "probe_flow_075": {
+          "box": [
+            132.0,
+            532.5,
+            300.0,
+            715.68
+          ],
+          "iou": 0.7459339976412598,
+          "reason": "matched_current_box",
+          "seed_frame": 5862
+        },
+        "probe_hold_200": {
+          "box": [
+            132.0,
+            532.5,
+            300.0,
+            715.68
+          ],
+          "iou": 0.7459339976412598,
+          "reason": "matched_current_box",
+          "seed_frame": 5862
+        },
+        "probe_flow_200": {
+          "box": [
+            132.0,
+            532.5,
+            300.0,
+            715.68
+          ],
+          "iou": 0.7459339976412598,
+          "reason": "matched_current_box",
+          "seed_frame": 5862
+        },
+        "manual_hold_075": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 5771,
+          "age_s": 3.033333333333333
+        },
+        "manual_flow_075": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 5771,
+          "age_s": 3.033333333333333
+        },
+        "manual_hold_200": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 5771,
+          "age_s": 3.033333333333333
+        },
+        "manual_flow_200": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 5771,
+          "age_s": 3.033333333333333
+        }
+      }
+    },
+    {
+      "episode": "fixed_pink_slices_to_bowl",
+      "video": "BV1684y1r7HX",
+      "camera": "fixed",
+      "cohort": "development",
+      "frame": 5986,
+      "state": null,
+      "control": "merged_or_unidentifiable",
+      "same_shot_as_episode": true,
+      "food_box": null,
+      "decisions": {
+        "qwen_anchor": {
+          "box": null,
+          "iou": null,
+          "reason": "no_matched_current_box"
+        },
+        "hold_075": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 5862,
+          "age_s": 4.133333333333334
+        },
+        "flow_075": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 5862,
+          "age_s": 4.133333333333334
+        },
+        "hold_200": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 5862,
+          "age_s": 4.133333333333334
+        },
+        "flow_200": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 5862,
+          "age_s": 4.133333333333334
+        },
+        "probe_hold_075": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 5862,
+          "age_s": 4.133333333333334
+        },
+        "probe_flow_075": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 5862,
+          "age_s": 4.133333333333334
+        },
+        "probe_hold_200": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 5862,
+          "age_s": 4.133333333333334
+        },
+        "probe_flow_200": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 5862,
+          "age_s": 4.133333333333334
+        },
+        "manual_hold_075": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 5862,
+          "age_s": 4.133333333333334
+        },
+        "manual_flow_075": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 5862,
+          "age_s": 4.133333333333334
+        },
+        "manual_hold_200": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 5862,
+          "age_s": 4.133333333333334
+        },
+        "manual_flow_200": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 5862,
+          "age_s": 4.133333333333334
+        }
+      }
+    },
+    {
+      "episode": "moving_brown_cube",
+      "video": "BV1dHckzwEBA",
+      "camera": "moving",
+      "cohort": "development",
+      "frame": 16573,
+      "state": "held",
+      "control": null,
+      "same_shot_as_episode": null,
+      "food_box": [
+        55,
+        77,
+        194,
+        206
+      ],
+      "decisions": {
+        "qwen_anchor": {
+          "box": null,
+          "iou": null,
+          "reason": "no_matched_current_box"
+        },
+        "hold_075": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "flow_075": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "hold_200": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "flow_200": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "probe_hold_075": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "probe_flow_075": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "probe_hold_200": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "probe_flow_200": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "manual_hold_075": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "manual_flow_075": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "manual_hold_200": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "manual_flow_200": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        }
+      }
+    },
+    {
+      "episode": "moving_brown_cube",
+      "video": "BV1dHckzwEBA",
+      "camera": "moving",
+      "cohort": "development",
+      "frame": 16589,
+      "state": "held",
+      "control": null,
+      "same_shot_as_episode": null,
+      "food_box": [
+        257,
+        0,
+        350,
+        75
+      ],
+      "decisions": {
+        "qwen_anchor": {
+          "box": null,
+          "iou": null,
+          "reason": "no_matched_current_box"
+        },
+        "hold_075": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "flow_075": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "hold_200": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "flow_200": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "probe_hold_075": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "probe_flow_075": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "probe_hold_200": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "probe_flow_200": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "manual_hold_075": {
+          "box": [
+            55,
+            77,
+            194,
+            206
+          ],
+          "iou": 0.0,
+          "seed_frame": 16573,
+          "age_s": 0.5333333333333333,
+          "reason": "reused_coordinates"
+        },
+        "manual_flow_075": {
+          "box": null,
+          "iou": null,
+          "seed_frame": 16573,
+          "age_s": 0.5333333333333333,
+          "reason": "insufficient_bidirectional_tracks",
+          "last_frame": 16577,
+          "last_motion": {
+            "seed_points": 31,
+            "previous_points": 9,
+            "forward_backward_points": 7,
+            "reason": "insufficient_bidirectional_tracks",
+            "accepted": false
+          },
+          "steps_completed": 4
+        },
+        "manual_hold_200": {
+          "box": [
+            55,
+            77,
+            194,
+            206
+          ],
+          "iou": 0.0,
+          "seed_frame": 16573,
+          "age_s": 0.5333333333333333,
+          "reason": "reused_coordinates"
+        },
+        "manual_flow_200": {
+          "box": null,
+          "iou": null,
+          "seed_frame": 16573,
+          "age_s": 0.5333333333333333,
+          "reason": "insufficient_bidirectional_tracks",
+          "last_frame": 16577,
+          "last_motion": {
+            "seed_points": 31,
+            "previous_points": 9,
+            "forward_backward_points": 7,
+            "reason": "insufficient_bidirectional_tracks",
+            "accepted": false
+          },
+          "steps_completed": 4
+        }
+      }
+    },
+    {
+      "episode": "moving_brown_cube",
+      "video": "BV1dHckzwEBA",
+      "camera": "moving",
+      "cohort": "development",
+      "frame": 16613,
+      "state": "board",
+      "control": null,
+      "same_shot_as_episode": null,
+      "food_box": [
+        296,
+        44,
+        392,
+        134
+      ],
+      "decisions": {
+        "qwen_anchor": {
+          "box": [
+            286.08,
+            49.68,
+            384.0,
+            139.68
+          ],
+          "iou": 0.7396019392702218,
+          "reason": "matched_current_box",
+          "seed_frame": 16613
+        },
+        "hold_075": {
+          "box": [
+            286.08,
+            49.68,
+            384.0,
+            139.68
+          ],
+          "iou": 0.7396019392702218,
+          "reason": "matched_current_box",
+          "seed_frame": 16613
+        },
+        "flow_075": {
+          "box": [
+            286.08,
+            49.68,
+            384.0,
+            139.68
+          ],
+          "iou": 0.7396019392702218,
+          "reason": "matched_current_box",
+          "seed_frame": 16613
+        },
+        "hold_200": {
+          "box": [
+            286.08,
+            49.68,
+            384.0,
+            139.68
+          ],
+          "iou": 0.7396019392702218,
+          "reason": "matched_current_box",
+          "seed_frame": 16613
+        },
+        "flow_200": {
+          "box": [
+            286.08,
+            49.68,
+            384.0,
+            139.68
+          ],
+          "iou": 0.7396019392702218,
+          "reason": "matched_current_box",
+          "seed_frame": 16613
+        },
+        "probe_hold_075": {
+          "box": [
+            286.08,
+            49.68,
+            384.0,
+            139.68
+          ],
+          "iou": 0.7396019392702218,
+          "reason": "matched_current_box",
+          "seed_frame": 16613
+        },
+        "probe_flow_075": {
+          "box": [
+            286.08,
+            49.68,
+            384.0,
+            139.68
+          ],
+          "iou": 0.7396019392702218,
+          "reason": "matched_current_box",
+          "seed_frame": 16613
+        },
+        "probe_hold_200": {
+          "box": [
+            286.08,
+            49.68,
+            384.0,
+            139.68
+          ],
+          "iou": 0.7396019392702218,
+          "reason": "matched_current_box",
+          "seed_frame": 16613
+        },
+        "probe_flow_200": {
+          "box": [
+            286.08,
+            49.68,
+            384.0,
+            139.68
+          ],
+          "iou": 0.7396019392702218,
+          "reason": "matched_current_box",
+          "seed_frame": 16613
+        },
+        "manual_hold_075": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 16589,
+          "age_s": 0.8
+        },
+        "manual_flow_075": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 16589,
+          "age_s": 0.8
+        },
+        "manual_hold_200": {
+          "box": [
+            257,
+            0,
+            350,
+            75
+          ],
+          "iou": 0.12007746933505488,
+          "seed_frame": 16589,
+          "age_s": 0.8,
+          "reason": "reused_coordinates"
+        },
+        "manual_flow_200": {
+          "box": null,
+          "iou": null,
+          "seed_frame": 16589,
+          "age_s": 0.8,
+          "reason": "insufficient_motion_consensus",
+          "last_frame": 16589,
+          "last_motion": {
+            "seed_points": 46,
+            "previous_points": 46,
+            "forward_backward_points": 15,
+            "appearance_median_ncc": 0.8550481200218201,
+            "appearance_points": 15,
+            "inliers": 9,
+            "inlier_fraction": 0.6,
+            "reason": "insufficient_motion_consensus",
+            "accepted": false
+          },
+          "steps_completed": 0
+        }
+      }
+    },
+    {
+      "episode": "moving_brown_cube",
+      "video": "BV1dHckzwEBA",
+      "camera": "moving",
+      "cohort": "development",
+      "frame": 17240,
+      "state": "board",
+      "control": null,
+      "same_shot_as_episode": null,
+      "food_box": [
+        289,
+        69,
+        384,
+        146
+      ],
+      "decisions": {
+        "qwen_anchor": {
+          "box": [
+            298.88,
+            61.2,
+            384.0,
+            147.6
+          ],
+          "iou": 0.8076570079979025,
+          "reason": "matched_current_box",
+          "seed_frame": 17240
+        },
+        "hold_075": {
+          "box": [
+            298.88,
+            61.2,
+            384.0,
+            147.6
+          ],
+          "iou": 0.8076570079979025,
+          "reason": "matched_current_box",
+          "seed_frame": 17240
+        },
+        "flow_075": {
+          "box": [
+            298.88,
+            61.2,
+            384.0,
+            147.6
+          ],
+          "iou": 0.8076570079979025,
+          "reason": "matched_current_box",
+          "seed_frame": 17240
+        },
+        "hold_200": {
+          "box": [
+            298.88,
+            61.2,
+            384.0,
+            147.6
+          ],
+          "iou": 0.8076570079979025,
+          "reason": "matched_current_box",
+          "seed_frame": 17240
+        },
+        "flow_200": {
+          "box": [
+            298.88,
+            61.2,
+            384.0,
+            147.6
+          ],
+          "iou": 0.8076570079979025,
+          "reason": "matched_current_box",
+          "seed_frame": 17240
+        },
+        "probe_hold_075": {
+          "box": [
+            298.88,
+            61.2,
+            384.0,
+            147.6
+          ],
+          "iou": 0.8076570079979025,
+          "reason": "matched_current_box",
+          "seed_frame": 17240
+        },
+        "probe_flow_075": {
+          "box": [
+            298.88,
+            61.2,
+            384.0,
+            147.6
+          ],
+          "iou": 0.8076570079979025,
+          "reason": "matched_current_box",
+          "seed_frame": 17240
+        },
+        "probe_hold_200": {
+          "box": [
+            298.88,
+            61.2,
+            384.0,
+            147.6
+          ],
+          "iou": 0.8076570079979025,
+          "reason": "matched_current_box",
+          "seed_frame": 17240
+        },
+        "probe_flow_200": {
+          "box": [
+            298.88,
+            61.2,
+            384.0,
+            147.6
+          ],
+          "iou": 0.8076570079979025,
+          "reason": "matched_current_box",
+          "seed_frame": 17240
+        },
+        "manual_hold_075": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 16613,
+          "age_s": 20.9
+        },
+        "manual_flow_075": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 16613,
+          "age_s": 20.9
+        },
+        "manual_hold_200": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 16613,
+          "age_s": 20.9
+        },
+        "manual_flow_200": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 16613,
+          "age_s": 20.9
+        }
+      }
+    },
+    {
+      "episode": "moving_brown_cube",
+      "video": "BV1dHckzwEBA",
+      "camera": "moving",
+      "cohort": "development",
+      "frame": 17292,
+      "state": "container",
+      "control": null,
+      "same_shot_as_episode": null,
+      "food_box": [
+        168,
+        81,
+        263,
+        162
+      ],
+      "decisions": {
+        "qwen_anchor": {
+          "box": null,
+          "iou": null,
+          "reason": "no_matched_current_box"
+        },
+        "hold_075": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 17240,
+          "age_s": 1.7333333333333334
+        },
+        "flow_075": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 17240,
+          "age_s": 1.7333333333333334
+        },
+        "hold_200": {
+          "box": [
+            298.88,
+            61.2,
+            384.0,
+            147.6
+          ],
+          "iou": 0.0,
+          "seed_frame": 17240,
+          "age_s": 1.7333333333333334,
+          "reason": "reused_coordinates"
+        },
+        "flow_200": {
+          "box": null,
+          "iou": null,
+          "seed_frame": 17240,
+          "age_s": 1.7333333333333334,
+          "reason": "insufficient_bidirectional_tracks",
+          "last_frame": 17242,
+          "last_motion": {
+            "seed_points": 27,
+            "previous_points": 8,
+            "forward_backward_points": 2,
+            "reason": "insufficient_bidirectional_tracks",
+            "accepted": false
+          },
+          "steps_completed": 2
+        },
+        "probe_hold_075": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 17240,
+          "age_s": 1.7333333333333334
+        },
+        "probe_flow_075": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 17240,
+          "age_s": 1.7333333333333334
+        },
+        "probe_hold_200": {
+          "box": [
+            298.88,
+            61.2,
+            384.0,
+            147.6
+          ],
+          "iou": 0.0,
+          "seed_frame": 17240,
+          "age_s": 1.7333333333333334,
+          "reason": "reused_coordinates"
+        },
+        "probe_flow_200": {
+          "box": null,
+          "iou": null,
+          "seed_frame": 17240,
+          "age_s": 1.7333333333333334,
+          "reason": "insufficient_bidirectional_tracks",
+          "last_frame": 17242,
+          "last_motion": {
+            "seed_points": 27,
+            "previous_points": 8,
+            "forward_backward_points": 2,
+            "reason": "insufficient_bidirectional_tracks",
+            "accepted": false
+          },
+          "steps_completed": 2
+        },
+        "manual_hold_075": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 17240,
+          "age_s": 1.7333333333333334
+        },
+        "manual_flow_075": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 17240,
+          "age_s": 1.7333333333333334
+        },
+        "manual_hold_200": {
+          "box": [
+            289,
+            69,
+            384,
+            146
+          ],
+          "iou": 0.0,
+          "seed_frame": 17240,
+          "age_s": 1.7333333333333334,
+          "reason": "reused_coordinates"
+        },
+        "manual_flow_200": {
+          "box": null,
+          "iou": null,
+          "seed_frame": 17240,
+          "age_s": 1.7333333333333334,
+          "reason": "insufficient_bidirectional_tracks",
+          "last_frame": 17242,
+          "last_motion": {
+            "seed_points": 28,
+            "previous_points": 8,
+            "forward_backward_points": 2,
+            "reason": "insufficient_bidirectional_tracks",
+            "accepted": false
+          },
+          "steps_completed": 2
+        }
+      }
+    },
+    {
+      "episode": "moving_brown_cube",
+      "video": "BV1dHckzwEBA",
+      "camera": "moving",
+      "cohort": "development",
+      "frame": 17306,
+      "state": null,
+      "control": "occluded_unknown",
+      "same_shot_as_episode": true,
+      "food_box": null,
+      "decisions": {
+        "qwen_anchor": {
+          "box": null,
+          "iou": null,
+          "reason": "no_matched_current_box"
+        },
+        "hold_075": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 17240,
+          "age_s": 2.2
+        },
+        "flow_075": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 17240,
+          "age_s": 2.2
+        },
+        "hold_200": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 17240,
+          "age_s": 2.2
+        },
+        "flow_200": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 17240,
+          "age_s": 2.2
+        },
+        "probe_hold_075": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 17240,
+          "age_s": 2.2
+        },
+        "probe_flow_075": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 17240,
+          "age_s": 2.2
+        },
+        "probe_hold_200": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 17240,
+          "age_s": 2.2
+        },
+        "probe_flow_200": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 17240,
+          "age_s": 2.2
+        },
+        "manual_hold_075": {
+          "box": [
+            168,
+            81,
+            263,
+            162
+          ],
+          "iou": null,
+          "seed_frame": 17292,
+          "age_s": 0.4666666666666667,
+          "reason": "reused_coordinates"
+        },
+        "manual_flow_075": {
+          "box": null,
+          "iou": null,
+          "seed_frame": 17292,
+          "age_s": 0.4666666666666667,
+          "reason": "spatially_concentrated_tracks",
+          "last_frame": 17297,
+          "last_motion": {
+            "seed_points": 32,
+            "previous_points": 15,
+            "forward_backward_points": 13,
+            "appearance_median_ncc": 0.8025388717651367,
+            "appearance_points": 12,
+            "inliers": 8,
+            "inlier_fraction": 0.6666666666666666,
+            "inlier_grid_cells": 4,
+            "relative_point_span": [
+              0.1473684210526316,
+              0.4814814814814815
+            ],
+            "reason": "spatially_concentrated_tracks",
+            "accepted": false
+          },
+          "steps_completed": 5
+        },
+        "manual_hold_200": {
+          "box": [
+            168,
+            81,
+            263,
+            162
+          ],
+          "iou": null,
+          "seed_frame": 17292,
+          "age_s": 0.4666666666666667,
+          "reason": "reused_coordinates"
+        },
+        "manual_flow_200": {
+          "box": null,
+          "iou": null,
+          "seed_frame": 17292,
+          "age_s": 0.4666666666666667,
+          "reason": "spatially_concentrated_tracks",
+          "last_frame": 17297,
+          "last_motion": {
+            "seed_points": 32,
+            "previous_points": 15,
+            "forward_backward_points": 13,
+            "appearance_median_ncc": 0.8025388717651367,
+            "appearance_points": 12,
+            "inliers": 8,
+            "inlier_fraction": 0.6666666666666666,
+            "inlier_grid_cells": 4,
+            "relative_point_span": [
+              0.1473684210526316,
+              0.4814814814814815
+            ],
+            "reason": "spatially_concentrated_tracks",
+            "accepted": false
+          },
+          "steps_completed": 5
+        }
+      }
+    },
+    {
+      "episode": "moving_pale_chunks",
+      "video": "BV1UALG6XEPE",
+      "camera": "moving",
+      "cohort": "development",
+      "frame": 4065,
+      "state": "board",
+      "control": null,
+      "same_shot_as_episode": null,
+      "food_box": [
+        193,
+        128,
+        330,
+        249
+      ],
+      "decisions": {
+        "qwen_anchor": {
+          "box": null,
+          "iou": null,
+          "reason": "no_matched_current_box"
+        },
+        "hold_075": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "flow_075": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "hold_200": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "flow_200": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "probe_hold_075": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "probe_flow_075": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "probe_hold_200": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "probe_flow_200": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "manual_hold_075": {
+          "box": [
+            39,
+            138,
+            211,
+            247
+          ],
+          "iou": 0.05880766118154842,
+          "seed_frame": 4058,
+          "age_s": 0.23333333333333334,
+          "reason": "reused_coordinates"
+        },
+        "manual_flow_075": {
+          "box": null,
+          "iou": null,
+          "seed_frame": 4058,
+          "age_s": 0.23333333333333334,
+          "reason": "spatially_concentrated_tracks",
+          "last_frame": 4059,
+          "last_motion": {
+            "seed_points": 74,
+            "previous_points": 24,
+            "forward_backward_points": 24,
+            "appearance_median_ncc": 0.9411481022834778,
+            "appearance_points": 24,
+            "inliers": 21,
+            "inlier_fraction": 0.875,
+            "inlier_grid_cells": 3,
+            "relative_point_span": [
+              0.6104651162790697,
+              0.1834862385321101
+            ],
+            "reason": "spatially_concentrated_tracks",
+            "accepted": false
+          },
+          "steps_completed": 1
+        },
+        "manual_hold_200": {
+          "box": [
+            39,
+            138,
+            211,
+            247
+          ],
+          "iou": 0.05880766118154842,
+          "seed_frame": 4058,
+          "age_s": 0.23333333333333334,
+          "reason": "reused_coordinates"
+        },
+        "manual_flow_200": {
+          "box": null,
+          "iou": null,
+          "seed_frame": 4058,
+          "age_s": 0.23333333333333334,
+          "reason": "spatially_concentrated_tracks",
+          "last_frame": 4059,
+          "last_motion": {
+            "seed_points": 74,
+            "previous_points": 24,
+            "forward_backward_points": 24,
+            "appearance_median_ncc": 0.9411481022834778,
+            "appearance_points": 24,
+            "inliers": 21,
+            "inlier_fraction": 0.875,
+            "inlier_grid_cells": 3,
+            "relative_point_span": [
+              0.6104651162790697,
+              0.1834862385321101
+            ],
+            "reason": "spatially_concentrated_tracks",
+            "accepted": false
+          },
+          "steps_completed": 1
+        }
+      }
+    },
+    {
+      "episode": "moving_pale_chunks",
+      "video": "BV1UALG6XEPE",
+      "camera": "moving",
+      "cohort": "development",
+      "frame": 4077,
+      "state": "unknown",
+      "control": null,
+      "same_shot_as_episode": null,
+      "food_box": [
+        328,
+        119,
+        410,
+        206
+      ],
+      "decisions": {
+        "qwen_anchor": {
+          "box": null,
+          "iou": null,
+          "reason": "no_matched_current_box"
+        },
+        "hold_075": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "flow_075": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "hold_200": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "flow_200": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "probe_hold_075": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "probe_flow_075": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "probe_hold_200": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "probe_flow_200": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "manual_hold_075": {
+          "box": [
+            193,
+            128,
+            330,
+            249
+          ],
+          "iou": 0.006622797707493101,
+          "seed_frame": 4065,
+          "age_s": 0.4,
+          "reason": "reused_coordinates"
+        },
+        "manual_flow_075": {
+          "box": null,
+          "iou": null,
+          "seed_frame": 4065,
+          "age_s": 0.4,
+          "reason": "insufficient_motion_consensus",
+          "last_frame": 4066,
+          "last_motion": {
+            "seed_points": 35,
+            "previous_points": 25,
+            "forward_backward_points": 23,
+            "appearance_median_ncc": 0.9609131813049316,
+            "appearance_points": 22,
+            "inliers": 12,
+            "inlier_fraction": 0.5454545454545454,
+            "reason": "insufficient_motion_consensus",
+            "accepted": false
+          },
+          "steps_completed": 1
+        },
+        "manual_hold_200": {
+          "box": [
+            193,
+            128,
+            330,
+            249
+          ],
+          "iou": 0.006622797707493101,
+          "seed_frame": 4065,
+          "age_s": 0.4,
+          "reason": "reused_coordinates"
+        },
+        "manual_flow_200": {
+          "box": null,
+          "iou": null,
+          "seed_frame": 4065,
+          "age_s": 0.4,
+          "reason": "insufficient_motion_consensus",
+          "last_frame": 4066,
+          "last_motion": {
+            "seed_points": 35,
+            "previous_points": 25,
+            "forward_backward_points": 23,
+            "appearance_median_ncc": 0.9609131813049316,
+            "appearance_points": 22,
+            "inliers": 12,
+            "inlier_fraction": 0.5454545454545454,
+            "reason": "insufficient_motion_consensus",
+            "accepted": false
+          },
+          "steps_completed": 1
+        }
+      }
+    },
+    {
+      "episode": "moving_pale_chunks",
+      "video": "BV1UALG6XEPE",
+      "camera": "moving",
+      "cohort": "development",
+      "frame": 4098,
+      "state": "held",
+      "control": null,
+      "same_shot_as_episode": null,
+      "food_box": [
+        445,
+        52,
+        510,
+        132
+      ],
+      "decisions": {
+        "qwen_anchor": {
+          "box": null,
+          "iou": null,
+          "reason": "no_matched_current_box"
+        },
+        "hold_075": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "flow_075": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "hold_200": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "flow_200": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "probe_hold_075": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "probe_flow_075": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "probe_hold_200": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "probe_flow_200": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "manual_hold_075": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 4065,
+          "age_s": 1.1
+        },
+        "manual_flow_075": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 4065,
+          "age_s": 1.1
+        },
+        "manual_hold_200": {
+          "box": [
+            193,
+            128,
+            330,
+            249
+          ],
+          "iou": 0.0,
+          "seed_frame": 4065,
+          "age_s": 1.1,
+          "reason": "reused_coordinates"
+        },
+        "manual_flow_200": {
+          "box": null,
+          "iou": null,
+          "seed_frame": 4065,
+          "age_s": 1.1,
+          "reason": "insufficient_motion_consensus",
+          "last_frame": 4066,
+          "last_motion": {
+            "seed_points": 35,
+            "previous_points": 25,
+            "forward_backward_points": 23,
+            "appearance_median_ncc": 0.9609131813049316,
+            "appearance_points": 22,
+            "inliers": 12,
+            "inlier_fraction": 0.5454545454545454,
+            "reason": "insufficient_motion_consensus",
+            "accepted": false
+          },
+          "steps_completed": 1
+        }
+      }
+    },
+    {
+      "episode": "moving_pale_chunks",
+      "video": "BV1UALG6XEPE",
+      "camera": "moving",
+      "cohort": "development",
+      "frame": 4106,
+      "state": "container",
+      "control": null,
+      "same_shot_as_episode": null,
+      "food_box": [
+        382,
+        130,
+        522,
+        234
+      ],
+      "decisions": {
+        "qwen_anchor": {
+          "box": null,
+          "iou": null,
+          "reason": "no_matched_current_box"
+        },
+        "hold_075": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "flow_075": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "hold_200": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "flow_200": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "probe_hold_075": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "probe_flow_075": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "probe_hold_200": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "probe_flow_200": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "manual_hold_075": {
+          "box": [
+            445,
+            52,
+            510,
+            132
+          ],
+          "iou": 0.006622516556291391,
+          "seed_frame": 4098,
+          "age_s": 0.26666666666666666,
+          "reason": "reused_coordinates"
+        },
+        "manual_flow_075": {
+          "box": null,
+          "iou": null,
+          "seed_frame": 4098,
+          "age_s": 0.26666666666666666,
+          "reason": "insufficient_motion_consensus",
+          "last_frame": 4099,
+          "last_motion": {
+            "seed_points": 39,
+            "previous_points": 36,
+            "forward_backward_points": 36,
+            "appearance_median_ncc": 0.9199686050415039,
+            "appearance_points": 36,
+            "inliers": 22,
+            "inlier_fraction": 0.6111111111111112,
+            "reason": "insufficient_motion_consensus",
+            "accepted": false
+          },
+          "steps_completed": 1
+        },
+        "manual_hold_200": {
+          "box": [
+            445,
+            52,
+            510,
+            132
+          ],
+          "iou": 0.006622516556291391,
+          "seed_frame": 4098,
+          "age_s": 0.26666666666666666,
+          "reason": "reused_coordinates"
+        },
+        "manual_flow_200": {
+          "box": null,
+          "iou": null,
+          "seed_frame": 4098,
+          "age_s": 0.26666666666666666,
+          "reason": "insufficient_motion_consensus",
+          "last_frame": 4099,
+          "last_motion": {
+            "seed_points": 39,
+            "previous_points": 36,
+            "forward_backward_points": 36,
+            "appearance_median_ncc": 0.9199686050415039,
+            "appearance_points": 36,
+            "inliers": 22,
+            "inlier_fraction": 0.6111111111111112,
+            "reason": "insufficient_motion_consensus",
+            "accepted": false
+          },
+          "steps_completed": 1
+        }
+      }
+    },
+    {
+      "episode": "moving_pale_chunks",
+      "video": "BV1UALG6XEPE",
+      "camera": "moving",
+      "cohort": "development",
+      "frame": 4127,
+      "state": null,
+      "control": "merged_or_unidentifiable",
+      "same_shot_as_episode": true,
+      "food_box": null,
+      "decisions": {
+        "qwen_anchor": {
+          "box": null,
+          "iou": null,
+          "reason": "no_matched_current_box"
+        },
+        "hold_075": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "flow_075": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "hold_200": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "flow_200": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "probe_hold_075": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "probe_flow_075": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "probe_hold_200": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "probe_flow_200": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "manual_hold_075": {
+          "box": [
+            382,
+            130,
+            522,
+            234
+          ],
+          "iou": null,
+          "seed_frame": 4106,
+          "age_s": 0.7,
+          "reason": "reused_coordinates"
+        },
+        "manual_flow_075": {
+          "box": null,
+          "iou": null,
+          "seed_frame": 4106,
+          "age_s": 0.7,
+          "reason": "insufficient_motion_consensus",
+          "last_frame": 4106,
+          "last_motion": {
+            "seed_points": 66,
+            "previous_points": 66,
+            "forward_backward_points": 56,
+            "appearance_median_ncc": 0.8491965532302856,
+            "appearance_points": 53,
+            "inliers": 34,
+            "inlier_fraction": 0.6415094339622641,
+            "reason": "insufficient_motion_consensus",
+            "accepted": false
+          },
+          "steps_completed": 0
+        },
+        "manual_hold_200": {
+          "box": [
+            382,
+            130,
+            522,
+            234
+          ],
+          "iou": null,
+          "seed_frame": 4106,
+          "age_s": 0.7,
+          "reason": "reused_coordinates"
+        },
+        "manual_flow_200": {
+          "box": null,
+          "iou": null,
+          "seed_frame": 4106,
+          "age_s": 0.7,
+          "reason": "insufficient_motion_consensus",
+          "last_frame": 4106,
+          "last_motion": {
+            "seed_points": 66,
+            "previous_points": 66,
+            "forward_backward_points": 56,
+            "appearance_median_ncc": 0.8491965532302856,
+            "appearance_points": 53,
+            "inliers": 34,
+            "inlier_fraction": 0.6415094339622641,
+            "reason": "insufficient_motion_consensus",
+            "accepted": false
+          },
+          "steps_completed": 0
+        }
+      }
+    },
+    {
+      "episode": "moving_pale_chunks",
+      "video": "BV1UALG6XEPE",
+      "camera": "moving",
+      "cohort": "development",
+      "frame": 4141,
+      "state": null,
+      "control": "out_of_view_or_removed",
+      "same_shot_as_episode": false,
+      "food_box": null,
+      "decisions": {
+        "qwen_anchor": {
+          "box": null,
+          "iou": null,
+          "reason": "no_matched_current_box"
+        },
+        "hold_075": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "flow_075": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "hold_200": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "flow_200": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "probe_hold_075": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "probe_flow_075": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "probe_hold_200": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "probe_flow_200": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "manual_hold_075": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 4106,
+          "age_s": 1.1666666666666667
+        },
+        "manual_flow_075": {
+          "box": null,
+          "iou": null,
+          "reason": "expired",
+          "seed_frame": 4106,
+          "age_s": 1.1666666666666667
+        },
+        "manual_hold_200": {
+          "box": [
+            382,
+            130,
+            522,
+            234
+          ],
+          "iou": null,
+          "seed_frame": 4106,
+          "age_s": 1.1666666666666667,
+          "reason": "reused_coordinates"
+        },
+        "manual_flow_200": {
+          "box": null,
+          "iou": null,
+          "seed_frame": 4106,
+          "age_s": 1.1666666666666667,
+          "reason": "insufficient_motion_consensus",
+          "last_frame": 4106,
+          "last_motion": {
+            "seed_points": 66,
+            "previous_points": 66,
+            "forward_backward_points": 56,
+            "appearance_median_ncc": 0.8491965532302856,
+            "appearance_points": 53,
+            "inliers": 34,
+            "inlier_fraction": 0.6415094339622641,
+            "reason": "insufficient_motion_consensus",
+            "accepted": false
+          },
+          "steps_completed": 0
+        }
+      }
+    },
+    {
+      "episode": "fresh_fixed_carrot_landing",
+      "video": "BV1pq4y147jk",
+      "camera": "fixed",
+      "cohort": "different_source",
+      "frame": 2927,
+      "state": "held",
+      "control": null,
+      "same_shot_as_episode": null,
+      "food_box": [
+        649,
+        142,
+        928,
+        391
+      ],
+      "decisions": {
+        "qwen_anchor": {
+          "box": [
+            646.4,
+            149.76,
+            928.0,
+            403.2
+          ],
+          "iou": 0.9153071275685353,
+          "reason": "matched_current_box",
+          "seed_frame": 2927
+        },
+        "hold_075": {
+          "box": [
+            646.4,
+            149.76,
+            928.0,
+            403.2
+          ],
+          "iou": 0.9153071275685353,
+          "reason": "matched_current_box",
+          "seed_frame": 2927
+        },
+        "flow_075": {
+          "box": [
+            646.4,
+            149.76,
+            928.0,
+            403.2
+          ],
+          "iou": 0.9153071275685353,
+          "reason": "matched_current_box",
+          "seed_frame": 2927
+        },
+        "hold_200": {
+          "box": [
+            646.4,
+            149.76,
+            928.0,
+            403.2
+          ],
+          "iou": 0.9153071275685353,
+          "reason": "matched_current_box",
+          "seed_frame": 2927
+        },
+        "flow_200": {
+          "box": [
+            646.4,
+            149.76,
+            928.0,
+            403.2
+          ],
+          "iou": 0.9153071275685353,
+          "reason": "matched_current_box",
+          "seed_frame": 2927
+        },
+        "probe_hold_075": {
+          "box": [
+            646.4,
+            149.76,
+            928.0,
+            403.2
+          ],
+          "iou": 0.9153071275685353,
+          "reason": "matched_current_box",
+          "seed_frame": 2927
+        },
+        "probe_flow_075": {
+          "box": [
+            646.4,
+            149.76,
+            928.0,
+            403.2
+          ],
+          "iou": 0.9153071275685353,
+          "reason": "matched_current_box",
+          "seed_frame": 2927
+        },
+        "probe_hold_200": {
+          "box": [
+            646.4,
+            149.76,
+            928.0,
+            403.2
+          ],
+          "iou": 0.9153071275685353,
+          "reason": "matched_current_box",
+          "seed_frame": 2927
+        },
+        "probe_flow_200": {
+          "box": [
+            646.4,
+            149.76,
+            928.0,
+            403.2
+          ],
+          "iou": 0.9153071275685353,
+          "reason": "matched_current_box",
+          "seed_frame": 2927
+        },
+        "manual_hold_075": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "manual_flow_075": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "manual_hold_200": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "manual_flow_200": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        }
+      }
+    },
+    {
+      "episode": "fresh_fixed_carrot_landing",
+      "video": "BV1pq4y147jk",
+      "camera": "fixed",
+      "cohort": "different_source",
+      "frame": 2929,
+      "state": "held",
+      "control": null,
+      "same_shot_as_episode": null,
+      "food_box": [
+        638,
+        211,
+        901,
+        419
+      ],
+      "decisions": {
+        "qwen_anchor": {
+          "box": [
+            637.44,
+            236.16,
+            892.16,
+            430.56
+          ],
+          "iou": 0.8046726764352513,
+          "reason": "matched_current_box",
+          "seed_frame": 2929
+        },
+        "hold_075": {
+          "box": [
+            637.44,
+            236.16,
+            892.16,
+            430.56
+          ],
+          "iou": 0.8046726764352513,
+          "reason": "matched_current_box",
+          "seed_frame": 2929
+        },
+        "flow_075": {
+          "box": [
+            637.44,
+            236.16,
+            892.16,
+            430.56
+          ],
+          "iou": 0.8046726764352513,
+          "reason": "matched_current_box",
+          "seed_frame": 2929
+        },
+        "hold_200": {
+          "box": [
+            637.44,
+            236.16,
+            892.16,
+            430.56
+          ],
+          "iou": 0.8046726764352513,
+          "reason": "matched_current_box",
+          "seed_frame": 2929
+        },
+        "flow_200": {
+          "box": [
+            637.44,
+            236.16,
+            892.16,
+            430.56
+          ],
+          "iou": 0.8046726764352513,
+          "reason": "matched_current_box",
+          "seed_frame": 2929
+        },
+        "probe_hold_075": {
+          "box": [
+            637.44,
+            236.16,
+            892.16,
+            430.56
+          ],
+          "iou": 0.8046726764352513,
+          "reason": "matched_current_box",
+          "seed_frame": 2929
+        },
+        "probe_flow_075": {
+          "box": [
+            637.44,
+            236.16,
+            892.16,
+            430.56
+          ],
+          "iou": 0.8046726764352513,
+          "reason": "matched_current_box",
+          "seed_frame": 2929
+        },
+        "probe_hold_200": {
+          "box": [
+            637.44,
+            236.16,
+            892.16,
+            430.56
+          ],
+          "iou": 0.8046726764352513,
+          "reason": "matched_current_box",
+          "seed_frame": 2929
+        },
+        "probe_flow_200": {
+          "box": [
+            637.44,
+            236.16,
+            892.16,
+            430.56
+          ],
+          "iou": 0.8046726764352513,
+          "reason": "matched_current_box",
+          "seed_frame": 2929
+        },
+        "manual_hold_075": {
+          "box": [
+            649,
+            142,
+            928,
+            391
+          ],
+          "iou": 0.5755249635221722,
+          "seed_frame": 2927,
+          "age_s": 0.06666666666666667,
+          "reason": "reused_coordinates"
+        },
+        "manual_flow_075": {
+          "box": null,
+          "iou": null,
+          "seed_frame": 2927,
+          "age_s": 0.06666666666666667,
+          "reason": "insufficient_motion_consensus",
+          "last_frame": 2927,
+          "last_motion": {
+            "seed_points": 51,
+            "previous_points": 51,
+            "forward_backward_points": 29,
+            "appearance_median_ncc": 0.9655436277389526,
+            "appearance_points": 28,
+            "inliers": 8,
+            "inlier_fraction": 0.2857142857142857,
+            "reason": "insufficient_motion_consensus",
+            "accepted": false
+          },
+          "steps_completed": 0
+        },
+        "manual_hold_200": {
+          "box": [
+            649,
+            142,
+            928,
+            391
+          ],
+          "iou": 0.5755249635221722,
+          "seed_frame": 2927,
+          "age_s": 0.06666666666666667,
+          "reason": "reused_coordinates"
+        },
+        "manual_flow_200": {
+          "box": null,
+          "iou": null,
+          "seed_frame": 2927,
+          "age_s": 0.06666666666666667,
+          "reason": "insufficient_motion_consensus",
+          "last_frame": 2927,
+          "last_motion": {
+            "seed_points": 51,
+            "previous_points": 51,
+            "forward_backward_points": 29,
+            "appearance_median_ncc": 0.9655436277389526,
+            "appearance_points": 28,
+            "inliers": 8,
+            "inlier_fraction": 0.2857142857142857,
+            "reason": "insufficient_motion_consensus",
+            "accepted": false
+          },
+          "steps_completed": 0
+        }
+      }
+    },
+    {
+      "episode": "fresh_fixed_carrot_landing",
+      "video": "BV1pq4y147jk",
+      "camera": "fixed",
+      "cohort": "different_source",
+      "frame": 2932,
+      "state": "unknown",
+      "control": null,
+      "same_shot_as_episode": null,
+      "food_box": [
+        614,
+        276,
+        868,
+        447
+      ],
+      "decisions": {
+        "qwen_anchor": {
+          "box": [
+            611.84,
+            279.36,
+            867.84,
+            443.52
+          ],
+          "iou": 0.9516264074078704,
+          "reason": "matched_current_box",
+          "seed_frame": 2932
+        },
+        "hold_075": {
+          "box": [
+            611.84,
+            279.36,
+            867.84,
+            443.52
+          ],
+          "iou": 0.9516264074078704,
+          "reason": "matched_current_box",
+          "seed_frame": 2932
+        },
+        "flow_075": {
+          "box": [
+            611.84,
+            279.36,
+            867.84,
+            443.52
+          ],
+          "iou": 0.9516264074078704,
+          "reason": "matched_current_box",
+          "seed_frame": 2932
+        },
+        "hold_200": {
+          "box": [
+            611.84,
+            279.36,
+            867.84,
+            443.52
+          ],
+          "iou": 0.9516264074078704,
+          "reason": "matched_current_box",
+          "seed_frame": 2932
+        },
+        "flow_200": {
+          "box": [
+            611.84,
+            279.36,
+            867.84,
+            443.52
+          ],
+          "iou": 0.9516264074078704,
+          "reason": "matched_current_box",
+          "seed_frame": 2932
+        },
+        "probe_hold_075": {
+          "box": [
+            611.84,
+            279.36,
+            867.84,
+            443.52
+          ],
+          "iou": 0.9516264074078704,
+          "reason": "matched_current_box",
+          "seed_frame": 2932
+        },
+        "probe_flow_075": {
+          "box": [
+            611.84,
+            279.36,
+            867.84,
+            443.52
+          ],
+          "iou": 0.9516264074078704,
+          "reason": "matched_current_box",
+          "seed_frame": 2932
+        },
+        "probe_hold_200": {
+          "box": [
+            611.84,
+            279.36,
+            867.84,
+            443.52
+          ],
+          "iou": 0.9516264074078704,
+          "reason": "matched_current_box",
+          "seed_frame": 2932
+        },
+        "probe_flow_200": {
+          "box": [
+            611.84,
+            279.36,
+            867.84,
+            443.52
+          ],
+          "iou": 0.9516264074078704,
+          "reason": "matched_current_box",
+          "seed_frame": 2932
+        },
+        "manual_hold_075": {
+          "box": [
+            638,
+            211,
+            901,
+            419
+          ],
+          "iou": 0.5040767533104463,
+          "seed_frame": 2929,
+          "age_s": 0.1,
+          "reason": "reused_coordinates"
+        },
+        "manual_flow_075": {
+          "box": null,
+          "iou": null,
+          "seed_frame": 2929,
+          "age_s": 0.1,
+          "reason": "insufficient_motion_consensus",
+          "last_frame": 2929,
+          "last_motion": {
+            "seed_points": 37,
+            "previous_points": 37,
+            "forward_backward_points": 15,
+            "appearance_median_ncc": 0.962404191493988,
+            "appearance_points": 15,
+            "inliers": 6,
+            "inlier_fraction": 0.4,
+            "reason": "insufficient_motion_consensus",
+            "accepted": false
+          },
+          "steps_completed": 0
+        },
+        "manual_hold_200": {
+          "box": [
+            638,
+            211,
+            901,
+            419
+          ],
+          "iou": 0.5040767533104463,
+          "seed_frame": 2929,
+          "age_s": 0.1,
+          "reason": "reused_coordinates"
+        },
+        "manual_flow_200": {
+          "box": null,
+          "iou": null,
+          "seed_frame": 2929,
+          "age_s": 0.1,
+          "reason": "insufficient_motion_consensus",
+          "last_frame": 2929,
+          "last_motion": {
+            "seed_points": 37,
+            "previous_points": 37,
+            "forward_backward_points": 15,
+            "appearance_median_ncc": 0.962404191493988,
+            "appearance_points": 15,
+            "inliers": 6,
+            "inlier_fraction": 0.4,
+            "reason": "insufficient_motion_consensus",
+            "accepted": false
+          },
+          "steps_completed": 0
+        }
+      }
+    },
+    {
+      "episode": "fresh_fixed_carrot_landing",
+      "video": "BV1pq4y147jk",
+      "camera": "fixed",
+      "cohort": "different_source",
+      "frame": 2937,
+      "state": "board",
+      "control": null,
+      "same_shot_as_episode": null,
+      "food_box": [
+        611,
+        307,
+        860,
+        450
+      ],
+      "decisions": {
+        "qwen_anchor": {
+          "box": [
+            601.6,
+            329.76,
+            860.16,
+            453.6
+          ],
+          "iou": 0.7944254891694262,
+          "reason": "matched_current_box",
+          "seed_frame": 2937
+        },
+        "hold_075": {
+          "box": [
+            601.6,
+            329.76,
+            860.16,
+            453.6
+          ],
+          "iou": 0.7944254891694262,
+          "reason": "matched_current_box",
+          "seed_frame": 2937
+        },
+        "flow_075": {
+          "box": [
+            601.6,
+            329.76,
+            860.16,
+            453.6
+          ],
+          "iou": 0.7944254891694262,
+          "reason": "matched_current_box",
+          "seed_frame": 2937
+        },
+        "hold_200": {
+          "box": [
+            601.6,
+            329.76,
+            860.16,
+            453.6
+          ],
+          "iou": 0.7944254891694262,
+          "reason": "matched_current_box",
+          "seed_frame": 2937
+        },
+        "flow_200": {
+          "box": [
+            601.6,
+            329.76,
+            860.16,
+            453.6
+          ],
+          "iou": 0.7944254891694262,
+          "reason": "matched_current_box",
+          "seed_frame": 2937
+        },
+        "probe_hold_075": {
+          "box": [
+            601.6,
+            329.76,
+            860.16,
+            453.6
+          ],
+          "iou": 0.7944254891694262,
+          "reason": "matched_current_box",
+          "seed_frame": 2937
+        },
+        "probe_flow_075": {
+          "box": [
+            601.6,
+            329.76,
+            860.16,
+            453.6
+          ],
+          "iou": 0.7944254891694262,
+          "reason": "matched_current_box",
+          "seed_frame": 2937
+        },
+        "probe_hold_200": {
+          "box": [
+            601.6,
+            329.76,
+            860.16,
+            453.6
+          ],
+          "iou": 0.7944254891694262,
+          "reason": "matched_current_box",
+          "seed_frame": 2937
+        },
+        "probe_flow_200": {
+          "box": [
+            601.6,
+            329.76,
+            860.16,
+            453.6
+          ],
+          "iou": 0.7944254891694262,
+          "reason": "matched_current_box",
+          "seed_frame": 2937
+        },
+        "manual_hold_075": {
+          "box": [
+            638,
+            211,
+            901,
+            419
+          ],
+          "iou": 0.37991046190046907,
+          "seed_frame": 2929,
+          "age_s": 0.26666666666666666,
+          "reason": "reused_coordinates"
+        },
+        "manual_flow_075": {
+          "box": null,
+          "iou": null,
+          "seed_frame": 2929,
+          "age_s": 0.26666666666666666,
+          "reason": "insufficient_motion_consensus",
+          "last_frame": 2929,
+          "last_motion": {
+            "seed_points": 37,
+            "previous_points": 37,
+            "forward_backward_points": 15,
+            "appearance_median_ncc": 0.962404191493988,
+            "appearance_points": 15,
+            "inliers": 6,
+            "inlier_fraction": 0.4,
+            "reason": "insufficient_motion_consensus",
+            "accepted": false
+          },
+          "steps_completed": 0
+        },
+        "manual_hold_200": {
+          "box": [
+            638,
+            211,
+            901,
+            419
+          ],
+          "iou": 0.37991046190046907,
+          "seed_frame": 2929,
+          "age_s": 0.26666666666666666,
+          "reason": "reused_coordinates"
+        },
+        "manual_flow_200": {
+          "box": null,
+          "iou": null,
+          "seed_frame": 2929,
+          "age_s": 0.26666666666666666,
+          "reason": "insufficient_motion_consensus",
+          "last_frame": 2929,
+          "last_motion": {
+            "seed_points": 37,
+            "previous_points": 37,
+            "forward_backward_points": 15,
+            "appearance_median_ncc": 0.962404191493988,
+            "appearance_points": 15,
+            "inliers": 6,
+            "inlier_fraction": 0.4,
+            "reason": "insufficient_motion_consensus",
+            "accepted": false
+          },
+          "steps_completed": 0
+        }
+      }
+    },
+    {
+      "episode": "fresh_fixed_carrot_landing",
+      "video": "BV1pq4y147jk",
+      "camera": "fixed",
+      "cohort": "different_source",
+      "frame": 2947,
+      "state": "board",
+      "control": null,
+      "same_shot_as_episode": null,
+      "food_box": [
+        606,
+        325,
+        853,
+        455
+      ],
+      "decisions": {
+        "qwen_anchor": {
+          "box": [
+            604.16,
+            325.44,
+            857.6,
+            460.8
+          ],
+          "iou": 0.9298838822854615,
+          "reason": "matched_current_box",
+          "seed_frame": 2947
+        },
+        "hold_075": {
+          "box": [
+            604.16,
+            325.44,
+            857.6,
+            460.8
+          ],
+          "iou": 0.9298838822854615,
+          "reason": "matched_current_box",
+          "seed_frame": 2947
+        },
+        "flow_075": {
+          "box": [
+            604.16,
+            325.44,
+            857.6,
+            460.8
+          ],
+          "iou": 0.9298838822854615,
+          "reason": "matched_current_box",
+          "seed_frame": 2947
+        },
+        "hold_200": {
+          "box": [
+            604.16,
+            325.44,
+            857.6,
+            460.8
+          ],
+          "iou": 0.9298838822854615,
+          "reason": "matched_current_box",
+          "seed_frame": 2947
+        },
+        "flow_200": {
+          "box": [
+            604.16,
+            325.44,
+            857.6,
+            460.8
+          ],
+          "iou": 0.9298838822854615,
+          "reason": "matched_current_box",
+          "seed_frame": 2947
+        },
+        "probe_hold_075": {
+          "box": [
+            604.16,
+            325.44,
+            857.6,
+            460.8
+          ],
+          "iou": 0.9298838822854615,
+          "reason": "matched_current_box",
+          "seed_frame": 2947
+        },
+        "probe_flow_075": {
+          "box": [
+            604.16,
+            325.44,
+            857.6,
+            460.8
+          ],
+          "iou": 0.9298838822854615,
+          "reason": "matched_current_box",
+          "seed_frame": 2947
+        },
+        "probe_hold_200": {
+          "box": [
+            604.16,
+            325.44,
+            857.6,
+            460.8
+          ],
+          "iou": 0.9298838822854615,
+          "reason": "matched_current_box",
+          "seed_frame": 2947
+        },
+        "probe_flow_200": {
+          "box": [
+            604.16,
+            325.44,
+            857.6,
+            460.8
+          ],
+          "iou": 0.9298838822854615,
+          "reason": "matched_current_box",
+          "seed_frame": 2947
+        },
+        "manual_hold_075": {
+          "box": [
+            611,
+            307,
+            860,
+            450
+          ],
+          "iou": 0.807377158566205,
+          "seed_frame": 2937,
+          "age_s": 0.3333333333333333,
+          "reason": "reused_coordinates"
+        },
+        "manual_flow_075": {
+          "box": null,
+          "iou": null,
+          "seed_frame": 2937,
+          "age_s": 0.3333333333333333,
+          "reason": "insufficient_bidirectional_tracks",
+          "last_frame": 2937,
+          "last_motion": {
+            "seed_points": 38,
+            "previous_points": 38,
+            "forward_backward_points": 7,
+            "reason": "insufficient_bidirectional_tracks",
+            "accepted": false
+          },
+          "steps_completed": 0
+        },
+        "manual_hold_200": {
+          "box": [
+            611,
+            307,
+            860,
+            450
+          ],
+          "iou": 0.807377158566205,
+          "seed_frame": 2937,
+          "age_s": 0.3333333333333333,
+          "reason": "reused_coordinates"
+        },
+        "manual_flow_200": {
+          "box": null,
+          "iou": null,
+          "seed_frame": 2937,
+          "age_s": 0.3333333333333333,
+          "reason": "insufficient_bidirectional_tracks",
+          "last_frame": 2937,
+          "last_motion": {
+            "seed_points": 38,
+            "previous_points": 38,
+            "forward_backward_points": 7,
+            "reason": "insufficient_bidirectional_tracks",
+            "accepted": false
+          },
+          "steps_completed": 0
+        }
+      }
+    },
+    {
+      "episode": "fresh_mobile_pale_gourd_landing",
+      "video": "BV12a41187Ja",
+      "camera": "moving",
+      "cohort": "different_source",
+      "frame": 3977,
+      "state": "held",
+      "control": null,
+      "same_shot_as_episode": null,
+      "food_box": [
+        652,
+        142,
+        1280,
+        320
+      ],
+      "decisions": {
+        "qwen_anchor": {
+          "box": null,
+          "iou": null,
+          "reason": "no_matched_current_box"
+        },
+        "hold_075": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "flow_075": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "hold_200": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "flow_200": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "probe_hold_075": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "probe_flow_075": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "probe_hold_200": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "probe_flow_200": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "manual_hold_075": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "manual_flow_075": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "manual_hold_200": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        },
+        "manual_flow_200": {
+          "box": null,
+          "iou": null,
+          "reason": "no_earlier_seed",
+          "seed_frame": null,
+          "age_s": null
+        }
+      }
+    },
+    {
+      "episode": "fresh_mobile_pale_gourd_landing",
+      "video": "BV12a41187Ja",
+      "camera": "moving",
+      "cohort": "different_source",
+      "frame": 3979,
+      "state": "held",
+      "control": null,
+      "same_shot_as_episode": null,
+      "food_box": [
+        492,
+        242,
+        1280,
+        467
+      ],
+      "decisions": {
+        "qwen_anchor": {
+          "box": [
+            384.0,
+            250.56,
+            1277.44,
+            488.16
+          ],
+          "iou": 0.7742056817755881,
+          "reason": "matched_current_box",
+          "seed_frame": 3979
+        },
+        "hold_075": {
+          "box": [
+            384.0,
+            250.56,
+            1277.44,
+            488.16
+          ],
+          "iou": 0.7742056817755881,
+          "reason": "matched_current_box",
+          "seed_frame": 3979
+        },
+        "flow_075": {
+          "box": [
+            384.0,
+            250.56,
+            1277.44,
+            488.16
+          ],
+          "iou": 0.7742056817755881,
+          "reason": "matched_current_box",
+          "seed_frame": 3979
+        },
+        "hold_200": {
+          "box": [
+            384.0,
+            250.56,
+            1277.44,
+            488.16
+          ],
+          "iou": 0.7742056817755881,
+          "reason": "matched_current_box",
+          "seed_frame": 3979
+        },
+        "flow_200": {
+          "box": [
+            384.0,
+            250.56,
+            1277.44,
+            488.16
+          ],
+          "iou": 0.7742056817755881,
+          "reason": "matched_current_box",
+          "seed_frame": 3979
+        },
+        "probe_hold_075": {
+          "box": [
+            384.0,
+            250.56,
+            1277.44,
+            488.16
+          ],
+          "iou": 0.7742056817755881,
+          "reason": "matched_current_box",
+          "seed_frame": 3979
+        },
+        "probe_flow_075": {
+          "box": [
+            384.0,
+            250.56,
+            1277.44,
+            488.16
+          ],
+          "iou": 0.7742056817755881,
+          "reason": "matched_current_box",
+          "seed_frame": 3979
+        },
+        "probe_hold_200": {
+          "box": [
+            384.0,
+            250.56,
+            1277.44,
+            488.16
+          ],
+          "iou": 0.7742056817755881,
+          "reason": "matched_current_box",
+          "seed_frame": 3979
+        },
+        "probe_flow_200": {
+          "box": [
+            384.0,
+            250.56,
+            1277.44,
+            488.16
+          ],
+          "iou": 0.7742056817755881,
+          "reason": "matched_current_box",
+          "seed_frame": 3979
+        },
+        "manual_hold_075": {
+          "box": [
+            652,
+            142,
+            1280,
+            320
+          ],
+          "iou": 0.20401499375260307,
+          "seed_frame": 3977,
+          "age_s": 0.06681333333333334,
+          "reason": "reused_coordinates"
+        },
+        "manual_flow_075": {
+          "box": null,
+          "iou": null,
+          "seed_frame": 3977,
+          "age_s": 0.06681333333333334,
+          "reason": "insufficient_motion_consensus",
+          "last_frame": 3977,
+          "last_motion": {
+            "seed_points": 23,
+            "previous_points": 23,
+            "forward_backward_points": 8,
+            "appearance_median_ncc": 0.9519113898277283,
+            "appearance_points": 8,
+            "inliers": 4,
+            "inlier_fraction": 0.5,
+            "reason": "insufficient_motion_consensus",
+            "accepted": false
+          },
+          "steps_completed": 0
+        },
+        "manual_hold_200": {
+          "box": [
+            652,
+            142,
+            1280,
+            320
+          ],
+          "iou": 0.20401499375260307,
+          "seed_frame": 3977,
+          "age_s": 0.06681333333333334,
+          "reason": "reused_coordinates"
+        },
+        "manual_flow_200": {
+          "box": null,
+          "iou": null,
+          "seed_frame": 3977,
+          "age_s": 0.06681333333333334,
+          "reason": "insufficient_motion_consensus",
+          "last_frame": 3977,
+          "last_motion": {
+            "seed_points": 23,
+            "previous_points": 23,
+            "forward_backward_points": 8,
+            "appearance_median_ncc": 0.9519113898277283,
+            "appearance_points": 8,
+            "inliers": 4,
+            "inlier_fraction": 0.5,
+            "reason": "insufficient_motion_consensus",
+            "accepted": false
+          },
+          "steps_completed": 0
+        }
+      }
+    },
+    {
+      "episode": "fresh_mobile_pale_gourd_landing",
+      "video": "BV12a41187Ja",
+      "camera": "moving",
+      "cohort": "different_source",
+      "frame": 3983,
+      "state": "unknown",
+      "control": null,
+      "same_shot_as_episode": null,
+      "food_box": [
+        430,
+        355,
+        1047,
+        521
+      ],
+      "decisions": {
+        "qwen_anchor": {
+          "box": [
+            399.36,
+            374.4,
+            1068.8,
+            518.4
+          ],
+          "iou": 0.8079047507505455,
+          "reason": "matched_current_box",
+          "seed_frame": 3983
+        },
+        "hold_075": {
+          "box": [
+            399.36,
+            374.4,
+            1068.8,
+            518.4
+          ],
+          "iou": 0.8079047507505455,
+          "reason": "matched_current_box",
+          "seed_frame": 3983
+        },
+        "flow_075": {
+          "box": [
+            399.36,
+            374.4,
+            1068.8,
+            518.4
+          ],
+          "iou": 0.8079047507505455,
+          "reason": "matched_current_box",
+          "seed_frame": 3983
+        },
+        "hold_200": {
+          "box": [
+            399.36,
+            374.4,
+            1068.8,
+            518.4
+          ],
+          "iou": 0.8079047507505455,
+          "reason": "matched_current_box",
+          "seed_frame": 3983
+        },
+        "flow_200": {
+          "box": [
+            399.36,
+            374.4,
+            1068.8,
+            518.4
+          ],
+          "iou": 0.8079047507505455,
+          "reason": "matched_current_box",
+          "seed_frame": 3983
+        },
+        "probe_hold_075": {
+          "box": [
+            399.36,
+            374.4,
+            1068.8,
+            518.4
+          ],
+          "iou": 0.8079047507505455,
+          "reason": "matched_current_box",
+          "seed_frame": 3983
+        },
+        "probe_flow_075": {
+          "box": [
+            399.36,
+            374.4,
+            1068.8,
+            518.4
+          ],
+          "iou": 0.8079047507505455,
+          "reason": "matched_current_box",
+          "seed_frame": 3983
+        },
+        "probe_hold_200": {
+          "box": [
+            399.36,
+            374.4,
+            1068.8,
+            518.4
+          ],
+          "iou": 0.8079047507505455,
+          "reason": "matched_current_box",
+          "seed_frame": 3983
+        },
+        "probe_flow_200": {
+          "box": [
+            399.36,
+            374.4,
+            1068.8,
+            518.4
+          ],
+          "iou": 0.8079047507505455,
+          "reason": "matched_current_box",
+          "seed_frame": 3983
+        },
+        "manual_hold_075": {
+          "box": [
+            492,
+            242,
+            1280,
+            467
+          ],
+          "iou": 0.2857116592051921,
+          "seed_frame": 3979,
+          "age_s": 0.13362666666666667,
+          "reason": "reused_coordinates"
+        },
+        "manual_flow_075": {
+          "box": null,
+          "iou": null,
+          "seed_frame": 3979,
+          "age_s": 0.13362666666666667,
+          "reason": "insufficient_bidirectional_tracks",
+          "last_frame": 3979,
+          "last_motion": {
+            "seed_points": 24,
+            "previous_points": 24,
+            "forward_backward_points": 1,
+            "reason": "insufficient_bidirectional_tracks",
+            "accepted": false
+          },
+          "steps_completed": 0
+        },
+        "manual_hold_200": {
+          "box": [
+            492,
+            242,
+            1280,
+            467
+          ],
+          "iou": 0.2857116592051921,
+          "seed_frame": 3979,
+          "age_s": 0.13362666666666667,
+          "reason": "reused_coordinates"
+        },
+        "manual_flow_200": {
+          "box": null,
+          "iou": null,
+          "seed_frame": 3979,
+          "age_s": 0.13362666666666667,
+          "reason": "insufficient_bidirectional_tracks",
+          "last_frame": 3979,
+          "last_motion": {
+            "seed_points": 24,
+            "previous_points": 24,
+            "forward_backward_points": 1,
+            "reason": "insufficient_bidirectional_tracks",
+            "accepted": false
+          },
+          "steps_completed": 0
+        }
+      }
+    },
+    {
+      "episode": "fresh_mobile_pale_gourd_landing",
+      "video": "BV12a41187Ja",
+      "camera": "moving",
+      "cohort": "different_source",
+      "frame": 3989,
+      "state": "board",
+      "control": null,
+      "same_shot_as_episode": null,
+      "food_box": [
+        420,
+        372,
+        1029,
+        485
+      ],
+      "decisions": {
+        "qwen_anchor": {
+          "box": null,
+          "iou": null,
+          "reason": "no_matched_current_box"
+        },
+        "hold_075": {
+          "box": [
+            399.36,
+            374.4,
+            1068.8,
+            518.4
+          ],
+          "iou": 0.6882765098564333,
+          "seed_frame": 3983,
+          "age_s": 0.20044,
+          "reason": "reused_coordinates"
+        },
+        "flow_075": {
+          "box": null,
+          "iou": null,
+          "seed_frame": 3983,
+          "age_s": 0.20044,
+          "reason": "insufficient_motion_consensus",
+          "last_frame": 3983,
+          "last_motion": {
+            "seed_points": 98,
+            "previous_points": 98,
+            "forward_backward_points": 58,
+            "appearance_median_ncc": 0.9897129535675049,
+            "appearance_points": 58,
+            "inliers": 36,
+            "inlier_fraction": 0.6206896551724138,
+            "reason": "insufficient_motion_consensus",
+            "accepted": false
+          },
+          "steps_completed": 0
+        },
+        "hold_200": {
+          "box": [
+            399.36,
+            374.4,
+            1068.8,
+            518.4
+          ],
+          "iou": 0.6882765098564333,
+          "seed_frame": 3983,
+          "age_s": 0.20044,
+          "reason": "reused_coordinates"
+        },
+        "flow_200": {
+          "box": null,
+          "iou": null,
+          "seed_frame": 3983,
+          "age_s": 0.20044,
+          "reason": "insufficient_motion_consensus",
+          "last_frame": 3983,
+          "last_motion": {
+            "seed_points": 98,
+            "previous_points": 98,
+            "forward_backward_points": 58,
+            "appearance_median_ncc": 0.9897129535675049,
+            "appearance_points": 58,
+            "inliers": 36,
+            "inlier_fraction": 0.6206896551724138,
+            "reason": "insufficient_motion_consensus",
+            "accepted": false
+          },
+          "steps_completed": 0
+        },
+        "probe_hold_075": {
+          "box": [
+            399.36,
+            374.4,
+            1068.8,
+            518.4
+          ],
+          "iou": 0.6882765098564333,
+          "seed_frame": 3983,
+          "age_s": 0.20044,
+          "reason": "reused_coordinates"
+        },
+        "probe_flow_075": {
+          "box": null,
+          "iou": null,
+          "seed_frame": 3983,
+          "age_s": 0.20044,
+          "reason": "insufficient_motion_consensus",
+          "last_frame": 3983,
+          "last_motion": {
+            "seed_points": 98,
+            "previous_points": 98,
+            "forward_backward_points": 58,
+            "appearance_median_ncc": 0.9897129535675049,
+            "appearance_points": 58,
+            "inliers": 36,
+            "inlier_fraction": 0.6206896551724138,
+            "reason": "insufficient_motion_consensus",
+            "accepted": false
+          },
+          "steps_completed": 0
+        },
+        "probe_hold_200": {
+          "box": [
+            399.36,
+            374.4,
+            1068.8,
+            518.4
+          ],
+          "iou": 0.6882765098564333,
+          "seed_frame": 3983,
+          "age_s": 0.20044,
+          "reason": "reused_coordinates"
+        },
+        "probe_flow_200": {
+          "box": null,
+          "iou": null,
+          "seed_frame": 3983,
+          "age_s": 0.20044,
+          "reason": "insufficient_motion_consensus",
+          "last_frame": 3983,
+          "last_motion": {
+            "seed_points": 98,
+            "previous_points": 98,
+            "forward_backward_points": 58,
+            "appearance_median_ncc": 0.9897129535675049,
+            "appearance_points": 58,
+            "inliers": 36,
+            "inlier_fraction": 0.6206896551724138,
+            "reason": "insufficient_motion_consensus",
+            "accepted": false
+          },
+          "steps_completed": 0
+        },
+        "manual_hold_075": {
+          "box": [
+            492,
+            242,
+            1280,
+            467
+          ],
+          "iou": 0.261478611187994,
+          "seed_frame": 3979,
+          "age_s": 0.3340666666666667,
+          "reason": "reused_coordinates"
+        },
+        "manual_flow_075": {
+          "box": null,
+          "iou": null,
+          "seed_frame": 3979,
+          "age_s": 0.3340666666666667,
+          "reason": "insufficient_bidirectional_tracks",
+          "last_frame": 3979,
+          "last_motion": {
+            "seed_points": 24,
+            "previous_points": 24,
+            "forward_backward_points": 1,
+            "reason": "insufficient_bidirectional_tracks",
+            "accepted": false
+          },
+          "steps_completed": 0
+        },
+        "manual_hold_200": {
+          "box": [
+            492,
+            242,
+            1280,
+            467
+          ],
+          "iou": 0.261478611187994,
+          "seed_frame": 3979,
+          "age_s": 0.3340666666666667,
+          "reason": "reused_coordinates"
+        },
+        "manual_flow_200": {
+          "box": null,
+          "iou": null,
+          "seed_frame": 3979,
+          "age_s": 0.3340666666666667,
+          "reason": "insufficient_bidirectional_tracks",
+          "last_frame": 3979,
+          "last_motion": {
+            "seed_points": 24,
+            "previous_points": 24,
+            "forward_backward_points": 1,
+            "reason": "insufficient_bidirectional_tracks",
+            "accepted": false
+          },
+          "steps_completed": 0
+        }
+      }
+    },
+    {
+      "episode": "fresh_mobile_pale_gourd_landing",
+      "video": "BV12a41187Ja",
+      "camera": "moving",
+      "cohort": "different_source",
+      "frame": 3992,
+      "state": "board",
+      "control": null,
+      "same_shot_as_episode": null,
+      "food_box": [
+        422,
+        381,
+        1035,
+        483
+      ],
+      "decisions": {
+        "qwen_anchor": {
+          "box": null,
+          "iou": null,
+          "reason": "no_matched_current_box"
+        },
+        "hold_075": {
+          "box": [
+            399.36,
+            374.4,
+            1068.8,
+            518.4
+          ],
+          "iou": 0.6486142646590186,
+          "seed_frame": 3983,
+          "age_s": 0.30066,
+          "reason": "reused_coordinates"
+        },
+        "flow_075": {
+          "box": null,
+          "iou": null,
+          "seed_frame": 3983,
+          "age_s": 0.30066,
+          "reason": "insufficient_motion_consensus",
+          "last_frame": 3983,
+          "last_motion": {
+            "seed_points": 98,
+            "previous_points": 98,
+            "forward_backward_points": 58,
+            "appearance_median_ncc": 0.9897129535675049,
+            "appearance_points": 58,
+            "inliers": 36,
+            "inlier_fraction": 0.6206896551724138,
+            "reason": "insufficient_motion_consensus",
+            "accepted": false
+          },
+          "steps_completed": 0
+        },
+        "hold_200": {
+          "box": [
+            399.36,
+            374.4,
+            1068.8,
+            518.4
+          ],
+          "iou": 0.6486142646590186,
+          "seed_frame": 3983,
+          "age_s": 0.30066,
+          "reason": "reused_coordinates"
+        },
+        "flow_200": {
+          "box": null,
+          "iou": null,
+          "seed_frame": 3983,
+          "age_s": 0.30066,
+          "reason": "insufficient_motion_consensus",
+          "last_frame": 3983,
+          "last_motion": {
+            "seed_points": 98,
+            "previous_points": 98,
+            "forward_backward_points": 58,
+            "appearance_median_ncc": 0.9897129535675049,
+            "appearance_points": 58,
+            "inliers": 36,
+            "inlier_fraction": 0.6206896551724138,
+            "reason": "insufficient_motion_consensus",
+            "accepted": false
+          },
+          "steps_completed": 0
+        },
+        "probe_hold_075": {
+          "box": [
+            399.36,
+            374.4,
+            1068.8,
+            518.4
+          ],
+          "iou": 0.6486142646590186,
+          "seed_frame": 3983,
+          "age_s": 0.30066,
+          "reason": "reused_coordinates"
+        },
+        "probe_flow_075": {
+          "box": null,
+          "iou": null,
+          "seed_frame": 3983,
+          "age_s": 0.30066,
+          "reason": "insufficient_motion_consensus",
+          "last_frame": 3983,
+          "last_motion": {
+            "seed_points": 98,
+            "previous_points": 98,
+            "forward_backward_points": 58,
+            "appearance_median_ncc": 0.9897129535675049,
+            "appearance_points": 58,
+            "inliers": 36,
+            "inlier_fraction": 0.6206896551724138,
+            "reason": "insufficient_motion_consensus",
+            "accepted": false
+          },
+          "steps_completed": 0
+        },
+        "probe_hold_200": {
+          "box": [
+            399.36,
+            374.4,
+            1068.8,
+            518.4
+          ],
+          "iou": 0.6486142646590186,
+          "seed_frame": 3983,
+          "age_s": 0.30066,
+          "reason": "reused_coordinates"
+        },
+        "probe_flow_200": {
+          "box": null,
+          "iou": null,
+          "seed_frame": 3983,
+          "age_s": 0.30066,
+          "reason": "insufficient_motion_consensus",
+          "last_frame": 3983,
+          "last_motion": {
+            "seed_points": 98,
+            "previous_points": 98,
+            "forward_backward_points": 58,
+            "appearance_median_ncc": 0.9897129535675049,
+            "appearance_points": 58,
+            "inliers": 36,
+            "inlier_fraction": 0.6206896551724138,
+            "reason": "insufficient_motion_consensus",
+            "accepted": false
+          },
+          "steps_completed": 0
+        },
+        "manual_hold_075": {
+          "box": [
+            420,
+            372,
+            1029,
+            485
+          ],
+          "iou": 0.8917599274078555,
+          "seed_frame": 3989,
+          "age_s": 0.10022,
+          "reason": "reused_coordinates"
+        },
+        "manual_flow_075": {
+          "box": null,
+          "iou": null,
+          "seed_frame": 3989,
+          "age_s": 0.10022,
+          "reason": "insufficient_motion_consensus",
+          "last_frame": 3989,
+          "last_motion": {
+            "seed_points": 64,
+            "previous_points": 64,
+            "forward_backward_points": 30,
+            "appearance_median_ncc": 0.9665137529373169,
+            "appearance_points": 29,
+            "inliers": 15,
+            "inlier_fraction": 0.5172413793103449,
+            "reason": "insufficient_motion_consensus",
+            "accepted": false
+          },
+          "steps_completed": 0
+        },
+        "manual_hold_200": {
+          "box": [
+            420,
+            372,
+            1029,
+            485
+          ],
+          "iou": 0.8917599274078555,
+          "seed_frame": 3989,
+          "age_s": 0.10022,
+          "reason": "reused_coordinates"
+        },
+        "manual_flow_200": {
+          "box": null,
+          "iou": null,
+          "seed_frame": 3989,
+          "age_s": 0.10022,
+          "reason": "insufficient_motion_consensus",
+          "last_frame": 3989,
+          "last_motion": {
+            "seed_points": 64,
+            "previous_points": 64,
+            "forward_backward_points": 30,
+            "appearance_median_ncc": 0.9665137529373169,
+            "appearance_points": 29,
+            "inliers": 15,
+            "inlier_fraction": 0.5172413793103449,
+            "reason": "insufficient_motion_consensus",
+            "accepted": false
+          },
+          "steps_completed": 0
+        }
+      }
+    }
+  ],
+  "summary": {
+    "development": {
+      "qwen_anchor": {
+        "n": 16,
+        "states": {
+          "board": {
+            "hit": 4,
+            "missing": 1
+          },
+          "container": {
+            "hit": 2,
+            "missing": 2
+          },
+          "held": {
+            "hit": 2,
+            "missing": 5
+          }
+        },
+        "total": {
+          "hit": 8,
+          "missing": 8
+        },
+        "baseline_miss_reasons": {
+          "no_matched_current_box": 8
+        },
+        "stale_box": 0,
+        "negative_controls": 4,
+        "negative_with_live_seed": 0,
+        "unknown_output": 0,
+        "unknown_n": 4
+      },
+      "hold_075": {
+        "n": 16,
+        "states": {
+          "board": {
+            "hit": 4,
+            "missing": 1
+          },
+          "container": {
+            "hit": 2,
+            "missing": 2
+          },
+          "held": {
+            "hit": 2,
+            "missing": 5
+          }
+        },
+        "total": {
+          "hit": 8,
+          "missing": 8
+        },
+        "baseline_miss_reasons": {
+          "expired": 3,
+          "no_earlier_seed": 5
+        },
+        "stale_box": 0,
+        "negative_controls": 4,
+        "negative_with_live_seed": 0,
+        "unknown_output": 1,
+        "unknown_n": 4
+      },
+      "flow_075": {
+        "n": 16,
+        "states": {
+          "board": {
+            "hit": 4,
+            "missing": 1
+          },
+          "container": {
+            "hit": 2,
+            "missing": 2
+          },
+          "held": {
+            "hit": 2,
+            "missing": 5
+          }
+        },
+        "total": {
+          "hit": 8,
+          "missing": 8
+        },
+        "baseline_miss_reasons": {
+          "expired": 3,
+          "no_earlier_seed": 5
+        },
+        "stale_box": 0,
+        "negative_controls": 4,
+        "negative_with_live_seed": 0,
+        "unknown_output": 0,
+        "unknown_n": 4
+      },
+      "hold_200": {
+        "n": 16,
+        "states": {
+          "board": {
+            "hit": 4,
+            "missing": 1
+          },
+          "container": {
+            "hit": 2,
+            "wrong_box": 1,
+            "missing": 1
+          },
+          "held": {
+            "hit": 2,
+            "wrong_box": 2,
+            "missing": 3
+          }
+        },
+        "total": {
+          "hit": 8,
+          "wrong_box": 3,
+          "missing": 5
+        },
+        "baseline_miss_reasons": {
+          "reused_coordinates": 3,
+          "no_earlier_seed": 5
+        },
+        "stale_box": 0,
+        "negative_controls": 4,
+        "negative_with_live_seed": 0,
+        "unknown_output": 1,
+        "unknown_n": 4
+      },
+      "flow_200": {
+        "n": 16,
+        "states": {
+          "board": {
+            "hit": 4,
+            "missing": 1
+          },
+          "container": {
+            "hit": 2,
+            "missing": 2
+          },
+          "held": {
+            "hit": 2,
+            "missing": 5
+          }
+        },
+        "total": {
+          "hit": 8,
+          "missing": 8
+        },
+        "baseline_miss_reasons": {
+          "insufficient_motion_consensus": 2,
+          "no_earlier_seed": 5,
+          "insufficient_bidirectional_tracks": 1
+        },
+        "stale_box": 0,
+        "negative_controls": 4,
+        "negative_with_live_seed": 0,
+        "unknown_output": 0,
+        "unknown_n": 4
+      },
+      "probe_hold_075": {
+        "n": 16,
+        "states": {
+          "board": {
+            "hit": 4,
+            "missing": 1
+          },
+          "container": {
+            "hit": 2,
+            "missing": 2
+          },
+          "held": {
+            "hit": 2,
+            "missing": 5
+          }
+        },
+        "total": {
+          "hit": 8,
+          "missing": 8
+        },
+        "baseline_miss_reasons": {
+          "expired": 3,
+          "no_earlier_seed": 5
+        },
+        "stale_box": 0,
+        "negative_controls": 4,
+        "negative_with_live_seed": 0,
+        "unknown_output": 1,
+        "unknown_n": 4
+      },
+      "probe_flow_075": {
+        "n": 16,
+        "states": {
+          "board": {
+            "hit": 4,
+            "missing": 1
+          },
+          "container": {
+            "hit": 2,
+            "missing": 2
+          },
+          "held": {
+            "hit": 2,
+            "missing": 5
+          }
+        },
+        "total": {
+          "hit": 8,
+          "missing": 8
+        },
+        "baseline_miss_reasons": {
+          "expired": 3,
+          "no_earlier_seed": 5
+        },
+        "stale_box": 0,
+        "negative_controls": 4,
+        "negative_with_live_seed": 0,
+        "unknown_output": 0,
+        "unknown_n": 4
+      },
+      "probe_hold_200": {
+        "n": 16,
+        "states": {
+          "board": {
+            "hit": 4,
+            "missing": 1
+          },
+          "container": {
+            "hit": 2,
+            "wrong_box": 1,
+            "missing": 1
+          },
+          "held": {
+            "hit": 2,
+            "wrong_box": 2,
+            "missing": 3
+          }
+        },
+        "total": {
+          "hit": 8,
+          "wrong_box": 3,
+          "missing": 5
+        },
+        "baseline_miss_reasons": {
+          "reused_coordinates": 3,
+          "no_earlier_seed": 5
+        },
+        "stale_box": 0,
+        "negative_controls": 4,
+        "negative_with_live_seed": 0,
+        "unknown_output": 1,
+        "unknown_n": 4
+      },
+      "probe_flow_200": {
+        "n": 16,
+        "states": {
+          "board": {
+            "hit": 4,
+            "missing": 1
+          },
+          "container": {
+            "hit": 2,
+            "missing": 2
+          },
+          "held": {
+            "hit": 2,
+            "missing": 5
+          }
+        },
+        "total": {
+          "hit": 8,
+          "missing": 8
+        },
+        "baseline_miss_reasons": {
+          "spatially_concentrated_tracks": 2,
+          "no_earlier_seed": 5,
+          "insufficient_bidirectional_tracks": 1
+        },
+        "stale_box": 0,
+        "negative_controls": 4,
+        "negative_with_live_seed": 0,
+        "unknown_output": 0,
+        "unknown_n": 4
+      },
+      "manual_hold_075": {
+        "n": 16,
+        "states": {
+          "board": {
+            "missing": 4,
+            "wrong_box": 1
+          },
+          "container": {
+            "missing": 3,
+            "wrong_box": 1
+          },
+          "held": {
+            "missing": 4,
+            "wrong_box": 2,
+            "hit": 1
+          }
+        },
+        "total": {
+          "missing": 11,
+          "wrong_box": 4,
+          "hit": 1
+        },
+        "baseline_miss_reasons": {
+          "expired": 3,
+          "reused_coordinates": 4,
+          "no_earlier_seed": 1
+        },
+        "stale_box": 1,
+        "negative_controls": 4,
+        "negative_with_live_seed": 1,
+        "unknown_output": 4,
+        "unknown_n": 4
+      },
+      "manual_flow_075": {
+        "n": 16,
+        "states": {
+          "board": {
+            "missing": 5
+          },
+          "container": {
+            "missing": 4
+          },
+          "held": {
+            "missing": 7
+          }
+        },
+        "total": {
+          "missing": 16
+        },
+        "baseline_miss_reasons": {
+          "expired": 3,
+          "insufficient_motion_consensus": 2,
+          "no_earlier_seed": 1,
+          "insufficient_bidirectional_tracks": 1,
+          "spatially_concentrated_tracks": 1
+        },
+        "stale_box": 0,
+        "negative_controls": 4,
+        "negative_with_live_seed": 1,
+        "unknown_output": 0,
+        "unknown_n": 4
+      },
+      "manual_hold_200": {
+        "n": 16,
+        "states": {
+          "board": {
+            "missing": 3,
+            "wrong_box": 2
+          },
+          "container": {
+            "wrong_box": 3,
+            "missing": 1
+          },
+          "held": {
+            "missing": 2,
+            "wrong_box": 4,
+            "hit": 1
+          }
+        },
+        "total": {
+          "missing": 6,
+          "wrong_box": 9,
+          "hit": 1
+        },
+        "baseline_miss_reasons": {
+          "reused_coordinates": 7,
+          "no_earlier_seed": 1
+        },
+        "stale_box": 2,
+        "negative_controls": 4,
+        "negative_with_live_seed": 2,
+        "unknown_output": 4,
+        "unknown_n": 4
+      },
+      "manual_flow_200": {
+        "n": 16,
+        "states": {
+          "board": {
+            "missing": 5
+          },
+          "container": {
+            "missing": 4
+          },
+          "held": {
+            "missing": 7
+          }
+        },
+        "total": {
+          "missing": 16
+        },
+        "baseline_miss_reasons": {
+          "insufficient_motion_consensus": 4,
+          "no_earlier_seed": 1,
+          "insufficient_bidirectional_tracks": 2,
+          "spatially_concentrated_tracks": 1
+        },
+        "stale_box": 0,
+        "negative_controls": 4,
+        "negative_with_live_seed": 2,
+        "unknown_output": 0,
+        "unknown_n": 4
+      }
+    },
+    "different_source": {
+      "qwen_anchor": {
+        "n": 8,
+        "states": {
+          "board": {
+            "hit": 2,
+            "missing": 2
+          },
+          "container": {},
+          "held": {
+            "hit": 3,
+            "missing": 1
+          }
+        },
+        "total": {
+          "hit": 5,
+          "missing": 3
+        },
+        "baseline_miss_reasons": {
+          "no_matched_current_box": 3
+        },
+        "stale_box": 0,
+        "negative_controls": 0,
+        "negative_with_live_seed": 0,
+        "unknown_output": 2,
+        "unknown_n": 2
+      },
+      "hold_075": {
+        "n": 8,
+        "states": {
+          "board": {
+            "hit": 4
+          },
+          "container": {},
+          "held": {
+            "hit": 3,
+            "missing": 1
+          }
+        },
+        "total": {
+          "hit": 7,
+          "missing": 1
+        },
+        "baseline_miss_reasons": {
+          "no_earlier_seed": 1,
+          "reused_coordinates": 2
+        },
+        "stale_box": 0,
+        "negative_controls": 0,
+        "negative_with_live_seed": 0,
+        "unknown_output": 2,
+        "unknown_n": 2
+      },
+      "flow_075": {
+        "n": 8,
+        "states": {
+          "board": {
+            "hit": 2,
+            "missing": 2
+          },
+          "container": {},
+          "held": {
+            "hit": 3,
+            "missing": 1
+          }
+        },
+        "total": {
+          "hit": 5,
+          "missing": 3
+        },
+        "baseline_miss_reasons": {
+          "no_earlier_seed": 1,
+          "insufficient_motion_consensus": 2
+        },
+        "stale_box": 0,
+        "negative_controls": 0,
+        "negative_with_live_seed": 0,
+        "unknown_output": 2,
+        "unknown_n": 2
+      },
+      "hold_200": {
+        "n": 8,
+        "states": {
+          "board": {
+            "hit": 4
+          },
+          "container": {},
+          "held": {
+            "hit": 3,
+            "missing": 1
+          }
+        },
+        "total": {
+          "hit": 7,
+          "missing": 1
+        },
+        "baseline_miss_reasons": {
+          "no_earlier_seed": 1,
+          "reused_coordinates": 2
+        },
+        "stale_box": 0,
+        "negative_controls": 0,
+        "negative_with_live_seed": 0,
+        "unknown_output": 2,
+        "unknown_n": 2
+      },
+      "flow_200": {
+        "n": 8,
+        "states": {
+          "board": {
+            "hit": 2,
+            "missing": 2
+          },
+          "container": {},
+          "held": {
+            "hit": 3,
+            "missing": 1
+          }
+        },
+        "total": {
+          "hit": 5,
+          "missing": 3
+        },
+        "baseline_miss_reasons": {
+          "no_earlier_seed": 1,
+          "insufficient_motion_consensus": 2
+        },
+        "stale_box": 0,
+        "negative_controls": 0,
+        "negative_with_live_seed": 0,
+        "unknown_output": 2,
+        "unknown_n": 2
+      },
+      "probe_hold_075": {
+        "n": 8,
+        "states": {
+          "board": {
+            "hit": 4
+          },
+          "container": {},
+          "held": {
+            "hit": 3,
+            "missing": 1
+          }
+        },
+        "total": {
+          "hit": 7,
+          "missing": 1
+        },
+        "baseline_miss_reasons": {
+          "no_earlier_seed": 1,
+          "reused_coordinates": 2
+        },
+        "stale_box": 0,
+        "negative_controls": 0,
+        "negative_with_live_seed": 0,
+        "unknown_output": 2,
+        "unknown_n": 2
+      },
+      "probe_flow_075": {
+        "n": 8,
+        "states": {
+          "board": {
+            "hit": 2,
+            "missing": 2
+          },
+          "container": {},
+          "held": {
+            "hit": 3,
+            "missing": 1
+          }
+        },
+        "total": {
+          "hit": 5,
+          "missing": 3
+        },
+        "baseline_miss_reasons": {
+          "no_earlier_seed": 1,
+          "insufficient_motion_consensus": 2
+        },
+        "stale_box": 0,
+        "negative_controls": 0,
+        "negative_with_live_seed": 0,
+        "unknown_output": 2,
+        "unknown_n": 2
+      },
+      "probe_hold_200": {
+        "n": 8,
+        "states": {
+          "board": {
+            "hit": 4
+          },
+          "container": {},
+          "held": {
+            "hit": 3,
+            "missing": 1
+          }
+        },
+        "total": {
+          "hit": 7,
+          "missing": 1
+        },
+        "baseline_miss_reasons": {
+          "no_earlier_seed": 1,
+          "reused_coordinates": 2
+        },
+        "stale_box": 0,
+        "negative_controls": 0,
+        "negative_with_live_seed": 0,
+        "unknown_output": 2,
+        "unknown_n": 2
+      },
+      "probe_flow_200": {
+        "n": 8,
+        "states": {
+          "board": {
+            "hit": 2,
+            "missing": 2
+          },
+          "container": {},
+          "held": {
+            "hit": 3,
+            "missing": 1
+          }
+        },
+        "total": {
+          "hit": 5,
+          "missing": 3
+        },
+        "baseline_miss_reasons": {
+          "no_earlier_seed": 1,
+          "insufficient_motion_consensus": 2
+        },
+        "stale_box": 0,
+        "negative_controls": 0,
+        "negative_with_live_seed": 0,
+        "unknown_output": 2,
+        "unknown_n": 2
+      },
+      "manual_hold_075": {
+        "n": 8,
+        "states": {
+          "board": {
+            "wrong_box": 2,
+            "hit": 2
+          },
+          "container": {},
+          "held": {
+            "missing": 2,
+            "hit": 1,
+            "wrong_box": 1
+          }
+        },
+        "total": {
+          "missing": 2,
+          "hit": 3,
+          "wrong_box": 3
+        },
+        "baseline_miss_reasons": {
+          "no_earlier_seed": 1,
+          "reused_coordinates": 2
+        },
+        "stale_box": 0,
+        "negative_controls": 0,
+        "negative_with_live_seed": 0,
+        "unknown_output": 2,
+        "unknown_n": 2
+      },
+      "manual_flow_075": {
+        "n": 8,
+        "states": {
+          "board": {
+            "missing": 4
+          },
+          "container": {},
+          "held": {
+            "missing": 4
+          }
+        },
+        "total": {
+          "missing": 8
+        },
+        "baseline_miss_reasons": {
+          "no_earlier_seed": 1,
+          "insufficient_bidirectional_tracks": 1,
+          "insufficient_motion_consensus": 1
+        },
+        "stale_box": 0,
+        "negative_controls": 0,
+        "negative_with_live_seed": 0,
+        "unknown_output": 0,
+        "unknown_n": 2
+      },
+      "manual_hold_200": {
+        "n": 8,
+        "states": {
+          "board": {
+            "wrong_box": 2,
+            "hit": 2
+          },
+          "container": {},
+          "held": {
+            "missing": 2,
+            "hit": 1,
+            "wrong_box": 1
+          }
+        },
+        "total": {
+          "missing": 2,
+          "hit": 3,
+          "wrong_box": 3
+        },
+        "baseline_miss_reasons": {
+          "no_earlier_seed": 1,
+          "reused_coordinates": 2
+        },
+        "stale_box": 0,
+        "negative_controls": 0,
+        "negative_with_live_seed": 0,
+        "unknown_output": 2,
+        "unknown_n": 2
+      },
+      "manual_flow_200": {
+        "n": 8,
+        "states": {
+          "board": {
+            "missing": 4
+          },
+          "container": {},
+          "held": {
+            "missing": 4
+          }
+        },
+        "total": {
+          "missing": 8
+        },
+        "baseline_miss_reasons": {
+          "no_earlier_seed": 1,
+          "insufficient_bidirectional_tracks": 1,
+          "insufficient_motion_consensus": 1
+        },
+        "stale_box": 0,
+        "negative_controls": 0,
+        "negative_with_live_seed": 0,
+        "unknown_output": 0,
+        "unknown_n": 2
+      }
+    }
+  }
+}

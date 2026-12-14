@@ -1,0 +1,383 @@
+{
+  "box_scores_sha256": "98a781274e2dc224ebecd6f44a0919349254ed4a07c4ae5ab48bb925c8012d86",
+  "prompt": "For the food marked by the magenta rectangle in the last image, choose the visible current support. Previous images are context for the same food only. Current frame decides. A: held by a hand or utensil with a visible gap from the cutting board and any container. B: visibly supported directly by a cutting board. C: visibly supported by a bowl, plate or tray. D: support is unclear, hidden or ambiguous. A hand touching the food does not prove it is suspended. Output only one uppercase letter A, B, C, or D.\nAnswer:",
+  "scope": "Current-frame four-choice classifier, matched proposals only.",
+  "rows": [
+    {
+      "window": "red_transfer",
+      "video": "BV1j441157px",
+      "camera": "fixed",
+      "cohort": "development",
+      "arm": "triggered",
+      "mode": "offline",
+      "kind": "anchor",
+      "frame": 3372,
+      "state": "held",
+      "control": null,
+      "query_frame": 3370,
+      "query_status": "usable",
+      "food_boxes": 2,
+      "match_iou": 0.5477457257575719,
+      "matched": true,
+      "spatial_residual": null,
+      "selected_food_box": [
+        351.024,
+        80.64,
+        591.288,
+        242.4
+      ],
+      "prediction": "held",
+      "correct": true,
+      "logits": {
+        "A": 49.5,
+        "B": 33.75,
+        "C": 30.75,
+        "D": 31.125
+      }
+    },
+    {
+      "window": "red_transfer",
+      "video": "BV1j441157px",
+      "camera": "fixed",
+      "cohort": "development",
+      "arm": "triggered",
+      "mode": "offline",
+      "kind": "anchor",
+      "frame": 3415,
+      "state": "container",
+      "control": null,
+      "query_frame": 3410,
+      "query_status": "usable",
+      "food_boxes": 3,
+      "match_iou": 0.5789787292260723,
+      "matched": true,
+      "spatial_residual": null,
+      "selected_food_box": [
+        0.0,
+        0.0,
+        85.2,
+        156.48
+      ],
+      "prediction": "container",
+      "correct": true,
+      "logits": {
+        "A": 35.5,
+        "B": 29.125,
+        "C": 37.75,
+        "D": 33.75
+      }
+    },
+    {
+      "window": "pink_transfer",
+      "video": "BV1684y1r7HX",
+      "camera": "fixed",
+      "cohort": "development",
+      "arm": "periodic",
+      "mode": "offline",
+      "kind": "anchor",
+      "frame": 5862,
+      "state": "container",
+      "control": null,
+      "query_frame": 5858,
+      "query_status": "usable",
+      "food_boxes": 3,
+      "match_iou": 0.7171678960973455,
+      "matched": true,
+      "spatial_residual": null,
+      "selected_food_box": [
+        120.0,
+        532.5,
+        312.0,
+        724.2
+      ],
+      "prediction": "container",
+      "correct": true,
+      "logits": {
+        "A": 35.25,
+        "B": 34.5,
+        "C": 48.5,
+        "D": 30.625
+      }
+    },
+    {
+      "window": "pink_transfer",
+      "video": "BV1684y1r7HX",
+      "camera": "fixed",
+      "cohort": "development",
+      "arm": "triggered",
+      "mode": "offline",
+      "kind": "anchor",
+      "frame": 5862,
+      "state": "container",
+      "control": null,
+      "query_frame": 5852,
+      "query_status": "usable",
+      "food_boxes": 4,
+      "match_iou": 0.7655094941295837,
+      "matched": true,
+      "spatial_residual": null,
+      "selected_food_box": [
+        132.0,
+        532.5,
+        288.0,
+        724.2
+      ],
+      "prediction": "container",
+      "correct": true,
+      "logits": {
+        "A": 36.0,
+        "B": 33.5,
+        "C": 49.75,
+        "D": 30.75
+      }
+    },
+    {
+      "window": "pov_release",
+      "video": "BV1dHckzwEBA",
+      "camera": "moving",
+      "cohort": "development",
+      "arm": "periodic",
+      "mode": "offline",
+      "kind": "anchor",
+      "frame": 17240,
+      "state": "board",
+      "control": null,
+      "query_frame": 17237,
+      "query_status": "usable",
+      "food_boxes": 2,
+      "match_iou": 0.5775548399427347,
+      "matched": true,
+      "spatial_residual": null,
+      "selected_food_box": [
+        300.8,
+        57.6,
+        409.6,
+        151.2
+      ],
+      "prediction": "board",
+      "correct": true,
+      "logits": {
+        "A": 39.5,
+        "B": 47.5,
+        "C": 30.875,
+        "D": 30.375
+      }
+    },
+    {
+      "window": "fixed_landing",
+      "video": "BV1pq4y147jk",
+      "camera": "fixed",
+      "cohort": "different_source",
+      "arm": "periodic",
+      "mode": "offline",
+      "kind": "anchor",
+      "frame": 2927,
+      "state": "held",
+      "control": null,
+      "query_frame": 2927,
+      "query_status": "usable",
+      "food_boxes": 3,
+      "match_iou": 0.9153071275685353,
+      "matched": true,
+      "spatial_residual": null,
+      "selected_food_box": [
+        646.4,
+        149.76,
+        928.0,
+        403.2
+      ],
+      "prediction": "held",
+      "correct": true,
+      "logits": {
+        "A": 47.25,
+        "B": 35.25,
+        "C": 31.375,
+        "D": 31.375
+      }
+    },
+    {
+      "window": "fixed_landing",
+      "video": "BV1pq4y147jk",
+      "camera": "fixed",
+      "cohort": "different_source",
+      "arm": "periodic",
+      "mode": "offline",
+      "kind": "anchor",
+      "frame": 2929,
+      "state": "held",
+      "control": null,
+      "query_frame": 2927,
+      "query_status": "usable",
+      "food_boxes": 3,
+      "match_iou": 0.6343663243805461,
+      "matched": true,
+      "spatial_residual": null,
+      "selected_food_box": [
+        646.4,
+        149.76,
+        928.0,
+        403.2
+      ],
+      "prediction": "held",
+      "correct": true,
+      "logits": {
+        "A": 46.25,
+        "B": 36.25,
+        "C": 30.75,
+        "D": 30.625
+      }
+    },
+    {
+      "window": "fixed_landing",
+      "video": "BV1pq4y147jk",
+      "camera": "fixed",
+      "cohort": "different_source",
+      "arm": "periodic",
+      "mode": "offline",
+      "kind": "anchor",
+      "frame": 2947,
+      "state": "board",
+      "control": null,
+      "query_frame": 2945,
+      "query_status": "usable",
+      "food_boxes": 4,
+      "match_iou": 0.8920146787921054,
+      "matched": true,
+      "spatial_residual": null,
+      "selected_food_box": [
+        604.16,
+        326.16,
+        860.16,
+        464.4
+      ],
+      "prediction": "board",
+      "correct": true,
+      "logits": {
+        "A": 37.75,
+        "B": 48.25,
+        "C": 32.25,
+        "D": 32.25
+      }
+    },
+    {
+      "window": "fixed_landing",
+      "video": "BV1pq4y147jk",
+      "camera": "fixed",
+      "cohort": "different_source",
+      "arm": "triggered",
+      "mode": "offline",
+      "kind": "anchor",
+      "frame": 2927,
+      "state": "held",
+      "control": null,
+      "query_frame": 2927,
+      "query_status": "usable",
+      "food_boxes": 3,
+      "match_iou": 0.9153071275685353,
+      "matched": true,
+      "spatial_residual": null,
+      "selected_food_box": [
+        646.4,
+        149.76,
+        928.0,
+        403.2
+      ],
+      "prediction": "held",
+      "correct": true,
+      "logits": {
+        "A": 47.25,
+        "B": 35.25,
+        "C": 31.375,
+        "D": 31.375
+      }
+    },
+    {
+      "window": "fixed_landing",
+      "video": "BV1pq4y147jk",
+      "camera": "fixed",
+      "cohort": "different_source",
+      "arm": "triggered",
+      "mode": "offline",
+      "kind": "anchor",
+      "frame": 2929,
+      "state": "held",
+      "control": null,
+      "query_frame": 2927,
+      "query_status": "usable",
+      "food_boxes": 3,
+      "match_iou": 0.6343663243805461,
+      "matched": true,
+      "spatial_residual": null,
+      "selected_food_box": [
+        646.4,
+        149.76,
+        928.0,
+        403.2
+      ],
+      "prediction": "held",
+      "correct": true,
+      "logits": {
+        "A": 46.25,
+        "B": 36.25,
+        "C": 30.75,
+        "D": 30.625
+      }
+    },
+    {
+      "window": "fixed_landing",
+      "video": "BV1pq4y147jk",
+      "camera": "fixed",
+      "cohort": "different_source",
+      "arm": "triggered",
+      "mode": "offline",
+      "kind": "anchor",
+      "frame": 2947,
+      "state": "board",
+      "control": null,
+      "query_frame": 2939,
+      "query_status": "usable",
+      "food_boxes": 3,
+      "match_iou": 0.9067738432689885,
+      "matched": true,
+      "spatial_residual": null,
+      "selected_food_box": [
+        601.6,
+        322.56,
+        857.6,
+        449.28
+      ],
+      "prediction": "board",
+      "correct": true,
+      "logits": {
+        "A": 37.25,
+        "B": 47.0,
+        "C": 31.625,
+        "D": 31.5
+      }
+    }
+  ],
+  "counts": {
+    "periodic": {
+      "correct": 5
+    },
+    "triggered": {
+      "correct": 6
+    }
+  },
+  "by_camera": {
+    "fixed": {
+      "periodic": {
+        "correct": 4
+      },
+      "triggered": {
+        "correct": 6
+      }
+    },
+    "moving": {
+      "periodic": {
+        "correct": 1
+      },
+      "triggered": {}
+    }
+  }
+}

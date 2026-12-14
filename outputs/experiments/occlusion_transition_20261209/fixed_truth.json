@@ -1,0 +1,164 @@
+{
+  "format": "board-misuse/support-transition-v1",
+  "sources": {
+    "BV1j441157px": {
+      "project_relative_path": "待导入视频/【德叔助眠】听起来像是在雪峰上切菜的声音 [BV1j441157px].mp4",
+      "source_sha256": "9c554af6bb2b3478c5fa62e4682f2d20438b28ed24dfd5fae16a1c551dbec20d",
+      "fps": 25.0,
+      "native_wh": [
+        852,
+        480
+      ],
+      "camera": "fixed",
+      "camera_evidence": "沿当前与相邻帧的案板角点、台面纹路与固定背景对照，镜头位置连续。"
+    },
+    "BV1684y1r7HX": {
+      "project_relative_path": "待导入视频/沉浸式切菜 [BV1684y1r7HX].mp4",
+      "source_sha256": "7e509f53b72aa635591031ca84b8d31a4181b65b29920cf24ff7861df7511ede",
+      "fps": 30.0,
+      "native_wh": [
+        480,
+        852
+      ],
+      "camera": "fixed",
+      "camera_evidence": "沿当前与相邻帧的案板角点、台面纹路与固定背景对照，镜头位置连续。"
+    }
+  },
+  "episodes": [
+    {
+      "id": "fixed_red_pepper_to_box",
+      "source_id": "BV1j441157px",
+      "identity": "同一堆切开的红椒圈片，以带浅色椒芯的主体为可认特征；独立椒圈及散籽不在本目标内。",
+      "coverage": "同一镜头连续板上→双手抓起悬空→盒口遮挡→左侧蓝扣保鲜盒。此源曾用于上一轮接触实验的独立帧。",
+      "same_shot_start_frame": 3260,
+      "anchors": [
+        {
+          "frame": 3290,
+          "state": "board",
+          "decoded_bgr_sha256": "4894c37f22ba7de826787ae5304dcbc2d79442cbab92a7324a356c32c015e294",
+          "food_box": [
+            309,
+            143,
+            601,
+            303
+          ],
+          "observation": "同一组红椒主体平放在木板，板面与切片相接。下方孤立椒圈和右上细小椒片不记。"
+        },
+        {
+          "frame": 3372,
+          "state": "held",
+          "decoded_bgr_sha256": "61a06582cb8bfb9c6b8b7a1126985093cc8d54782201ee58953c07732ad1c6ea",
+          "food_box": [
+            311,
+            54,
+            563,
+            212
+          ],
+          "observation": "左手拢着红椒圈向左上抬起，椒圈和板面的下缘在连续相邻图像中分开，右手仍靠近另外的小片。"
+        },
+        {
+          "frame": 3375,
+          "state": "held",
+          "decoded_bgr_sha256": "bf97091402a6e4f4331ce1f74458e39bd1e1d62e30cb6a8ff8eaff626dc607b3",
+          "food_box": [
+            183,
+            3,
+            451,
+            173
+          ],
+          "observation": "红椒堆被左手带向镜头左侧的盒口，红椒投影已越过案板后边缘且尚未到盒口。"
+        },
+        {
+          "frame": 3383,
+          "state": "unknown",
+          "decoded_bgr_sha256": "ff909d3a71d302fce730b7a20ba8d6db3dbe5040a1f3a3dbcf2a42bcd2e62ccd",
+          "food_box": [
+            0,
+            0,
+            83,
+            111
+          ],
+          "observation": "同一堆椒圈至画面左缘和蓝扣盒口，因裁切与盒壁遮挡，当前无法确认是否已由盒底承托。"
+        },
+        {
+          "frame": 3415,
+          "state": "container",
+          "decoded_bgr_sha256": "9dc241255ae4519a361b3170009b315e8cb4f263cae6c269434ffddd77c9415f",
+          "food_box": [
+            0,
+            12,
+            83,
+            105
+          ],
+          "observation": "红椒主体已经静置于板左侧的透明盒中，盒内可见红色切面与浅色芯，回看连续转移可辨认是前述堆。"
+        }
+      ],
+      "evidence": "fixed_red_pepper_to_box_anchors.jpg"
+    },
+    {
+      "id": "fixed_pink_slices_to_bowl",
+      "source_id": "BV1684y1r7HX",
+      "identity": "同一批粉色薄切片，以从板左侧第一趟送入白碗的主体片群为准；留在板上或刀上的零散余片作旁证，未单独追踪每片。",
+      "coverage": "同一镜头连续板上→手与宽刀搬运至碗上方→装碗过程手遮挡→白碗内。此源曾用于上一轮接触实验的其他时段。",
+      "same_shot_start_frame": 5680,
+      "anchors": [
+        {
+          "frame": 5715,
+          "state": "board",
+          "decoded_bgr_sha256": "e6e4e50783173029583cf9251604979a119158ddbadf7e03936c504593f6fa3c",
+          "food_box": [
+            15,
+            260,
+            252,
+            499
+          ],
+          "observation": "粉色薄片堆在木板左半区，白碗此时空。定位以待第一次搬运的可见主体为主。"
+        },
+        {
+          "frame": 5767,
+          "state": "held",
+          "decoded_bgr_sha256": "c4a2011bb46cd8f6cd2e15598d559c49887255c9e0d30d16a0f6dbd5195c1b14",
+          "food_box": [
+            13,
+            401,
+            191,
+            610
+          ],
+          "observation": "宽刀和手带着切片主体离开木板下沿，碗未承托；主体大部被手挡住，可见粉片边缘且连续帧显示由刀面托举。"
+        },
+        {
+          "frame": 5771,
+          "state": "held",
+          "decoded_bgr_sha256": "3e079a16ff728aa2cb55a3a18e386ef535e4cbaac8393a0100138cf2ca76184d",
+          "food_box": [
+            37,
+            436,
+            210,
+            640
+          ],
+          "observation": "手和刀在白碗左上方继续托举同批切片，板左缘的主体已离开台面，尚未释放主体。"
+        },
+        {
+          "frame": 5790,
+          "state": "unknown",
+          "decoded_bgr_sha256": "6484bc6f07599e51370ede328a9fe31dc002c9bea963208509688483075da456",
+          "food_box": null,
+          "observation": "手遮住碗口，刀上还有部分可见切片，不能为转移主体指定唯一支撑面，省略主体框。"
+        },
+        {
+          "frame": 5862,
+          "state": "container",
+          "decoded_bgr_sha256": "e71de70aa83fee659dcd0f43f238eda825b65d0f8317565c459d49c41fea23ec",
+          "food_box": [
+            120,
+            525,
+            288,
+            695
+          ],
+          "observation": "第一趟的主体已与手、刀分离，静置于白碗内；板上余片尚未被第二次运入。"
+        }
+      ],
+      "evidence": "fixed_pink_slices_to_bowl_anchors.jpg"
+    }
+  ]
+}

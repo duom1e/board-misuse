@@ -1,0 +1,169 @@
+{
+  "seed_points": 117,
+  "translation": [
+    {
+      "frame": 1,
+      "max_edge_error_px": 0.00079345703125,
+      "seed_points": 117,
+      "previous_points": 117,
+      "forward_backward_points": 117,
+      "appearance_median_ncc": 1.0,
+      "appearance_points": 117,
+      "inliers": 117,
+      "inlier_fraction": 1.0,
+      "inlier_grid_cells": 9,
+      "relative_point_span": [
+        0.6956521739130435,
+        0.693069306930693
+      ],
+      "scale": 1.0000079396467134,
+      "rotation_degrees": -0.0002607358404531193,
+      "visible_fraction": 1.0,
+      "reason": "propagated",
+      "accepted": true
+    },
+    {
+      "frame": 2,
+      "max_edge_error_px": 0.0009765625,
+      "seed_points": 117,
+      "previous_points": 117,
+      "forward_backward_points": 117,
+      "appearance_median_ncc": 1.0,
+      "appearance_points": 117,
+      "inliers": 117,
+      "inlier_fraction": 1.0,
+      "inlier_grid_cells": 9,
+      "relative_point_span": [
+        0.6956521739130435,
+        0.693069306930693
+      ],
+      "scale": 1.0000067163088187,
+      "rotation_degrees": -0.0004459868726410538,
+      "visible_fraction": 1.0,
+      "reason": "propagated",
+      "accepted": true
+    },
+    {
+      "frame": 3,
+      "max_edge_error_px": 0.0014495849609375,
+      "seed_points": 117,
+      "previous_points": 117,
+      "forward_backward_points": 117,
+      "appearance_median_ncc": 1.0,
+      "appearance_points": 117,
+      "inliers": 117,
+      "inlier_fraction": 1.0,
+      "inlier_grid_cells": 9,
+      "relative_point_span": [
+        0.6956521739130435,
+        0.693069306930693
+      ],
+      "scale": 1.0000086874254375,
+      "rotation_degrees": -0.0009216635789835917,
+      "visible_fraction": 1.0,
+      "reason": "propagated",
+      "accepted": true
+    },
+    {
+      "frame": 4,
+      "max_edge_error_px": 0.0009765625,
+      "seed_points": 117,
+      "previous_points": 117,
+      "forward_backward_points": 117,
+      "appearance_median_ncc": 1.0,
+      "appearance_points": 117,
+      "inliers": 117,
+      "inlier_fraction": 1.0,
+      "inlier_grid_cells": 9,
+      "relative_point_span": [
+        0.6956521739130435,
+        0.693069306930693
+      ],
+      "scale": 1.0000016448452118,
+      "rotation_degrees": -0.000827287019052955,
+      "visible_fraction": 0.9999999761415649,
+      "reason": "propagated",
+      "accepted": true
+    },
+    {
+      "frame": 5,
+      "max_edge_error_px": 0.00127410888671875,
+      "seed_points": 117,
+      "previous_points": 117,
+      "forward_backward_points": 117,
+      "appearance_median_ncc": 1.0,
+      "appearance_points": 117,
+      "inliers": 117,
+      "inlier_fraction": 1.0,
+      "inlier_grid_cells": 9,
+      "relative_point_span": [
+        0.6956521739130435,
+        0.693069306930693
+      ],
+      "scale": 1.000003053399852,
+      "rotation_degrees": -0.0009782056022470296,
+      "visible_fraction": 0.9999999862354761,
+      "reason": "propagated",
+      "accepted": true
+    },
+    {
+      "frame": 6,
+      "max_edge_error_px": 0.0012664794921875,
+      "seed_points": 117,
+      "previous_points": 117,
+      "forward_backward_points": 117,
+      "appearance_median_ncc": 1.0,
+      "appearance_points": 117,
+      "inliers": 117,
+      "inlier_fraction": 1.0,
+      "inlier_grid_cells": 9,
+      "relative_point_span": [
+        0.6956521739130435,
+        0.693069306930693
+      ],
+      "scale": 1.000001019399394,
+      "rotation_degrees": -0.0010535323788342888,
+      "visible_fraction": 0.9999999855400212,
+      "reason": "propagated",
+      "accepted": true
+    }
+  ],
+  "camera_cut": {
+    "seed_points": 117,
+    "previous_points": 117,
+    "forward_backward_points": 0,
+    "reason": "insufficient_bidirectional_tracks",
+    "accepted": false
+  },
+  "same_background_removal": {
+    "seed_points": 117,
+    "previous_points": 117,
+    "forward_backward_points": 0,
+    "reason": "insufficient_bidirectional_tracks",
+    "accepted": false
+  },
+  "old_food_center_replaced": {
+    "seed_points": 117,
+    "previous_points": 117,
+    "forward_backward_points": 0,
+    "reason": "insufficient_bidirectional_tracks",
+    "accepted": false
+  },
+  "partially_replaced": {
+    "seed_points": 117,
+    "previous_points": 117,
+    "forward_backward_points": 20,
+    "appearance_median_ncc": 0.9999999403953552,
+    "appearance_points": 11,
+    "inliers": 11,
+    "inlier_fraction": 1.0,
+    "reason": "insufficient_motion_consensus",
+    "accepted": false
+  },
+  "seed_refusals": [
+    "textureless",
+    "non_finite",
+    "undersized"
+  ],
+  "tracker_sha256": "f8d27d806827adf49774b005f1adae217fddac6fe32b52228907fb9bcb1eba3c"
+}
