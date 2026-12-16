@@ -49,7 +49,8 @@ def box_quality(boxes):
     }
 
 
-def validate_region_response(raw, allow_partial_fields=False):
+def validate_region_response(raw, allow_partial_fields=False, fields=FIELDS):
+    """Validate the requested box fields; the default keeps the original three-field schema."""
     errors = []
 
     def error(code, path, message):
@@ -89,9 +90,9 @@ def validate_region_response(raw, allow_partial_fields=False):
         if not isinstance(parsed, dict):
             error('root_type', '$', 'Expected an object')
         else:
-            for field in sorted(set(parsed) - set(FIELDS)):
+            for field in sorted(set(parsed) - set(fields)):
                 error('unexpected_field', '$.' + field, 'Unexpected field')
-            for field in FIELDS:
+            for field in fields:
                 path = '$.' + field
                 before = len(errors)
                 if field not in parsed:
@@ -143,7 +144,7 @@ def validate_region_response(raw, allow_partial_fields=False):
     # 诊断（不影响有效性）：整幅或接近整幅的框，对"食材是否在板上"没有用处
     degenerate = []
     if valid:
-        for field in FIELDS:
+        for field in fields:
             for index, box in enumerate(parsed.get(field, [])):
                 area = ((box[2] - box[0]) * (box[3] - box[1])) / float(COORD_MAX * COORD_MAX)
                 if area >= DEGENERATE_AREA:
@@ -161,7 +162,7 @@ def validate_region_response(raw, allow_partial_fields=False):
         'schema_version': 3 if allow_partial_fields else 2,
         'valid': valid,
         'partial_fields': partial,
-        'invalid_fields': [f for f in FIELDS if f not in valid_fields] if not valid else [],
+        'invalid_fields': [f for f in fields if f not in valid_fields] if not valid else [],
         'errors': errors,
         'error_count': len(errors),
         'errors_by_code': by_code,

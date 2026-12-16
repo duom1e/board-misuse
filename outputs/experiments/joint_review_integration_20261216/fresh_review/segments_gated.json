@@ -1,0 +1,38 @@
+[
+ {
+  "status": "uncertain",
+  "start": 0.0,
+  "end": 0.0,
+  "frames": 1
+ },
+ {
+  "status": "present",
+  "start": 15.0,
+  "end": 15.0,
+  "frames": 1
+ },
+ {
+  "status": "uncertain",
+  "start": 30.0,
+  "end": 30.0,
+  "frames": 1
+ },
+ {
+  "status": "present",
+  "start": 45.0,
+  "end": 45.0,
+  "frames": 1
+ },
+ {
+  "status": "uncertain",
+  "start": 60.0,
+  "end": 60.0,
+  "frames": 1
+ },
+ {
+  "status": "absent",
+  "start": 75.0,
+  "end": 75.0,
+  "frames": 1
+ }
+]

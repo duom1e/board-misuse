@@ -1,0 +1,22 @@
+{
+ "video": "D:\\CodexProjects\\board-misuse\\待导入视频\\学校食堂食品安全如何？延安市场监管带你看小学食堂 [BV1bY4y1Y7v5].mp4",
+ "samples": 496,
+ "source": {
+  "video": "D:\\CodexProjects\\board-misuse\\待导入视频\\学校食堂食品安全如何？延安市场监管带你看小学食堂 [BV1bY4y1Y7v5].mp4",
+  "video_sha256": "a2059404d99a8290b20a7ca27e3b89f5fc7fbb9b053b3a5be4fbefad58a9cf02",
+  "video_hash_kind": "file_bytes",
+  "detector_binding": "legacy_path_only",
+  "timeline_sha256": "c9d88926a03f204d09cf7d8dc27b32c8e1e4ad8e7c52c2b8bdda1bdc02a45c66"
+ },
+ "present_before": 6,
+ "present_after": 0,
+ "downgraded": 6,
+ "vlm_calls": 6,
+ "invalid_reviews": 0,
+ "segments_before": 6,
+ "segments_after": 6,
+ "allow_empty_board": true,
+ "scope": "offline_source_frames_only",
+ "compliance_determined": false,
+ "note": "只复核原 present 点；共现不证明接触；legacy_path_only 无检测时视频哈希可核验"
+}

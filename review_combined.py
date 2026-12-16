@@ -12,18 +12,22 @@
 
 用法：
   python review_combined.py <图片> --output-dir <新目录> [--no-vlm]
+  python review_combined.py <图片> --output-dir <新目录> --vlm-review board-food
+  联合复核只增加同帧食材观察，空板仍保留；不确认接触、错用或实时状态。
 批量（同进程加载一次模型）：
   python run_combined_batch.py --out NEW_OUTPUT_NAME
 """
 import argparse
 import hashlib
 import json
+import time
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
 
 from food_region_gate import locate, validate_box
 from region_response_validation import box_quality, validate_region_response
+from board_food_review import PROMPT as BOARD_FOOD_PROMPT, image_identity, make_review
 
 BASE = Path(__file__).resolve().parent
 BOARD_PROMPT = BASE / 'experiments' / 'split_prompts_v1' / 'prompt_boards.txt'
@@ -51,13 +55,15 @@ def load_vlm():
         download['folder'], dtype=torch.bfloat16, device_map='cuda:0',
         attn_implementation='sdpa', local_files_only=True).eval()
     processor = AutoProcessor.from_pretrained(download['folder'], local_files_only=True)
-    return {'model': model, 'processor': processor, 'revision': download.get('revision')}
+    return {'model': model, 'processor': processor, 'revision': download.get('revision'),
+            'model_directory': download['folder'],
+            'config_sha256': hashlib.sha256((Path(download['folder']) / 'config.json').read_bytes()).hexdigest()}
 
 
-def ask_vlm(image, vlm):
+def ask_vlm(image, vlm, prompt=None, max_new_tokens=200):
     import torch
 
-    prompt = BOARD_PROMPT.read_text(encoding='utf-8')
+    prompt = prompt if prompt is not None else BOARD_PROMPT.read_text(encoding='utf-8')
     small = image.copy()
     small.thumbnail((512, 512))
     messages = [{'role': 'user', 'content': [{'type': 'image', 'image': small},
@@ -65,8 +71,24 @@ def ask_vlm(image, vlm):
     inputs = vlm['processor'].apply_chat_template(messages, tokenize=True, add_generation_prompt=True,
                                                   return_dict=True, return_tensors='pt').to(vlm['model'].device)
     with torch.inference_mode():
-        generated = vlm['model'].generate(**inputs, max_new_tokens=200, do_sample=False)
+        generated = vlm['model'].generate(**inputs, max_new_tokens=max_new_tokens, do_sample=False)
     return vlm['processor'].batch_decode(generated[:, inputs.input_ids.shape[1]:], skip_special_tokens=True)[0]
+
+
+def review_board_food(image, vlm, source):
+    """One joint query bound to these pixels, for offline source-frame review only."""
+    source = dict(source) | image_identity(image)
+    started = time.perf_counter()
+    raw, error = '', None
+    try:
+        raw = ask_vlm(image, vlm, prompt=BOARD_FOOD_PROMPT, max_new_tokens=300)
+    except Exception as exc:
+        error = f'{type(exc).__name__}: {exc}'[:500]
+    record = make_review(raw, source, error=error, revision=vlm.get('revision'),
+                         elapsed_seconds=round(time.perf_counter() - started, 4))
+    record['model_directory'] = vlm.get('model_directory')
+    record['model_config_sha256'] = vlm.get('config_sha256')
+    return record
 
 
 def parse_vlm_boards(answer):
@@ -150,9 +172,9 @@ def position_evidence(boxes_px, width, height, source, presence):
     rejected = {entry['index'] for entry in quality['degenerate_boxes']}
     eligible = [b for i, b in enumerate(boxes_px) if i not in rejected]
     allowed = source in ('vlm', 'yolo', 'yolo_crosscheck', 'yolo_fallback', 'human', 'vlm_tiling')
-    if presence == 'unknown':
+    if presence not in PRESENT_STATES:
         allowed = False
-        quality['reason'] = 'board_presence_unknown'
+        quality['reason'] = 'board_presence_not_supported'
     usable = bool(eligible) and allowed
     return quality, eligible if usable else [], usable
 
@@ -229,9 +251,14 @@ def load_human_annotation(annotation_path, image_path):
 
 def analyze(image_path, detectors, vlm=None, no_vlm=False, food_confidence=0.25, board_confidence=0.5,
             draw_overlay=False, cross_check=False, human_box=None,
-            tiling_fallback=False):
+            tiling_fallback=False, vlm_review='boards'):
+    if vlm_review not in ('boards', 'board-food'):
+        raise ValueError('vlm_review must be boards or board-food')
+    if vlm_review == 'board-food' and (no_vlm or vlm is None):
+        raise ValueError('board-food review requires a VLM')
     image = Image.open(image_path).convert('RGB')
     width, height = image.size
+    image_sha256 = hashlib.sha256(Path(image_path).read_bytes()).hexdigest()
     # 人工框（归一化 0..1000）：有它就以它为准，不再让模型决定板在哪
     human_box_px = None
     if human_box is not None:
@@ -256,11 +283,19 @@ def analyze(image_path, detectors, vlm=None, no_vlm=False, food_confidence=0.25,
     vlm_info = {'performed': False, 'board_state': None, 'boxes_normalized': None, 'raw': None,
                 'valid': False, 'error': None}
     vlm_boxes_px, vlm_quality = None, None
+    joint_review = None
     if not no_vlm and vlm is not None:
-        answer = ask_vlm(image, vlm)
-        boxes, error = parse_vlm_boards(answer)
-        validation = validate_region_response(json.dumps({'boards': boxes, 'containers': [], 'food': []})) \
-            if boxes is not None else None
+        if vlm_review == 'board-food':
+            joint_review = review_board_food(image, vlm, {
+                'image': str(Path(image_path).resolve()), 'image_sha256': image_sha256,
+                'image_hash_kind': 'file_bytes'})
+            answer, boxes, error = joint_review['raw'], joint_review['boards'], joint_review['error']
+            validation = joint_review
+        else:
+            answer = ask_vlm(image, vlm)
+            boxes, error = parse_vlm_boards(answer)
+            validation = validate_region_response(json.dumps({'boards': boxes, 'containers': [], 'food': []})) \
+                if boxes is not None else None
         vlm_info = {'performed': True, 'revision': vlm.get('revision'), 'raw': answer,
                     'boxes_normalized': boxes, 'error': error,
                     'valid': bool(validation and validation['valid']),
@@ -280,12 +315,21 @@ def analyze(image_path, detectors, vlm=None, no_vlm=False, food_confidence=0.25,
         for tile in split_tiles(image):
             answer = ask_vlm(tile['image'], vlm)
             boxes, _error = parse_vlm_boards(answer)
-            if boxes:
-                mapped = map_tile_boxes_to_frame(tile['box'], boxes)
+            validation = validate_region_response(json.dumps({'boards': boxes, 'containers': [], 'food': []})) \
+                if boxes is not None else None
+            mapped, rejected = [], []
+            if validation and validation['valid'] and boxes:
+                # A full-tile box does not become precise merely by mapping into a larger image.
+                rejected = [entry['index'] for entry in box_quality(boxes)['degenerate_boxes']]
+                eligible = [box for i, box in enumerate(boxes) if i not in rejected]
+                mapped = map_tile_boxes_to_frame(tile['box'], eligible)
                 claimed.extend(mapped)
-                tile_log.append({'tile_box': list(tile['box']), 'boxes_in_frame': mapped})
-        tiling_used = {'tiles_checked': 4, 'tiles_with_board': len(tile_log),
-                       'boxes_px': claimed, 'evidence': tile_log[:2]}
+            tile_log.append({'tile_box': list(tile['box']), 'boxes_in_frame': mapped,
+                             'raw': answer, 'valid': bool(validation and validation['valid']),
+                             'rejected_coarse_indices': rejected})
+        tiling_used = {'tiles_checked': len(tile_log),
+                       'tiles_with_board': sum(bool(t['boxes_in_frame']) for t in tile_log),
+                       'boxes_px': claimed, 'evidence': tile_log}
 
     if human_box_px:
         # 人工框优先：存在性、位置都以人工为准，模型只作为交叉参考
@@ -300,6 +344,9 @@ def analyze(image_path, detectors, vlm=None, no_vlm=False, food_confidence=0.25,
     presence_before_guard = board_presence
     board_presence, presence_guard_info = presence_guard(
         board_presence, chosen_quality, chosen_source, boxes_px=chosen_boxes, width=width, height=height)
+    if presence_guard_info['applied']:
+        geometry_boxes, board_position_usable = [], False
+        chosen_quality['reason'] = presence_guard_info['reason']
 
     food_regions = [{'category': item['category'], 'confidence': item['confidence'], 'box': item['box'],
                      **locate(item['box'], geometry_boxes or chosen_boxes, [], board_position_usable=board_position_usable)}
@@ -310,15 +357,16 @@ def analyze(image_path, detectors, vlm=None, no_vlm=False, food_confidence=0.25,
             'detectors': detectors.get('provenance', {'recorded': False}),
             'inference': {'imgsz': 960, 'rect': True, 'device': 0,
                           'board_confidence': board_confidence, 'food_confidence': food_confidence,
-                          'cross_check': cross_check, 'human_box_used': human_box is not None},
+                          'cross_check': cross_check, 'human_box_used': human_box is not None,
+                          'vlm_review': vlm_review},
             'code_sha256': hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
-            'board_prompt_sha256': hashlib.sha256(BOARD_PROMPT.read_bytes()).hexdigest()
-                if vlm_info['performed'] else None,
+            'board_prompt_sha256': (joint_review['prompt_sha256'] if joint_review else
+                hashlib.sha256(BOARD_PROMPT.read_bytes()).hexdigest()) if vlm_info['performed'] else None,
         },
         'status': 'needs_review',
         'compliance_determined': False,
         'image': str(Path(image_path).resolve()),
-        'sha256': hashlib.sha256(Path(image_path).read_bytes()).hexdigest(),
+        'sha256': image_sha256,
         'board_presence': board_presence,
         'board_presence_raw': presence_before_guard,
         'presence_guard': presence_guard_info,
@@ -333,12 +381,14 @@ def analyze(image_path, detectors, vlm=None, no_vlm=False, food_confidence=0.25,
         'position_reason': chosen_quality.get('reason'),
         'food_from_detector': yolo_food,
         'food_regions': food_regions,
+        'vlm_joint_review': joint_review,
+        'tiling_review': tiling_used,
         'lines': {
             'detector': {'board_boxes': yolo_boards, 'board_conf_threshold': board_confidence,
                          'food_boxes': len(yolo_food), 'food_confidence': food_confidence},
             'vlm': vlm_info,
         },
-        'fusion': {'version': '2_pixel_normalized_filtered', 'rules': 'vlm_presence_priority; vlm_box_if_tight; yolo_box_fallback; needs_review_always',
+        'fusion': {'version': '3_source_frame_review', 'rules': 'vlm_presence_priority; vlm_box_if_tight; yolo_box_fallback; needs_review_always',
                    'vlm_box_quality': vlm_quality},
         'limitations': ('检测器在真实后厨判"有没有板"不可靠（conf 0.5 召回 0）；VLM 的框常覆盖整幅。'
                         '融合只解决"用谁的判断、用谁的框"，不产生准确率，也不判定合规。'),
@@ -378,6 +428,12 @@ def report_text(result):
              f"VLM 线：{result['lines']['vlm']['board_state'] if result['lines']['vlm']['performed'] else '未运行'}"
              + (f"（可解析={result['lines']['vlm']['valid']}）" if result['lines']['vlm']['performed'] else ''),
              '', '## 食物位置归属', '']
+    joint = result.get('vlm_joint_review')
+    if joint:
+        lines += [f"联合复核：有效={joint['valid']}；食材观测={joint['food_observation']}；"
+                  f"同帧共现={joint['cooccurrence']}。",
+                  '空板仍保留存在性；食材未检出不等于没有食材。同帧共现不证明板上接触或错用。',
+                  '复核仅对应本张源图，不可作为后续帧或实时事件的证据。', '']
     if result['food_regions']:
         for region in result['food_regions']:
             lines.append(f"- {region['category']} {region['confidence']:.2f} → {region['location']}"
@@ -396,6 +452,8 @@ def main():
     parser.add_argument('image', type=Path)
     parser.add_argument('--output-dir', type=Path, required=True)
     parser.add_argument('--no-vlm', action='store_true')
+    parser.add_argument('--vlm-review', choices=['boards', 'board-food'], default='boards',
+                        help='boards 沿用仅案板提示；board-food 单次联合复核，空板仍算有板，共现不等于接触')
     parser.add_argument('--food-confidence', type=float, default=0.25)
     parser.add_argument('--board-confidence', type=float, default=0.5)
     parser.add_argument('--tiling-fallback', choices=['on', 'off'], default='off',
@@ -407,6 +465,8 @@ def main():
     parser.add_argument('--board-json', type=Path, default=None,
                         help='从 JSON 读人工板框，格式 {"board": [x1,y1,x2,y2]}')
     args = parser.parse_args()
+    if args.no_vlm and args.vlm_review != 'boards':
+        parser.error('--no-vlm 不能与 --vlm-review board-food 同用')
     if not args.image.is_file():
         parser.error('图片不存在')
     if args.output_dir.exists():
@@ -437,7 +497,7 @@ def main():
                             food_confidence=args.food_confidence,
                             board_confidence=args.board_confidence, draw_overlay=True,
                             cross_check=args.cross_check == 'on', human_box=human_box,
-                            tiling_fallback=args.tiling_fallback == 'on')
+                            tiling_fallback=args.tiling_fallback == 'on', vlm_review=args.vlm_review)
 
     args.output_dir.mkdir(parents=True)
     (args.output_dir / 'result.json').write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding='utf-8')

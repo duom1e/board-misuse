@@ -1,0 +1,24 @@
+{
+ "video": "D:\\CodexProjects\\board-misuse\\待导入视频\\二十多年刀工的师傅切顺德鱼生   片片薄如蝉翼 [BV1wS4y1T78o].mp4",
+ "video_sha256": "6097c02ad31d97bd72c1b689d354a361672d280be8ba826f8aa024c37a234940",
+ "weights": "D:\\CodexProjects\\board-misuse\\outputs\\training_runs\\board_neg15_v1\\weights\\last.pt",
+ "imgsz": 960,
+ "interval_seconds": 15.0,
+ "sampled": 6,
+ "counts_raw": {
+  "absent": 1,
+  "uncertain": 3,
+  "present": 2
+ },
+ "counts": {
+  "absent": 1,
+  "uncertain": 3,
+  "present": 2
+ },
+ "smooth_window": 1,
+ "min_segment": 1,
+ "downgraded_frames": 3,
+ "segments": 6,
+ "short_side_threshold": 0.85,
+ "conf": 0.25
+}

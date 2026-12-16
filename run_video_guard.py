@@ -17,12 +17,14 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 from pathlib import Path
 
 import cv2
 import numpy as np
 from ultralytics import YOLO
+from board_food_review import file_sha256
 
 BASE = Path(__file__).resolve().parent
 DEFAULT_WEIGHTS = BASE / 'training_runs' / 'board_neg15_v1' / 'weights' / 'last.pt'
@@ -100,6 +102,7 @@ def main():
     out = args.out or (BASE / 'experiments' / 'video_guard_runs' / args.video.stem)
     out.mkdir(parents=True, exist_ok=True)
     model = YOLO(str(args.weights))
+    video_sha256 = file_sha256(args.video)
 
     capture = cv2.VideoCapture(str(args.video))
     fps = capture.get(cv2.CAP_PROP_FPS) or 30.0
@@ -118,6 +121,7 @@ def main():
         boxes = result.boxes.xyxy.cpu().tolist()
         status, ratio, downgraded = frame_status(boxes, width, height)
         rows.append({'frame': index, 'seconds': round(index / fps, 2), 'status': status,
+                     'pixel_sha256': hashlib.sha256(cv2.cvtColor(frame, cv2.COLOR_BGR2RGB).tobytes()).hexdigest(),
                      'detected': bool(boxes), 'max_short_side_ratio': ratio,
                      'downgraded': downgraded})
         if index % step == 0:
@@ -150,7 +154,8 @@ def main():
         coloured.append((seconds, small, final_status))
 
     summary = {
-        'video': str(args.video), 'weights': str(args.weights), 'imgsz': args.imgsz,
+        'video': str(args.video.resolve()), 'video_sha256': video_sha256,
+        'weights': str(args.weights), 'imgsz': args.imgsz,
         'interval_seconds': args.interval, 'sampled': len(rows),
         'counts_raw': raw_counts, 'counts': merged_counts,
         'smooth_window': args.smooth, 'min_segment': args.min_segment,

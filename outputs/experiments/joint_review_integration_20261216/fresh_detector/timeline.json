@@ -1,0 +1,62 @@
+[
+ {
+  "frame": 0,
+  "seconds": 0.0,
+  "status": "uncertain",
+  "pixel_sha256": "70c8cda347ad135dd85801564addd30b5dfd8d2ffc451a7b2b9f805754d437e6",
+  "detected": true,
+  "max_short_side_ratio": 0.969,
+  "downgraded": true,
+  "status_raw": "uncertain"
+ },
+ {
+  "frame": 450,
+  "seconds": 15.0,
+  "status": "present",
+  "pixel_sha256": "5f6df02adb84be52b23cd9a75c46417d7d0f5141b8b5855138aa0be6b79ceb8f",
+  "detected": true,
+  "max_short_side_ratio": 0.669,
+  "downgraded": false,
+  "status_raw": "present"
+ },
+ {
+  "frame": 900,
+  "seconds": 30.0,
+  "status": "uncertain",
+  "pixel_sha256": "510ee971c8b32f83466709c77d7cd2ae7e837862e29ec4637667c645ebc35701",
+  "detected": true,
+  "max_short_side_ratio": 0.983,
+  "downgraded": true,
+  "status_raw": "uncertain"
+ },
+ {
+  "frame": 1350,
+  "seconds": 45.0,
+  "status": "present",
+  "pixel_sha256": "a69de885bdbea70798ed36171f84e02a04fdc2ba63562b35ecc2e8e7e466a518",
+  "detected": true,
+  "max_short_side_ratio": 0.776,
+  "downgraded": false,
+  "status_raw": "present"
+ },
+ {
+  "frame": 1800,
+  "seconds": 60.0,
+  "status": "uncertain",
+  "pixel_sha256": "fe03d1ca3f335c3e34dfc1a2703df293fdcb00eb5d9e9d1476767c83b8aeea55",
+  "detected": true,
+  "max_short_side_ratio": 0.963,
+  "downgraded": true,
+  "status_raw": "uncertain"
+ },
+ {
+  "frame": 2250,
+  "seconds": 75.0,
+  "status": "absent",
+  "pixel_sha256": "4b820a552a5beb1e1aaeef8ce02511e035dcc85e01afaf1bea7d396ea3ba9d2e",
+  "detected": false,
+  "max_short_side_ratio": null,
+  "downgraded": false,
+  "status_raw": "absent"
+ }
+]

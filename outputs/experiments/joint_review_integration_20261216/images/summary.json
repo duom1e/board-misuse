@@ -1,0 +1,26 @@
+[
+  {
+    "image": "experiments\\video_guard_runs\\canteen_checked\\f00036.jpg",
+    "presence": "absent",
+    "position_usable": false,
+    "valid": true,
+    "food": "not_detected",
+    "elapsed_seconds": 1.5047
+  },
+  {
+    "image": "experiments\\occlusion_phase0\\frames\\BV1j441157px_0161.4s.jpg",
+    "presence": "present",
+    "position_usable": true,
+    "valid": true,
+    "food": "not_detected",
+    "elapsed_seconds": 3.1935
+  },
+  {
+    "image": "experiments\\occlusion_phase0\\frames\\BV1684y1r7HX_0045.9s.jpg",
+    "presence": "present",
+    "position_usable": true,
+    "valid": true,
+    "food": "detected",
+    "elapsed_seconds": 5.5323
+  }
+]

@@ -1,0 +1,2 @@
+Ignore subtitles. Find every visible cutting board (wooden or plastic board used for cutting food) in the image. Do not report tables, counters, sinks, trays or containers as boards.
+Output exactly one JSON object and nothing else, of the form {"boards":[[x1,y1,x2,y2],...]}. Coordinates are integers 0..1000 normalized to the whole image. Empty array if no cutting board is visible. At most 4 boxes.

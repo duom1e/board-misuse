@@ -1,0 +1,169 @@
+{
+  "provenance": {
+    "detectors": {
+      "ultralytics_version": "8.4.188",
+      "weights": {
+        "board": {
+          "path": "D:\\CodexProjects\\board-misuse\\outputs\\training_runs\\board_v2_real\\weights\\best.pt",
+          "sha256": "9b5116f6d0341be44b15745909f4b4f40ac9579c1ede56cef90255673b65bca1"
+        },
+        "foodseg": {
+          "path": "D:\\CodexProjects\\board-misuse\\outputs\\training_runs\\foodseg_2cls\\weights\\best.pt",
+          "sha256": "f8761c6d5e7643c6ca08ac5292944113e78c8d955f6eb3f46b46bf80faa982e8"
+        }
+      }
+    },
+    "inference": {
+      "imgsz": 960,
+      "rect": true,
+      "device": 0,
+      "board_confidence": 0.5,
+      "food_confidence": 0.25,
+      "cross_check": false,
+      "human_box_used": false,
+      "vlm_review": "board-food"
+    },
+    "code_sha256": "b3b43ef7eb1fcc836d2f3146b870379b8a214b6cb9b08a55cfa53a651a6b1b08",
+    "board_prompt_sha256": "869606d87b6e90061d82ed0ecdcafe5d353dec890bddb6bc65849e7093be96a3"
+  },
+  "status": "needs_review",
+  "compliance_determined": false,
+  "image": "D:\\CodexProjects\\board-misuse\\outputs\\experiments\\occlusion_phase0\\frames\\BV1684y1r7HX_0045.9s.jpg",
+  "sha256": "f0e45614263786139dd3c7e02ff3cdcfaa0cdb4b18616279b3c893ac76c85afd",
+  "board_presence": "present",
+  "board_presence_raw": "present",
+  "presence_guard": {
+    "applied": false,
+    "reason": null,
+    "max_short_side_ratio": null,
+    "metric": "short_side_ratio",
+    "threshold": 0.85
+  },
+  "board_absence_verified": false,
+  "board_observation": "candidate_or_uncertain",
+  "absence_note": "未检出不等于确认无板；检测器与大模型可能同时漏检。",
+  "board_boxes": [
+    [
+      0.0,
+      213.0,
+      480.0,
+      576.804
+    ]
+  ],
+  "board_geometry_boxes": [
+    [
+      0.0,
+      213.0,
+      480.0,
+      576.804
+    ]
+  ],
+  "board_source": "vlm",
+  "position_usable": true,
+  "position_reason": null,
+  "food_from_detector": [],
+  "food_regions": [],
+  "vlm_joint_review": {
+    "schema_version": 1,
+    "performed": true,
+    "scope": "source_frame_only",
+    "source": {
+      "image": "D:\\CodexProjects\\board-misuse\\outputs\\experiments\\occlusion_phase0\\frames\\BV1684y1r7HX_0045.9s.jpg",
+      "image_sha256": "f0e45614263786139dd3c7e02ff3cdcfaa0cdb4b18616279b3c893ac76c85afd",
+      "image_hash_kind": "file_bytes",
+      "width": 480,
+      "height": 852,
+      "pixel_hash_kind": "decoded_rgb_uint8",
+      "pixel_sha256": "500c1f667facb8feb0edfdf1e012ceb66532abae03679d65e855a2d6388cd7f9"
+    },
+    "prompt_sha256": "869606d87b6e90061d82ed0ecdcafe5d353dec890bddb6bc65849e7093be96a3",
+    "model_revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+    "elapsed_seconds": 5.5323,
+    "raw": "{\n  \"boards\": [\n    [\n      0,\n      250,\n      1000,\n      677\n    ]\n  ],\n  \"food\": [\n    [\n      777,\n      540,\n      1000,\n      677\n    ],\n    [\n      244,\n      720,\n      477,\n      850\n    ],\n    [\n      0,\n      777,\n      1000,\n      1000\n    ]\n  ]\n}",
+    "raw_sha256": "edebde3cf04d8c4ec0158df4ce6915ebdd7e43a946085d2c8c8863f3bcd33d77",
+    "valid": true,
+    "error": null,
+    "errors": [],
+    "errors_by_code": {},
+    "board_state": "candidate_present",
+    "boards": [
+      [
+        0,
+        250,
+        1000,
+        677
+      ]
+    ],
+    "food": [
+      [
+        777,
+        540,
+        1000,
+        677
+      ],
+      [
+        244,
+        720,
+        477,
+        850
+      ],
+      [
+        0,
+        777,
+        1000,
+        1000
+      ]
+    ],
+    "food_observation": "detected",
+    "cooccurrence": "detected",
+    "physical_contact_verified": false,
+    "compliance_determined": false,
+    "status": "needs_review",
+    "model_directory": "D:\\CodexProjects\\board-misuse\\work\\models\\Qwen3-VL-4B-Instruct",
+    "model_config_sha256": "edac7703329133edfc53e46ac0081835144c99d7eebf28b71c732694d435224d"
+  },
+  "lines": {
+    "detector": {
+      "board_boxes": [
+        [
+          0.1,
+          204.7,
+          479.8,
+          588.0
+        ]
+      ],
+      "board_conf_threshold": 0.5,
+      "food_boxes": 0,
+      "food_confidence": 0.25
+    },
+    "vlm": {
+      "performed": true,
+      "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+      "raw": "{\n  \"boards\": [\n    [\n      0,\n      250,\n      1000,\n      677\n    ]\n  ],\n  \"food\": [\n    [\n      777,\n      540,\n      1000,\n      677\n    ],\n    [\n      244,\n      720,\n      477,\n      850\n    ],\n    [\n      0,\n      777,\n      1000,\n      1000\n    ]\n  ]\n}",
+      "boxes_normalized": [
+        [
+          0,
+          250,
+          1000,
+          677
+        ]
+      ],
+      "error": null,
+      "valid": true,
+      "board_state": "candidate_present",
+      "errors_by_code": {}
+    }
+  },
+  "fusion": {
+    "version": "3_source_frame_review",
+    "rules": "vlm_presence_priority; vlm_box_if_tight; yolo_box_fallback; needs_review_always",
+    "vlm_box_quality": {
+      "boxes": 1,
+      "usable_boxes": 1,
+      "degenerate_boxes": [],
+      "position_usable": true,
+      "reason": null
+    }
+  },
+  "limitations": "检测器在真实后厨判\"有没有板\"不可靠（conf 0.5 召回 0）；VLM 的框常覆盖整幅。融合只解决\"用谁的判断、用谁的框\"，不产生准确率，也不判定合规。"
+}

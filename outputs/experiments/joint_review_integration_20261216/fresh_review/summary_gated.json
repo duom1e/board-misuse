@@ -1,0 +1,22 @@
+{
+ "video": "D:\\CodexProjects\\board-misuse\\待导入视频\\二十多年刀工的师傅切顺德鱼生   片片薄如蝉翼 [BV1wS4y1T78o].mp4",
+ "samples": 6,
+ "source": {
+  "video": "D:\\CodexProjects\\board-misuse\\待导入视频\\二十多年刀工的师傅切顺德鱼生   片片薄如蝉翼 [BV1wS4y1T78o].mp4",
+  "video_sha256": "6097c02ad31d97bd72c1b689d354a361672d280be8ba826f8aa024c37a234940",
+  "video_hash_kind": "file_bytes",
+  "detector_binding": "sha256",
+  "timeline_sha256": "32fafd95b74451581d48f9efc21e78c8d84fe0833127a4ee697463b641585c35"
+ },
+ "present_before": 2,
+ "present_after": 2,
+ "downgraded": 0,
+ "vlm_calls": 2,
+ "invalid_reviews": 0,
+ "segments_before": 6,
+ "segments_after": 6,
+ "allow_empty_board": true,
+ "scope": "offline_source_frames_only",
+ "compliance_determined": false,
+ "note": "只复核原 present 点；共现不证明接触；legacy_path_only 无检测时视频哈希可核验"
+}

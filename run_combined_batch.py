@@ -18,6 +18,7 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--dirs', default='', help='comma separated experiment dir names')
     parser.add_argument('--out', default='combined_batch_v1')
+    parser.add_argument('--vlm-review', choices=['boards', 'board-food'], default='boards')
     args = parser.parse_args()
     global OUT, DIRS
     if args.dirs:
@@ -40,7 +41,7 @@ def main():
         labels = json.loads((directory / 'labels_blind.json').read_text(encoding='utf-8'))['labels']
         for record in manifest['frames']:
             name = Path(record['file']).name
-            result, _ = rc.analyze(record['file'], detectors, vlm)
+            result, _ = rc.analyze(record['file'], detectors, vlm, vlm_review=args.vlm_review)
             (OUT / 'results' / (directory.name + '_' + name + '.json')).write_text(
                 json.dumps(result, ensure_ascii=False, indent=2), encoding='utf-8')
             label = labels.get(name, {})
