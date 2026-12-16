@@ -1,0 +1,243 @@
+{
+  "sources": {
+    "BV1264y1F7a6": {
+      "project_relative_path": "待导入视频/chicken_BV1264y1F7a6.mp4",
+      "source_sha256": "2ef2b2e2bfb594c194a4f1f7b0ce1dcf406bb750b5c15e97dd1294056f185c87",
+      "fps": 30.0,
+      "native_wh": [
+        1280,
+        720
+      ],
+      "camera": "fixed"
+    },
+    "BV1yz4y1d7iF": {
+      "project_relative_path": "待导入视频/carrot_BV1yz4y1d7iF.mp4",
+      "source_sha256": "6b4f8351301cb6c71f1c8e8225d057736b3a5b0e42f1148fe6c5d7273fc0b7a8",
+      "fps": 30.0,
+      "native_wh": [
+        1280,
+        720
+      ],
+      "camera": "fixed"
+    },
+    "BV1Gz4y1y7UH": {
+      "project_relative_path": "待导入视频/看锡林浩特大型酒店后厨是什么样，了解一下厨房的管理与分工 [BV1Gz4y1y7UH].mp4",
+      "source_sha256": "d062ddf01f51781259bb009c1d477736f1d686d53d417b4279db57e65659dfe1",
+      "fps": 30.0,
+      "native_wh": [
+        846,
+        480
+      ],
+      "camera": "moving"
+    }
+  },
+  "frames": [
+    {
+      "video": "BV1264y1F7a6",
+      "frame": 780,
+      "decoded_bgr_sha256": "afadcb7ba89ea1dcdce2b95719050206b189a4099fb5c642561c3c7ddff01721",
+      "observation": "固定俯斜视角。两指在木板前上方掰开一小块食材。F766、F794可见手势延续，菜刀和圆板边缘位置稳定。",
+      "targets": [
+        {
+          "id": "held_chicken_piece",
+          "state": "held",
+          "box": [
+            628,
+            127,
+            944,
+            497
+          ],
+          "details": "只圈手中黄皮和红肉，拇指挡住其左侧，板面另有鸡件。"
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "video": "BV1264y1F7a6",
+      "frame": 1980,
+      "decoded_bgr_sha256": "5c86fb38c2a94972f40ad8b5f9199e6b9ea86ed031e2a6e3a4f86bf60dbb8646",
+      "observation": "固定案板近景。画面中下部主要为裸露板面，刀横置在上方。当时左上角裁切处另有盘和食材，未用于负例。",
+      "targets": [],
+      "distractors": [
+        {
+          "id": "bare_wood_board",
+          "kind": "bare_board",
+          "box": [
+            94,
+            0,
+            1203,
+            720
+          ],
+          "details": "观察框主要是已经腾空的木板，顶部边缘压有刀，忽略零星残粒。"
+        },
+        {
+          "id": "clean_cleaver",
+          "kind": "tool",
+          "box": [
+            399,
+            0,
+            1027,
+            197
+          ],
+          "details": "反光刀面和黑刀柄。附近另有板面，刀上无可辨食材。"
+        }
+      ]
+    },
+    {
+      "video": "BV1264y1F7a6",
+      "frame": 2700,
+      "decoded_bgr_sha256": "76392d769c30a90cff1c9ea4280c4cbfc7e42c99343c7b6af9ead753d36879a3",
+      "observation": "固定机位。手心朝前托举小骨肉块，板上的另几块鸡肉一直不动。相邻 F2686 与 F2714 可区分托举和随后收手后的板上组。",
+      "targets": [
+        {
+          "id": "palm_small_chicken",
+          "state": "held",
+          "box": [
+            861,
+            337,
+            1057,
+            466
+          ],
+          "details": "手心前右端一小块带皮鸡骨肉，受手指和运动模糊部分遮挡。"
+        },
+        {
+          "id": "cut_chicken_on_board",
+          "state": "board",
+          "box": [
+            519,
+            395,
+            829,
+            714
+          ],
+          "details": "前景圆木板上的几块鸡肉，不含掌上那块和画面较上方的零散食材。"
+        }
+      ],
+      "distractors": [
+        {
+          "id": "foreground_cleaver",
+          "kind": "tool",
+          "box": [
+            0,
+            373,
+            498,
+            720
+          ],
+          "details": "斜入画面左下的刀刃，不含已标板上食材。"
+        }
+      ]
+    },
+    {
+      "video": "BV1264y1F7a6",
+      "frame": 2940,
+      "decoded_bgr_sha256": "f2766a2b23ffa4ad7473f29d8469be49411134848efa8d06674578b28ece4ee8",
+      "observation": "固定机位。F2926、F2940、F2954稳定显示木板上相同的切块和随后接近的手。",
+      "targets": [
+        {
+          "id": "board_chicken_group",
+          "state": "board",
+          "box": [
+            392,
+            193,
+            766,
+            509
+          ],
+          "details": "板上四块较大的鸡肉作为一组，框不纳入外围残渣和刀。"
+        }
+      ],
+      "distractors": [
+        {
+          "id": "bright_cleaver_blade",
+          "kind": "tool",
+          "box": [
+            39,
+            548,
+            769,
+            720
+          ],
+          "details": "画面下沿反光刀片，刀柄未入画。"
+        }
+      ]
+    },
+    {
+      "video": "BV1yz4y1d7iF",
+      "frame": 2160,
+      "decoded_bgr_sha256": "908417e5d0d060e8ac692f62722c4d0d6f323f74420f98546664123b9619e49a",
+      "observation": "固定俯拍。双手托起一组菱形胡萝卜片，F2146、F2174仍见同一手势和固定板纹。",
+      "targets": [
+        {
+          "id": "held_carrot_slices",
+          "state": "held",
+          "box": [
+            253,
+            18,
+            972,
+            506
+          ],
+          "details": "两掌共同托着的橙色食材群，手指勾住食材，排除板上可能零屑。"
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "video": "BV1Gz4y1y7UH",
+      "frame": 2892,
+      "decoded_bgr_sha256": "96f03dc41a16c49472e14c25c85ea1e267c0d3a0527494913ca8a7c931279636",
+      "observation": "移动片段中厨师从钢盆抓起一把食材向白盘转移。F2888 至 F2940 可见同一镜头下移和台面尺度变大。",
+      "targets": [
+        {
+          "id": "partly_occluded_held_greens",
+          "state": "held",
+          "box": [
+            249,
+            219,
+            352,
+            342
+          ],
+          "details": "手上置于盆口之上的可见菜叶与浅色菜梗，手掌遮盖中部。框只圈露出的食材，未圈钢盆内食材。"
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "video": "BV1Gz4y1y7UH",
+      "frame": 2984,
+      "decoded_bgr_sha256": "6e6a8ab6598d71d6ffcbc30c04c316d8c094ac153e94c811776678d3aba9c6e3",
+      "observation": "移动机位在同一取景向下靠近台面，手离开白盘，菜料静置盘内。F2968 与 F2984 的台面反光、盘沿尺度可见变化。",
+      "targets": [
+        {
+          "id": "plated_greens",
+          "state": "container",
+          "box": [
+            246,
+            123,
+            623,
+            401
+          ],
+          "details": "白圆盘里的菜料，排除右上钢盆和贴盘边的无食材部分。"
+        }
+      ],
+      "distractors": []
+    },
+    {
+      "video": "BV1Gz4y1y7UH",
+      "frame": 5750,
+      "decoded_bgr_sha256": "f50ea3c7d1a84241be38cec0c1541891de126a0a14f01314b1d84fc5b743d772",
+      "observation": "移动记录中切至另一段分装，镜头跟随长柄勺至盆边再下移。相邻 F5745–F5755 可见勺体带出熟食，勺弯位置离开锅口。",
+      "targets": [
+        {
+          "id": "ladle_top_food",
+          "state": "held",
+          "box": [
+            260,
+            85,
+            485,
+            196
+          ],
+          "details": "勺上高出锅沿的浅色固体食材，排除勺本体及下方连入锅的长条和汤汁。"
+        }
+      ],
+      "distractors": []
+    }
+  ],
+  "scope": "Locked human localization on visually selected held, board, container targets and tool/board negatives. Targets are not exhaustive in a frame. No predictions used. Video sources disjoint from both most recent ranking cohorts."
+}

@@ -1,0 +1,558 @@
+{
+  "stage": "complete",
+  "queue_sha256": "d1b106df4342ef38fc9fbf5b4b72123b0315643febd6898341c6d585847fbeea",
+  "model_config_sha256": "edac7703329133edfc53e46ac0081835144c99d7eebf28b71c732694d435224d",
+  "prompts": {
+    "full": "Look at the rectangle shown in the image. Is the main object delineated by the rectangle visible food? A: yes, the box delineates a visible group of food or an ingredient. B: no, the box mainly delineates a hand, knife, empty container, cutting board or other non-food object. C: uncertain, including mixed boxes without a clear main object. Ignore food outside the rectangle. Return only A, B or C.\nAnswer:",
+    "crop": "This is a crop. Judge only the main object enclosed by the magenta box. A: clearly visible edible ingredient or food group. B: the box mainly frames a bowl, plate, board, hand, knife, or other nonfood item; a few crumbs or an unrelated food group do not make the object food. C: unsure, or not enough visible evidence to distinguish. Return only A, B or C.\nAnswer:",
+    "support": "For the food marked by the magenta rectangle in the last image, choose the visible current support. Previous images are context for the same food only. Current frame decides. A: held by a hand or utensil with a visible gap from the cutting board and any container. B: visibly supported directly by a cutting board. C: visibly supported by a bowl, plate or tray. D: support is unclear, hidden or ambiguous. A hand touching the food does not prove it is suspended. Output only one uppercase letter A, B, C, or D.\nAnswer:"
+  },
+  "rows": [
+    {
+      "candidate_id": "BV1ux411g7tW-F8866-P001",
+      "video": "BV1ux411g7tW",
+      "frame": 8866,
+      "box": [
+        627.1054077148438,
+        4.5164666175842285,
+        851.8117065429688,
+        382.7284240722656
+      ],
+      "full": {
+        "label": "non_food",
+        "logits": {
+          "A": 36.75,
+          "B": 50.5,
+          "C": 35.75
+        },
+        "ms": 176.179
+      },
+      "crop": {
+        "label": "non_food",
+        "logits": {
+          "A": 39.25,
+          "B": 50.5,
+          "C": 36.0
+        },
+        "ms": 253.657
+      },
+      "support": {
+        "label": "held",
+        "logits": {
+          "A": 39.0,
+          "B": 31.5,
+          "C": 33.5,
+          "D": 29.875
+        },
+        "ms": 151.381
+      }
+    },
+    {
+      "candidate_id": "BV1ux411g7tW-F8866-P002",
+      "video": "BV1ux411g7tW",
+      "frame": 8866,
+      "box": [
+        386.8211669921875,
+        244.203369140625,
+        701.65673828125,
+        419.7591247558594
+      ],
+      "full": {
+        "label": "non_food",
+        "logits": {
+          "A": 44.25,
+          "B": 46.0,
+          "C": 33.5
+        },
+        "ms": 135.845
+      },
+      "crop": {
+        "label": "non_food",
+        "logits": {
+          "A": 37.75,
+          "B": 46.0,
+          "C": 33.0
+        },
+        "ms": 132.671
+      },
+      "support": {
+        "label": "board",
+        "logits": {
+          "A": 38.25,
+          "B": 39.75,
+          "C": 31.0,
+          "D": 27.875
+        },
+        "ms": 177.647
+      }
+    },
+    {
+      "candidate_id": "BV1ux411g7tW-F8866-P003",
+      "video": "BV1ux411g7tW",
+      "frame": 8866,
+      "box": [
+        653.9622802734375,
+        2.500577688217163,
+        851.1748657226562,
+        267.761474609375
+      ],
+      "full": {
+        "label": "non_food",
+        "logits": {
+          "A": 36.5,
+          "B": 50.0,
+          "C": 35.0
+        },
+        "ms": 157.733
+      },
+      "crop": {
+        "label": "non_food",
+        "logits": {
+          "A": 43.25,
+          "B": 52.25,
+          "C": 36.75
+        },
+        "ms": 253.934
+      },
+      "support": {
+        "label": "held",
+        "logits": {
+          "A": 42.25,
+          "B": 31.375,
+          "C": 30.375,
+          "D": 30.125
+        },
+        "ms": 146.487
+      }
+    },
+    {
+      "candidate_id": "BV1ux411g7tW-F8866-P004",
+      "video": "BV1ux411g7tW",
+      "frame": 8866,
+      "box": [
+        65.3583755493164,
+        98.02030181884766,
+        198.00387573242188,
+        226.16729736328125
+      ],
+      "full": {
+        "label": "food",
+        "logits": {
+          "A": 53.25,
+          "B": 35.75,
+          "C": 35.75
+        },
+        "ms": 115.987
+      },
+      "crop": {
+        "label": "food",
+        "logits": {
+          "A": 49.0,
+          "B": 35.5,
+          "C": 38.0
+        },
+        "ms": 123.102
+      },
+      "support": {
+        "label": "held",
+        "logits": {
+          "A": 36.25,
+          "B": 36.25,
+          "C": 28.875,
+          "D": 32.5
+        },
+        "ms": 166.419
+      }
+    },
+    {
+      "candidate_id": "BV1ux411g7tW-F8866-P005",
+      "video": "BV1ux411g7tW",
+      "frame": 8866,
+      "box": [
+        377.1885986328125,
+        242.39517211914062,
+        701.809814453125,
+        427.1432800292969
+      ],
+      "full": {
+        "label": "non_food",
+        "logits": {
+          "A": 44.5,
+          "B": 47.0,
+          "C": 33.75
+        },
+        "ms": 234.646
+      },
+      "crop": {
+        "label": "non_food",
+        "logits": {
+          "A": 38.0,
+          "B": 47.75,
+          "C": 33.5
+        },
+        "ms": 128.038
+      },
+      "support": {
+        "label": "held",
+        "logits": {
+          "A": 38.5,
+          "B": 38.5,
+          "C": 32.25,
+          "D": 28.375
+        },
+        "ms": 162.743
+      }
+    },
+    {
+      "candidate_id": "BV1ux411g7tW-F8866-P006",
+      "video": "BV1ux411g7tW",
+      "frame": 8866,
+      "box": [
+        41.225032806396484,
+        117.96038055419922,
+        749.0479736328125,
+        454.61981201171875
+      ],
+      "full": {
+        "label": "food",
+        "logits": {
+          "A": 46.5,
+          "B": 35.75,
+          "C": 33.75
+        },
+        "ms": 128.962
+      },
+      "crop": {
+        "label": "food",
+        "logits": {
+          "A": 36.5,
+          "B": 36.5,
+          "C": 31.25
+        },
+        "ms": 114.512
+      },
+      "support": {
+        "label": "board",
+        "logits": {
+          "A": 37.0,
+          "B": 37.25,
+          "C": 30.0,
+          "D": 27.75
+        },
+        "ms": 155.902
+      }
+    },
+    {
+      "candidate_id": "BV1ux411g7tW-F8866-P007",
+      "video": "BV1ux411g7tW",
+      "frame": 8866,
+      "box": [
+        832.170166015625,
+        431.9841613769531,
+        852.0,
+        480.0
+      ],
+      "full": {
+        "label": "non_food",
+        "logits": {
+          "A": 39.25,
+          "B": 42.0,
+          "C": 33.5
+        },
+        "ms": 139.035
+      },
+      "crop": {
+        "label": "non_food",
+        "logits": {
+          "A": 39.5,
+          "B": 45.5,
+          "C": 37.75
+        },
+        "ms": 243.939
+      },
+      "support": {
+        "label": "board",
+        "logits": {
+          "A": 33.5,
+          "B": 34.25,
+          "C": 31.5,
+          "D": 31.125
+        },
+        "ms": 182.391
+      }
+    },
+    {
+      "candidate_id": "BV1ux411g7tW-F8877-P008",
+      "video": "BV1ux411g7tW",
+      "frame": 8877,
+      "box": [
+        484.9757995605469,
+        2.5029757022857666,
+        851.5279541015625,
+        375.49273681640625
+      ],
+      "full": {
+        "label": "non_food",
+        "logits": {
+          "A": 35.75,
+          "B": 44.75,
+          "C": 33.0
+        },
+        "ms": 162.396
+      },
+      "crop": {
+        "label": "non_food",
+        "logits": {
+          "A": 35.25,
+          "B": 42.75,
+          "C": 34.5
+        },
+        "ms": 180.255
+      },
+      "support": {
+        "label": "container",
+        "logits": {
+          "A": 36.0,
+          "B": 29.5,
+          "C": 39.25,
+          "D": 27.625
+        },
+        "ms": 179.981
+      }
+    },
+    {
+      "candidate_id": "BV1ux411g7tW-F8877-P009",
+      "video": "BV1ux411g7tW",
+      "frame": 8877,
+      "box": [
+        650.2669677734375,
+        0.0,
+        843.4385375976562,
+        373.97589111328125
+      ],
+      "full": {
+        "label": "non_food",
+        "logits": {
+          "A": 37.5,
+          "B": 50.5,
+          "C": 35.25
+        },
+        "ms": 244.053
+      },
+      "crop": {
+        "label": "non_food",
+        "logits": {
+          "A": 41.0,
+          "B": 50.75,
+          "C": 36.25
+        },
+        "ms": 144.602
+      },
+      "support": {
+        "label": "held",
+        "logits": {
+          "A": 38.75,
+          "B": 33.25,
+          "C": 30.375,
+          "D": 31.625
+        },
+        "ms": 162.757
+      }
+    },
+    {
+      "candidate_id": "BV1ux411g7tW-F8877-P010",
+      "video": "BV1ux411g7tW",
+      "frame": 8877,
+      "box": [
+        285.8773498535156,
+        118.2963638305664,
+        428.8364562988281,
+        209.31948852539062
+      ],
+      "full": {
+        "label": "food",
+        "logits": {
+          "A": 57.75,
+          "B": 36.5,
+          "C": 36.25
+        },
+        "ms": 136.484
+      },
+      "crop": {
+        "label": "unknown",
+        "logits": {
+          "A": 39.75,
+          "B": 40.0,
+          "C": 43.0
+        },
+        "ms": 144.055
+      },
+      "support": {
+        "label": "held",
+        "logits": {
+          "A": 38.5,
+          "B": 36.0,
+          "C": 29.0,
+          "D": 28.375
+        },
+        "ms": 184.838
+      }
+    },
+    {
+      "candidate_id": "BV1ux411g7tW-F8877-P011",
+      "video": "BV1ux411g7tW",
+      "frame": 8877,
+      "box": [
+        373.04693603515625,
+        247.14212036132812,
+        665.5833740234375,
+        386.60406494140625
+      ],
+      "full": {
+        "label": "non_food",
+        "logits": {
+          "A": 43.0,
+          "B": 47.25,
+          "C": 33.0
+        },
+        "ms": 252.893
+      },
+      "crop": {
+        "label": "non_food",
+        "logits": {
+          "A": 38.75,
+          "B": 47.0,
+          "C": 33.5
+        },
+        "ms": 120.647
+      },
+      "support": {
+        "label": "board",
+        "logits": {
+          "A": 34.25,
+          "B": 38.25,
+          "C": 36.0,
+          "D": 28.5
+        },
+        "ms": 174.893
+      }
+    },
+    {
+      "candidate_id": "BV1ux411g7tW-F8877-P012",
+      "video": "BV1ux411g7tW",
+      "frame": 8877,
+      "box": [
+        369.34332275390625,
+        240.3512420654297,
+        668.9229125976562,
+        425.9657897949219
+      ],
+      "full": {
+        "label": "non_food",
+        "logits": {
+          "A": 44.5,
+          "B": 46.0,
+          "C": 33.0
+        },
+        "ms": 143.203
+      },
+      "crop": {
+        "label": "non_food",
+        "logits": {
+          "A": 38.75,
+          "B": 46.75,
+          "C": 34.0
+        },
+        "ms": 127.107
+      },
+      "support": {
+        "label": "board",
+        "logits": {
+          "A": 32.75,
+          "B": 37.75,
+          "C": 36.75,
+          "D": 28.25
+        },
+        "ms": 214.761
+      }
+    },
+    {
+      "candidate_id": "BV1ux411g7tW-F8877-P013",
+      "video": "BV1ux411g7tW",
+      "frame": 8877,
+      "box": [
+        0.2816002070903778,
+        38.71519088745117,
+        39.790626525878906,
+        144.3537139892578
+      ],
+      "full": {
+        "label": "non_food",
+        "logits": {
+          "A": 37.0,
+          "B": 41.0,
+          "C": 31.125
+        },
+        "ms": 243.629
+      },
+      "crop": {
+        "label": "non_food",
+        "logits": {
+          "A": 37.75,
+          "B": 42.5,
+          "C": 39.5
+        },
+        "ms": 106.074
+      },
+      "support": {
+        "label": "held",
+        "logits": {
+          "A": 38.75,
+          "B": 35.0,
+          "C": 28.375,
+          "D": 27.75
+        },
+        "ms": 159.555
+      }
+    },
+    {
+      "candidate_id": "BV1ux411g7tW-F8877-P014",
+      "video": "BV1ux411g7tW",
+      "frame": 8877,
+      "box": [
+        832.2535400390625,
+        431.08056640625,
+        852.0,
+        480.0
+      ],
+      "full": {
+        "label": "non_food",
+        "logits": {
+          "A": 39.25,
+          "B": 41.75,
+          "C": 32.75
+        },
+        "ms": 140.519
+      },
+      "crop": {
+        "label": "non_food",
+        "logits": {
+          "A": 39.25,
+          "B": 46.25,
+          "C": 37.5
+        },
+        "ms": 121.401
+      },
+      "support": {
+        "label": "board",
+        "logits": {
+          "A": 33.0,
+          "B": 34.0,
+          "C": 31.5,
+          "D": 30.5
+        },
+        "ms": 183.197
+      }
+    }
+  ]
+}

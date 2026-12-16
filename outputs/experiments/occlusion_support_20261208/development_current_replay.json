@@ -1,0 +1,168 @@
+{
+  "protocol_sha256": "1c45f1817249d42be6264caf6f71acdd665f6e72026a02c39a3c05a6e01e8446",
+  "scope": "Previously reviewed development sets; do not merge them into the held-away metrics.",
+  "results": {
+    "first_contact": {
+      "sources": [
+        "BV14W4y1T7LC",
+        "BV1UALG6XEPE",
+        "BV1hK411u73L",
+        "BV1nm4y1Z7qs",
+        "BV1wS4y1T78o"
+      ],
+      "truth_sha256": "2a5274b0ac308e9f70250f51025f475a5f78dce7e2abf59350857f8259060a7f",
+      "prediction_sha256": "1fde800f2f355ed66f1bcb16118401bfda17cd316c7fc2552bf67907c7f230dc",
+      "counts": {
+        "whole": {
+          "direct:missing_food": 2,
+          "known_in_view:missing_food": 3,
+          "direct:correct": 4,
+          "known_in_view:correct": 10,
+          "container_over_board:correct": 4,
+          "container_over_board:abstained": 1,
+          "known_in_view:abstained": 1,
+          "container_beside_board:missing_food": 1,
+          "unknown:control_missing_food": 2,
+          "container_beside_board:correct": 2,
+          "unknown:control_container_candidate": 1,
+          "container_board_out_of_view:correct": 2
+        },
+        "local": {
+          "direct:missing_food": 2,
+          "known_in_view:missing_food": 3,
+          "direct:correct": 4,
+          "known_in_view:correct": 10,
+          "container_over_board:correct": 4,
+          "container_over_board:wrong_board_candidate": 1,
+          "known_in_view:wrong_board_candidate": 1,
+          "container_beside_board:missing_food": 1,
+          "unknown:control_missing_food": 2,
+          "container_beside_board:correct": 2,
+          "unknown:control_container_candidate": 1,
+          "container_board_out_of_view:correct": 2
+        }
+      },
+      "changes": [
+        {
+          "source": "BV14W4y1T7LC",
+          "frame": 1740,
+          "label_id": "BV14W4y1T7LC-f1740-t1",
+          "relation": "container_over_board",
+          "old": {
+            "location": "uncertain",
+            "container_fraction": 0.0,
+            "board_fraction": 0.522857142857143,
+            "location_reason": "insufficient_board_box_coverage",
+            "board_position_usable": true,
+            "geometry_only": true,
+            "status": "needs_review",
+            "physical_contact_verified": false,
+            "compliance_determined": false
+          },
+          "new": {
+            "location": "board_candidate",
+            "container_fraction": 0.0,
+            "board_fraction": 0.522857142857143,
+            "location_reason": "local_support_box_on_board",
+            "board_position_usable": true,
+            "geometry_only": true,
+            "status": "needs_review",
+            "physical_contact_verified": false,
+            "compliance_determined": false,
+            "local_support_roi_xyxy": [
+              616.96,
+              371.52000000000004,
+              778.24,
+              406.08000000000004
+            ],
+            "local_board_fraction": 1.0,
+            "local_container_fraction": 0.0
+          },
+          "whole": "abstained",
+          "local": "wrong_board_candidate"
+        }
+      ]
+    },
+    "transfer": {
+      "sources": [
+        "BV12a41187Ja",
+        "BV1684y1r7HX",
+        "BV1Mg411U7SV",
+        "BV1dHckzwEBA",
+        "BV1j441157px"
+      ],
+      "truth_sha256": "f3e279f94a518b7010c426d9c28428071e93a2357dd38cc11321505b47dfb6b5",
+      "prediction_sha256": "6a866c9628d365f3d30804da818a066ab743524f8bb7fed157fa29d76698a2a9",
+      "counts": {
+        "whole": {
+          "direct:abstained": 3,
+          "known_in_view:abstained": 3,
+          "container_beside_board:correct": 3,
+          "known_in_view:correct": 8,
+          "direct:correct": 3,
+          "container_board_out_of_view:correct": 1,
+          "container_board_out_of_view:abstained": 1,
+          "container_over_board:correct": 2,
+          "direct:wrong_container_candidate": 1,
+          "known_in_view:wrong_container_candidate": 1,
+          "container_beside_board:missing_food": 1,
+          "known_in_view:missing_food": 1
+        },
+        "local": {
+          "direct:abstained": 2,
+          "known_in_view:abstained": 2,
+          "container_beside_board:correct": 3,
+          "known_in_view:correct": 9,
+          "direct:correct": 4,
+          "container_board_out_of_view:correct": 1,
+          "container_board_out_of_view:abstained": 1,
+          "container_over_board:correct": 2,
+          "direct:wrong_container_candidate": 1,
+          "known_in_view:wrong_container_candidate": 1,
+          "container_beside_board:missing_food": 1,
+          "known_in_view:missing_food": 1
+        }
+      },
+      "changes": [
+        {
+          "source": "BV1j441157px",
+          "frame": 6400,
+          "label_id": "BV1j441157px-f6400-t1",
+          "relation": "direct",
+          "old": {
+            "location": "uncertain",
+            "container_fraction": 0,
+            "board_fraction": 0.7461928934010152,
+            "location_reason": "insufficient_board_box_coverage",
+            "board_position_usable": true,
+            "geometry_only": true,
+            "status": "needs_review",
+            "physical_contact_verified": false,
+            "compliance_determined": false
+          },
+          "new": {
+            "location": "board_candidate",
+            "container_fraction": 0,
+            "board_fraction": 0.7461928934010152,
+            "location_reason": "local_support_box_on_board",
+            "board_position_usable": true,
+            "geometry_only": true,
+            "status": "needs_review",
+            "physical_contact_verified": false,
+            "compliance_determined": false,
+            "local_support_roi_xyxy": [
+              327.3384,
+              257.20320000000004,
+              662.6856,
+              347.98080000000004
+            ],
+            "local_board_fraction": 1.0,
+            "local_container_fraction": 0.0
+          },
+          "whole": "abstained",
+          "local": "correct"
+        }
+      ]
+    }
+  }
+}

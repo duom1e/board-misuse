@@ -1,0 +1,923 @@
+{
+  "inputs_sha256": {
+    "automatic_contact_replay.json": "f1c92a2b4e763798ded0743a82f734f91644a06640c5c36f655aa4700d603625",
+    "automatic_food_predictions.json": "a767a7c41a63a4388d8756e74f588f896b1c7256ee76929cc1c3665cb016121f",
+    "source_contact_truth.json": "2a5274b0ac308e9f70250f51025f475a5f78dce7e2abf59350857f8259060a7f",
+    "contact_qwen_predictions.json": "1fde800f2f355ed66f1bcb16118401bfda17cd316c7fc2552bf67907c7f230dc"
+  },
+  "note": "Detection matched but uncertain is separate from no correctly matched food. If labels not exhaustive, count of unrelated boxes is only a diagnostic. Grouped ROI alternative assessed in main replay.",
+  "failure_stages_by_relation": {
+    "foodseg:960:0.25:strict_iou": {
+      "direct": {
+        "candidates_but_no_roi_match": 3,
+        "no_food_candidates": 3
+      },
+      "container_over_board": {
+        "no_food_candidates": 2,
+        "correct_candidate": 2,
+        "candidates_but_no_roi_match": 1
+      },
+      "container_beside_board": {
+        "abstained": 1,
+        "no_food_candidates": 2
+      },
+      "container_board_out_of_view": {
+        "no_food_candidates": 1,
+        "candidates_but_no_roi_match": 1
+      },
+      "unknown": {
+        "no_food_candidates": 2,
+        "candidates_but_no_roi_match": 1
+      }
+    },
+    "foodseg:960:0.05:strict_iou": {
+      "direct": {
+        "candidates_but_no_roi_match": 3,
+        "correct_candidate": 2,
+        "abstained": 1
+      },
+      "container_over_board": {
+        "correct_candidate": 4,
+        "abstained": 1
+      },
+      "container_beside_board": {
+        "abstained": 1,
+        "correct_candidate": 1,
+        "candidates_but_no_roi_match": 1
+      },
+      "container_board_out_of_view": {
+        "no_food_candidates": 1,
+        "correct_candidate": 1
+      },
+      "unknown": {
+        "unknown_board_candidate": 1,
+        "candidates_but_no_roi_match": 2
+      }
+    },
+    "qwen_food:512:None:strict_iou": {
+      "direct": {
+        "candidates_but_no_roi_match": 2,
+        "correct_candidate": 4
+      },
+      "container_over_board": {
+        "correct_candidate": 4,
+        "abstained": 1
+      },
+      "container_beside_board": {
+        "candidates_but_no_roi_match": 1,
+        "correct_candidate": 2
+      },
+      "container_board_out_of_view": {
+        "correct_candidate": 2
+      },
+      "unknown": {
+        "candidates_but_no_roi_match": 2,
+        "unknown_container_candidate": 1
+      }
+    },
+    "qwen_food:512:None:grouped_roi": {
+      "direct": {
+        "correct_candidate": 5,
+        "candidates_but_no_roi_match": 1
+      },
+      "container_over_board": {
+        "correct_candidate": 4,
+        "abstained": 1
+      },
+      "container_beside_board": {
+        "candidates_but_no_roi_match": 1,
+        "correct_candidate": 2
+      },
+      "container_board_out_of_view": {
+        "correct_candidate": 2
+      },
+      "unknown": {
+        "candidates_but_no_roi_match": 2,
+        "unknown_container_candidate": 1
+      }
+    }
+  },
+  "by_video": {
+    "foodseg:960:0.25:strict_iou": {
+      "BV14W4y1T7LC": {
+        "n": 4,
+        "matched": 0,
+        "relation_outcomes": {
+          "missing_food": 4
+        }
+      },
+      "BV1UALG6XEPE": {
+        "n": 6,
+        "matched": 1,
+        "relation_outcomes": {
+          "missing_food": 5,
+          "abstained": 1
+        }
+      },
+      "BV1nm4y1Z7qs": {
+        "n": 4,
+        "matched": 0,
+        "relation_outcomes": {
+          "missing_food": 4
+        }
+      },
+      "BV1hK411u73L": {
+        "n": 3,
+        "matched": 2,
+        "relation_outcomes": {
+          "correct_candidate": 2,
+          "missing_food": 1
+        }
+      },
+      "BV1wS4y1T78o": {
+        "n": 2,
+        "matched": 0,
+        "relation_outcomes": {
+          "missing_food": 2
+        }
+      }
+    },
+    "foodseg:960:0.05:strict_iou": {
+      "BV14W4y1T7LC": {
+        "n": 4,
+        "matched": 3,
+        "relation_outcomes": {
+          "missing_food": 1,
+          "correct_candidate": 2,
+          "abstained": 1
+        }
+      },
+      "BV1UALG6XEPE": {
+        "n": 6,
+        "matched": 5,
+        "relation_outcomes": {
+          "abstained": 2,
+          "correct_candidate": 2,
+          "unknown_board_candidate": 1,
+          "missing_food": 1
+        }
+      },
+      "BV1nm4y1Z7qs": {
+        "n": 4,
+        "matched": 1,
+        "relation_outcomes": {
+          "missing_food": 3,
+          "correct_candidate": 1
+        }
+      },
+      "BV1hK411u73L": {
+        "n": 3,
+        "matched": 3,
+        "relation_outcomes": {
+          "correct_candidate": 3
+        }
+      },
+      "BV1wS4y1T78o": {
+        "n": 2,
+        "matched": 0,
+        "relation_outcomes": {
+          "missing_food": 2
+        }
+      }
+    },
+    "qwen_food:512:None:strict_iou": {
+      "BV14W4y1T7LC": {
+        "n": 4,
+        "matched": 3,
+        "relation_outcomes": {
+          "missing_food": 1,
+          "correct_candidate": 2,
+          "abstained": 1
+        }
+      },
+      "BV1UALG6XEPE": {
+        "n": 6,
+        "matched": 2,
+        "relation_outcomes": {
+          "correct_candidate": 2,
+          "missing_food": 4
+        }
+      },
+      "BV1nm4y1Z7qs": {
+        "n": 4,
+        "matched": 4,
+        "relation_outcomes": {
+          "correct_candidate": 3,
+          "unknown_container_candidate": 1
+        }
+      },
+      "BV1hK411u73L": {
+        "n": 3,
+        "matched": 3,
+        "relation_outcomes": {
+          "correct_candidate": 3
+        }
+      },
+      "BV1wS4y1T78o": {
+        "n": 2,
+        "matched": 2,
+        "relation_outcomes": {
+          "correct_candidate": 2
+        }
+      }
+    },
+    "qwen_food:512:None:grouped_roi": {
+      "BV14W4y1T7LC": {
+        "n": 4,
+        "matched": 4,
+        "relation_outcomes": {
+          "correct_candidate": 3,
+          "abstained": 1
+        }
+      },
+      "BV1UALG6XEPE": {
+        "n": 6,
+        "matched": 2,
+        "relation_outcomes": {
+          "correct_candidate": 2,
+          "missing_food": 4
+        }
+      },
+      "BV1nm4y1Z7qs": {
+        "n": 4,
+        "matched": 4,
+        "relation_outcomes": {
+          "correct_candidate": 3,
+          "unknown_container_candidate": 1
+        }
+      },
+      "BV1hK411u73L": {
+        "n": 3,
+        "matched": 3,
+        "relation_outcomes": {
+          "correct_candidate": 3
+        }
+      },
+      "BV1wS4y1T78o": {
+        "n": 2,
+        "matched": 2,
+        "relation_outcomes": {
+          "correct_candidate": 2
+        }
+      }
+    }
+  },
+  "detail": {
+    "foodseg:960:0.25:strict_iou": {
+      "direct": [
+        {
+          "id": "BV14W4y1T7LC-f1200-t1",
+          "any_automatic_cand": true,
+          "is_matched": false,
+          "final_state": "missing_food",
+          "manual_board_only_outcome": "missing_food",
+          "manual_board_qwen_container_outcome": "missing_food"
+        },
+        {
+          "id": "BV14W4y1T7LC-f1440-t1",
+          "any_automatic_cand": false,
+          "is_matched": false,
+          "final_state": "missing_food",
+          "manual_board_only_outcome": "missing_food",
+          "manual_board_qwen_container_outcome": "missing_food"
+        },
+        {
+          "id": "BV1UALG6XEPE-f3720-t1",
+          "any_automatic_cand": true,
+          "is_matched": false,
+          "final_state": "missing_food",
+          "manual_board_only_outcome": "missing_food",
+          "manual_board_qwen_container_outcome": "missing_food"
+        },
+        {
+          "id": "BV1UALG6XEPE-f3960-t1",
+          "any_automatic_cand": false,
+          "is_matched": false,
+          "final_state": "missing_food",
+          "manual_board_only_outcome": "missing_food",
+          "manual_board_qwen_container_outcome": "missing_food"
+        },
+        {
+          "id": "BV1nm4y1Z7qs-f2550-t1",
+          "any_automatic_cand": false,
+          "is_matched": false,
+          "final_state": "missing_food",
+          "manual_board_only_outcome": "missing_food",
+          "manual_board_qwen_container_outcome": "missing_food"
+        },
+        {
+          "id": "BV1nm4y1Z7qs-f2586-t1",
+          "any_automatic_cand": true,
+          "is_matched": false,
+          "final_state": "missing_food",
+          "manual_board_only_outcome": "missing_food",
+          "manual_board_qwen_container_outcome": "missing_food"
+        }
+      ],
+      "container_over_board": [
+        {
+          "id": "BV14W4y1T7LC-f1680-t1",
+          "any_automatic_cand": false,
+          "is_matched": false,
+          "final_state": "missing_food",
+          "manual_board_only_outcome": "missing_food",
+          "manual_board_qwen_container_outcome": "missing_food"
+        },
+        {
+          "id": "BV14W4y1T7LC-f1740-t1",
+          "any_automatic_cand": false,
+          "is_matched": false,
+          "final_state": "missing_food",
+          "manual_board_only_outcome": "missing_food",
+          "manual_board_qwen_container_outcome": "missing_food"
+        },
+        {
+          "id": "BV1hK411u73L-f10176-t1",
+          "any_automatic_cand": true,
+          "is_matched": true,
+          "final_state": "correct_candidate",
+          "manual_board_only_outcome": "wrong_board_candidate",
+          "manual_board_qwen_container_outcome": "correct_candidate"
+        },
+        {
+          "id": "BV1hK411u73L-f10380-t1",
+          "any_automatic_cand": true,
+          "is_matched": true,
+          "final_state": "correct_candidate",
+          "manual_board_only_outcome": "wrong_board_candidate",
+          "manual_board_qwen_container_outcome": "correct_candidate"
+        },
+        {
+          "id": "BV1hK411u73L-f10464-t1",
+          "any_automatic_cand": true,
+          "is_matched": false,
+          "final_state": "missing_food",
+          "manual_board_only_outcome": "missing_food",
+          "manual_board_qwen_container_outcome": "missing_food"
+        }
+      ],
+      "container_beside_board": [
+        {
+          "id": "BV1UALG6XEPE-f3720-t2",
+          "any_automatic_cand": true,
+          "is_matched": true,
+          "final_state": "abstained",
+          "manual_board_only_outcome": "abstained",
+          "manual_board_qwen_container_outcome": "abstained"
+        },
+        {
+          "id": "BV1UALG6XEPE-f3960-t2",
+          "any_automatic_cand": false,
+          "is_matched": false,
+          "final_state": "missing_food",
+          "manual_board_only_outcome": "missing_food",
+          "manual_board_qwen_container_outcome": "missing_food"
+        },
+        {
+          "id": "BV1wS4y1T78o-f2280-t1",
+          "any_automatic_cand": false,
+          "is_matched": false,
+          "final_state": "missing_food",
+          "manual_board_only_outcome": "missing_food",
+          "manual_board_qwen_container_outcome": "missing_food"
+        }
+      ],
+      "container_board_out_of_view": [
+        {
+          "id": "BV1wS4y1T78o-f2325-t1",
+          "any_automatic_cand": false,
+          "is_matched": false,
+          "final_state": "missing_food",
+          "manual_board_only_outcome": "missing_food",
+          "manual_board_qwen_container_outcome": "missing_food"
+        },
+        {
+          "id": "BV1nm4y1Z7qs-f2670-t1",
+          "any_automatic_cand": true,
+          "is_matched": false,
+          "final_state": "missing_food",
+          "manual_board_only_outcome": "missing_food",
+          "manual_board_qwen_container_outcome": "missing_food"
+        }
+      ],
+      "unknown": [
+        {
+          "id": "BV1UALG6XEPE-f3840-t1",
+          "any_automatic_cand": false,
+          "is_matched": false,
+          "final_state": "missing_food",
+          "manual_board_only_outcome": "missing_food",
+          "manual_board_qwen_container_outcome": "missing_food"
+        },
+        {
+          "id": "BV1UALG6XEPE-f4080-t1",
+          "any_automatic_cand": false,
+          "is_matched": false,
+          "final_state": "missing_food",
+          "manual_board_only_outcome": "missing_food",
+          "manual_board_qwen_container_outcome": "missing_food"
+        },
+        {
+          "id": "BV1nm4y1Z7qs-f2622-t1",
+          "any_automatic_cand": true,
+          "is_matched": false,
+          "final_state": "missing_food",
+          "manual_board_only_outcome": "missing_food",
+          "manual_board_qwen_container_outcome": "missing_food"
+        }
+      ]
+    },
+    "foodseg:960:0.05:strict_iou": {
+      "direct": [
+        {
+          "id": "BV14W4y1T7LC-f1200-t1",
+          "any_automatic_cand": true,
+          "is_matched": false,
+          "final_state": "missing_food",
+          "manual_board_only_outcome": "missing_food",
+          "manual_board_qwen_container_outcome": "missing_food"
+        },
+        {
+          "id": "BV14W4y1T7LC-f1440-t1",
+          "any_automatic_cand": true,
+          "is_matched": true,
+          "final_state": "correct_candidate",
+          "manual_board_only_outcome": "correct_candidate",
+          "manual_board_qwen_container_outcome": "correct_candidate"
+        },
+        {
+          "id": "BV1UALG6XEPE-f3720-t1",
+          "any_automatic_cand": true,
+          "is_matched": true,
+          "final_state": "abstained",
+          "manual_board_only_outcome": "correct_candidate",
+          "manual_board_qwen_container_outcome": "abstained"
+        },
+        {
+          "id": "BV1UALG6XEPE-f3960-t1",
+          "any_automatic_cand": true,
+          "is_matched": true,
+          "final_state": "correct_candidate",
+          "manual_board_only_outcome": "correct_candidate",
+          "manual_board_qwen_container_outcome": "correct_candidate"
+        },
+        {
+          "id": "BV1nm4y1Z7qs-f2550-t1",
+          "any_automatic_cand": true,
+          "is_matched": false,
+          "final_state": "missing_food",
+          "manual_board_only_outcome": "missing_food",
+          "manual_board_qwen_container_outcome": "missing_food"
+        },
+        {
+          "id": "BV1nm4y1Z7qs-f2586-t1",
+          "any_automatic_cand": true,
+          "is_matched": false,
+          "final_state": "missing_food",
+          "manual_board_only_outcome": "missing_food",
+          "manual_board_qwen_container_outcome": "missing_food"
+        }
+      ],
+      "container_over_board": [
+        {
+          "id": "BV14W4y1T7LC-f1680-t1",
+          "any_automatic_cand": true,
+          "is_matched": true,
+          "final_state": "correct_candidate",
+          "manual_board_only_outcome": "wrong_board_candidate",
+          "manual_board_qwen_container_outcome": "correct_candidate"
+        },
+        {
+          "id": "BV14W4y1T7LC-f1740-t1",
+          "any_automatic_cand": true,
+          "is_matched": true,
+          "final_state": "abstained",
+          "manual_board_only_outcome": "wrong_board_candidate",
+          "manual_board_qwen_container_outcome": "wrong_board_candidate"
+        },
+        {
+          "id": "BV1hK411u73L-f10176-t1",
+          "any_automatic_cand": true,
+          "is_matched": true,
+          "final_state": "correct_candidate",
+          "manual_board_only_outcome": "wrong_board_candidate",
+          "manual_board_qwen_container_outcome": "correct_candidate"
+        },
+        {
+          "id": "BV1hK411u73L-f10380-t1",
+          "any_automatic_cand": true,
+          "is_matched": true,
+          "final_state": "correct_candidate",
+          "manual_board_only_outcome": "wrong_board_candidate",
+          "manual_board_qwen_container_outcome": "correct_candidate"
+        },
+        {
+          "id": "BV1hK411u73L-f10464-t1",
+          "any_automatic_cand": true,
+          "is_matched": true,
+          "final_state": "correct_candidate",
+          "manual_board_only_outcome": "wrong_board_candidate",
+          "manual_board_qwen_container_outcome": "correct_candidate"
+        }
+      ],
+      "container_beside_board": [
+        {
+          "id": "BV1UALG6XEPE-f3720-t2",
+          "any_automatic_cand": true,
+          "is_matched": true,
+          "final_state": "abstained",
+          "manual_board_only_outcome": "abstained",
+          "manual_board_qwen_container_outcome": "abstained"
+        },
+        {
+          "id": "BV1UALG6XEPE-f3960-t2",
+          "any_automatic_cand": true,
+          "is_matched": true,
+          "final_state": "correct_candidate",
+          "manual_board_only_outcome": "abstained",
+          "manual_board_qwen_container_outcome": "correct_candidate"
+        },
+        {
+          "id": "BV1wS4y1T78o-f2280-t1",
+          "any_automatic_cand": true,
+          "is_matched": false,
+          "final_state": "missing_food",
+          "manual_board_only_outcome": "missing_food",
+          "manual_board_qwen_container_outcome": "missing_food"
+        }
+      ],
+      "container_board_out_of_view": [
+        {
+          "id": "BV1wS4y1T78o-f2325-t1",
+          "any_automatic_cand": false,
+          "is_matched": false,
+          "final_state": "missing_food",
+          "manual_board_only_outcome": "missing_food",
+          "manual_board_qwen_container_outcome": "missing_food"
+        },
+        {
+          "id": "BV1nm4y1Z7qs-f2670-t1",
+          "any_automatic_cand": true,
+          "is_matched": true,
+          "final_state": "correct_candidate",
+          "manual_board_only_outcome": "abstained",
+          "manual_board_qwen_container_outcome": "correct_candidate"
+        }
+      ],
+      "unknown": [
+        {
+          "id": "BV1UALG6XEPE-f3840-t1",
+          "any_automatic_cand": true,
+          "is_matched": true,
+          "final_state": "unknown_board_candidate",
+          "manual_board_only_outcome": "unknown_board_candidate",
+          "manual_board_qwen_container_outcome": "unknown_board_candidate"
+        },
+        {
+          "id": "BV1UALG6XEPE-f4080-t1",
+          "any_automatic_cand": true,
+          "is_matched": false,
+          "final_state": "missing_food",
+          "manual_board_only_outcome": "missing_food",
+          "manual_board_qwen_container_outcome": "missing_food"
+        },
+        {
+          "id": "BV1nm4y1Z7qs-f2622-t1",
+          "any_automatic_cand": true,
+          "is_matched": false,
+          "final_state": "missing_food",
+          "manual_board_only_outcome": "missing_food",
+          "manual_board_qwen_container_outcome": "missing_food"
+        }
+      ]
+    },
+    "qwen_food:512:None:strict_iou": {
+      "direct": [
+        {
+          "id": "BV14W4y1T7LC-f1200-t1",
+          "any_automatic_cand": true,
+          "is_matched": false,
+          "final_state": "missing_food",
+          "manual_board_only_outcome": "missing_food",
+          "manual_board_qwen_container_outcome": "missing_food"
+        },
+        {
+          "id": "BV14W4y1T7LC-f1440-t1",
+          "any_automatic_cand": true,
+          "is_matched": true,
+          "final_state": "correct_candidate",
+          "manual_board_only_outcome": "correct_candidate",
+          "manual_board_qwen_container_outcome": "correct_candidate"
+        },
+        {
+          "id": "BV1UALG6XEPE-f3720-t1",
+          "any_automatic_cand": true,
+          "is_matched": true,
+          "final_state": "correct_candidate",
+          "manual_board_only_outcome": "correct_candidate",
+          "manual_board_qwen_container_outcome": "correct_candidate"
+        },
+        {
+          "id": "BV1UALG6XEPE-f3960-t1",
+          "any_automatic_cand": true,
+          "is_matched": false,
+          "final_state": "missing_food",
+          "manual_board_only_outcome": "missing_food",
+          "manual_board_qwen_container_outcome": "missing_food"
+        },
+        {
+          "id": "BV1nm4y1Z7qs-f2550-t1",
+          "any_automatic_cand": true,
+          "is_matched": true,
+          "final_state": "correct_candidate",
+          "manual_board_only_outcome": "correct_candidate",
+          "manual_board_qwen_container_outcome": "correct_candidate"
+        },
+        {
+          "id": "BV1nm4y1Z7qs-f2586-t1",
+          "any_automatic_cand": true,
+          "is_matched": true,
+          "final_state": "correct_candidate",
+          "manual_board_only_outcome": "correct_candidate",
+          "manual_board_qwen_container_outcome": "correct_candidate"
+        }
+      ],
+      "container_over_board": [
+        {
+          "id": "BV14W4y1T7LC-f1680-t1",
+          "any_automatic_cand": true,
+          "is_matched": true,
+          "final_state": "correct_candidate",
+          "manual_board_only_outcome": "wrong_board_candidate",
+          "manual_board_qwen_container_outcome": "correct_candidate"
+        },
+        {
+          "id": "BV14W4y1T7LC-f1740-t1",
+          "any_automatic_cand": true,
+          "is_matched": true,
+          "final_state": "abstained",
+          "manual_board_only_outcome": "wrong_board_candidate",
+          "manual_board_qwen_container_outcome": "wrong_board_candidate"
+        },
+        {
+          "id": "BV1hK411u73L-f10176-t1",
+          "any_automatic_cand": true,
+          "is_matched": true,
+          "final_state": "correct_candidate",
+          "manual_board_only_outcome": "wrong_board_candidate",
+          "manual_board_qwen_container_outcome": "correct_candidate"
+        },
+        {
+          "id": "BV1hK411u73L-f10380-t1",
+          "any_automatic_cand": true,
+          "is_matched": true,
+          "final_state": "correct_candidate",
+          "manual_board_only_outcome": "wrong_board_candidate",
+          "manual_board_qwen_container_outcome": "correct_candidate"
+        },
+        {
+          "id": "BV1hK411u73L-f10464-t1",
+          "any_automatic_cand": true,
+          "is_matched": true,
+          "final_state": "correct_candidate",
+          "manual_board_only_outcome": "wrong_board_candidate",
+          "manual_board_qwen_container_outcome": "correct_candidate"
+        }
+      ],
+      "container_beside_board": [
+        {
+          "id": "BV1UALG6XEPE-f3720-t2",
+          "any_automatic_cand": true,
+          "is_matched": false,
+          "final_state": "missing_food",
+          "manual_board_only_outcome": "missing_food",
+          "manual_board_qwen_container_outcome": "missing_food"
+        },
+        {
+          "id": "BV1UALG6XEPE-f3960-t2",
+          "any_automatic_cand": true,
+          "is_matched": true,
+          "final_state": "correct_candidate",
+          "manual_board_only_outcome": "abstained",
+          "manual_board_qwen_container_outcome": "correct_candidate"
+        },
+        {
+          "id": "BV1wS4y1T78o-f2280-t1",
+          "any_automatic_cand": true,
+          "is_matched": true,
+          "final_state": "correct_candidate",
+          "manual_board_only_outcome": "abstained",
+          "manual_board_qwen_container_outcome": "correct_candidate"
+        }
+      ],
+      "container_board_out_of_view": [
+        {
+          "id": "BV1wS4y1T78o-f2325-t1",
+          "any_automatic_cand": true,
+          "is_matched": true,
+          "final_state": "correct_candidate",
+          "manual_board_only_outcome": "abstained",
+          "manual_board_qwen_container_outcome": "correct_candidate"
+        },
+        {
+          "id": "BV1nm4y1Z7qs-f2670-t1",
+          "any_automatic_cand": true,
+          "is_matched": true,
+          "final_state": "correct_candidate",
+          "manual_board_only_outcome": "abstained",
+          "manual_board_qwen_container_outcome": "correct_candidate"
+        }
+      ],
+      "unknown": [
+        {
+          "id": "BV1UALG6XEPE-f3840-t1",
+          "any_automatic_cand": true,
+          "is_matched": false,
+          "final_state": "missing_food",
+          "manual_board_only_outcome": "missing_food",
+          "manual_board_qwen_container_outcome": "missing_food"
+        },
+        {
+          "id": "BV1UALG6XEPE-f4080-t1",
+          "any_automatic_cand": true,
+          "is_matched": false,
+          "final_state": "missing_food",
+          "manual_board_only_outcome": "missing_food",
+          "manual_board_qwen_container_outcome": "missing_food"
+        },
+        {
+          "id": "BV1nm4y1Z7qs-f2622-t1",
+          "any_automatic_cand": true,
+          "is_matched": true,
+          "final_state": "unknown_container_candidate",
+          "manual_board_only_outcome": "unknown_board_candidate",
+          "manual_board_qwen_container_outcome": "unknown_container_candidate"
+        }
+      ]
+    },
+    "qwen_food:512:None:grouped_roi": {
+      "direct": [
+        {
+          "id": "BV14W4y1T7LC-f1200-t1",
+          "any_automatic_cand": true,
+          "is_matched": true,
+          "final_state": "correct_candidate",
+          "manual_board_only_outcome": "correct_candidate",
+          "manual_board_qwen_container_outcome": "correct_candidate"
+        },
+        {
+          "id": "BV14W4y1T7LC-f1440-t1",
+          "any_automatic_cand": true,
+          "is_matched": true,
+          "final_state": "correct_candidate",
+          "manual_board_only_outcome": "correct_candidate",
+          "manual_board_qwen_container_outcome": "correct_candidate"
+        },
+        {
+          "id": "BV1UALG6XEPE-f3720-t1",
+          "any_automatic_cand": true,
+          "is_matched": true,
+          "final_state": "correct_candidate",
+          "manual_board_only_outcome": "correct_candidate",
+          "manual_board_qwen_container_outcome": "correct_candidate"
+        },
+        {
+          "id": "BV1UALG6XEPE-f3960-t1",
+          "any_automatic_cand": true,
+          "is_matched": false,
+          "final_state": "missing_food",
+          "manual_board_only_outcome": "missing_food",
+          "manual_board_qwen_container_outcome": "missing_food"
+        },
+        {
+          "id": "BV1nm4y1Z7qs-f2550-t1",
+          "any_automatic_cand": true,
+          "is_matched": true,
+          "final_state": "correct_candidate",
+          "manual_board_only_outcome": "correct_candidate",
+          "manual_board_qwen_container_outcome": "correct_candidate"
+        },
+        {
+          "id": "BV1nm4y1Z7qs-f2586-t1",
+          "any_automatic_cand": true,
+          "is_matched": true,
+          "final_state": "correct_candidate",
+          "manual_board_only_outcome": "correct_candidate",
+          "manual_board_qwen_container_outcome": "correct_candidate"
+        }
+      ],
+      "container_over_board": [
+        {
+          "id": "BV14W4y1T7LC-f1680-t1",
+          "any_automatic_cand": true,
+          "is_matched": true,
+          "final_state": "correct_candidate",
+          "manual_board_only_outcome": "wrong_board_candidate",
+          "manual_board_qwen_container_outcome": "correct_candidate"
+        },
+        {
+          "id": "BV14W4y1T7LC-f1740-t1",
+          "any_automatic_cand": true,
+          "is_matched": true,
+          "final_state": "abstained",
+          "manual_board_only_outcome": "wrong_board_candidate",
+          "manual_board_qwen_container_outcome": "wrong_board_candidate"
+        },
+        {
+          "id": "BV1hK411u73L-f10176-t1",
+          "any_automatic_cand": true,
+          "is_matched": true,
+          "final_state": "correct_candidate",
+          "manual_board_only_outcome": "wrong_board_candidate",
+          "manual_board_qwen_container_outcome": "correct_candidate"
+        },
+        {
+          "id": "BV1hK411u73L-f10380-t1",
+          "any_automatic_cand": true,
+          "is_matched": true,
+          "final_state": "correct_candidate",
+          "manual_board_only_outcome": "wrong_board_candidate",
+          "manual_board_qwen_container_outcome": "correct_candidate"
+        },
+        {
+          "id": "BV1hK411u73L-f10464-t1",
+          "any_automatic_cand": true,
+          "is_matched": true,
+          "final_state": "correct_candidate",
+          "manual_board_only_outcome": "wrong_board_candidate",
+          "manual_board_qwen_container_outcome": "correct_candidate"
+        }
+      ],
+      "container_beside_board": [
+        {
+          "id": "BV1UALG6XEPE-f3720-t2",
+          "any_automatic_cand": true,
+          "is_matched": false,
+          "final_state": "missing_food",
+          "manual_board_only_outcome": "missing_food",
+          "manual_board_qwen_container_outcome": "missing_food"
+        },
+        {
+          "id": "BV1UALG6XEPE-f3960-t2",
+          "any_automatic_cand": true,
+          "is_matched": true,
+          "final_state": "correct_candidate",
+          "manual_board_only_outcome": "abstained",
+          "manual_board_qwen_container_outcome": "correct_candidate"
+        },
+        {
+          "id": "BV1wS4y1T78o-f2280-t1",
+          "any_automatic_cand": true,
+          "is_matched": true,
+          "final_state": "correct_candidate",
+          "manual_board_only_outcome": "abstained",
+          "manual_board_qwen_container_outcome": "correct_candidate"
+        }
+      ],
+      "container_board_out_of_view": [
+        {
+          "id": "BV1wS4y1T78o-f2325-t1",
+          "any_automatic_cand": true,
+          "is_matched": true,
+          "final_state": "correct_candidate",
+          "manual_board_only_outcome": "abstained",
+          "manual_board_qwen_container_outcome": "correct_candidate"
+        },
+        {
+          "id": "BV1nm4y1Z7qs-f2670-t1",
+          "any_automatic_cand": true,
+          "is_matched": true,
+          "final_state": "correct_candidate",
+          "manual_board_only_outcome": "abstained",
+          "manual_board_qwen_container_outcome": "correct_candidate"
+        }
+      ],
+      "unknown": [
+        {
+          "id": "BV1UALG6XEPE-f3840-t1",
+          "any_automatic_cand": true,
+          "is_matched": false,
+          "final_state": "missing_food",
+          "manual_board_only_outcome": "missing_food",
+          "manual_board_qwen_container_outcome": "missing_food"
+        },
+        {
+          "id": "BV1UALG6XEPE-f4080-t1",
+          "any_automatic_cand": true,
+          "is_matched": false,
+          "final_state": "missing_food",
+          "manual_board_only_outcome": "missing_food",
+          "manual_board_qwen_container_outcome": "missing_food"
+        },
+        {
+          "id": "BV1nm4y1Z7qs-f2622-t1",
+          "any_automatic_cand": true,
+          "is_matched": true,
+          "final_state": "unknown_container_candidate",
+          "manual_board_only_outcome": "unknown_board_candidate",
+          "manual_board_qwen_container_outcome": "unknown_container_candidate"
+        }
+      ]
+    }
+  }
+}

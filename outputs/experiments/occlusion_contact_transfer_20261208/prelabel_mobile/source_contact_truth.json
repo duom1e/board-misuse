@@ -1,0 +1,339 @@
+{
+  "format": "board-misuse-source-contact-transfer-moving-v1",
+  "protocol": {
+    "unit": "Selected visually identified food group and same-frame board or one marked control.",
+    "review": "Purposive pre-model manual review. Source camera motion was visually checked in adjacent original frames.",
+    "frame_numbering": "Zero-based decoded frame number.",
+    "coordinate_convention": "Approximate visible xyxy ROIs in native pixels, right and bottom exclusive.",
+    "camera_evidence": "The five raw views in each row are from offsets -0.55 s, -0.24 s, 0, +0.24 s, and +0.55 s within the same shot. The static layout shifts through the frame.",
+    "limitations": "Selected groups only. No exhaustive negatives, no dataset-independent claim. Previous contact pilot source IDs excluded."
+  },
+  "sources": {
+    "BV1dHckzwEBA": {
+      "source_id": "BV1dHckzwEBA",
+      "source_url": "https://www.bilibili.com/video/BV1dHckzwEBA/",
+      "project_relative_path": "待导入视频/kitchennew_BV1dHckzwEBA.mp4",
+      "source_sha256": "325b3279fac3c0280d5ffc04416ff11e70fff61b047adbc026f22182652a44cf",
+      "camera_in_reviewed_interval": "moving",
+      "fps": 30.0,
+      "candidate_frames_reviewed": [
+        300,
+        8700,
+        14100,
+        21000
+      ],
+      "camera_evidence": "camera_BV1dHckzwEBA.jpg",
+      "camera_verification": "移动第一视角。比较各锚点前后原帧，同一镜头内，钢台边、电子秤或排水格栅随整个视野移动。",
+      "evidence": "labels_BV1dHckzwEBA.jpg",
+      "native_wh": [
+        640,
+        360
+      ]
+    },
+    "BV12a41187Ja": {
+      "source_id": "BV12a41187Ja",
+      "source_url": "https://www.bilibili.com/video/BV12a41187Ja/",
+      "project_relative_path": "待导入视频/烹饪专业本科生在酒店砧板岗位实习做什么工作？ [BV12a41187Ja].mp4",
+      "source_sha256": "2d7e6d1203cb03683ed54511f673dd3646a5452cb45e8921110b030347ea07f7",
+      "camera_in_reviewed_interval": "moving",
+      "fps": 29.934144881261226,
+      "candidate_frames_reviewed": [
+        1497,
+        3891
+      ],
+      "camera_evidence": "camera_BV12a41187Ja.jpg",
+      "camera_verification": "移动近景。比较各锚点前后原帧，同一镜头内，钢台边、标定在墙上的插座、刀具置放架或台下地砖与案板同时移位。",
+      "evidence": "labels_BV12a41187Ja.jpg",
+      "native_wh": [
+        1280,
+        720
+      ]
+    },
+    "BV1Mg411U7SV": {
+      "source_id": "BV1Mg411U7SV",
+      "source_url": "https://www.bilibili.com/video/BV1Mg411U7SV/",
+      "project_relative_path": "待导入视频/才知道，酒店后厨工作流程是这样的，太帅了，还是第一次见 [BV1Mg411U7SV].mp4",
+      "source_sha256": "2ffe311bf161e9b4346755e77ac405bd0cde15a82b5fcb2c1f2ae1362d535a72",
+      "camera_in_reviewed_interval": "moving",
+      "fps": 30.0,
+      "candidate_frames_reviewed": [
+        1440
+      ],
+      "camera_evidence": "camera_BV1Mg411U7SV.jpg",
+      "camera_verification": "移动近景。比较锚点前后原帧，同一镜头内，托盘和后方固定钢台边在画面内同步位移。",
+      "evidence": "labels_BV1Mg411U7SV.jpg",
+      "native_wh": [
+        1280,
+        720
+      ]
+    }
+  },
+  "counts": {
+    "sources": 3,
+    "frames": 7,
+    "labels": 8,
+    "relations": {
+      "container_over_board": 2,
+      "direct": 3,
+      "no_target": 1,
+      "container_beside_board": 1,
+      "container_board_out_of_view": 1
+    }
+  },
+  "labels": [
+    {
+      "label_id": "BV1dHckzwEBA-f300-t1",
+      "source_id": "BV1dHckzwEBA",
+      "source_frame": 300,
+      "seconds_from_frame_over_nominal_fps": 10.0,
+      "decoded_bgr_sha256": "645a8345fd5d1b79642ffea1cb33445fb04ee563ccbcd41541a68580bb5902d4",
+      "camera": "moving",
+      "camera_in_reviewed_interval": "moving",
+      "camera_verification": "电子秤、台沿与圆板随视野轻移，同一镜头内手持钢碗移至板上方。",
+      "camera_proof_frames": [
+        284,
+        293,
+        300,
+        307,
+        316
+      ],
+      "target_food_group": "手持钢碗内的绿白色切段",
+      "relation": "container_over_board",
+      "visible_board_roi_xyxy": [
+        142,
+        79,
+        397,
+        314
+      ],
+      "target_food_roi_xyxy": [
+        255,
+        51,
+        397,
+        194
+      ],
+      "evidence": "labels_BV1dHckzwEBA.jpg",
+      "observation": "钢碗底位于深色圆木板上方，中间由碗体隔开。右侧红篮的其他切段未作为本条目标。"
+    },
+    {
+      "label_id": "BV1dHckzwEBA-f8700-t1",
+      "source_id": "BV1dHckzwEBA",
+      "source_frame": 8700,
+      "seconds_from_frame_over_nominal_fps": 290.0,
+      "decoded_bgr_sha256": "ff8113c6653cdd20127bccdf19ddc17ff0fca36b225034303d3b21d9c380d713",
+      "camera": "moving",
+      "camera_in_reviewed_interval": "moving",
+      "camera_verification": "视角连续下压并俯转，电子秤、台边和板都变换位置。",
+      "camera_proof_frames": [
+        8684,
+        8693,
+        8700,
+        8707,
+        8716
+      ],
+      "target_food_group": "透明盒里的绿菜段",
+      "relation": "container_over_board",
+      "visible_board_roi_xyxy": [
+        254,
+        74,
+        464,
+        278
+      ],
+      "target_food_roi_xyxy": [
+        221,
+        12,
+        400,
+        234
+      ],
+      "evidence": "labels_BV1dHckzwEBA.jpg",
+      "observation": "大透明盒遮住木板大部，右侧及下方木板边缘连续可见，目标食材由盒底隔开。"
+    },
+    {
+      "label_id": "BV1dHckzwEBA-f14100-t1",
+      "source_id": "BV1dHckzwEBA",
+      "source_frame": 14100,
+      "seconds_from_frame_over_nominal_fps": 470.0,
+      "decoded_bgr_sha256": "f75a566e3e6be8f2bf2293770951350fc6ca1f93ec456694fa976833e87dd93f",
+      "camera": "moving",
+      "camera_in_reviewed_interval": "moving",
+      "camera_verification": "同镜头内，深色木板、台边及排水格栅向左下滑出中心。",
+      "camera_proof_frames": [
+        14084,
+        14093,
+        14100,
+        14107,
+        14116
+      ],
+      "target_food_group": "木板中央一组棕色方块食材",
+      "relation": "direct",
+      "visible_board_roi_xyxy": [
+        182,
+        34,
+        422,
+        250
+      ],
+      "target_food_roi_xyxy": [
+        242,
+        111,
+        316,
+        202
+      ],
+      "evidence": "labels_BV1dHckzwEBA.jpg",
+      "observation": "棕色食材切块放在木板上，刀位于该组食材旁，前后帧都可见食材和板面相接。"
+    },
+    {
+      "label_id": "BV1dHckzwEBA-f21000-t1",
+      "source_id": "BV1dHckzwEBA",
+      "source_frame": 21000,
+      "seconds_from_frame_over_nominal_fps": 700.0,
+      "decoded_bgr_sha256": "1e139bae1ebeb2a2d45e3edfa8b535bc803b6deb16dfe0a76a02c2b42a70ead0",
+      "camera": "moving",
+      "camera_in_reviewed_interval": "moving",
+      "camera_verification": "沾湿的圆木板、台边及排水格栅呈同步位移，本帧手部与刀有运动模糊。",
+      "camera_proof_frames": [
+        20984,
+        20993,
+        21000,
+        21007,
+        21016
+      ],
+      "target_food_group": "未定义",
+      "relation": "no_target",
+      "visible_board_roi_xyxy": [
+        114,
+        0,
+        392,
+        172
+      ],
+      "target_food_roi_xyxy": null,
+      "evidence": "labels_BV1dHckzwEBA.jpg",
+      "observation": "戴手套的手正在用刀扫过木板，没有单独可定义的板上食材组。板面可能有碎屑，画面边缘未穷尽标注。"
+    },
+    {
+      "label_id": "BV12a41187Ja-f1497-t1",
+      "source_id": "BV12a41187Ja",
+      "source_frame": 1497,
+      "seconds_from_frame_over_nominal_fps": 50.00978,
+      "decoded_bgr_sha256": "c772e2edb4cafc909a65fc4ba2c77cc588e78159de4be437d56df8ff37af8116",
+      "camera": "moving",
+      "camera_in_reviewed_interval": "moving",
+      "camera_verification": "板边和背景钢架/地砖同时移动，前后帧保持同一个切配镜头。",
+      "camera_proof_frames": [
+        1481,
+        1490,
+        1497,
+        1504,
+        1513
+      ],
+      "target_food_group": "绿圆板左侧的整根青椒组",
+      "relation": "direct",
+      "visible_board_roi_xyxy": [
+        55,
+        99,
+        1133,
+        720
+      ],
+      "target_food_roi_xyxy": [
+        159,
+        109,
+        677,
+        382
+      ],
+      "evidence": "labels_BV12a41187Ja.jpg",
+      "observation": "左半边四条整椒贴在圆绿板面。中央下方和右侧的切段未作为本条目标。"
+    },
+    {
+      "label_id": "BV12a41187Ja-f3891-t1",
+      "source_id": "BV12a41187Ja",
+      "source_frame": 3891,
+      "seconds_from_frame_over_nominal_fps": 129.98534,
+      "decoded_bgr_sha256": "d62e9e35973750c9e0a379115fea2002022e7d7234872e195e99e30860a6916c",
+      "camera": "moving",
+      "camera_in_reviewed_interval": "moving",
+      "camera_verification": "钢墙挡板和墙上插座整体横移，蘑菇保持在板面位置。",
+      "camera_proof_frames": [
+        3875,
+        3884,
+        3891,
+        3898,
+        3907
+      ],
+      "target_food_group": "绿圆板上的整朵香菇组",
+      "relation": "direct",
+      "visible_board_roi_xyxy": [
+        452,
+        208,
+        845,
+        606
+      ],
+      "target_food_roi_xyxy": [
+        522,
+        192,
+        761,
+        327
+      ],
+      "evidence": "labels_BV12a41187Ja.jpg",
+      "observation": "圆板左侧被厨师肩膀遮挡，中央整菇落在露出的绿色表面。"
+    },
+    {
+      "label_id": "BV12a41187Ja-f3891-t2",
+      "source_id": "BV12a41187Ja",
+      "source_frame": 3891,
+      "seconds_from_frame_over_nominal_fps": 129.98534,
+      "decoded_bgr_sha256": "d62e9e35973750c9e0a379115fea2002022e7d7234872e195e99e30860a6916c",
+      "camera": "moving",
+      "camera_in_reviewed_interval": "moving",
+      "camera_verification": "与同帧整菇标注共享同一段移动机位证据。",
+      "camera_proof_frames": [
+        3875,
+        3884,
+        3891,
+        3898,
+        3907
+      ],
+      "target_food_group": "绿圆板旁红滤篮内的切配食材",
+      "relation": "container_beside_board",
+      "visible_board_roi_xyxy": [
+        452,
+        208,
+        845,
+        606
+      ],
+      "target_food_roi_xyxy": [
+        903,
+        528,
+        1216,
+        629
+      ],
+      "evidence": "labels_BV12a41187Ja.jpg",
+      "observation": "切配食材位于右下红滤篮底部，篮体放在案板旁的金属盆上。"
+    },
+    {
+      "label_id": "BV1Mg411U7SV-f1440-t1",
+      "source_id": "BV1Mg411U7SV",
+      "source_frame": 1440,
+      "seconds_from_frame_over_nominal_fps": 48.0,
+      "decoded_bgr_sha256": "3807843c63d9baaf6403beee9b221adeaad975b997d702472706ec72db646e9a",
+      "camera": "moving",
+      "camera_in_reviewed_interval": "moving",
+      "camera_verification": "托盘上沿与后方设备边缘一起移动，连续仍是同一盘鱼。",
+      "camera_proof_frames": [
+        1424,
+        1433,
+        1440,
+        1447,
+        1456
+      ],
+      "target_food_group": "金属托盘里的一组整鱼",
+      "relation": "container_board_out_of_view",
+      "visible_board_roi_xyxy": null,
+      "target_food_roi_xyxy": [
+        32,
+        30,
+        1280,
+        720
+      ],
+      "evidence": "labels_BV1Mg411U7SV.jpg",
+      "observation": "鱼与金属托盘直接接触，画面内无可标注案板。鱼尾在画面下沿截断。"
+    }
+  ]
+}

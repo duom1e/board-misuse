@@ -1,0 +1,66 @@
+{
+  "description": "Equal-budget, causal capture scheduling for a frozen Qwen food detector. Source windows are known experimental episodes.",
+  "stride_seconds": 0.2,
+  "max_box_age_seconds": 0.75,
+  "trigger": {
+    "min_score": 0.075,
+    "require_reliable": true,
+    "use_possible_cut_to_reset": true
+  },
+  "windows": [
+    {
+      "id": "red_transfer",
+      "episode": "fixed_red_pepper_to_box",
+      "start": 3330,
+      "end": 3485,
+      "queries": 4
+    },
+    {
+      "id": "pink_transfer",
+      "episode": "fixed_pink_slices_to_bowl",
+      "start": 5720,
+      "end": 5871,
+      "queries": 4
+    },
+    {
+      "id": "pov_carry",
+      "episode": "moving_brown_cube",
+      "start": 16561,
+      "end": 16621,
+      "queries": 3
+    },
+    {
+      "id": "pov_release",
+      "episode": "moving_brown_cube",
+      "start": 17225,
+      "end": 17306,
+      "queries": 3
+    },
+    {
+      "id": "pale_transfer",
+      "episode": "moving_pale_chunks",
+      "start": 4055,
+      "end": 4141,
+      "queries": 3
+    },
+    {
+      "id": "fixed_landing",
+      "episode": "fresh_fixed_carrot_landing",
+      "start": 2921,
+      "end": 2951,
+      "queries": 2
+    },
+    {
+      "id": "moving_landing",
+      "episode": "fresh_mobile_pale_gourd_landing",
+      "start": 3971,
+      "end": 3995,
+      "queries": 2
+    }
+  ],
+  "schedule": "For each pre-specified window, divide the causal sample grid into the stated number of nonempty consecutive bins. Periodic calls exactly once at the middle of each bin. Triggered calls exactly once at the first reliable high residual within each bin. The last frame of each bin triggers if no call occurred. Only trailing context enters activity. The segment bounds and query cadence are shared. These windows are purposefully sampled and known to contain activity.",
+  "primary": "To score a reference, use the last Qwen answer from a sampled source frame at or before it, within 0.75 s. Ignore old answers across candidate-grid cut flags common to both arms. A match is max IoU >=0.50 among food proposals. An empty/invalid newer answer clears older boxes. The raw proposals contain other edible items and are not an exhaustive false positive assessment.",
+  "secondary": "Re-score without cut resets and with a single GPU serial queue and recorded inference durations, mandatory calls still enqueued at the scheduled source time. Add an equal-delay sensitivity only if using one shared delay. Count proposals where they overlap a manually annotated last distinguishable box after confirmed loss or merge separately as spatial residuals, do not declare tracked identity.",
+  "classification": "Use the frozen current-only four-choice Qwen prompt only on matched boxes to diagnose relation conditional on detection. This is a targeted optional diagnostic, not workload used by the localization scheduler.",
+  "no_training": true
+}

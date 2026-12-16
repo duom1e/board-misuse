@@ -1,0 +1,168 @@
+{
+  "format": "board-misuse/support-transition-v1",
+  "scope": "Two additional same-shot source videos outside latest four. Smaller pre-model visual audit; existing project sources. Both are held/board only.",
+  "sources": {
+    "BV1pq4y147jk": {
+      "project_relative_path": "待导入视频/冷盘切配（1） [BV1pq4y147jk].mp4",
+      "source_sha256": "0e88e1951bab0bdc63d943f39146d7bc74192bcf613ac8b2648d11179a31415b",
+      "fps": 30.0,
+      "native_wh": [
+        1280,
+        720
+      ],
+      "camera": "fixed",
+      "camera_evidence": "左盘边界、板角和桌沿相对位置不变。"
+    },
+    "BV12a41187Ja": {
+      "project_relative_path": "待导入视频/烹饪专业本科生在酒店砧板岗位实习做什么工作？ [BV12a41187Ja].mp4",
+      "source_sha256": "2d7e6d1203cb03683ed54511f673dd3646a5452cb45e8921110b030347ea07f7",
+      "fps": 29.934144881261226,
+      "native_wh": [
+        1280,
+        720
+      ],
+      "camera": "moving",
+      "camera_evidence": "背景钢件和案板随镜头轻微平移，固定背景对应连续。"
+    }
+  },
+  "episodes": [
+    {
+      "id": "fresh_fixed_carrot_landing",
+      "source_id": "BV1pq4y147jk",
+      "identity": "左手拿回并放下的带粉色薄层长方形橙色胡萝卜块；右侧一直放在板上的另一橙块排除。",
+      "coverage": "固定镜头内短时的明确悬空→接触不明→触板，未观察到入容器。该源曾用于12月8日的单帧几何对照，过渡区重新预标；与上一轮连续实验四个源不同。",
+      "same_shot_start_frame": 2895,
+      "anchors": [
+        {
+          "frame": 2927,
+          "state": "held",
+          "decoded_bgr_sha256": "d896b25876a47c0d2fecc369ba47f77aad1662c055dd963335d21b8bf4b8811e",
+          "food_box": [
+            649,
+            142,
+            928,
+            391
+          ],
+          "observation": "左手握着带粉色薄面橙块，板面与块下缘间可见空隙和分离阴影。右方另一橙块忽略。"
+        },
+        {
+          "frame": 2929,
+          "state": "held",
+          "decoded_bgr_sha256": "83a1975c4409853bbfec498fa065c9828a5d6add13a0c7869b185c0eb698f943",
+          "food_box": [
+            638,
+            211,
+            901,
+            419
+          ],
+          "observation": "同一橙块继续向左下方运动，左手托住向板下降；底面仍与板面可辨分离。"
+        },
+        {
+          "frame": 2932,
+          "state": "unknown",
+          "decoded_bgr_sha256": "54b853480df524a2d21badbe519dd102f6ddf4f13574e81551561cfb383a4b3e",
+          "food_box": [
+            614,
+            276,
+            868,
+            447
+          ],
+          "observation": "指尖仍抓着橙块，前端靠近板面。阴影和边缘不足以肯定是否落板。"
+        },
+        {
+          "frame": 2937,
+          "state": "board",
+          "decoded_bgr_sha256": "3f78ed187ae6522beeb8a8090dafbf8d77eec35c390f990985f6c76052e4d574",
+          "food_box": [
+            611,
+            307,
+            860,
+            450
+          ],
+          "observation": "左手扶着该块的近端，块的长边已贴在案板表面；后续松手保持原位。"
+        },
+        {
+          "frame": 2947,
+          "state": "board",
+          "decoded_bgr_sha256": "24c4d540e451a9990ca20fa560570702f0dcbe95b2b4b2826ee013bf512e9d49",
+          "food_box": [
+            606,
+            325,
+            853,
+            455
+          ],
+          "observation": "左手离开，目标长方块仍稳定平放在板面，粉色薄层面可辨。"
+        }
+      ]
+    },
+    {
+      "id": "fresh_mobile_pale_gourd_landing",
+      "source_id": "BV12a41187Ja",
+      "identity": "从画面右上被右手抓住并回放到圆绿板前侧的浅绿色瓜条，移动中在手腕两侧各露出一端；后方绿板上的另一根细条不计。",
+      "coverage": "连续过渡为悬空→手遮挡→案板支撑。该源曾用于项目逐帧实验的其他时段；与上一轮连续实验四个源不同。此段背景钢件与绿板随拍摄位置连续平移。",
+      "same_shot_start_frame": 3956,
+      "anchors": [
+        {
+          "frame": 3977,
+          "state": "held",
+          "decoded_bgr_sha256": "8dd0fa5882360a55abd055a31b312bd5441641fd53ad54645d5dd2ef8b98f813",
+          "food_box": [
+            652,
+            142,
+            1280,
+            320
+          ],
+          "observation": "瓜条跨右腕两侧同时可见，离案板有明显间隔。框是同一瓜条可见端之并集，手腕遮住中间且右端裁切。"
+        },
+        {
+          "frame": 3979,
+          "state": "held",
+          "decoded_bgr_sha256": "ea72ccf987e2317d37d410dc4536bc956fc99b609c601e926edcb0dbc80e871c",
+          "food_box": [
+            492,
+            242,
+            1280,
+            467
+          ],
+          "observation": "目标从抬高位置连续下降，握持手臂两侧露出浅色条端，朝镜头的右端与绿板之间仍可见分离，板上另有一根瓜条。"
+        },
+        {
+          "frame": 3983,
+          "state": "unknown",
+          "decoded_bgr_sha256": "e1621abd593a530de3c2f381c659747c6ece60fcfb79c4c0d3b9d7b66af7ba23",
+          "food_box": [
+            430,
+            355,
+            1047,
+            521
+          ],
+          "observation": "两端仍可追踪，持握手覆盖中段，瓜条方向开始趋平但接触线被手遮挡。"
+        },
+        {
+          "frame": 3989,
+          "state": "board",
+          "decoded_bgr_sha256": "af3bb390596e2b32f895014e1ce475afcd3d2f7b5cd7378c31133a0194169b1d",
+          "food_box": [
+            420,
+            372,
+            1029,
+            485
+          ],
+          "observation": "案板前缘可见的近侧瓜条压着绿板，手在中间稳住。框仅包住属于该近侧瓜条的两个可见部分。"
+        },
+        {
+          "frame": 3992,
+          "state": "board",
+          "decoded_bgr_sha256": "6caed15a6a9c731d4521b1b5b8e29a8a34cb5f2b6979a7fda6d9a34209e9f3bb",
+          "food_box": [
+            422,
+            381,
+            1035,
+            483
+          ],
+          "observation": "近侧瓜条继续停在绿板上，右手固定中段，大刀在上方；后方平行瓜条排除。"
+        }
+      ]
+    }
+  ]
+}

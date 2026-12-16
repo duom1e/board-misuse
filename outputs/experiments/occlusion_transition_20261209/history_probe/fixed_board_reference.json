@@ -1,0 +1,46 @@
+{
+  "scope": "BV14W4y1T7LC native frames manually observed on the same shot before candidate replay. The station is fixed and the visible dark circular board remains under the cleaver. A plastic bin obscures the left edge and a metal countertop lip obscures the front edge. Board box approximates visible footprint. F1770/1776/1782 presence also appears in the earlier fixed supplemental labels.",
+  "evidence": "fixed_board_reference.jpg",
+  "labels": [
+    {
+      "frame": 1764,
+      "state": "present",
+      "visible_bounding_box_xyxy": [
+        392,
+        293,
+        865,
+        538
+      ]
+    },
+    {
+      "frame": 1770,
+      "state": "present",
+      "visible_bounding_box_xyxy": [
+        392,
+        293,
+        865,
+        538
+      ]
+    },
+    {
+      "frame": 1776,
+      "state": "present",
+      "visible_bounding_box_xyxy": [
+        392,
+        293,
+        865,
+        538
+      ]
+    },
+    {
+      "frame": 1782,
+      "state": "present",
+      "visible_bounding_box_xyxy": [
+        392,
+        293,
+        865,
+        538
+      ]
+    }
+  ]
+}

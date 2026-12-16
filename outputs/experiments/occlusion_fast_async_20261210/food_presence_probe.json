@@ -1,0 +1,574 @@
+{
+  "stage": "complete",
+  "prompt": "Look at the rectangle shown in the image. Is the main object delineated by the rectangle visible food? A: yes, the box delineates a visible group of food or an ingredient. B: no, the box mainly delineates a hand, knife, empty container, cutting board or other non-food object. C: uncertain, including mixed boxes without a clear main object. Ignore food outside the rectangle. Return only A, B or C.\nAnswer:",
+  "control_sha256": "151e18d2269d6ba0f659b303f6d4a6e2745a0e7d66ce59315198b573d7775441",
+  "source_top3_sha256": "573098cb76f9f3a0902ca1e1a8e1df757ba2126f17307ff46c22b38bb2b85c77",
+  "light_sha256": "cf5db6e64b0ee5b133bf4a6ec4964779ff779d87de63344d0289302f68bce125",
+  "rows": [
+    {
+      "cohort": "matched_food",
+      "model": "vegetable",
+      "window": "red_transfer",
+      "video": "BV1j441157px",
+      "frame": 3372,
+      "box": [
+        316.0487060546875,
+        59.770870208740234,
+        556.281005859375,
+        215.6006317138672
+      ],
+      "iou": 0.8989544185461983,
+      "label": "held",
+      "answer": "food",
+      "logits": {
+        "A": 57.75,
+        "B": 35.25,
+        "C": 37.25
+      },
+      "elapsed_ms": 1820.0930999992124
+    },
+    {
+      "cohort": "matched_food",
+      "model": "vegetable",
+      "window": "red_transfer",
+      "video": "BV1j441157px",
+      "frame": 3375,
+      "box": [
+        123.18651580810547,
+        12.429551124572754,
+        449.3831481933594,
+        174.93594360351562
+      ],
+      "iou": 0.7666039353295022,
+      "label": "held",
+      "answer": "food",
+      "logits": {
+        "A": 55.0,
+        "B": 35.0,
+        "C": 36.0
+      },
+      "elapsed_ms": 124.41409999883035
+    },
+    {
+      "cohort": "matched_food",
+      "model": "vegetable",
+      "window": "red_transfer",
+      "video": "BV1j441157px",
+      "frame": 3375,
+      "box": [
+        201.9934539794922,
+        16.877666473388672,
+        453.02398681640625,
+        163.23126220703125
+      ],
+      "iou": 0.7947232711461087,
+      "label": "held",
+      "answer": "food",
+      "logits": {
+        "A": 57.25,
+        "B": 35.5,
+        "C": 36.75
+      },
+      "elapsed_ms": 121.4600999992399
+    },
+    {
+      "cohort": "matched_food",
+      "model": "foodseg",
+      "window": "pov_carry",
+      "video": "BV1dHckzwEBA",
+      "frame": 16573,
+      "box": [
+        63.94412612915039,
+        70.70301055908203,
+        188.3338623046875,
+        202.3990478515625
+      ],
+      "iou": 0.8335000740644862,
+      "label": "held",
+      "answer": "food",
+      "logits": {
+        "A": 45.25,
+        "B": 38.0,
+        "C": 33.75
+      },
+      "elapsed_ms": 122.34470000112196
+    },
+    {
+      "cohort": "matched_food",
+      "model": "vegetable",
+      "window": "pov_carry",
+      "video": "BV1dHckzwEBA",
+      "frame": 16573,
+      "box": [
+        62.69797897338867,
+        55.13187789916992,
+        192.66644287109375,
+        210.94903564453125
+      ],
+      "iou": 0.7828553698829972,
+      "label": "held",
+      "answer": "food",
+      "logits": {
+        "A": 42.0,
+        "B": 39.5,
+        "C": 33.0
+      },
+      "elapsed_ms": 120.85329999899841
+    },
+    {
+      "cohort": "matched_food",
+      "model": "foodseg",
+      "window": "pov_carry",
+      "video": "BV1dHckzwEBA",
+      "frame": 16613,
+      "box": [
+        291.93267822265625,
+        32.80550765991211,
+        385.50201416015625,
+        138.57833862304688
+      ],
+      "iou": 0.7684839426222484,
+      "label": "board",
+      "answer": "food",
+      "logits": {
+        "A": 54.25,
+        "B": 37.0,
+        "C": 36.25
+      },
+      "elapsed_ms": 125.11129999984405
+    },
+    {
+      "cohort": "matched_food",
+      "model": "foodseg",
+      "window": "pov_release",
+      "video": "BV1dHckzwEBA",
+      "frame": 17240,
+      "box": [
+        304.45098876953125,
+        72.57757568359375,
+        401.3616943359375,
+        151.63494873046875
+      ],
+      "iou": 0.6393162683134674,
+      "label": "board",
+      "answer": "food",
+      "logits": {
+        "A": 55.5,
+        "B": 36.5,
+        "C": 36.25
+      },
+      "elapsed_ms": 131.15710000056424
+    },
+    {
+      "cohort": "matched_food",
+      "model": "foodseg",
+      "window": "pale_transfer",
+      "video": "BV1UALG6XEPE",
+      "frame": 4065,
+      "box": [
+        192.98240661621094,
+        133.91163635253906,
+        338.6969299316406,
+        248.56263732910156
+      ],
+      "iou": 0.8936659086664276,
+      "label": "board",
+      "answer": "food",
+      "logits": {
+        "A": 53.5,
+        "B": 35.5,
+        "C": 34.5
+      },
+      "elapsed_ms": 118.55759999889415
+    },
+    {
+      "cohort": "matched_food",
+      "model": "foodseg",
+      "window": "pale_transfer",
+      "video": "BV1UALG6XEPE",
+      "frame": 4065,
+      "box": [
+        192.7114715576172,
+        136.42550659179688,
+        282.2174072265625,
+        252.5897216796875
+      ],
+      "iou": 0.5932156128084872,
+      "label": "board",
+      "answer": "food",
+      "logits": {
+        "A": 51.5,
+        "B": 35.75,
+        "C": 34.75
+      },
+      "elapsed_ms": 113.21669999961159
+    },
+    {
+      "cohort": "matched_food",
+      "model": "foodseg",
+      "window": "fixed_landing",
+      "video": "BV1pq4y147jk",
+      "frame": 2947,
+      "box": [
+        609.506591796875,
+        323.9167785644531,
+        855.4647216796875,
+        456.0063171386719
+      ],
+      "iou": 0.9608366945589027,
+      "label": "board",
+      "answer": "food",
+      "logits": {
+        "A": 56.75,
+        "B": 37.5,
+        "C": 36.5
+      },
+      "elapsed_ms": 115.30059999859077
+    },
+    {
+      "cohort": "annotated_non_food",
+      "model": "food_type",
+      "size": 640,
+      "window": "red_transfer",
+      "video": "BV1j441157px",
+      "frame": 3485,
+      "box": [
+        55.20762634277344,
+        116.7124252319336,
+        312.06024169921875,
+        320.07440185546875
+      ],
+      "iou": 0.9299903123033099,
+      "label": "knife_blade",
+      "confidence": 0.11101073771715164,
+      "answer": "non_food",
+      "logits": {
+        "A": 39.5,
+        "B": 46.5,
+        "C": 34.0
+      },
+      "elapsed_ms": 119.99350000041886
+    },
+    {
+      "cohort": "annotated_non_food",
+      "model": "food_type",
+      "size": 960,
+      "window": "red_transfer",
+      "video": "BV1j441157px",
+      "frame": 3485,
+      "box": [
+        55.69774627685547,
+        115.64429473876953,
+        315.9596862792969,
+        323.11102294921875
+      ],
+      "iou": 0.8965203185505908,
+      "label": "knife_blade",
+      "confidence": 0.09038009494543076,
+      "answer": "non_food",
+      "logits": {
+        "A": 39.0,
+        "B": 45.5,
+        "C": 33.5
+      },
+      "elapsed_ms": 123.70129999908386
+    },
+    {
+      "cohort": "annotated_non_food",
+      "model": "vegetable",
+      "size": 960,
+      "window": "pink_transfer",
+      "video": "BV1684y1r7HX",
+      "frame": 5756,
+      "box": [
+        116.93057250976562,
+        541.8831787109375,
+        299.0600280761719,
+        715.4266357421875
+      ],
+      "iou": 0.8574281894098033,
+      "label": "empty_bowl",
+      "confidence": 0.0896710753440857,
+      "answer": "food",
+      "logits": {
+        "A": 47.25,
+        "B": 46.75,
+        "C": 33.0
+      },
+      "elapsed_ms": 116.96759999904316
+    },
+    {
+      "cohort": "annotated_non_food",
+      "model": "food_type",
+      "size": 640,
+      "window": "pink_transfer",
+      "video": "BV1684y1r7HX",
+      "frame": 5756,
+      "box": [
+        111.96498107910156,
+        535.412841796875,
+        300.05279541015625,
+        718.8937377929688
+      ],
+      "iou": 0.936183183664076,
+      "label": "empty_bowl",
+      "confidence": 0.921150803565979,
+      "answer": "food",
+      "logits": {
+        "A": 48.25,
+        "B": 47.25,
+        "C": 34.0
+      },
+      "elapsed_ms": 113.58480000126292
+    },
+    {
+      "cohort": "annotated_non_food",
+      "model": "food_type",
+      "size": 960,
+      "window": "pink_transfer",
+      "video": "BV1684y1r7HX",
+      "frame": 5756,
+      "box": [
+        112.67486572265625,
+        535.2967529296875,
+        297.368408203125,
+        721.0411987304688
+      ],
+      "iou": 0.9302311882561215,
+      "label": "empty_bowl",
+      "confidence": 0.873389482498169,
+      "answer": "food",
+      "logits": {
+        "A": 48.25,
+        "B": 45.25,
+        "C": 34.0
+      },
+      "elapsed_ms": 118.40420000226004
+    },
+    {
+      "cohort": "annotated_non_food",
+      "model": "foodseg",
+      "size": 640,
+      "window": "pov_release",
+      "video": "BV1dHckzwEBA",
+      "frame": 17297,
+      "box": [
+        286.6279296875,
+        2.84759521484375,
+        469.0726318359375,
+        206.52816772460938
+      ],
+      "iou": 0.5687242330114389,
+      "label": "board_after_transfer",
+      "confidence": 0.2550031840801239,
+      "answer": "food",
+      "logits": {
+        "A": 53.75,
+        "B": 36.75,
+        "C": 35.5
+      },
+      "elapsed_ms": 120.65099999745144
+    },
+    {
+      "cohort": "annotated_non_food",
+      "model": "vegetable",
+      "size": 960,
+      "window": "pov_release",
+      "video": "BV1dHckzwEBA",
+      "frame": 17297,
+      "box": [
+        281.62225341796875,
+        6.748006343841553,
+        465.9656677246094,
+        231.98974609375
+      ],
+      "iou": 0.6354733907233838,
+      "label": "board_after_transfer",
+      "confidence": 0.0661957785487175,
+      "answer": "food",
+      "logits": {
+        "A": 50.0,
+        "B": 37.25,
+        "C": 34.0
+      },
+      "elapsed_ms": 127.39520000104676
+    },
+    {
+      "cohort": "annotated_non_food",
+      "model": "food_type",
+      "size": 640,
+      "window": "pov_release",
+      "video": "BV1dHckzwEBA",
+      "frame": 17297,
+      "box": [
+        284.31317138671875,
+        3.1656265258789062,
+        546.0973510742188,
+        238.99057006835938
+      ],
+      "iou": 0.9233299119330672,
+      "label": "board_after_transfer",
+      "confidence": 0.10199634730815887,
+      "answer": "food",
+      "logits": {
+        "A": 52.5,
+        "B": 37.25,
+        "C": 35.0
+      },
+      "elapsed_ms": 126.84310000258847
+    },
+    {
+      "cohort": "annotated_non_food",
+      "model": "food_type",
+      "size": 960,
+      "window": "pov_release",
+      "video": "BV1dHckzwEBA",
+      "frame": 17297,
+      "box": [
+        267.69635009765625,
+        0.0,
+        640.0,
+        321.57208251953125
+      ],
+      "iou": 0.5457622570094715,
+      "label": "board_after_transfer",
+      "confidence": 0.06572109460830688,
+      "answer": "food",
+      "logits": {
+        "A": 48.0,
+        "B": 39.75,
+        "C": 33.75
+      },
+      "elapsed_ms": 127.60699999853387
+    },
+    {
+      "cohort": "annotated_non_food",
+      "model": "foodseg",
+      "size": 640,
+      "window": "pale_transfer",
+      "video": "BV1UALG6XEPE",
+      "frame": 4133,
+      "box": [
+        49.87775421142578,
+        59.22407913208008,
+        280.9775390625,
+        480.0
+      ],
+      "iou": 0.567649709683267,
+      "label": "empty_basket",
+      "confidence": 0.06823158264160156,
+      "answer": "non_food",
+      "logits": {
+        "A": 40.5,
+        "B": 44.25,
+        "C": 33.0
+      },
+      "elapsed_ms": 124.68129999979283
+    },
+    {
+      "cohort": "annotated_non_food",
+      "model": "food_type",
+      "size": 960,
+      "window": "pale_transfer",
+      "video": "BV1UALG6XEPE",
+      "frame": 4133,
+      "box": [
+        3.5017898082733154,
+        44.404258728027344,
+        312.4336853027344,
+        386.3012390136719
+      ],
+      "iou": 0.7577903418784127,
+      "label": "empty_basket",
+      "confidence": 0.397169828414917,
+      "answer": "non_food",
+      "logits": {
+        "A": 40.75,
+        "B": 46.25,
+        "C": 35.0
+      },
+      "elapsed_ms": 117.89089999729185
+    },
+    {
+      "cohort": "annotated_non_food",
+      "model": "vegetable",
+      "size": 960,
+      "window": "fixed_landing",
+      "video": "BV1pq4y147jk",
+      "frame": 2945,
+      "box": [
+        0.0,
+        204.2367401123047,
+        256.4486083984375,
+        712.847412109375
+      ],
+      "iou": 0.8944300035944764,
+      "label": "visible_empty_plate",
+      "confidence": 0.0652870461344719,
+      "answer": "non_food",
+      "logits": {
+        "A": 40.0,
+        "B": 48.75,
+        "C": 34.0
+      },
+      "elapsed_ms": 116.70170000070357
+    },
+    {
+      "cohort": "annotated_non_food",
+      "model": "food_type",
+      "size": 640,
+      "window": "fixed_landing",
+      "video": "BV1pq4y147jk",
+      "frame": 2945,
+      "box": [
+        0.0,
+        228.001708984375,
+        248.8765869140625,
+        716.347412109375
+      ],
+      "iou": 0.9730460237650095,
+      "label": "visible_empty_plate",
+      "confidence": 0.23808170855045319,
+      "answer": "non_food",
+      "logits": {
+        "A": 39.25,
+        "B": 47.75,
+        "C": 33.25
+      },
+      "elapsed_ms": 112.29280000043218
+    },
+    {
+      "cohort": "annotated_non_food",
+      "model": "food_type",
+      "size": 960,
+      "window": "fixed_landing",
+      "video": "BV1pq4y147jk",
+      "frame": 2945,
+      "box": [
+        0.8769124746322632,
+        217.2714080810547,
+        249.87081909179688,
+        712.2653198242188
+      ],
+      "iou": 0.9372666553784086,
+      "label": "visible_empty_plate",
+      "confidence": 0.15735173225402832,
+      "answer": "non_food",
+      "logits": {
+        "A": 39.25,
+        "B": 48.25,
+        "C": 33.75
+      },
+      "elapsed_ms": 116.13109999962035
+    }
+  ],
+  "summary": {
+    "matched_food": {
+      "food": 10
+    },
+    "annotated_non_food": {
+      "non_food": 7,
+      "food": 7
+    }
+  }
+}

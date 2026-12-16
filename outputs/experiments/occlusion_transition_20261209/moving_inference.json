@@ -1,0 +1,492 @@
+{
+  "stage": "complete",
+  "manifest_sha256": "3cc9dfc5e482a29fa3ce509e6fa688ca6ba0b7bda733df1696113bc78325d5eb",
+  "box_prompt": "Ignore subtitles. Locate visible cutting boards, food containers (bowls, plates, jars, processor bowls), and visible food groups. Return JSON only with keys boards, containers, food; each value is a list of bounding boxes [x1,y1,x2,y2]. Coordinates must be normalized integers 0 to 1000 relative to the whole image. Do not include hands or knives as food. Empty lists if absent. Use separate boxes for separate groups; food in containers still needs a food box. Maximum 6 boxes per category.",
+  "semantic_prompt": "Determine the current support of the food indicated by the thin magenta rectangle in the LAST image. Ignore other ingredients and ignore subtitles. Earlier images, if provided, are in chronological order and only help identify the same food, a board or a container. The state must be visible in the LAST image. If the selected food visibly rests on a cutting-board surface, use board and board_contact. If it visibly rests in or on a bowl, plate or tray, use container and container_support, even if the vessel is sitting on the board. If the hand or a utensil visibly carries this food with clear separation from its possible supporting surfaces, use held and visible_air_gap. A hand touching food by itself, overlap in the image, and the previous state are insufficient. If the support is hidden, ambiguous, or none of these, use unknown and unclear. Return JSON only, with exactly two keys: state and cue. No other words.",
+  "retained_answer_categories": {
+    "held": "visible_air_gap",
+    "board": "board_contact",
+    "container": "container_support",
+    "unknown": "unclear"
+  },
+  "semantic_runner_sha256": "bb1fb282e59ba45f07b6e65c7a6bdc59ca218ce1f7d8e1b55879cba69fc452d9",
+  "box_runner_sha256": "9a92b765d15cdfa4b70307483282dc0b346383e4af573e36a6e0d5f5a7812546",
+  "configuration_sha256": "edac7703329133edfc53e46ac0081835144c99d7eebf28b71c732694d435224d",
+  "torch": "2.11.0+cu128",
+  "transformers": "4.57.6",
+  "device": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "greedy_decoding": true,
+  "boxes": [
+    {
+      "video": "BV1UALG6XEPE",
+      "frame": 4065,
+      "raw": "{\n  \"boards\": [\n    [156, 156, 625, 900]\n  ],\n  \"containers\": [\n    [0, 156, 250, 900],\n    [550, 156, 900, 700],\n    [100, 156, 250, 300],\n    [780, 156, 900, 300]\n  ],\n  \"food\": [\n    [156, 156, 625, 900],\n    [550, 156, 900, 700],\n    [100, 156, 250, 300],\n    [780, 156, 900, 300]\n  ]\n}",
+      "seconds": 13.661,
+      "boxes": {
+        "boards": [
+          [
+            132.912,
+            74.88,
+            532.5,
+            432.0
+          ]
+        ],
+        "containers": [
+          [
+            0.0,
+            74.88,
+            213.0,
+            432.0
+          ],
+          [
+            468.6,
+            74.88,
+            766.8,
+            336.0
+          ],
+          [
+            85.2,
+            74.88,
+            213.0,
+            144.0
+          ],
+          [
+            664.56,
+            74.88,
+            766.8,
+            144.0
+          ]
+        ],
+        "food": [
+          [
+            132.912,
+            74.88,
+            532.5,
+            432.0
+          ],
+          [
+            468.6,
+            74.88,
+            766.8,
+            336.0
+          ],
+          [
+            85.2,
+            74.88,
+            213.0,
+            144.0
+          ],
+          [
+            664.56,
+            74.88,
+            766.8,
+            144.0
+          ]
+        ]
+      }
+    },
+    {
+      "video": "BV1UALG6XEPE",
+      "frame": 4077,
+      "raw": "{\n  \"boards\": [\n    [300, 178, 700, 900]\n  ],\n  \"containers\": [\n    [0, 138, 280, 998],\n    [678, 158, 998, 700],\n    [250, 0, 400, 178],\n    [400, 0, 550, 178],\n    [550, 0, 700, 178]\n  ],\n  \"food\": [\n    [678, 158, 998, 700],\n    [250, 0, 400, 178],\n    [400, 0, 550, 178],\n    [550, 0, 700, 178]\n  ]\n}",
+      "seconds": 12.236,
+      "boxes": {
+        "boards": [
+          [
+            255.6,
+            85.44,
+            596.4,
+            432.0
+          ]
+        ],
+        "containers": [
+          [
+            0.0,
+            66.24,
+            238.56,
+            479.04
+          ],
+          [
+            577.656,
+            75.84,
+            850.296,
+            336.0
+          ],
+          [
+            213.0,
+            0.0,
+            340.8,
+            85.44
+          ],
+          [
+            340.8,
+            0.0,
+            468.6,
+            85.44
+          ],
+          [
+            468.6,
+            0.0,
+            596.4,
+            85.44
+          ]
+        ],
+        "food": [
+          [
+            577.656,
+            75.84,
+            850.296,
+            336.0
+          ],
+          [
+            213.0,
+            0.0,
+            340.8,
+            85.44
+          ],
+          [
+            340.8,
+            0.0,
+            468.6,
+            85.44
+          ],
+          [
+            468.6,
+            0.0,
+            596.4,
+            85.44
+          ]
+        ]
+      }
+    },
+    {
+      "video": "BV1UALG6XEPE",
+      "frame": 4098,
+      "raw": "{\n  \"boards\": [],\n  \"containers\": [\n    [398, 148, 720, 776]\n  ],\n  \"food\": [\n    [398, 148, 720, 776],\n    [0, 228, 400, 776]\n  ]\n}",
+      "seconds": 4.618,
+      "boxes": {
+        "boards": [],
+        "containers": [
+          [
+            339.096,
+            71.04,
+            613.44,
+            372.48
+          ]
+        ],
+        "food": [
+          [
+            339.096,
+            71.04,
+            613.44,
+            372.48
+          ],
+          [
+            0.0,
+            109.44,
+            340.8,
+            372.48
+          ]
+        ]
+      }
+    },
+    {
+      "video": "BV1UALG6XEPE",
+      "frame": 4106,
+      "raw": "{\n  \"boards\": [],\n  \"containers\": [\n    [330, 168, 700, 800],\n    [0, 300, 150, 500],\n    [580, 0, 700, 168]\n  ],\n  \"food\": [\n    [330, 168, 700, 800],\n    [0, 300, 150, 500],\n    [580, 0, 700, 168]\n  ]\n}",
+      "seconds": 7.726,
+      "boxes": {
+        "boards": [],
+        "containers": [
+          [
+            281.16,
+            80.64,
+            596.4,
+            384.0
+          ],
+          [
+            0.0,
+            144.0,
+            127.8,
+            240.0
+          ],
+          [
+            494.16,
+            0.0,
+            596.4,
+            80.64
+          ]
+        ],
+        "food": [
+          [
+            281.16,
+            80.64,
+            596.4,
+            384.0
+          ],
+          [
+            0.0,
+            144.0,
+            127.8,
+            240.0
+          ],
+          [
+            494.16,
+            0.0,
+            596.4,
+            80.64
+          ]
+        ]
+      }
+    },
+    {
+      "video": "BV1dHckzwEBA",
+      "frame": 16573,
+      "raw": "{\n  \"boards\": [],\n  \"containers\": [\n    [0, 100, 100, 200],\n    [0, 200, 100, 300],\n    [0, 300, 100, 400],\n    [0, 400, 100, 500],\n    [0, 500, 100, 600],\n    [0, 600, 100, 700],\n    [0, 700, 100, 800],\n    [0, 800, 100, 900],\n    [0, 900, 100, 1000]\n  ],\n  \"food\": []\n}",
+      "seconds": 10.628,
+      "parse_error": "Bad list for containers"
+    },
+    {
+      "video": "BV1dHckzwEBA",
+      "frame": 16589,
+      "raw": "{\n  \"boards\": [],\n  \"containers\": [\n    [759, 500, 1000, 800],\n    [759, 200, 1000, 450]\n  ],\n  \"food\": [\n    [759, 500, 1000, 800],\n    [759, 200, 1000, 450]\n  ]\n}",
+      "seconds": 6.107,
+      "boxes": {
+        "boards": [],
+        "containers": [
+          [
+            485.76,
+            180.0,
+            640.0,
+            288.0
+          ],
+          [
+            485.76,
+            72.0,
+            640.0,
+            162.0
+          ]
+        ],
+        "food": [
+          [
+            485.76,
+            180.0,
+            640.0,
+            288.0
+          ],
+          [
+            485.76,
+            72.0,
+            640.0,
+            162.0
+          ]
+        ]
+      }
+    },
+    {
+      "video": "BV1dHckzwEBA",
+      "frame": 16613,
+      "raw": "{\n  \"boards\": [\n    [330, 0, 788, 688]\n  ],\n  \"containers\": [\n    [0, 0, 297, 338],\n    [888, 0, 1000, 478]\n  ],\n  \"food\": [\n    [100, 0, 250, 238],\n    [447, 138, 600, 388]\n  ]\n}",
+      "seconds": 6.716,
+      "boxes": {
+        "boards": [
+          [
+            211.2,
+            0.0,
+            504.32,
+            247.68
+          ]
+        ],
+        "containers": [
+          [
+            0.0,
+            0.0,
+            190.08,
+            121.68
+          ],
+          [
+            568.32,
+            0.0,
+            640.0,
+            172.08
+          ]
+        ],
+        "food": [
+          [
+            64.0,
+            0.0,
+            160.0,
+            85.68
+          ],
+          [
+            286.08,
+            49.68,
+            384.0,
+            139.68
+          ]
+        ]
+      }
+    },
+    {
+      "video": "BV1dHckzwEBA",
+      "frame": 17240,
+      "raw": "{\n  \"boards\": [\n    [337, 0, 800, 630]\n  ],\n  \"containers\": [\n    [0, 0, 297, 550],\n    [800, 0, 1000, 200]\n  ],\n  \"food\": [\n    [87, 100, 250, 450],\n    [467, 170, 600, 410]\n  ]\n}",
+      "seconds": 6.682,
+      "boxes": {
+        "boards": [
+          [
+            215.68,
+            0.0,
+            512.0,
+            226.8
+          ]
+        ],
+        "containers": [
+          [
+            0.0,
+            0.0,
+            190.08,
+            198.0
+          ],
+          [
+            512.0,
+            0.0,
+            640.0,
+            72.0
+          ]
+        ],
+        "food": [
+          [
+            55.68,
+            36.0,
+            160.0,
+            162.0
+          ],
+          [
+            298.88,
+            61.2,
+            384.0,
+            147.6
+          ]
+        ]
+      }
+    },
+    {
+      "video": "BV1dHckzwEBA",
+      "frame": 17292,
+      "raw": "{\n  \"boards\": [],\n  \"containers\": [\n    [177, 0, 450, 520],\n    [477, 0, 998, 550]\n  ],\n  \"food\": [\n    [180, 0, 447, 510],\n    [480, 0, 998, 550]\n  ]\n}",
+      "seconds": 5.329,
+      "boxes": {
+        "boards": [],
+        "containers": [
+          [
+            113.28,
+            0.0,
+            288.0,
+            187.2
+          ],
+          [
+            305.28,
+            0.0,
+            638.72,
+            198.0
+          ]
+        ],
+        "food": [
+          [
+            115.2,
+            0.0,
+            286.08,
+            183.6
+          ],
+          [
+            307.2,
+            0.0,
+            638.72,
+            198.0
+          ]
+        ]
+      }
+    }
+  ],
+  "semantics": [
+    {
+      "episode": "moving_brown_cube",
+      "video": "BV1dHckzwEBA",
+      "frame": 16613,
+      "arm": "semantic_current",
+      "auto_food_box": [
+        286.08,
+        49.68,
+        384.0,
+        139.68
+      ],
+      "history_frames": [],
+      "seconds": 2.858,
+      "raw": "{\n  \"state\": \"board_contact\",\n  \"cue\": \"The food is visibly resting on a dark, flat, circular surface that appears to be a cutting board or similar cooking surface, with no visible air gap or container support.\"\n}",
+      "parse_error": "Invalid support-state output",
+      "prediction": "unknown",
+      "cue_rejected": false
+    },
+    {
+      "episode": "moving_brown_cube",
+      "video": "BV1dHckzwEBA",
+      "frame": 16613,
+      "arm": "semantic_history",
+      "auto_food_box": [
+        286.08,
+        49.68,
+        384.0,
+        139.68
+      ],
+      "history_frames": [
+        16598,
+        16605
+      ],
+      "seconds": 2.267,
+      "raw": "{\n  \"state\": \"board_contact\",\n  \"cue\": \"The food is visibly resting on a dark, round cutting board surface in the last image.\"\n}",
+      "parse_error": "Invalid support-state output",
+      "prediction": "unknown",
+      "cue_rejected": false
+    },
+    {
+      "episode": "moving_brown_cube",
+      "video": "BV1dHckzwEBA",
+      "frame": 17240,
+      "arm": "semantic_current",
+      "auto_food_box": [
+        298.88,
+        61.2,
+        384.0,
+        147.6
+      ],
+      "history_frames": [],
+      "seconds": 2.214,
+      "raw": "{\n  \"state\": \"board_contact\",\n  \"cue\": \"The food is visibly resting on a dark, round cutting board surface, with no other vessel or hand carrying it.\"\n}",
+      "parse_error": "Invalid support-state output",
+      "prediction": "unknown",
+      "cue_rejected": false
+    },
+    {
+      "episode": "moving_brown_cube",
+      "video": "BV1dHckzwEBA",
+      "frame": 17240,
+      "arm": "semantic_history",
+      "auto_food_box": [
+        298.88,
+        61.2,
+        384.0,
+        147.6
+      ],
+      "history_frames": [
+        17225,
+        17232
+      ],
+      "seconds": 2.696,
+      "raw": "{\n  \"state\": \"board_contact\",\n  \"cue\": \"The food is visibly resting on the dark, circular cutting board surface in the last image, with no other container or utensil supporting it.\"\n}",
+      "parse_error": "Invalid support-state output",
+      "prediction": "unknown",
+      "cue_rejected": false
+    }
+  ]
+}

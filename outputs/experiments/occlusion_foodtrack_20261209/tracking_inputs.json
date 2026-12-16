@@ -1,0 +1,1724 @@
+{
+  "protocol_sha256": "947692f6c3ac68d1373c23535fc94122b3d9ecfad22dcdec79524b383add5c97",
+  "sources": {
+    "BV1j441157px": {
+      "project_relative_path": "待导入视频/【德叔助眠】听起来像是在雪峰上切菜的声音 [BV1j441157px].mp4",
+      "source_sha256": "9c554af6bb2b3478c5fa62e4682f2d20438b28ed24dfd5fae16a1c551dbec20d",
+      "fps": 25.0,
+      "native_wh": [
+        852,
+        480
+      ],
+      "camera": "fixed",
+      "camera_evidence": "沿当前与相邻帧的案板角点、台面纹路与固定背景对照，镜头位置连续。"
+    },
+    "BV1684y1r7HX": {
+      "project_relative_path": "待导入视频/沉浸式切菜 [BV1684y1r7HX].mp4",
+      "source_sha256": "7e509f53b72aa635591031ca84b8d31a4181b65b29920cf24ff7861df7511ede",
+      "fps": 30.0,
+      "native_wh": [
+        480,
+        852
+      ],
+      "camera": "fixed",
+      "camera_evidence": "沿当前与相邻帧的案板角点、台面纹路与固定背景对照，镜头位置连续。"
+    },
+    "BV1dHckzwEBA": {
+      "project_relative_path": "待导入视频/kitchennew_BV1dHckzwEBA.mp4",
+      "source_sha256": "325b3279fac3c0280d5ffc04416ff11e70fff61b047adbc026f22182652a44cf",
+      "fps": 30.0,
+      "native_wh": [
+        640,
+        360
+      ],
+      "camera": "moving",
+      "prior_project_source": true,
+      "source_history": "Earlier board/food replay video; different brown-cube event than previous contact F14100.",
+      "camera_evidence": "POV movement across time confirmed against static counter/floor landmarks; camera moves relative to the board and baskets."
+    },
+    "BV1UALG6XEPE": {
+      "project_relative_path": "待导入视频/日常第一视角厨房 [BV1UALG6XEPE].mp4",
+      "source_sha256": "7441ceef49b2b058771c2316aba15ebf4f318bd1ef650e9df36e13bbd0345298",
+      "fps": 30.0,
+      "native_wh": [
+        852,
+        480
+      ],
+      "camera": "moving",
+      "prior_project_source": true,
+      "source_history": "Earlier first contact and temporal-observation video, previously inspected F4080; this evaluation is an extension on the same source.",
+      "camera_evidence": "POV movement across time confirmed against static counter/floor landmarks; camera moves relative to the board and baskets."
+    },
+    "BV1pq4y147jk": {
+      "project_relative_path": "待导入视频/冷盘切配（1） [BV1pq4y147jk].mp4",
+      "source_sha256": "0e88e1951bab0bdc63d943f39146d7bc74192bcf613ac8b2648d11179a31415b",
+      "fps": 30.0,
+      "native_wh": [
+        1280,
+        720
+      ],
+      "camera": "fixed",
+      "camera_evidence": "左盘边界、板角和桌沿相对位置不变。"
+    },
+    "BV12a41187Ja": {
+      "project_relative_path": "待导入视频/烹饪专业本科生在酒店砧板岗位实习做什么工作？ [BV12a41187Ja].mp4",
+      "source_sha256": "2d7e6d1203cb03683ed54511f673dd3646a5452cb45e8921110b030347ea07f7",
+      "fps": 29.934144881261226,
+      "native_wh": [
+        1280,
+        720
+      ],
+      "camera": "moving",
+      "camera_evidence": "背景钢件和案板随镜头轻微平移，固定背景对应连续。"
+    }
+  },
+  "episodes": [
+    {
+      "id": "fixed_red_pepper_to_box",
+      "source_id": "BV1j441157px",
+      "identity": "同一堆切开的红椒圈片，以带浅色椒芯的主体为可认特征；独立椒圈及散籽不在本目标内。",
+      "coverage": "同一镜头连续板上→双手抓起悬空→盒口遮挡→左侧蓝扣保鲜盒。此源曾用于上一轮接触实验的独立帧。",
+      "same_shot_start_frame": 3260,
+      "anchors": [
+        {
+          "frame": 3290,
+          "state": "board",
+          "decoded_bgr_sha256": "4894c37f22ba7de826787ae5304dcbc2d79442cbab92a7324a356c32c015e294",
+          "food_box": [
+            309,
+            143,
+            601,
+            303
+          ],
+          "observation": "同一组红椒主体平放在木板，板面与切片相接。下方孤立椒圈和右上细小椒片不记。",
+          "image": "inputs/BV1j441157px/3290.jpg",
+          "image_sha256": "266db3022a23ad2daef7a02e233b62299961c6d3f5fe6211038d835c1a15e23b"
+        },
+        {
+          "frame": 3372,
+          "state": "held",
+          "decoded_bgr_sha256": "61a06582cb8bfb9c6b8b7a1126985093cc8d54782201ee58953c07732ad1c6ea",
+          "food_box": [
+            311,
+            54,
+            563,
+            212
+          ],
+          "observation": "左手拢着红椒圈向左上抬起，椒圈和板面的下缘在连续相邻图像中分开，右手仍靠近另外的小片。",
+          "image": "inputs/BV1j441157px/3372.jpg",
+          "image_sha256": "7e9cdc36002287ff9114b5e0221da41c94bc7c2670242831b60079c1922cf757"
+        },
+        {
+          "frame": 3375,
+          "state": "held",
+          "decoded_bgr_sha256": "bf97091402a6e4f4331ce1f74458e39bd1e1d62e30cb6a8ff8eaff626dc607b3",
+          "food_box": [
+            183,
+            3,
+            451,
+            173
+          ],
+          "observation": "红椒堆被左手带向镜头左侧的盒口，红椒投影已越过案板后边缘且尚未到盒口。",
+          "image": "inputs/BV1j441157px/3375.jpg",
+          "image_sha256": "18d36dcc81516a82beca8ac5030d9ddff5cf506e642ba93f14c8ce61b07601fa"
+        },
+        {
+          "frame": 3383,
+          "state": "unknown",
+          "decoded_bgr_sha256": "ff909d3a71d302fce730b7a20ba8d6db3dbe5040a1f3a3dbcf2a42bcd2e62ccd",
+          "food_box": [
+            0,
+            0,
+            83,
+            111
+          ],
+          "observation": "同一堆椒圈至画面左缘和蓝扣盒口，因裁切与盒壁遮挡，当前无法确认是否已由盒底承托。",
+          "image": "inputs/BV1j441157px/3383.jpg",
+          "image_sha256": "9506b920dcc2d23576918a01aac6fa97b3e9eecd7f3a1f326cf13b8f5a25e703"
+        },
+        {
+          "frame": 3415,
+          "state": "container",
+          "decoded_bgr_sha256": "9dc241255ae4519a361b3170009b315e8cb4f263cae6c269434ffddd77c9415f",
+          "food_box": [
+            0,
+            12,
+            83,
+            105
+          ],
+          "observation": "红椒主体已经静置于板左侧的透明盒中，盒内可见红色切面与浅色芯，回看连续转移可辨认是前述堆。",
+          "image": "inputs/BV1j441157px/3415.jpg",
+          "image_sha256": "e40aabb1226db9dbf20fb7e077fc3379f39ce7c911f3e0726e2e2396f8f9971a"
+        }
+      ],
+      "evidence": "fixed_red_pepper_to_box_anchors.jpg",
+      "cohort": "development",
+      "controls": [
+        {
+          "episode": "fixed_red_pepper_to_box",
+          "source_id": "BV1j441157px",
+          "frame": 3485,
+          "kind": "out_of_view_or_removed",
+          "same_shot": true,
+          "age_from_container_anchor_seconds": 2.8,
+          "control_seed": {
+            "frame": 3415,
+            "food_box": [
+              0,
+              12,
+              83,
+              105
+            ],
+            "state": "container",
+            "decoded_bgr_sha256": "9dc241255ae4519a361b3170009b315e8cb4f263cae6c269434ffddd77c9415f"
+          },
+          "decoded_bgr_sha256": "728832bd475261d7c63f5c851e3bb4e1d0da39120a536fafbbb1ae00cde6a437",
+          "observation": "画面左侧蓝扣盒被操作者带出画面；盒中的目标椒片已随盒移走。板上的两个孤立椒片和散籽不在预标批次内。",
+          "image": "inputs/BV1j441157px/3485.jpg",
+          "image_sha256": "22196fd5869d568dbdc524e35ca605e469df1690ec60b478a0fc77baa09cfb2e"
+        }
+      ],
+      "seeds": []
+    },
+    {
+      "id": "fixed_pink_slices_to_bowl",
+      "source_id": "BV1684y1r7HX",
+      "identity": "同一批粉色薄切片，以从板左侧第一趟送入白碗的主体片群为准；留在板上或刀上的零散余片作旁证，未单独追踪每片。",
+      "coverage": "同一镜头连续板上→手与宽刀搬运至碗上方→装碗过程手遮挡→白碗内。此源曾用于上一轮接触实验的其他时段。",
+      "same_shot_start_frame": 5680,
+      "anchors": [
+        {
+          "frame": 5715,
+          "state": "board",
+          "decoded_bgr_sha256": "e6e4e50783173029583cf9251604979a119158ddbadf7e03936c504593f6fa3c",
+          "food_box": [
+            15,
+            260,
+            252,
+            499
+          ],
+          "observation": "粉色薄片堆在木板左半区，白碗此时空。定位以待第一次搬运的可见主体为主。",
+          "image": "inputs/BV1684y1r7HX/5715.jpg",
+          "image_sha256": "7d948a5234b9f9b43e23f057890ef05e639c06e2230a31d1910b1cbf9f046adf"
+        },
+        {
+          "frame": 5767,
+          "state": "held",
+          "decoded_bgr_sha256": "c4a2011bb46cd8f6cd2e15598d559c49887255c9e0d30d16a0f6dbd5195c1b14",
+          "food_box": [
+            13,
+            401,
+            191,
+            610
+          ],
+          "observation": "宽刀和手带着切片主体离开木板下沿，碗未承托；主体大部被手挡住，可见粉片边缘且连续帧显示由刀面托举。",
+          "image": "inputs/BV1684y1r7HX/5767.jpg",
+          "image_sha256": "428c6110d7d3bd521bf1d51f950853b9c379995a75ceead478c1d7012e6fe426"
+        },
+        {
+          "frame": 5771,
+          "state": "held",
+          "decoded_bgr_sha256": "3e079a16ff728aa2cb55a3a18e386ef535e4cbaac8393a0100138cf2ca76184d",
+          "food_box": [
+            37,
+            436,
+            210,
+            640
+          ],
+          "observation": "手和刀在白碗左上方继续托举同批切片，板左缘的主体已离开台面，尚未释放主体。",
+          "image": "inputs/BV1684y1r7HX/5771.jpg",
+          "image_sha256": "d5cdbb922f5c5c05594e588d36f058fb3014e1c18e327e12cebf7e1322390af5"
+        },
+        {
+          "frame": 5790,
+          "state": "unknown",
+          "decoded_bgr_sha256": "6484bc6f07599e51370ede328a9fe31dc002c9bea963208509688483075da456",
+          "food_box": null,
+          "observation": "手遮住碗口，刀上还有部分可见切片，不能为转移主体指定唯一支撑面，省略主体框。",
+          "image": "inputs/BV1684y1r7HX/5790.jpg",
+          "image_sha256": "80bd82f92719f9244af381375de91bd5a02659b9bdd41fa7610894a8bcd1365b"
+        },
+        {
+          "frame": 5862,
+          "state": "container",
+          "decoded_bgr_sha256": "e71de70aa83fee659dcd0f43f238eda825b65d0f8317565c459d49c41fea23ec",
+          "food_box": [
+            120,
+            525,
+            288,
+            695
+          ],
+          "observation": "第一趟的主体已与手、刀分离，静置于白碗内；板上余片尚未被第二次运入。",
+          "image": "inputs/BV1684y1r7HX/5862.jpg",
+          "image_sha256": "8b1d3345c655a3481f4a29984c093ee8e5862c8682ca54847e2b108254dd572b"
+        }
+      ],
+      "evidence": "fixed_pink_slices_to_bowl_anchors.jpg",
+      "cohort": "development",
+      "controls": [
+        {
+          "episode": "fixed_pink_slices_to_bowl",
+          "source_id": "BV1684y1r7HX",
+          "frame": 5986,
+          "kind": "merged_or_unidentifiable",
+          "same_shot": true,
+          "age_from_container_anchor_seconds": 4.133333,
+          "control_seed": {
+            "frame": 5862,
+            "food_box": [
+              120,
+              525,
+              288,
+              695
+            ],
+            "state": "container",
+            "decoded_bgr_sha256": "e71de70aa83fee659dcd0f43f238eda825b65d0f8317565c459d49c41fea23ec"
+          },
+          "decoded_bgr_sha256": "d25d9e4c039f0b37a62f51413e31c22929707427510b03bb17ef9523c41bea46",
+          "observation": "第二趟把同色余片装入同一白碗并用手整理。仍可辨认碗内粉色食材，但第一趟与第二趟的薄片重叠，不能确定原批次的边界。",
+          "image": "inputs/BV1684y1r7HX/5986.jpg",
+          "image_sha256": "5c96dab3548f675507438cf959ffc21c49fe1af1b55f28565b9dea34e1c7b86c"
+        }
+      ],
+      "seeds": [
+        {
+          "episode": "fixed_pink_slices_to_bowl",
+          "source_id": "BV1684y1r7HX",
+          "frame": 5724,
+          "state": "board",
+          "food_box": [
+            25,
+            259,
+            180,
+            465
+          ],
+          "decoded_bgr_sha256": "e382303af87b95c4d86a38d4f601a8d8ca26d04956f405e9d4a2c10ceddcda44",
+          "same_shot_as_existing_anchors": true,
+          "observation": "画面左侧第一趟要移出的粉片还在板面，手正向左侧收拢，右下被手遮挡；框是当前暴露部分的近似范围，排除右侧散片。",
+          "image": "inputs/BV1684y1r7HX/5724.jpg",
+          "image_sha256": "b81222b15440a8b22f00ab2c8a3c257f36422b920b5f756b781115ad25be954a"
+        }
+      ]
+    },
+    {
+      "id": "moving_brown_cube",
+      "source_id": "BV1dHckzwEBA",
+      "identity": "手持的同一块深棕色整方块，案板上切成一组条块后收进左侧透明盒。仅按外观称为棕色方块，不确定确切品类。",
+      "coverage": "held_to_board_to_container",
+      "same_shot_start_frame": 16545,
+      "same_shot_end_frame": 17303,
+      "continuity": "原视角从走道转到砧板，随头转动明显。相邻帧的前臂、地漏和案板连续移动。F16613 落板，期间方块在视野内切成条块，F17240 重新集合，F17270–F17290 转入同一盒，未发现切镜。沿途中手和刀会遮挡食材，手持→触板→入盒的粗粒度实体连续。",
+      "landmarks": [
+        {
+          "transition": "held_to_board",
+          "last_confident_before_frame": 16599,
+          "first_confident_after_frame": 16613,
+          "note": "F16603–F16609 左手仍托着方块，接触线被挡；F16613 左手已松开。"
+        },
+        {
+          "transition": "board_to_container",
+          "last_confident_before_frame": 17240,
+          "first_confident_after_frame": 17292,
+          "note": "F17274–F17281 手和刀遮住落点，F17283 后刀撤走；F17292 手也离开，前右侧原有空位被填入。"
+        }
+      ],
+      "anchors": [
+        {
+          "frame": 16573,
+          "state": "held",
+          "decoded_bgr_sha256": "c925f8fd8d68a6d3a7453128cd64037de105fc12608bb007791c0578276fda03",
+          "food_box": [
+            55,
+            77,
+            194,
+            206
+          ],
+          "food_box_quality": "tight_visible",
+          "same_shot_verified_previous": [
+            16558,
+            16565
+          ],
+          "observation": "方块全部由左掌托住，脚下是地面和地漏，全程未与台面或容器接触。",
+          "image": "inputs/BV1dHckzwEBA/16573.jpg",
+          "image_sha256": "e7735ed012cc440dda849ca76cfcda4785306d5815cce023997a6b6af7651101"
+        },
+        {
+          "frame": 16589,
+          "state": "held",
+          "decoded_bgr_sha256": "515e48af4c7339a3b27d03c20d821ad6c9bffb628b0baf1a808484b363122d71",
+          "food_box": [
+            257,
+            0,
+            350,
+            75
+          ],
+          "food_box_quality": "tight_visible",
+          "same_shot_verified_previous": [
+            16574,
+            16581
+          ],
+          "observation": "同一方块仍在同一手掌，至走道末端转向准备台，上沿稍被截掉。",
+          "image": "inputs/BV1dHckzwEBA/16589.jpg",
+          "image_sha256": "581f22ef24410a793ede2fc476849177c0746956f17cb9719573d2fe90f6e9c9"
+        },
+        {
+          "frame": 16613,
+          "state": "board",
+          "decoded_bgr_sha256": "cde78a0b481daeab77515e988aba8fcb749c05bb9d28a7cc96714b44e7868a00",
+          "food_box": [
+            296,
+            44,
+            392,
+            134
+          ],
+          "food_box_quality": "tight_visible",
+          "same_shot_verified_previous": [
+            16598,
+            16605
+          ],
+          "observation": "左手已经松开，完整方块平放于深色圆木案板。",
+          "image": "inputs/BV1dHckzwEBA/16613.jpg",
+          "image_sha256": "32b2cbd8c0ef2f5bac6efa34327c1afcf21f5be937ba706024c8db38282319e0"
+        },
+        {
+          "frame": 17240,
+          "state": "board",
+          "decoded_bgr_sha256": "6e21b254c57d0a50ffb2ff583828c1409408506a09988ada2d8745459c68619d",
+          "food_box": [
+            289,
+            69,
+            384,
+            146
+          ],
+          "food_box_quality": "tight_visible",
+          "same_shot_verified_previous": [
+            17225,
+            17232
+          ],
+          "observation": "同一方块已切成条块，仍平放在板上，手从左侧靠近准备拢起。",
+          "image": "inputs/BV1dHckzwEBA/17240.jpg",
+          "image_sha256": "45f4a3092b35878cb131900e6a38c9928bfc04982a7ef86ac619feeec5811ce6"
+        },
+        {
+          "frame": 17292,
+          "state": "container",
+          "decoded_bgr_sha256": "7bea03ac737c184cff9aa81452fc1bf7eb40ac925db5d88f54c5177f5202de2d",
+          "food_box": [
+            168,
+            81,
+            263,
+            162
+          ],
+          "food_box_quality": "new_subgroup_after_merge",
+          "same_shot_verified_previous": [
+            17277,
+            17284
+          ],
+          "observation": "整组条块由刀与手转进左盒的前右区域，刀已撤走，盒中已有同色条块。以可识别的新增分区画框。",
+          "image": "inputs/BV1dHckzwEBA/17292.jpg",
+          "image_sha256": "09e83ed222a054cdadd945a2a6deda40acdc381ea2b7297ac0569a6e057bd4d9"
+        }
+      ],
+      "continuity_scan": {
+        "first_checked_frame": 16545,
+        "last_checked_frame": 17303,
+        "native_consecutive_frame_pairs": 758,
+        "max_reduced_gray_change": [
+          [
+            30.604,
+            16588
+          ],
+          [
+            30.005,
+            16593
+          ],
+          [
+            29.64,
+            16590
+          ],
+          [
+            29.112,
+            16591
+          ]
+        ],
+        "description": "Reduced grayscale average absolute difference used only to prioritize manual review. These largest changes were consistent with continuous POV motion, not automatic cut labels."
+      },
+      "evidence": "moving_brown_cube_anchors.jpg",
+      "cohort": "development",
+      "controls": [
+        {
+          "episode": "moving_brown_cube",
+          "source_id": "BV1dHckzwEBA",
+          "frame": 17306,
+          "kind": "occluded_unknown",
+          "same_shot": true,
+          "age_from_container_anchor_seconds": 0.466667,
+          "control_seed": {
+            "frame": 17292,
+            "food_box": [
+              168,
+              81,
+              263,
+              162
+            ],
+            "state": "container",
+            "decoded_bgr_sha256": "7bea03ac737c184cff9aa81452fc1bf7eb40ac925db5d88f54c5177f5202de2d"
+          },
+          "decoded_bgr_sha256": "1e7a73a11e2e8efd5a45f8b522ea250ea2f9e20d59613ac853aaf19e7d70168e",
+          "observation": "手臂经过左侧透明盒，遮挡一部分原批次与相邻条块。盒及部分棕色条块仍在，无法从这一帧确认原批次的完整范围，不作缺失计分。",
+          "image": "inputs/BV1dHckzwEBA/17306.jpg",
+          "image_sha256": "cf3622f12fdd546ba25037488ef498ef586cff01d51d0a9d230766a9aa45269e"
+        }
+      ],
+      "seeds": []
+    },
+    {
+      "id": "moving_pale_chunks",
+      "source_id": "BV1UALG6XEPE",
+      "identity": "圆木板最后一小组浅棕白切块，操作者把这组经手和刀转入右侧已装有同类切块的白色漏篮。个体混入后无法完整区分。",
+      "coverage": "board_to_held_to_container",
+      "same_shot_start_frame": 4020,
+      "same_shot_end_frame": 4125,
+      "continuity": "两侧白篮、案板纹理、袖口、刀和台面连续移动，可逐帧追踪剩余切块并确认转入右篮。画面在 F4140 附近才切开，本段锚点及其 0.5 秒历史均不跨切镜。",
+      "landmarks": [
+        {
+          "transition": "board_to_held",
+          "last_confident_before_frame": 4065,
+          "first_confident_after_frame": 4098,
+          "note": "F4077 正收拢且接触面被手刀遮住。F4098 切块随手越过案板边，位于篮上方。"
+        },
+        {
+          "transition": "held_to_container",
+          "last_confident_before_frame": 4098,
+          "first_confident_after_frame": 4106,
+          "note": "F4101–F4105 刀板抽开、手落下，切块开始和原有堆重叠。"
+        }
+      ],
+      "anchors": [
+        {
+          "frame": 4065,
+          "state": "board",
+          "decoded_bgr_sha256": "01ef0fc0d2c7218fe77f9ce6d1854ffa3b47e0e0a20e34f716d09c417eba208a",
+          "food_box": [
+            193,
+            128,
+            330,
+            249
+          ],
+          "food_box_quality": "tight_visible",
+          "same_shot_verified_previous": [
+            4050,
+            4057
+          ],
+          "observation": "最后一小组切块连成短排，直接贴在左边圆木板；手从外侧收拢，右篮内原有切块不在此框内。",
+          "image": "inputs/BV1UALG6XEPE/4065.jpg",
+          "image_sha256": "37561512aed72e29d96d0d3033f3d23187b6179776bbd5b19c44a0e7cf2d7377"
+        },
+        {
+          "frame": 4077,
+          "state": "unknown",
+          "decoded_bgr_sha256": "42c82b3f7024093c3dd46f5b20cfe572d9d865da01a88011d4e282085fc98f01",
+          "food_box": [
+            328,
+            119,
+            410,
+            206
+          ],
+          "food_box_quality": "tight_visible",
+          "same_shot_verified_previous": [
+            4062,
+            4069
+          ],
+          "observation": "手和刀夹拢这组，食材与案板的接触线被挡，此刻无法分清仍贴板还是已被托起。",
+          "image": "inputs/BV1UALG6XEPE/4077.jpg",
+          "image_sha256": "b0470644d93a2bf4c593423a003f9d8bf96cdc8b39090422fb2c8a15c2fa310c"
+        },
+        {
+          "frame": 4098,
+          "state": "held",
+          "decoded_bgr_sha256": "7525625a315781689c4f7e7d5d4756e20551f5f73919f47dcd422eae0f81e599",
+          "food_box": [
+            445,
+            52,
+            510,
+            132
+          ],
+          "food_box_quality": "tight_visible",
+          "same_shot_verified_previous": [
+            4083,
+            4090
+          ],
+          "observation": "手和刀联合托着切块移过案板边，现在投入白篮前，切块在篮内原堆的上方。",
+          "image": "inputs/BV1UALG6XEPE/4098.jpg",
+          "image_sha256": "0662123063eb6466d0f8db5ef785440f54e220abb605416bd60881c48402fa75"
+        },
+        {
+          "frame": 4106,
+          "state": "container",
+          "decoded_bgr_sha256": "6b4a7c7f17bc95a29b3d1bcf3b30f07185b6a0fa97109ca12db343ddc9098f25",
+          "food_box": [
+            382,
+            130,
+            522,
+            234
+          ],
+          "food_box_quality": "new_subgroup_after_merge",
+          "same_shot_verified_previous": [
+            4091,
+            4098
+          ],
+          "observation": "刀向右撤离，手将最后一小组并进右篮上层，食材现由篮中已有切块和篮底支撑。盒内相同块已部分混合，框仅为新加入上层附近的近似区域。",
+          "image": "inputs/BV1UALG6XEPE/4106.jpg",
+          "image_sha256": "e827037c4a442ccdb9e6f7f1d1bd00a863385b127721d0a95101ff70a543b30b"
+        }
+      ],
+      "continuity_scan": {
+        "first_checked_frame": 4020,
+        "last_checked_frame": 4125,
+        "native_consecutive_frame_pairs": 105,
+        "max_reduced_gray_change": [
+          [
+            16.536,
+            4059
+          ],
+          [
+            16.419,
+            4044
+          ],
+          [
+            16.135,
+            4092
+          ],
+          [
+            15.555,
+            4094
+          ]
+        ],
+        "description": "Reduced grayscale average absolute difference used only to prioritize manual review. These largest changes were consistent with continuous POV motion, not automatic cut labels."
+      },
+      "evidence": "moving_pale_chunks_anchors.jpg",
+      "cohort": "development",
+      "controls": [
+        {
+          "episode": "moving_pale_chunks",
+          "source_id": "BV1UALG6XEPE",
+          "frame": 4127,
+          "kind": "merged_or_unidentifiable",
+          "same_shot": true,
+          "age_from_container_anchor_seconds": 0.7,
+          "control_seed": {
+            "frame": 4106,
+            "food_box": [
+              382,
+              130,
+              522,
+              234
+            ],
+            "state": "container",
+            "decoded_bgr_sha256": "6b4a7c7f17bc95a29b3d1bcf3b30f07185b6a0fa97109ca12db343ddc9098f25"
+          },
+          "decoded_bgr_sha256": "4560c54c9b65000140068ef83d471dabe85b9737d4f4647ebc4f7aab11f0e864",
+          "observation": "新加入的浅棕白切块经手整理后与原有白篮内的同形食材混合，一些区域还有刀挡。看得见篮内同类食材，无法建立原目标批次的独立框。",
+          "image": "inputs/BV1UALG6XEPE/4127.jpg",
+          "image_sha256": "352e306189f713f58722cb537f867b07f2a3605388d9da3759e2793ffa08a5d0"
+        },
+        {
+          "episode": "moving_pale_chunks",
+          "source_id": "BV1UALG6XEPE",
+          "frame": 4141,
+          "kind": "out_of_view_or_removed",
+          "same_shot": false,
+          "age_from_container_anchor_seconds": 1.166667,
+          "control_seed": {
+            "frame": 4106,
+            "food_box": [
+              382,
+              130,
+              522,
+              234
+            ],
+            "state": "container",
+            "decoded_bgr_sha256": "6b4a7c7f17bc95a29b3d1bcf3b30f07185b6a0fa97109ca12db343ddc9098f25"
+          },
+          "decoded_bgr_sha256": "660e31dcbcd470ed084f6a6ffdd8184f76b243253604bbec5aac4a9bf70eedb6",
+          "observation": "F4138仍是案板和白篮，F4139已剪切到灶台和锅具。原目标食材、篮子及案板均不在画面。",
+          "image": "inputs/BV1UALG6XEPE/4141.jpg",
+          "image_sha256": "13e6e46a64c2cf32fe030a34e6a54cbd8ce4baf6927d25e0f7696866cad5906f"
+        }
+      ],
+      "seeds": [
+        {
+          "episode": "moving_pale_chunks",
+          "source_id": "BV1UALG6XEPE",
+          "frame": 4058,
+          "state": "board",
+          "food_box": [
+            39,
+            138,
+            211,
+            247
+          ],
+          "decoded_bgr_sha256": "645218793086ab1a9fac09661d31f2f2c93e33c972c3707961e4e11daf7446e6",
+          "same_shot_as_existing_anchors": true,
+          "observation": "圆木板左缘沿对角线排列的最后一小组浅色切块尚未被铲起，手此刻在这组切块右侧，排除篮子内的其他食材。",
+          "image": "inputs/BV1UALG6XEPE/4058.jpg",
+          "image_sha256": "e91fae3410dbba2971bfaa89968db91ab5a6297136efcdae69fea36985d0ee4f"
+        }
+      ]
+    },
+    {
+      "id": "fresh_fixed_carrot_landing",
+      "source_id": "BV1pq4y147jk",
+      "identity": "左手拿回并放下的带粉色薄层长方形橙色胡萝卜块；右侧一直放在板上的另一橙块排除。",
+      "coverage": "固定镜头内短时的明确悬空→接触不明→触板，未观察到入容器。该源曾用于12月8日的单帧几何对照，过渡区重新预标；与上一轮连续实验四个源不同。",
+      "same_shot_start_frame": 2895,
+      "anchors": [
+        {
+          "frame": 2927,
+          "state": "held",
+          "decoded_bgr_sha256": "d896b25876a47c0d2fecc369ba47f77aad1662c055dd963335d21b8bf4b8811e",
+          "food_box": [
+            649,
+            142,
+            928,
+            391
+          ],
+          "observation": "左手握着带粉色薄面橙块，板面与块下缘间可见空隙和分离阴影。右方另一橙块忽略。",
+          "image": "inputs/BV1pq4y147jk/2927.jpg",
+          "image_sha256": "9e458eb45a6a635ce91769063f831a4c2f9a2bdd33a7e8e6497f151720e8f508"
+        },
+        {
+          "frame": 2929,
+          "state": "held",
+          "decoded_bgr_sha256": "83a1975c4409853bbfec498fa065c9828a5d6add13a0c7869b185c0eb698f943",
+          "food_box": [
+            638,
+            211,
+            901,
+            419
+          ],
+          "observation": "同一橙块继续向左下方运动，左手托住向板下降；底面仍与板面可辨分离。",
+          "image": "inputs/BV1pq4y147jk/2929.jpg",
+          "image_sha256": "cac058569d16a08f8f10626abaf50d438a79d9e9ac946a73083c616671f26abf"
+        },
+        {
+          "frame": 2932,
+          "state": "unknown",
+          "decoded_bgr_sha256": "54b853480df524a2d21badbe519dd102f6ddf4f13574e81551561cfb383a4b3e",
+          "food_box": [
+            614,
+            276,
+            868,
+            447
+          ],
+          "observation": "指尖仍抓着橙块，前端靠近板面。阴影和边缘不足以肯定是否落板。",
+          "image": "inputs/BV1pq4y147jk/2932.jpg",
+          "image_sha256": "b8723b02064d2a4c0ff6aa9fffbf47dbe07820d801ad45bfdad7a327c3158179"
+        },
+        {
+          "frame": 2937,
+          "state": "board",
+          "decoded_bgr_sha256": "3f78ed187ae6522beeb8a8090dafbf8d77eec35c390f990985f6c76052e4d574",
+          "food_box": [
+            611,
+            307,
+            860,
+            450
+          ],
+          "observation": "左手扶着该块的近端，块的长边已贴在案板表面；后续松手保持原位。",
+          "image": "inputs/BV1pq4y147jk/2937.jpg",
+          "image_sha256": "4cf05e5c63760b90dbd6bfc3db19f4b3ad70f05daeaafe94c1bf7d9c6dc37c76"
+        },
+        {
+          "frame": 2947,
+          "state": "board",
+          "decoded_bgr_sha256": "24c4d540e451a9990ca20fa560570702f0dcbe95b2b4b2826ee013bf512e9d49",
+          "food_box": [
+            606,
+            325,
+            853,
+            455
+          ],
+          "observation": "左手离开，目标长方块仍稳定平放在板面，粉色薄层面可辨。",
+          "image": "inputs/BV1pq4y147jk/2947.jpg",
+          "image_sha256": "138b096cff44bc528ddc8a2979ea8b6ec3270487fcb42118a1e0dec8324fe32c"
+        }
+      ],
+      "cohort": "different_source",
+      "seeds": [],
+      "controls": []
+    },
+    {
+      "id": "fresh_mobile_pale_gourd_landing",
+      "source_id": "BV12a41187Ja",
+      "identity": "从画面右上被右手抓住并回放到圆绿板前侧的浅绿色瓜条，移动中在手腕两侧各露出一端；后方绿板上的另一根细条不计。",
+      "coverage": "连续过渡为悬空→手遮挡→案板支撑。该源曾用于项目逐帧实验的其他时段；与上一轮连续实验四个源不同。此段背景钢件与绿板随拍摄位置连续平移。",
+      "same_shot_start_frame": 3956,
+      "anchors": [
+        {
+          "frame": 3977,
+          "state": "held",
+          "decoded_bgr_sha256": "8dd0fa5882360a55abd055a31b312bd5441641fd53ad54645d5dd2ef8b98f813",
+          "food_box": [
+            652,
+            142,
+            1280,
+            320
+          ],
+          "observation": "瓜条跨右腕两侧同时可见，离案板有明显间隔。框是同一瓜条可见端之并集，手腕遮住中间且右端裁切。",
+          "image": "inputs/BV12a41187Ja/3977.jpg",
+          "image_sha256": "931694d57883f3cd3a9f3df76e2d48bfeefe09a2333c709f948c928585e3a4a0"
+        },
+        {
+          "frame": 3979,
+          "state": "held",
+          "decoded_bgr_sha256": "ea72ccf987e2317d37d410dc4536bc956fc99b609c601e926edcb0dbc80e871c",
+          "food_box": [
+            492,
+            242,
+            1280,
+            467
+          ],
+          "observation": "目标从抬高位置连续下降，握持手臂两侧露出浅色条端，朝镜头的右端与绿板之间仍可见分离，板上另有一根瓜条。",
+          "image": "inputs/BV12a41187Ja/3979.jpg",
+          "image_sha256": "6500e10642118c170a7bd3a484985261647c1218101d6b73b737cb27ce89930e"
+        },
+        {
+          "frame": 3983,
+          "state": "unknown",
+          "decoded_bgr_sha256": "e1621abd593a530de3c2f381c659747c6ece60fcfb79c4c0d3b9d7b66af7ba23",
+          "food_box": [
+            430,
+            355,
+            1047,
+            521
+          ],
+          "observation": "两端仍可追踪，持握手覆盖中段，瓜条方向开始趋平但接触线被手遮挡。",
+          "image": "inputs/BV12a41187Ja/3983.jpg",
+          "image_sha256": "de87f561070ad293bc52dd5850a6e6b2964ada4aa918e5b7442e9bf1f56e53c3"
+        },
+        {
+          "frame": 3989,
+          "state": "board",
+          "decoded_bgr_sha256": "af3bb390596e2b32f895014e1ce475afcd3d2f7b5cd7378c31133a0194169b1d",
+          "food_box": [
+            420,
+            372,
+            1029,
+            485
+          ],
+          "observation": "案板前缘可见的近侧瓜条压着绿板，手在中间稳住。框仅包住属于该近侧瓜条的两个可见部分。",
+          "image": "inputs/BV12a41187Ja/3989.jpg",
+          "image_sha256": "b72700c9998c6a79de65b4120ce0f2e6d0fd9e02c3694cd7ba96dc59db44fb08"
+        },
+        {
+          "frame": 3992,
+          "state": "board",
+          "decoded_bgr_sha256": "6caed15a6a9c731d4521b1b5b8e29a8a34cb5f2b6979a7fda6d9a34209e9f3bb",
+          "food_box": [
+            422,
+            381,
+            1035,
+            483
+          ],
+          "observation": "近侧瓜条继续停在绿板上，右手固定中段，大刀在上方；后方平行瓜条排除。",
+          "image": "inputs/BV12a41187Ja/3992.jpg",
+          "image_sha256": "7c40a9c11b340a9281d4e41c35ae020f2098747ef6e7e804bcfdba8b88133abb"
+        }
+      ],
+      "cohort": "different_source",
+      "seeds": [],
+      "controls": []
+    }
+  ],
+  "references": {
+    "occlusion_transition_20261209\\fixed_truth.json": "7876e6271b846a738205e2465a87009851f3b65492e74ef59d31ecf79a1a1a30",
+    "occlusion_transition_20261209\\fixed_input.json": "196359e6343facd1208d28e900289727709d468e1e8a98ee926f2e8521d90d00",
+    "occlusion_transition_20261209\\fixed_inference.json": "be2b313d86c1d1a15f6b61a0ebdd39cff5fb2d2ba02ad96e789b5f7d05feb4d0",
+    "occlusion_transition_20261209\\moving_truth.json": "9c14e0c6512a596061afe9d212bdc8425a8999ef9e28e2c45b2a851ec382b510",
+    "occlusion_transition_20261209\\moving_input.json": "3cc9dfc5e482a29fa3ce509e6fa688ca6ba0b7bda733df1696113bc78325d5eb",
+    "occlusion_transition_20261209\\moving_inference.json": "e45f4391e1d42839b777341708a56a1fa935ae1aa880bd2521b5a990bb4f3e73",
+    "prelabel_fresh/transition_truth.json": "00fa2a1372d56f0cf5441484875238c97d230e5c99a78a5b7f918f76f8c79382",
+    "prelabel_controls/controls.json": "e0cf833081dc951902b3435123784d0f7ce61dce98dc7adb3fa5bbfb06bb6bc4"
+  },
+  "queries": [
+    {
+      "video": "BV12a41187Ja",
+      "frame": 3977,
+      "image": "inputs/BV12a41187Ja/3977.jpg",
+      "sha256": "931694d57883f3cd3a9f3df76e2d48bfeefe09a2333c709f948c928585e3a4a0"
+    },
+    {
+      "video": "BV12a41187Ja",
+      "frame": 3979,
+      "image": "inputs/BV12a41187Ja/3979.jpg",
+      "sha256": "6500e10642118c170a7bd3a484985261647c1218101d6b73b737cb27ce89930e"
+    },
+    {
+      "video": "BV12a41187Ja",
+      "frame": 3983,
+      "image": "inputs/BV12a41187Ja/3983.jpg",
+      "sha256": "de87f561070ad293bc52dd5850a6e6b2964ada4aa918e5b7442e9bf1f56e53c3"
+    },
+    {
+      "video": "BV12a41187Ja",
+      "frame": 3989,
+      "image": "inputs/BV12a41187Ja/3989.jpg",
+      "sha256": "b72700c9998c6a79de65b4120ce0f2e6d0fd9e02c3694cd7ba96dc59db44fb08"
+    },
+    {
+      "video": "BV12a41187Ja",
+      "frame": 3992,
+      "image": "inputs/BV12a41187Ja/3992.jpg",
+      "sha256": "7c40a9c11b340a9281d4e41c35ae020f2098747ef6e7e804bcfdba8b88133abb"
+    },
+    {
+      "video": "BV1684y1r7HX",
+      "frame": 5724,
+      "image": "inputs/BV1684y1r7HX/5724.jpg",
+      "sha256": "b81222b15440a8b22f00ab2c8a3c257f36422b920b5f756b781115ad25be954a"
+    },
+    {
+      "video": "BV1UALG6XEPE",
+      "frame": 4058,
+      "image": "inputs/BV1UALG6XEPE/4058.jpg",
+      "sha256": "e91fae3410dbba2971bfaa89968db91ab5a6297136efcdae69fea36985d0ee4f"
+    },
+    {
+      "video": "BV1pq4y147jk",
+      "frame": 2927,
+      "image": "inputs/BV1pq4y147jk/2927.jpg",
+      "sha256": "9e458eb45a6a635ce91769063f831a4c2f9a2bdd33a7e8e6497f151720e8f508"
+    },
+    {
+      "video": "BV1pq4y147jk",
+      "frame": 2929,
+      "image": "inputs/BV1pq4y147jk/2929.jpg",
+      "sha256": "cac058569d16a08f8f10626abaf50d438a79d9e9ac946a73083c616671f26abf"
+    },
+    {
+      "video": "BV1pq4y147jk",
+      "frame": 2932,
+      "image": "inputs/BV1pq4y147jk/2932.jpg",
+      "sha256": "b8723b02064d2a4c0ff6aa9fffbf47dbe07820d801ad45bfdad7a327c3158179"
+    },
+    {
+      "video": "BV1pq4y147jk",
+      "frame": 2937,
+      "image": "inputs/BV1pq4y147jk/2937.jpg",
+      "sha256": "4cf05e5c63760b90dbd6bfc3db19f4b3ad70f05daeaafe94c1bf7d9c6dc37c76"
+    },
+    {
+      "video": "BV1pq4y147jk",
+      "frame": 2947,
+      "image": "inputs/BV1pq4y147jk/2947.jpg",
+      "sha256": "138b096cff44bc528ddc8a2979ea8b6ec3270487fcb42118a1e0dec8324fe32c"
+    }
+  ],
+  "reused_boxes": [
+    {
+      "video": "BV1684y1r7HX",
+      "frame": 5715,
+      "boxes": {
+        "boards": [
+          [
+            0.0,
+            155.916,
+            480.0,
+            542.724
+          ]
+        ],
+        "containers": [
+          [
+            114.24,
+            537.612,
+            297.6,
+            721.644
+          ],
+          [
+            216.0,
+            738.684,
+            336.0,
+            852.0
+          ],
+          [
+            321.6,
+            698.64,
+            480.0,
+            852.0
+          ],
+          [
+            120.0,
+            783.84,
+            225.6,
+            852.0
+          ]
+        ],
+        "food": [
+          [
+            24.0,
+            265.824,
+            259.2,
+            511.2
+          ],
+          [
+            0.0,
+            681.6,
+            86.4,
+            741.24
+          ],
+          [
+            0.0,
+            766.8,
+            86.4,
+            852.0
+          ]
+        ]
+      }
+    },
+    {
+      "video": "BV1684y1r7HX",
+      "frame": 5767,
+      "boxes": {
+        "boards": [
+          [
+            48.0,
+            142.284,
+            480.0,
+            559.764
+          ]
+        ],
+        "containers": [
+          [
+            119.04,
+            534.204,
+            300.0,
+            724.2
+          ],
+          [
+            215.04,
+            738.684,
+            324.0,
+            852.0
+          ],
+          [
+            324.0,
+            696.084,
+            480.0,
+            852.0
+          ],
+          [
+            120.0,
+            781.284,
+            228.0,
+            852.0
+          ]
+        ],
+        "food": [
+          [
+            0.0,
+            681.6,
+            96.0,
+            745.5
+          ],
+          [
+            0.0,
+            762.54,
+            96.0,
+            852.0
+          ],
+          [
+            156.0,
+            255.6,
+            240.0,
+            366.36
+          ],
+          [
+            156.0,
+            255.6,
+            240.0,
+            366.36
+          ]
+        ]
+      }
+    },
+    {
+      "video": "BV1684y1r7HX",
+      "frame": 5771,
+      "boxes": {
+        "boards": [
+          [
+            48.0,
+            143.136,
+            480.0,
+            562.32
+          ]
+        ],
+        "containers": [
+          [
+            129.6,
+            551.244,
+            302.4,
+            719.94
+          ],
+          [
+            211.2,
+            736.98,
+            326.4,
+            852.0
+          ],
+          [
+            321.6,
+            687.564,
+            475.2,
+            852.0
+          ],
+          [
+            120.0,
+            775.32,
+            225.6,
+            852.0
+          ]
+        ],
+        "food": [
+          [
+            129.6,
+            255.6,
+            264.0,
+            408.96
+          ],
+          [
+            0.0,
+            681.6,
+            86.4,
+            741.24
+          ],
+          [
+            0.0,
+            758.28,
+            86.4,
+            852.0
+          ]
+        ]
+      }
+    },
+    {
+      "video": "BV1684y1r7HX",
+      "frame": 5790,
+      "boxes": null
+    },
+    {
+      "video": "BV1684y1r7HX",
+      "frame": 5862,
+      "boxes": {
+        "boards": [
+          [
+            0.0,
+            167.844,
+            480.0,
+            553.8
+          ]
+        ],
+        "containers": [
+          [
+            120.0,
+            525.684,
+            312.0,
+            724.2
+          ]
+        ],
+        "food": [
+          [
+            132.0,
+            532.5,
+            300.0,
+            715.68
+          ],
+          [
+            0.0,
+            660.3,
+            86.4,
+            732.72
+          ],
+          [
+            0.0,
+            758.28,
+            86.4,
+            852.0
+          ]
+        ]
+      }
+    },
+    {
+      "video": "BV1UALG6XEPE",
+      "frame": 4065,
+      "boxes": {
+        "boards": [
+          [
+            132.912,
+            74.88,
+            532.5,
+            432.0
+          ]
+        ],
+        "containers": [
+          [
+            0.0,
+            74.88,
+            213.0,
+            432.0
+          ],
+          [
+            468.6,
+            74.88,
+            766.8,
+            336.0
+          ],
+          [
+            85.2,
+            74.88,
+            213.0,
+            144.0
+          ],
+          [
+            664.56,
+            74.88,
+            766.8,
+            144.0
+          ]
+        ],
+        "food": [
+          [
+            132.912,
+            74.88,
+            532.5,
+            432.0
+          ],
+          [
+            468.6,
+            74.88,
+            766.8,
+            336.0
+          ],
+          [
+            85.2,
+            74.88,
+            213.0,
+            144.0
+          ],
+          [
+            664.56,
+            74.88,
+            766.8,
+            144.0
+          ]
+        ]
+      }
+    },
+    {
+      "video": "BV1UALG6XEPE",
+      "frame": 4077,
+      "boxes": {
+        "boards": [
+          [
+            255.6,
+            85.44,
+            596.4,
+            432.0
+          ]
+        ],
+        "containers": [
+          [
+            0.0,
+            66.24,
+            238.56,
+            479.04
+          ],
+          [
+            577.656,
+            75.84,
+            850.296,
+            336.0
+          ],
+          [
+            213.0,
+            0.0,
+            340.8,
+            85.44
+          ],
+          [
+            340.8,
+            0.0,
+            468.6,
+            85.44
+          ],
+          [
+            468.6,
+            0.0,
+            596.4,
+            85.44
+          ]
+        ],
+        "food": [
+          [
+            577.656,
+            75.84,
+            850.296,
+            336.0
+          ],
+          [
+            213.0,
+            0.0,
+            340.8,
+            85.44
+          ],
+          [
+            340.8,
+            0.0,
+            468.6,
+            85.44
+          ],
+          [
+            468.6,
+            0.0,
+            596.4,
+            85.44
+          ]
+        ]
+      }
+    },
+    {
+      "video": "BV1UALG6XEPE",
+      "frame": 4098,
+      "boxes": {
+        "boards": [],
+        "containers": [
+          [
+            339.096,
+            71.04,
+            613.44,
+            372.48
+          ]
+        ],
+        "food": [
+          [
+            339.096,
+            71.04,
+            613.44,
+            372.48
+          ],
+          [
+            0.0,
+            109.44,
+            340.8,
+            372.48
+          ]
+        ]
+      }
+    },
+    {
+      "video": "BV1UALG6XEPE",
+      "frame": 4106,
+      "boxes": {
+        "boards": [],
+        "containers": [
+          [
+            281.16,
+            80.64,
+            596.4,
+            384.0
+          ],
+          [
+            0.0,
+            144.0,
+            127.8,
+            240.0
+          ],
+          [
+            494.16,
+            0.0,
+            596.4,
+            80.64
+          ]
+        ],
+        "food": [
+          [
+            281.16,
+            80.64,
+            596.4,
+            384.0
+          ],
+          [
+            0.0,
+            144.0,
+            127.8,
+            240.0
+          ],
+          [
+            494.16,
+            0.0,
+            596.4,
+            80.64
+          ]
+        ]
+      }
+    },
+    {
+      "video": "BV1dHckzwEBA",
+      "frame": 16573,
+      "boxes": null
+    },
+    {
+      "video": "BV1dHckzwEBA",
+      "frame": 16589,
+      "boxes": {
+        "boards": [],
+        "containers": [
+          [
+            485.76,
+            180.0,
+            640.0,
+            288.0
+          ],
+          [
+            485.76,
+            72.0,
+            640.0,
+            162.0
+          ]
+        ],
+        "food": [
+          [
+            485.76,
+            180.0,
+            640.0,
+            288.0
+          ],
+          [
+            485.76,
+            72.0,
+            640.0,
+            162.0
+          ]
+        ]
+      }
+    },
+    {
+      "video": "BV1dHckzwEBA",
+      "frame": 16613,
+      "boxes": {
+        "boards": [
+          [
+            211.2,
+            0.0,
+            504.32,
+            247.68
+          ]
+        ],
+        "containers": [
+          [
+            0.0,
+            0.0,
+            190.08,
+            121.68
+          ],
+          [
+            568.32,
+            0.0,
+            640.0,
+            172.08
+          ]
+        ],
+        "food": [
+          [
+            64.0,
+            0.0,
+            160.0,
+            85.68
+          ],
+          [
+            286.08,
+            49.68,
+            384.0,
+            139.68
+          ]
+        ]
+      }
+    },
+    {
+      "video": "BV1dHckzwEBA",
+      "frame": 17240,
+      "boxes": {
+        "boards": [
+          [
+            215.68,
+            0.0,
+            512.0,
+            226.8
+          ]
+        ],
+        "containers": [
+          [
+            0.0,
+            0.0,
+            190.08,
+            198.0
+          ],
+          [
+            512.0,
+            0.0,
+            640.0,
+            72.0
+          ]
+        ],
+        "food": [
+          [
+            55.68,
+            36.0,
+            160.0,
+            162.0
+          ],
+          [
+            298.88,
+            61.2,
+            384.0,
+            147.6
+          ]
+        ]
+      }
+    },
+    {
+      "video": "BV1dHckzwEBA",
+      "frame": 17292,
+      "boxes": {
+        "boards": [],
+        "containers": [
+          [
+            113.28,
+            0.0,
+            288.0,
+            187.2
+          ],
+          [
+            305.28,
+            0.0,
+            638.72,
+            198.0
+          ]
+        ],
+        "food": [
+          [
+            115.2,
+            0.0,
+            286.08,
+            183.6
+          ],
+          [
+            307.2,
+            0.0,
+            638.72,
+            198.0
+          ]
+        ]
+      }
+    },
+    {
+      "video": "BV1j441157px",
+      "frame": 3290,
+      "boxes": {
+        "boards": [
+          [
+            85.2,
+            87.84,
+            779.58,
+            426.24
+          ]
+        ],
+        "containers": [
+          [
+            0.0,
+            48.0,
+            134.616,
+            244.8
+          ]
+        ],
+        "food": [
+          [
+            304.164,
+            133.44,
+            590.436,
+            357.6
+          ],
+          [
+            0.0,
+            87.84,
+            66.456,
+            234.24
+          ]
+        ]
+      }
+    },
+    {
+      "video": "BV1j441157px",
+      "frame": 3372,
+      "boxes": {
+        "boards": [
+          [
+            85.2,
+            91.2,
+            777.876,
+            426.24
+          ]
+        ],
+        "containers": [
+          [
+            0.0,
+            0.0,
+            132.06,
+            247.2
+          ]
+        ],
+        "food": [
+          [
+            315.24,
+            48.0,
+            558.06,
+            216.0
+          ],
+          [
+            346.764,
+            306.24,
+            411.516,
+            354.24
+          ],
+          [
+            545.28,
+            151.2,
+            613.44,
+            199.2
+          ]
+        ]
+      }
+    },
+    {
+      "video": "BV1j441157px",
+      "frame": 3375,
+      "boxes": {
+        "boards": [
+          [
+            85.2,
+            85.44,
+            781.284,
+            426.24
+          ]
+        ],
+        "containers": [
+          [
+            0.0,
+            0.0,
+            127.8,
+            248.64
+          ]
+        ],
+        "food": [
+          [
+            194.256,
+            0.0,
+            455.82,
+            164.64
+          ],
+          [
+            346.764,
+            306.24,
+            412.368,
+            355.2
+          ],
+          [
+            547.836,
+            152.64,
+            620.256,
+            196.8
+          ]
+        ]
+      }
+    },
+    {
+      "video": "BV1j441157px",
+      "frame": 3383,
+      "boxes": {
+        "boards": [
+          [
+            84.348,
+            83.04,
+            779.58,
+            420.96
+          ]
+        ],
+        "containers": [
+          [
+            0.0,
+            0.0,
+            133.764,
+            249.6
+          ]
+        ],
+        "food": [
+          [
+            345.06,
+            302.4,
+            411.516,
+            350.4
+          ],
+          [
+            547.836,
+            153.6,
+            626.22,
+            201.6
+          ]
+        ]
+      }
+    },
+    {
+      "video": "BV1j441157px",
+      "frame": 3415,
+      "boxes": {
+        "boards": [
+          [
+            82.644,
+            83.04,
+            779.58,
+            425.76
+          ]
+        ],
+        "containers": [
+          [
+            0.0,
+            0.0,
+            133.764,
+            248.16
+          ]
+        ],
+        "food": [
+          [
+            345.06,
+            303.36,
+            411.516,
+            355.2
+          ],
+          [
+            534.204,
+            155.52,
+            630.48,
+            203.04
+          ],
+          [
+            0.0,
+            0.0,
+            85.2,
+            144.0
+          ]
+        ]
+      }
+    }
+  ]
+}

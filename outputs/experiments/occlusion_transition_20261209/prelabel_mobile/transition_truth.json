@@ -1,0 +1,287 @@
+{
+  "schema": "board-misuse/support-transition-prelabel-v1",
+  "scope": "Pre-model moving/POV labels. Same-shot anchor states; transition intervals are bounds, not exact onset. Container-stage group identity is retained by context, exact individual boxes become uncertain after merge.",
+  "sources": {
+    "BV1dHckzwEBA": {
+      "project_relative_path": "待导入视频/kitchennew_BV1dHckzwEBA.mp4",
+      "source_sha256": "325b3279fac3c0280d5ffc04416ff11e70fff61b047adbc026f22182652a44cf",
+      "fps": 30.0,
+      "native_wh": [
+        640,
+        360
+      ],
+      "camera": "moving",
+      "prior_project_source": true,
+      "source_history": "Earlier board/food replay video; different brown-cube event than previous contact F14100.",
+      "camera_evidence": "POV movement across time confirmed against static counter/floor landmarks; camera moves relative to the board and baskets."
+    },
+    "BV1UALG6XEPE": {
+      "project_relative_path": "待导入视频/日常第一视角厨房 [BV1UALG6XEPE].mp4",
+      "source_sha256": "7441ceef49b2b058771c2316aba15ebf4f318bd1ef650e9df36e13bbd0345298",
+      "fps": 30.0,
+      "native_wh": [
+        852,
+        480
+      ],
+      "camera": "moving",
+      "prior_project_source": true,
+      "source_history": "Earlier first contact and temporal-observation video, previously inspected F4080; this evaluation is an extension on the same source.",
+      "camera_evidence": "POV movement across time confirmed against static counter/floor landmarks; camera moves relative to the board and baskets."
+    }
+  },
+  "episodes": [
+    {
+      "id": "moving_brown_cube",
+      "source_id": "BV1dHckzwEBA",
+      "identity": "手持的同一块深棕色整方块，案板上切成一组条块后收进左侧透明盒。仅按外观称为棕色方块，不确定确切品类。",
+      "coverage": "held_to_board_to_container",
+      "same_shot_start_frame": 16545,
+      "same_shot_end_frame": 17303,
+      "continuity": "原视角从走道转到砧板，随头转动明显。相邻帧的前臂、地漏和案板连续移动。F16613 落板，期间方块在视野内切成条块，F17240 重新集合，F17270–F17290 转入同一盒，未发现切镜。沿途中手和刀会遮挡食材，手持→触板→入盒的粗粒度实体连续。",
+      "landmarks": [
+        {
+          "transition": "held_to_board",
+          "last_confident_before_frame": 16599,
+          "first_confident_after_frame": 16613,
+          "note": "F16603–F16609 左手仍托着方块，接触线被挡；F16613 左手已松开。"
+        },
+        {
+          "transition": "board_to_container",
+          "last_confident_before_frame": 17240,
+          "first_confident_after_frame": 17292,
+          "note": "F17274–F17281 手和刀遮住落点，F17283 后刀撤走；F17292 手也离开，前右侧原有空位被填入。"
+        }
+      ],
+      "anchors": [
+        {
+          "frame": 16573,
+          "state": "held",
+          "decoded_bgr_sha256": "c925f8fd8d68a6d3a7453128cd64037de105fc12608bb007791c0578276fda03",
+          "food_box": [
+            55,
+            77,
+            194,
+            206
+          ],
+          "food_box_quality": "tight_visible",
+          "same_shot_verified_previous": [
+            16558,
+            16565
+          ],
+          "observation": "方块全部由左掌托住，脚下是地面和地漏，全程未与台面或容器接触。"
+        },
+        {
+          "frame": 16589,
+          "state": "held",
+          "decoded_bgr_sha256": "515e48af4c7339a3b27d03c20d821ad6c9bffb628b0baf1a808484b363122d71",
+          "food_box": [
+            257,
+            0,
+            350,
+            75
+          ],
+          "food_box_quality": "tight_visible",
+          "same_shot_verified_previous": [
+            16574,
+            16581
+          ],
+          "observation": "同一方块仍在同一手掌，至走道末端转向准备台，上沿稍被截掉。"
+        },
+        {
+          "frame": 16613,
+          "state": "board",
+          "decoded_bgr_sha256": "cde78a0b481daeab77515e988aba8fcb749c05bb9d28a7cc96714b44e7868a00",
+          "food_box": [
+            296,
+            44,
+            392,
+            134
+          ],
+          "food_box_quality": "tight_visible",
+          "same_shot_verified_previous": [
+            16598,
+            16605
+          ],
+          "observation": "左手已经松开，完整方块平放于深色圆木案板。"
+        },
+        {
+          "frame": 17240,
+          "state": "board",
+          "decoded_bgr_sha256": "6e21b254c57d0a50ffb2ff583828c1409408506a09988ada2d8745459c68619d",
+          "food_box": [
+            289,
+            69,
+            384,
+            146
+          ],
+          "food_box_quality": "tight_visible",
+          "same_shot_verified_previous": [
+            17225,
+            17232
+          ],
+          "observation": "同一方块已切成条块，仍平放在板上，手从左侧靠近准备拢起。"
+        },
+        {
+          "frame": 17292,
+          "state": "container",
+          "decoded_bgr_sha256": "7bea03ac737c184cff9aa81452fc1bf7eb40ac925db5d88f54c5177f5202de2d",
+          "food_box": [
+            168,
+            81,
+            263,
+            162
+          ],
+          "food_box_quality": "new_subgroup_after_merge",
+          "same_shot_verified_previous": [
+            17277,
+            17284
+          ],
+          "observation": "整组条块由刀与手转进左盒的前右区域，刀已撤走，盒中已有同色条块。以可识别的新增分区画框。"
+        }
+      ],
+      "continuity_scan": {
+        "first_checked_frame": 16545,
+        "last_checked_frame": 17303,
+        "native_consecutive_frame_pairs": 758,
+        "max_reduced_gray_change": [
+          [
+            30.604,
+            16588
+          ],
+          [
+            30.005,
+            16593
+          ],
+          [
+            29.64,
+            16590
+          ],
+          [
+            29.112,
+            16591
+          ]
+        ],
+        "description": "Reduced grayscale average absolute difference used only to prioritize manual review. These largest changes were consistent with continuous POV motion, not automatic cut labels."
+      },
+      "evidence": "moving_brown_cube_anchors.jpg"
+    },
+    {
+      "id": "moving_pale_chunks",
+      "source_id": "BV1UALG6XEPE",
+      "identity": "圆木板最后一小组浅棕白切块，操作者把这组经手和刀转入右侧已装有同类切块的白色漏篮。个体混入后无法完整区分。",
+      "coverage": "board_to_held_to_container",
+      "same_shot_start_frame": 4020,
+      "same_shot_end_frame": 4125,
+      "continuity": "两侧白篮、案板纹理、袖口、刀和台面连续移动，可逐帧追踪剩余切块并确认转入右篮。画面在 F4140 附近才切开，本段锚点及其 0.5 秒历史均不跨切镜。",
+      "landmarks": [
+        {
+          "transition": "board_to_held",
+          "last_confident_before_frame": 4065,
+          "first_confident_after_frame": 4098,
+          "note": "F4077 正收拢且接触面被手刀遮住。F4098 切块随手越过案板边，位于篮上方。"
+        },
+        {
+          "transition": "held_to_container",
+          "last_confident_before_frame": 4098,
+          "first_confident_after_frame": 4106,
+          "note": "F4101–F4105 刀板抽开、手落下，切块开始和原有堆重叠。"
+        }
+      ],
+      "anchors": [
+        {
+          "frame": 4065,
+          "state": "board",
+          "decoded_bgr_sha256": "01ef0fc0d2c7218fe77f9ce6d1854ffa3b47e0e0a20e34f716d09c417eba208a",
+          "food_box": [
+            193,
+            128,
+            330,
+            249
+          ],
+          "food_box_quality": "tight_visible",
+          "same_shot_verified_previous": [
+            4050,
+            4057
+          ],
+          "observation": "最后一小组切块连成短排，直接贴在左边圆木板；手从外侧收拢，右篮内原有切块不在此框内。"
+        },
+        {
+          "frame": 4077,
+          "state": "unknown",
+          "decoded_bgr_sha256": "42c82b3f7024093c3dd46f5b20cfe572d9d865da01a88011d4e282085fc98f01",
+          "food_box": [
+            328,
+            119,
+            410,
+            206
+          ],
+          "food_box_quality": "tight_visible",
+          "same_shot_verified_previous": [
+            4062,
+            4069
+          ],
+          "observation": "手和刀夹拢这组，食材与案板的接触线被挡，此刻无法分清仍贴板还是已被托起。"
+        },
+        {
+          "frame": 4098,
+          "state": "held",
+          "decoded_bgr_sha256": "7525625a315781689c4f7e7d5d4756e20551f5f73919f47dcd422eae0f81e599",
+          "food_box": [
+            445,
+            52,
+            510,
+            132
+          ],
+          "food_box_quality": "tight_visible",
+          "same_shot_verified_previous": [
+            4083,
+            4090
+          ],
+          "observation": "手和刀联合托着切块移过案板边，现在投入白篮前，切块在篮内原堆的上方。"
+        },
+        {
+          "frame": 4106,
+          "state": "container",
+          "decoded_bgr_sha256": "6b4a7c7f17bc95a29b3d1bcf3b30f07185b6a0fa97109ca12db343ddc9098f25",
+          "food_box": [
+            382,
+            130,
+            522,
+            234
+          ],
+          "food_box_quality": "new_subgroup_after_merge",
+          "same_shot_verified_previous": [
+            4091,
+            4098
+          ],
+          "observation": "刀向右撤离，手将最后一小组并进右篮上层，食材现由篮中已有切块和篮底支撑。盒内相同块已部分混合，框仅为新加入上层附近的近似区域。"
+        }
+      ],
+      "continuity_scan": {
+        "first_checked_frame": 4020,
+        "last_checked_frame": 4125,
+        "native_consecutive_frame_pairs": 105,
+        "max_reduced_gray_change": [
+          [
+            16.536,
+            4059
+          ],
+          [
+            16.419,
+            4044
+          ],
+          [
+            16.135,
+            4092
+          ],
+          [
+            15.555,
+            4094
+          ]
+        ],
+        "description": "Reduced grayscale average absolute difference used only to prioritize manual review. These largest changes were consistent with continuous POV motion, not automatic cut labels."
+      },
+      "evidence": "moving_pale_chunks_anchors.jpg"
+    }
+  ]
+}

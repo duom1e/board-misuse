@@ -1,0 +1,321 @@
+{
+  "scope": "Manual control seed and deliberately withheld real detections. These are diagnostic only.",
+  "inputs_sha256": "495a75e7790435ecb84e485daf77e67f8e52deba960ae0dd1fcbadffbefae9a9",
+  "scores_sha256": "eebcb97ffd331e281363d1e2f378724b243b3811bba2e7a4b912935318149d0d",
+  "near_exit_sha256": {
+    "near_exit_seed.json": "9425a5b81b22283ddc8b999bf5464410f2d6693a5dafba42f4fe0b98235c6566"
+  },
+  "rows": [
+    {
+      "kind": "manual_seed_control",
+      "episode": "fixed_red_pepper_to_box",
+      "camera": "fixed",
+      "frame": 3485,
+      "actual": "out_of_view_or_removed",
+      "same_shot": true,
+      "seed_frame": 3480,
+      "age_s": 0.2,
+      "hold_box": [
+        0,
+        30,
+        72,
+        139
+      ],
+      "flow_box": null,
+      "flow": {
+        "reason": "box_leaves_frame",
+        "last_frame": 3480,
+        "last_motion": {
+          "seed_points": 40,
+          "previous_points": 40,
+          "forward_backward_points": 30,
+          "appearance_median_ncc": 0.9911459684371948,
+          "appearance_points": 30,
+          "inliers": 30,
+          "inlier_fraction": 1.0,
+          "inlier_grid_cells": 8,
+          "relative_point_span": [
+            0.4861111111111111,
+            0.6880733944954128
+          ],
+          "scale": 1.0248033330365771,
+          "rotation_degrees": -0.7245632606317242,
+          "visible_fraction": 0.8065691212831319,
+          "reason": "box_leaves_frame",
+          "accepted": false
+        },
+        "steps_completed": 0
+      }
+    },
+    {
+      "kind": "simulated_dropped_detection",
+      "episode": "fixed_red_pepper_to_box",
+      "camera": "fixed",
+      "frame": 3375,
+      "actual": "held",
+      "seed_frame": 3372,
+      "age_s": 0.12,
+      "hold_box": [
+        315.24,
+        48.0,
+        558.06,
+        216.0
+      ],
+      "flow_box": null,
+      "hold_iou": 0.24458172921156196,
+      "flow_iou": null,
+      "flow": {
+        "reason": "insufficient_motion_consensus",
+        "last_frame": 3372,
+        "last_motion": {
+          "seed_points": 52,
+          "previous_points": 52,
+          "forward_backward_points": 47,
+          "appearance_median_ncc": 0.9758254885673523,
+          "appearance_points": 46,
+          "inliers": 24,
+          "inlier_fraction": 0.5217391304347826,
+          "reason": "insufficient_motion_consensus",
+          "accepted": false
+        },
+        "steps_completed": 0
+      }
+    },
+    {
+      "kind": "simulated_dropped_detection",
+      "episode": "fixed_red_pepper_to_box",
+      "camera": "fixed",
+      "frame": 3415,
+      "actual": "container",
+      "seed_frame": 3375,
+      "age_s": 1.6,
+      "hold_box": [
+        194.256,
+        0.0,
+        455.82,
+        164.64
+      ],
+      "flow_box": null,
+      "hold_iou": 0.0,
+      "flow_iou": null,
+      "flow": {
+        "reason": "insufficient_motion_consensus",
+        "last_frame": 3375,
+        "last_motion": {
+          "seed_points": 37,
+          "previous_points": 37,
+          "forward_backward_points": 28,
+          "appearance_median_ncc": 0.9853749871253967,
+          "appearance_points": 28,
+          "inliers": 11,
+          "inlier_fraction": 0.39285714285714285,
+          "reason": "insufficient_motion_consensus",
+          "accepted": false
+        },
+        "steps_completed": 0
+      }
+    },
+    {
+      "kind": "manual_seed_control",
+      "episode": "moving_brown_cube",
+      "camera": "moving",
+      "frame": 17306,
+      "actual": "occluded_unknown",
+      "same_shot": true,
+      "seed_frame": 17292,
+      "age_s": 0.4666666666666667,
+      "hold_box": [
+        168,
+        81,
+        263,
+        162
+      ],
+      "flow_box": null,
+      "flow": {
+        "reason": "spatially_concentrated_tracks",
+        "last_frame": 17297,
+        "last_motion": {
+          "seed_points": 32,
+          "previous_points": 15,
+          "forward_backward_points": 13,
+          "appearance_median_ncc": 0.8025388717651367,
+          "appearance_points": 12,
+          "inliers": 8,
+          "inlier_fraction": 0.6666666666666666,
+          "inlier_grid_cells": 4,
+          "relative_point_span": [
+            0.1473684210526316,
+            0.4814814814814815
+          ],
+          "reason": "spatially_concentrated_tracks",
+          "accepted": false
+        },
+        "steps_completed": 5
+      }
+    },
+    {
+      "kind": "manual_seed_control",
+      "episode": "moving_pale_chunks",
+      "camera": "moving",
+      "frame": 4127,
+      "actual": "merged_or_unidentifiable",
+      "same_shot": true,
+      "seed_frame": 4106,
+      "age_s": 0.7,
+      "hold_box": [
+        382,
+        130,
+        522,
+        234
+      ],
+      "flow_box": null,
+      "flow": {
+        "reason": "insufficient_motion_consensus",
+        "last_frame": 4106,
+        "last_motion": {
+          "seed_points": 66,
+          "previous_points": 66,
+          "forward_backward_points": 56,
+          "appearance_median_ncc": 0.8491965532302856,
+          "appearance_points": 53,
+          "inliers": 34,
+          "inlier_fraction": 0.6415094339622641,
+          "reason": "insufficient_motion_consensus",
+          "accepted": false
+        },
+        "steps_completed": 0
+      }
+    },
+    {
+      "kind": "manual_seed_control",
+      "episode": "moving_pale_chunks",
+      "camera": "moving",
+      "frame": 4141,
+      "actual": "out_of_view_or_removed",
+      "same_shot": false,
+      "seed_frame": 4106,
+      "age_s": 1.1666666666666667,
+      "hold_box": [
+        382,
+        130,
+        522,
+        234
+      ],
+      "flow_box": null,
+      "flow": {
+        "reason": "insufficient_motion_consensus",
+        "last_frame": 4106,
+        "last_motion": {
+          "seed_points": 66,
+          "previous_points": 66,
+          "forward_backward_points": 56,
+          "appearance_median_ncc": 0.8491965532302856,
+          "appearance_points": 53,
+          "inliers": 34,
+          "inlier_fraction": 0.6415094339622641,
+          "reason": "insufficient_motion_consensus",
+          "accepted": false
+        },
+        "steps_completed": 0
+      }
+    },
+    {
+      "kind": "simulated_dropped_detection",
+      "episode": "fresh_fixed_carrot_landing",
+      "camera": "fixed",
+      "frame": 2929,
+      "actual": "held",
+      "seed_frame": 2927,
+      "age_s": 0.06666666666666667,
+      "hold_box": [
+        646.4,
+        149.76,
+        928.0,
+        403.2
+      ],
+      "flow_box": null,
+      "hold_iou": 0.6343663243805461,
+      "flow_iou": null,
+      "flow": {
+        "reason": "insufficient_motion_consensus",
+        "last_frame": 2927,
+        "last_motion": {
+          "seed_points": 51,
+          "previous_points": 51,
+          "forward_backward_points": 30,
+          "appearance_median_ncc": 0.9607908129692078,
+          "appearance_points": 29,
+          "inliers": 8,
+          "inlier_fraction": 0.27586206896551724,
+          "reason": "insufficient_motion_consensus",
+          "accepted": false
+        },
+        "steps_completed": 0
+      }
+    },
+    {
+      "kind": "simulated_dropped_detection",
+      "episode": "fresh_fixed_carrot_landing",
+      "camera": "fixed",
+      "frame": 2937,
+      "actual": "board",
+      "seed_frame": 2929,
+      "age_s": 0.26666666666666666,
+      "hold_box": [
+        637.44,
+        236.16,
+        892.16,
+        430.56
+      ],
+      "flow_box": null,
+      "hold_iou": 0.4772145360438913,
+      "flow_iou": null,
+      "flow": {
+        "reason": "insufficient_motion_consensus",
+        "last_frame": 2929,
+        "last_motion": {
+          "seed_points": 31,
+          "previous_points": 31,
+          "forward_backward_points": 11,
+          "appearance_median_ncc": 0.958966076374054,
+          "appearance_points": 11,
+          "inliers": 6,
+          "inlier_fraction": 0.5454545454545454,
+          "reason": "insufficient_motion_consensus",
+          "accepted": false
+        },
+        "steps_completed": 0
+      }
+    },
+    {
+      "kind": "simulated_dropped_detection",
+      "episode": "fresh_fixed_carrot_landing",
+      "camera": "fixed",
+      "frame": 2947,
+      "actual": "board",
+      "seed_frame": 2937,
+      "age_s": 0.3333333333333333,
+      "hold_box": [
+        601.6,
+        329.76,
+        860.16,
+        453.6
+      ],
+      "flow_box": null,
+      "hold_iou": 0.9119567568268921,
+      "flow_iou": null,
+      "flow": {
+        "reason": "insufficient_bidirectional_tracks",
+        "last_frame": 2937,
+        "last_motion": {
+          "seed_points": 32,
+          "previous_points": 32,
+          "forward_backward_points": 1,
+          "reason": "insufficient_bidirectional_tracks",
+          "accepted": false
+        },
+        "steps_completed": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "seeds": [
+    {
+      "episode": "fixed_red_pepper_to_box",
+      "source_id": "BV1j441157px",
+      "frame": 3480,
+      "state": "container",
+      "food_box": [
+        0,
+        30,
+        72,
+        139
+      ],
+      "decoded_bgr_sha256": "4f20bdec1de55852a3694c687c19dbdb8904da266939678f65fcc3a81d9cd387",
+      "same_shot_as_existing_anchors": true,
+      "observation": "蓝扣盒左侧已超出画幅，仍能看见此前放入盒的那组红椒片。框仅覆盖剩余可见部分，不包含蓝扣或右侧其他食材。",
+      "paired_control_frame": 3485,
+      "paired_control_sha256": "728832bd475261d7c63f5c851e3bb4e1d0da39120a536fafbbb1ae00cde6a437",
+      "seconds_before_control": 0.2
+    }
+  ],
+  "scope": "Manually localized near-exit seed for a conditional tracking stress; not an automatic prior detection."
+}

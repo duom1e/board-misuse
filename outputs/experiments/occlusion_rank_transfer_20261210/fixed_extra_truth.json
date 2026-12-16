@@ -1,0 +1,103 @@
+{
+  "sources": {
+    "BV1ux411g7tW": {
+      "project_relative_path": "待导入视频/餐厅主厨展示基本刀工技巧 [BV1ux411g7tW].mp4",
+      "source_sha256": "48e4fa08670041bb70e72ed15b4469d20ede08fea20b4e21dce124bd185682c3",
+      "fps": 29.97002997002997,
+      "native_wh": [
+        852,
+        480
+      ],
+      "camera": "fixed"
+    }
+  },
+  "frames": [
+    {
+      "video": "BV1ux411g7tW",
+      "frame": 8866,
+      "decoded_bgr_sha256": "25ae700853f98adea72bd8d99d15a94685b877ebb3fa93d40b18280fc342e563",
+      "observation": "固定镜头内白碟尚未接到蒜末。刀面承托蒜末悬于板上，碟左另有少量蒜末留在板上。",
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F8866:garlic_carried_by_knife",
+          "state": "held",
+          "box": [
+            77,
+            102,
+            194,
+            211
+          ],
+          "details": "由刀面承托的白黄色蒜末，和碟底有可见间隔。"
+        },
+        {
+          "id": "BV1ux411g7tW:F8866:garlic_on_board",
+          "state": "board",
+          "box": [
+            257,
+            322,
+            377,
+            420
+          ],
+          "details": "留在板上的蒜末，白碟尚未接触此食材组。"
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F8866:empty_white_dish",
+          "kind": "empty_container",
+          "box": [
+            378,
+            244,
+            703,
+            424
+          ],
+          "details": "可见碟内为空，刀上食材与碟底分离。外框覆盖整个可见白碟。"
+        }
+      ]
+    },
+    {
+      "video": "BV1ux411g7tW",
+      "frame": 8877,
+      "decoded_bgr_sha256": "29918501e14eeca14546bef6dcf3026bcc55257332214bf834257a5f7d5e3ff5",
+      "observation": "固定镜头内白碟尚未接到蒜末。刀面承托蒜末悬于板上，碟左另有少量蒜末留在板上。",
+      "targets": [
+        {
+          "id": "BV1ux411g7tW:F8877:garlic_carried_by_knife",
+          "state": "held",
+          "box": [
+            288,
+            120,
+            450,
+            222
+          ],
+          "details": "由刀面承托的白黄色蒜末，和碟底有可见间隔。"
+        },
+        {
+          "id": "BV1ux411g7tW:F8877:garlic_on_board",
+          "state": "board",
+          "box": [
+            251,
+            323,
+            372,
+            420
+          ],
+          "details": "留在板上的蒜末，白碟尚未接触此食材组。"
+        }
+      ],
+      "distractors": [
+        {
+          "id": "BV1ux411g7tW:F8877:empty_white_dish",
+          "kind": "empty_container",
+          "box": [
+            368,
+            247,
+            677,
+            425
+          ],
+          "details": "可见碟内为空，刀上食材与碟底分离。外框覆盖整个可见白碟。"
+        }
+      ]
+    }
+  ],
+  "scope": "Supplemental controls only. Both negatives show the same dish and are not independent scenes. The filled dish in frame 8913 was locked separately. No model output used in visual annotation."
+}

@@ -1,0 +1,2313 @@
+{
+  "stage": "complete",
+  "queue_sha256": "274c91f9b2329c5137764e7852bad58e9827c771f56433faffd19875faf17ae2",
+  "model_config_sha256": "edac7703329133edfc53e46ac0081835144c99d7eebf28b71c732694d435224d",
+  "prompts": {
+    "full": "Look at the rectangle shown in the image. Is the main object delineated by the rectangle visible food? A: yes, the box delineates a visible group of food or an ingredient. B: no, the box mainly delineates a hand, knife, empty container, cutting board or other non-food object. C: uncertain, including mixed boxes without a clear main object. Ignore food outside the rectangle. Return only A, B or C.\nAnswer:",
+    "crop": "This is a crop. Judge only the main object enclosed by the magenta box. A: clearly visible edible ingredient or food group. B: the box mainly frames a bowl, plate, board, hand, knife, or other nonfood item; a few crumbs or an unrelated food group do not make the object food. C: unsure, or not enough visible evidence to distinguish. Return only A, B or C.\nAnswer:",
+    "support": "For the food marked by the magenta rectangle in the last image, choose the visible current support. Previous images are context for the same food only. Current frame decides. A: held by a hand or utensil with a visible gap from the cutting board and any container. B: visibly supported directly by a cutting board. C: visibly supported by a bowl, plate or tray. D: support is unclear, hidden or ambiguous. A hand touching the food does not prove it is suspended. Output only one uppercase letter A, B, C, or D.\nAnswer:"
+  },
+  "rows": [
+    {
+      "candidate_id": "BV1Mg411U7SV-F2000-P001",
+      "video": "BV1Mg411U7SV",
+      "frame": 2000,
+      "box": [
+        201.3541259765625,
+        345.774658203125,
+        809.165771484375,
+        699.9215087890625
+      ],
+      "full": {
+        "label": "food",
+        "logits": {
+          "A": 56.75,
+          "B": 37.25,
+          "C": 37.25
+        },
+        "ms": 151.815
+      },
+      "crop": {
+        "label": "food",
+        "logits": {
+          "A": 53.75,
+          "B": 35.75,
+          "C": 35.75
+        },
+        "ms": 96.48
+      },
+      "support": {
+        "label": "board",
+        "logits": {
+          "A": 38.75,
+          "B": 40.0,
+          "C": 28.0,
+          "D": 27.75
+        },
+        "ms": 147.637
+      }
+    },
+    {
+      "candidate_id": "BV1Mg411U7SV-F2000-P002",
+      "video": "BV1Mg411U7SV",
+      "frame": 2000,
+      "box": [
+        0.350830078125,
+        2.117950439453125,
+        1097.282470703125,
+        446.4005432128906
+      ],
+      "full": {
+        "label": "food",
+        "logits": {
+          "A": 57.5,
+          "B": 36.5,
+          "C": 37.25
+        },
+        "ms": 117.673
+      },
+      "crop": {
+        "label": "food",
+        "logits": {
+          "A": 56.75,
+          "B": 36.5,
+          "C": 36.25
+        },
+        "ms": 101.14
+      },
+      "support": {
+        "label": "held",
+        "logits": {
+          "A": 42.75,
+          "B": 38.0,
+          "C": 29.25,
+          "D": 29.5
+        },
+        "ms": 159.149
+      }
+    },
+    {
+      "candidate_id": "BV1Mg411U7SV-F2000-P003",
+      "video": "BV1Mg411U7SV",
+      "frame": 2000,
+      "box": [
+        400.6651306152344,
+        1.484130859375,
+        1090.6124267578125,
+        446.49505615234375
+      ],
+      "full": {
+        "label": "food",
+        "logits": {
+          "A": 56.25,
+          "B": 36.0,
+          "C": 36.75
+        },
+        "ms": 162.372
+      },
+      "crop": {
+        "label": "food",
+        "logits": {
+          "A": 55.5,
+          "B": 36.25,
+          "C": 35.25
+        },
+        "ms": 108.632
+      },
+      "support": {
+        "label": "board",
+        "logits": {
+          "A": 36.5,
+          "B": 39.25,
+          "C": 28.0,
+          "D": 29.125
+        },
+        "ms": 150.571
+      }
+    },
+    {
+      "candidate_id": "BV1Mg411U7SV-F2000-P004",
+      "video": "BV1Mg411U7SV",
+      "frame": 2000,
+      "box": [
+        27.076171875,
+        0.0,
+        1084.750732421875,
+        433.8443298339844
+      ],
+      "full": {
+        "label": "food",
+        "logits": {
+          "A": 59.0,
+          "B": 36.75,
+          "C": 37.25
+        },
+        "ms": 114.83
+      },
+      "crop": {
+        "label": "food",
+        "logits": {
+          "A": 59.25,
+          "B": 37.0,
+          "C": 36.0
+        },
+        "ms": 98.707
+      },
+      "support": {
+        "label": "held",
+        "logits": {
+          "A": 45.0,
+          "B": 37.75,
+          "C": 30.5,
+          "D": 30.5
+        },
+        "ms": 149.32
+      }
+    },
+    {
+      "candidate_id": "BV1Mg411U7SV-F2000-P005",
+      "video": "BV1Mg411U7SV",
+      "frame": 2000,
+      "box": [
+        0.0,
+        7.36956787109375,
+        1228.738037109375,
+        684.0927124023438
+      ],
+      "full": {
+        "label": "food",
+        "logits": {
+          "A": 50.5,
+          "B": 36.0,
+          "C": 35.75
+        },
+        "ms": 119.476
+      },
+      "crop": {
+        "label": "food",
+        "logits": {
+          "A": 48.25,
+          "B": 34.0,
+          "C": 34.5
+        },
+        "ms": 110.993
+      },
+      "support": {
+        "label": "board",
+        "logits": {
+          "A": 36.75,
+          "B": 38.0,
+          "C": 27.875,
+          "D": 27.0
+        },
+        "ms": 171.631
+      }
+    },
+    {
+      "candidate_id": "BV1Mg411U7SV-F2000-P006",
+      "video": "BV1Mg411U7SV",
+      "frame": 2000,
+      "box": [
+        87.89306640625,
+        412.994140625,
+        376.45361328125,
+        701.3197021484375
+      ],
+      "full": {
+        "label": "non_food",
+        "logits": {
+          "A": 39.25,
+          "B": 42.5,
+          "C": 34.0
+        },
+        "ms": 121.079
+      },
+      "crop": {
+        "label": "food",
+        "logits": {
+          "A": 48.0,
+          "B": 37.0,
+          "C": 35.0
+        },
+        "ms": 116.681
+      },
+      "support": {
+        "label": "board",
+        "logits": {
+          "A": 35.5,
+          "B": 40.75,
+          "C": 29.25,
+          "D": 30.25
+        },
+        "ms": 150.49
+      }
+    },
+    {
+      "candidate_id": "BV1Mg411U7SV-F2160-P007",
+      "video": "BV1Mg411U7SV",
+      "frame": 2160,
+      "box": [
+        173.2655029296875,
+        0.0,
+        1190.7481689453125,
+        712.872802734375
+      ],
+      "full": {
+        "label": "food",
+        "logits": {
+          "A": 62.0,
+          "B": 35.25,
+          "C": 35.5
+        },
+        "ms": 118.58
+      },
+      "crop": {
+        "label": "food",
+        "logits": {
+          "A": 57.5,
+          "B": 34.75,
+          "C": 36.75
+        },
+        "ms": 102.066
+      },
+      "support": {
+        "label": "container",
+        "logits": {
+          "A": 35.0,
+          "B": 36.5,
+          "C": 48.75,
+          "D": 30.375
+        },
+        "ms": 157.65
+      }
+    },
+    {
+      "candidate_id": "BV1Mg411U7SV-F2160-P008",
+      "video": "BV1Mg411U7SV",
+      "frame": 2160,
+      "box": [
+        1094.521240234375,
+        2.8752975463867188,
+        1170.6630859375,
+        54.18257141113281
+      ],
+      "full": {
+        "label": "food",
+        "logits": {
+          "A": 49.25,
+          "B": 37.25,
+          "C": 35.75
+        },
+        "ms": 139.447
+      },
+      "crop": {
+        "label": "food",
+        "logits": {
+          "A": 42.25,
+          "B": 37.25,
+          "C": 41.75
+        },
+        "ms": 140.69
+      },
+      "support": {
+        "label": "container",
+        "logits": {
+          "A": 33.0,
+          "B": 33.5,
+          "C": 39.25,
+          "D": 32.0
+        },
+        "ms": 153.017
+      }
+    },
+    {
+      "candidate_id": "BV1Mg411U7SV-F2160-P009",
+      "video": "BV1Mg411U7SV",
+      "frame": 2160,
+      "box": [
+        468.9263916015625,
+        107.6583251953125,
+        623.1019287109375,
+        250.69781494140625
+      ],
+      "full": {
+        "label": "food",
+        "logits": {
+          "A": 61.25,
+          "B": 35.5,
+          "C": 36.0
+        },
+        "ms": 120.495
+      },
+      "crop": {
+        "label": "food",
+        "logits": {
+          "A": 59.0,
+          "B": 36.5,
+          "C": 35.25
+        },
+        "ms": 101.652
+      },
+      "support": {
+        "label": "container",
+        "logits": {
+          "A": 35.75,
+          "B": 36.0,
+          "C": 49.75,
+          "D": 32.0
+        },
+        "ms": 152.614
+      }
+    },
+    {
+      "candidate_id": "BV1Mg411U7SV-F2160-P010",
+      "video": "BV1Mg411U7SV",
+      "frame": 2160,
+      "box": [
+        931.352294921875,
+        457.2508850097656,
+        1080.7869873046875,
+        600.6307373046875
+      ],
+      "full": {
+        "label": "food",
+        "logits": {
+          "A": 61.5,
+          "B": 36.0,
+          "C": 36.75
+        },
+        "ms": 121.51
+      },
+      "crop": {
+        "label": "food",
+        "logits": {
+          "A": 59.5,
+          "B": 36.0,
+          "C": 34.75
+        },
+        "ms": 104.533
+      },
+      "support": {
+        "label": "container",
+        "logits": {
+          "A": 35.25,
+          "B": 36.0,
+          "C": 48.25,
+          "D": 31.375
+        },
+        "ms": 163.916
+      }
+    },
+    {
+      "candidate_id": "BV1Mg411U7SV-F2160-P011",
+      "video": "BV1Mg411U7SV",
+      "frame": 2160,
+      "box": [
+        558.5098876953125,
+        232.92120361328125,
+        812.1527099609375,
+        382.24127197265625
+      ],
+      "full": {
+        "label": "food",
+        "logits": {
+          "A": 61.0,
+          "B": 35.5,
+          "C": 36.0
+        },
+        "ms": 119.634
+      },
+      "crop": {
+        "label": "food",
+        "logits": {
+          "A": 60.5,
+          "B": 35.5,
+          "C": 34.0
+        },
+        "ms": 101.688
+      },
+      "support": {
+        "label": "container",
+        "logits": {
+          "A": 35.0,
+          "B": 36.25,
+          "C": 48.75,
+          "D": 32.0
+        },
+        "ms": 153.076
+      }
+    },
+    {
+      "candidate_id": "BV1Vc411b7ov-F10189-P012",
+      "video": "BV1Vc411b7ov",
+      "frame": 10189,
+      "box": [
+        0.3842388987541199,
+        100.84451293945312,
+        78.37582397460938,
+        159.7337188720703
+      ],
+      "full": {
+        "label": "non_food",
+        "logits": {
+          "A": 40.5,
+          "B": 42.75,
+          "C": 32.75
+        },
+        "ms": 120.398
+      },
+      "crop": {
+        "label": "non_food",
+        "logits": {
+          "A": 45.0,
+          "B": 53.75,
+          "C": 37.25
+        },
+        "ms": 103.027
+      },
+      "support": {
+        "label": "held",
+        "logits": {
+          "A": 36.0,
+          "B": 35.25,
+          "C": 30.75,
+          "D": 31.0
+        },
+        "ms": 155.708
+      }
+    },
+    {
+      "candidate_id": "BV1Vc411b7ov-F10189-P013",
+      "video": "BV1Vc411b7ov",
+      "frame": 10189,
+      "box": [
+        169.68296813964844,
+        205.41571044921875,
+        213.02247619628906,
+        235.3822479248047
+      ],
+      "full": {
+        "label": "food",
+        "logits": {
+          "A": 52.25,
+          "B": 36.75,
+          "C": 35.5
+        },
+        "ms": 128.682
+      },
+      "crop": {
+        "label": "food",
+        "logits": {
+          "A": 50.0,
+          "B": 35.25,
+          "C": 40.5
+        },
+        "ms": 105.355
+      },
+      "support": {
+        "label": "board",
+        "logits": {
+          "A": 36.75,
+          "B": 40.0,
+          "C": 30.75,
+          "D": 27.125
+        },
+        "ms": 156.838
+      }
+    },
+    {
+      "candidate_id": "BV1Vc411b7ov-F10189-P014",
+      "video": "BV1Vc411b7ov",
+      "frame": 10189,
+      "box": [
+        426.9844665527344,
+        231.5323028564453,
+        461.102294921875,
+        257.61151123046875
+      ],
+      "full": {
+        "label": "food",
+        "logits": {
+          "A": 48.75,
+          "B": 37.25,
+          "C": 35.75
+        },
+        "ms": 122.349
+      },
+      "crop": {
+        "label": "food",
+        "logits": {
+          "A": 50.0,
+          "B": 36.75,
+          "C": 37.75
+        },
+        "ms": 100.719
+      },
+      "support": {
+        "label": "container",
+        "logits": {
+          "A": 34.25,
+          "B": 33.75,
+          "C": 34.5,
+          "D": 30.375
+        },
+        "ms": 154.037
+      }
+    },
+    {
+      "candidate_id": "BV1Vc411b7ov-F10189-P015",
+      "video": "BV1Vc411b7ov",
+      "frame": 10189,
+      "box": [
+        425.2743225097656,
+        229.87950134277344,
+        461.3249816894531,
+        260.089111328125
+      ],
+      "full": {
+        "label": "food",
+        "logits": {
+          "A": 55.0,
+          "B": 36.75,
+          "C": 36.5
+        },
+        "ms": 123.728
+      },
+      "crop": {
+        "label": "food",
+        "logits": {
+          "A": 52.75,
+          "B": 35.75,
+          "C": 37.0
+        },
+        "ms": 105.038
+      },
+      "support": {
+        "label": "held",
+        "logits": {
+          "A": 35.5,
+          "B": 33.0,
+          "C": 35.5,
+          "D": 32.75
+        },
+        "ms": 161.65
+      }
+    },
+    {
+      "candidate_id": "BV1Vc411b7ov-F10189-P016",
+      "video": "BV1Vc411b7ov",
+      "frame": 10189,
+      "box": [
+        0.0,
+        98.36351013183594,
+        77.15725708007812,
+        158.94752502441406
+      ],
+      "full": {
+        "label": "non_food",
+        "logits": {
+          "A": 41.0,
+          "B": 43.75,
+          "C": 33.25
+        },
+        "ms": 135.078
+      },
+      "crop": {
+        "label": "non_food",
+        "logits": {
+          "A": 43.5,
+          "B": 54.25,
+          "C": 37.5
+        },
+        "ms": 102.878
+      },
+      "support": {
+        "label": "held",
+        "logits": {
+          "A": 36.75,
+          "B": 35.25,
+          "C": 30.625,
+          "D": 31.125
+        },
+        "ms": 154.444
+      }
+    },
+    {
+      "candidate_id": "BV1Vc411b7ov-F10189-P017",
+      "video": "BV1Vc411b7ov",
+      "frame": 10189,
+      "box": [
+        0.3811580538749695,
+        147.38494873046875,
+        243.8111114501953,
+        326.5946350097656
+      ],
+      "full": {
+        "label": "food",
+        "logits": {
+          "A": 50.25,
+          "B": 37.25,
+          "C": 34.5
+        },
+        "ms": 121.957
+      },
+      "crop": {
+        "label": "food",
+        "logits": {
+          "A": 42.0,
+          "B": 35.0,
+          "C": 32.0
+        },
+        "ms": 105.005
+      },
+      "support": {
+        "label": "board",
+        "logits": {
+          "A": 36.5,
+          "B": 39.0,
+          "C": 30.0,
+          "D": 27.0
+        },
+        "ms": 156.284
+      }
+    },
+    {
+      "candidate_id": "BV1Vc411b7ov-F13860-P018",
+      "video": "BV1Vc411b7ov",
+      "frame": 13860,
+      "box": [
+        408.1437683105469,
+        310.4703063964844,
+        487.446533203125,
+        381.2589111328125
+      ],
+      "full": {
+        "label": "food",
+        "logits": {
+          "A": 55.5,
+          "B": 36.25,
+          "C": 37.0
+        },
+        "ms": 123.032
+      },
+      "crop": {
+        "label": "food",
+        "logits": {
+          "A": 43.5,
+          "B": 35.0,
+          "C": 40.5
+        },
+        "ms": 105.51
+      },
+      "support": {
+        "label": "container",
+        "logits": {
+          "A": 33.5,
+          "B": 33.25,
+          "C": 34.5,
+          "D": 28.125
+        },
+        "ms": 158.858
+      }
+    },
+    {
+      "candidate_id": "BV1Vc411b7ov-F13860-P019",
+      "video": "BV1Vc411b7ov",
+      "frame": 13860,
+      "box": [
+        299.333251953125,
+        330.02978515625,
+        385.6575927734375,
+        370.91815185546875
+      ],
+      "full": {
+        "label": "food",
+        "logits": {
+          "A": 54.25,
+          "B": 36.0,
+          "C": 36.5
+        },
+        "ms": 124.678
+      },
+      "crop": {
+        "label": "food",
+        "logits": {
+          "A": 48.25,
+          "B": 36.5,
+          "C": 39.0
+        },
+        "ms": 103.748
+      },
+      "support": {
+        "label": "board",
+        "logits": {
+          "A": 35.0,
+          "B": 39.0,
+          "C": 30.375,
+          "D": 29.75
+        },
+        "ms": 154.489
+      }
+    },
+    {
+      "candidate_id": "BV1Vc411b7ov-F13860-P020",
+      "video": "BV1Vc411b7ov",
+      "frame": 13860,
+      "box": [
+        397.4267883300781,
+        99.50062561035156,
+        564.2852172851562,
+        223.6697235107422
+      ],
+      "full": {
+        "label": "food",
+        "logits": {
+          "A": 57.75,
+          "B": 36.25,
+          "C": 37.0
+        },
+        "ms": 121.17
+      },
+      "crop": {
+        "label": "food",
+        "logits": {
+          "A": 57.5,
+          "B": 37.25,
+          "C": 36.5
+        },
+        "ms": 103.347
+      },
+      "support": {
+        "label": "held",
+        "logits": {
+          "A": 45.25,
+          "B": 31.75,
+          "C": 35.25,
+          "D": 30.625
+        },
+        "ms": 159.991
+      }
+    },
+    {
+      "candidate_id": "BV1Vc411b7ov-F13860-P021",
+      "video": "BV1Vc411b7ov",
+      "frame": 13860,
+      "box": [
+        381.67938232421875,
+        97.93243408203125,
+        649.6756591796875,
+        267.6124572753906
+      ],
+      "full": {
+        "label": "food",
+        "logits": {
+          "A": 57.5,
+          "B": 36.5,
+          "C": 36.75
+        },
+        "ms": 121.465
+      },
+      "crop": {
+        "label": "food",
+        "logits": {
+          "A": 52.5,
+          "B": 35.25,
+          "C": 35.5
+        },
+        "ms": 103.375
+      },
+      "support": {
+        "label": "held",
+        "logits": {
+          "A": 46.75,
+          "B": 32.5,
+          "C": 34.75,
+          "D": 31.25
+        },
+        "ms": 157.553
+      }
+    },
+    {
+      "candidate_id": "BV1Vc411b7ov-F13860-P022",
+      "video": "BV1Vc411b7ov",
+      "frame": 13860,
+      "box": [
+        166.59628295898438,
+        319.87542724609375,
+        293.3211364746094,
+        386.61126708984375
+      ],
+      "full": {
+        "label": "food",
+        "logits": {
+          "A": 56.25,
+          "B": 36.0,
+          "C": 37.25
+        },
+        "ms": 122.772
+      },
+      "crop": {
+        "label": "food",
+        "logits": {
+          "A": 55.0,
+          "B": 36.75,
+          "C": 36.5
+        },
+        "ms": 106.142
+      },
+      "support": {
+        "label": "board",
+        "logits": {
+          "A": 35.75,
+          "B": 40.75,
+          "C": 30.5,
+          "D": 30.625
+        },
+        "ms": 156.638
+      }
+    },
+    {
+      "candidate_id": "BV1Vc411b7ov-F13860-P023",
+      "video": "BV1Vc411b7ov",
+      "frame": 13860,
+      "box": [
+        165.61036682128906,
+        319.28900146484375,
+        379.9150085449219,
+        388.7398376464844
+      ],
+      "full": {
+        "label": "food",
+        "logits": {
+          "A": 57.25,
+          "B": 35.75,
+          "C": 36.5
+        },
+        "ms": 127.156
+      },
+      "crop": {
+        "label": "food",
+        "logits": {
+          "A": 52.75,
+          "B": 36.75,
+          "C": 36.5
+        },
+        "ms": 106.936
+      },
+      "support": {
+        "label": "board",
+        "logits": {
+          "A": 36.0,
+          "B": 44.0,
+          "C": 31.875,
+          "D": 30.625
+        },
+        "ms": 157.748
+      }
+    },
+    {
+      "candidate_id": "BV1Vc411b7ov-F13928-P024",
+      "video": "BV1Vc411b7ov",
+      "frame": 13928,
+      "box": [
+        379.3845520019531,
+        255.55006408691406,
+        671.951416015625,
+        397.766845703125
+      ],
+      "full": {
+        "label": "food",
+        "logits": {
+          "A": 56.0,
+          "B": 36.25,
+          "C": 37.25
+        },
+        "ms": 129.06
+      },
+      "crop": {
+        "label": "food",
+        "logits": {
+          "A": 52.25,
+          "B": 35.25,
+          "C": 34.5
+        },
+        "ms": 105.556
+      },
+      "support": {
+        "label": "board",
+        "logits": {
+          "A": 37.5,
+          "B": 54.5,
+          "C": 35.5,
+          "D": 36.0
+        },
+        "ms": 160.647
+      }
+    },
+    {
+      "candidate_id": "BV1Vc411b7ov-F13928-P025",
+      "video": "BV1Vc411b7ov",
+      "frame": 13928,
+      "box": [
+        170.03965759277344,
+        139.3097686767578,
+        819.209716796875,
+        400.8585510253906
+      ],
+      "full": {
+        "label": "food",
+        "logits": {
+          "A": 58.25,
+          "B": 35.75,
+          "C": 36.75
+        },
+        "ms": 128.259
+      },
+      "crop": {
+        "label": "food",
+        "logits": {
+          "A": 54.25,
+          "B": 35.5,
+          "C": 35.25
+        },
+        "ms": 107.19
+      },
+      "support": {
+        "label": "board",
+        "logits": {
+          "A": 37.0,
+          "B": 55.0,
+          "C": 37.0,
+          "D": 34.5
+        },
+        "ms": 158.852
+      }
+    },
+    {
+      "candidate_id": "BV1Vc411b7ov-F13928-P026",
+      "video": "BV1Vc411b7ov",
+      "frame": 13928,
+      "box": [
+        584.7296752929688,
+        276.6191101074219,
+        686.0640258789062,
+        334.87042236328125
+      ],
+      "full": {
+        "label": "food",
+        "logits": {
+          "A": 53.25,
+          "B": 35.25,
+          "C": 36.75
+        },
+        "ms": 125.339
+      },
+      "crop": {
+        "label": "food",
+        "logits": {
+          "A": 50.75,
+          "B": 36.75,
+          "C": 36.25
+        },
+        "ms": 102.566
+      },
+      "support": {
+        "label": "board",
+        "logits": {
+          "A": 36.5,
+          "B": 50.0,
+          "C": 34.75,
+          "D": 34.25
+        },
+        "ms": 155.961
+      }
+    },
+    {
+      "candidate_id": "BV1Vc411b7ov-F13928-P027",
+      "video": "BV1Vc411b7ov",
+      "frame": 13928,
+      "box": [
+        743.414306640625,
+        248.3155517578125,
+        842.5744018554688,
+        321.0931091308594
+      ],
+      "full": {
+        "label": "food",
+        "logits": {
+          "A": 53.0,
+          "B": 35.0,
+          "C": 36.75
+        },
+        "ms": 122.624
+      },
+      "crop": {
+        "label": "food",
+        "logits": {
+          "A": 45.5,
+          "B": 37.0,
+          "C": 39.25
+        },
+        "ms": 106.563
+      },
+      "support": {
+        "label": "board",
+        "logits": {
+          "A": 36.75,
+          "B": 49.5,
+          "C": 34.25,
+          "D": 34.5
+        },
+        "ms": 162.568
+      }
+    },
+    {
+      "candidate_id": "BV1Vc411b7ov-F13928-P028",
+      "video": "BV1Vc411b7ov",
+      "frame": 13928,
+      "box": [
+        729.6790161132812,
+        304.5404052734375,
+        841.4988403320312,
+        360.7966003417969
+      ],
+      "full": {
+        "label": "food",
+        "logits": {
+          "A": 54.5,
+          "B": 36.0,
+          "C": 37.5
+        },
+        "ms": 125.972
+      },
+      "crop": {
+        "label": "food",
+        "logits": {
+          "A": 45.5,
+          "B": 35.75,
+          "C": 37.5
+        },
+        "ms": 125.427
+      },
+      "support": {
+        "label": "board",
+        "logits": {
+          "A": 36.75,
+          "B": 49.5,
+          "C": 33.75,
+          "D": 34.5
+        },
+        "ms": 163.13
+      }
+    },
+    {
+      "candidate_id": "BV1Vc411b7ov-F13928-P029",
+      "video": "BV1Vc411b7ov",
+      "frame": 13928,
+      "box": [
+        587.3021240234375,
+        270.9452819824219,
+        684.7494506835938,
+        335.2828674316406
+      ],
+      "full": {
+        "label": "food",
+        "logits": {
+          "A": 52.5,
+          "B": 35.5,
+          "C": 36.5
+        },
+        "ms": 129.296
+      },
+      "crop": {
+        "label": "food",
+        "logits": {
+          "A": 51.25,
+          "B": 36.25,
+          "C": 36.25
+        },
+        "ms": 102.47
+      },
+      "support": {
+        "label": "board",
+        "logits": {
+          "A": 37.25,
+          "B": 50.5,
+          "C": 35.0,
+          "D": 34.75
+        },
+        "ms": 157.782
+      }
+    },
+    {
+      "candidate_id": "BV1Vc411b7ov-F13928-P030",
+      "video": "BV1Vc411b7ov",
+      "frame": 13928,
+      "box": [
+        411.68011474609375,
+        256.2535705566406,
+        548.921875,
+        356.3302307128906
+      ],
+      "full": {
+        "label": "food",
+        "logits": {
+          "A": 55.75,
+          "B": 35.75,
+          "C": 37.25
+        },
+        "ms": 127.92
+      },
+      "crop": {
+        "label": "food",
+        "logits": {
+          "A": 59.5,
+          "B": 35.75,
+          "C": 34.75
+        },
+        "ms": 107.545
+      },
+      "support": {
+        "label": "board",
+        "logits": {
+          "A": 38.0,
+          "B": 52.25,
+          "C": 35.25,
+          "D": 35.75
+        },
+        "ms": 159.161
+      }
+    },
+    {
+      "candidate_id": "BV1Vc411b7ov-F13928-P031",
+      "video": "BV1Vc411b7ov",
+      "frame": 13928,
+      "box": [
+        742.1881713867188,
+        246.4643096923828,
+        845.29052734375,
+        331.2515869140625
+      ],
+      "full": {
+        "label": "food",
+        "logits": {
+          "A": 54.0,
+          "B": 34.75,
+          "C": 36.5
+        },
+        "ms": 124.141
+      },
+      "crop": {
+        "label": "food",
+        "logits": {
+          "A": 51.5,
+          "B": 35.5,
+          "C": 35.0
+        },
+        "ms": 108.829
+      },
+      "support": {
+        "label": "board",
+        "logits": {
+          "A": 37.0,
+          "B": 50.75,
+          "C": 34.5,
+          "D": 35.0
+        },
+        "ms": 159.483
+      }
+    },
+    {
+      "candidate_id": "BV1Vc411b7ov-F13928-P032",
+      "video": "BV1Vc411b7ov",
+      "frame": 13928,
+      "box": [
+        729.55810546875,
+        305.8177185058594,
+        839.5445556640625,
+        362.36328125
+      ],
+      "full": {
+        "label": "food",
+        "logits": {
+          "A": 53.5,
+          "B": 35.25,
+          "C": 37.0
+        },
+        "ms": 126.54
+      },
+      "crop": {
+        "label": "food",
+        "logits": {
+          "A": 45.0,
+          "B": 36.5,
+          "C": 38.75
+        },
+        "ms": 109.696
+      },
+      "support": {
+        "label": "board",
+        "logits": {
+          "A": 37.0,
+          "B": 50.0,
+          "C": 34.0,
+          "D": 34.25
+        },
+        "ms": 163.753
+      }
+    },
+    {
+      "candidate_id": "BV1Vc411b7ov-F27732-P033",
+      "video": "BV1Vc411b7ov",
+      "frame": 27732,
+      "box": [
+        342.80889892578125,
+        157.54690551757812,
+        818.139404296875,
+        457.691162109375
+      ],
+      "full": {
+        "label": "food",
+        "logits": {
+          "A": 46.0,
+          "B": 40.25,
+          "C": 34.0
+        },
+        "ms": 126.269
+      },
+      "crop": {
+        "label": "food",
+        "logits": {
+          "A": 49.25,
+          "B": 38.75,
+          "C": 34.75
+        },
+        "ms": 115.422
+      },
+      "support": {
+        "label": "held",
+        "logits": {
+          "A": 51.25,
+          "B": 34.25,
+          "C": 35.5,
+          "D": 35.5
+        },
+        "ms": 163.548
+      }
+    },
+    {
+      "candidate_id": "BV1Vc411b7ov-F27732-P034",
+      "video": "BV1Vc411b7ov",
+      "frame": 27732,
+      "box": [
+        340.09283447265625,
+        12.102693557739258,
+        847.5228271484375,
+        480.0
+      ],
+      "full": {
+        "label": "food",
+        "logits": {
+          "A": 48.25,
+          "B": 38.25,
+          "C": 36.25
+        },
+        "ms": 128.328
+      },
+      "crop": {
+        "label": "food",
+        "logits": {
+          "A": 40.0,
+          "B": 35.75,
+          "C": 32.5
+        },
+        "ms": 120.094
+      },
+      "support": {
+        "label": "held",
+        "logits": {
+          "A": 42.75,
+          "B": 31.0,
+          "C": 34.75,
+          "D": 34.75
+        },
+        "ms": 156.161
+      }
+    },
+    {
+      "candidate_id": "BV1Vc411b7ov-F27732-P035",
+      "video": "BV1Vc411b7ov",
+      "frame": 27732,
+      "box": [
+        359.57244873046875,
+        24.902896881103516,
+        470.503173828125,
+        165.82496643066406
+      ],
+      "full": {
+        "label": "food",
+        "logits": {
+          "A": 56.0,
+          "B": 36.5,
+          "C": 36.75
+        },
+        "ms": 125.043
+      },
+      "crop": {
+        "label": "food",
+        "logits": {
+          "A": 45.25,
+          "B": 35.25,
+          "C": 39.5
+        },
+        "ms": 103.613
+      },
+      "support": {
+        "label": "held",
+        "logits": {
+          "A": 42.25,
+          "B": 31.5,
+          "C": 33.75,
+          "D": 34.5
+        },
+        "ms": 155.852
+      }
+    },
+    {
+      "candidate_id": "BV1Vc411b7ov-F27732-P036",
+      "video": "BV1Vc411b7ov",
+      "frame": 27732,
+      "box": [
+        342.5587463378906,
+        151.51634216308594,
+        760.7913818359375,
+        314.158447265625
+      ],
+      "full": {
+        "label": "non_food",
+        "logits": {
+          "A": 41.5,
+          "B": 45.5,
+          "C": 34.75
+        },
+        "ms": 125.781
+      },
+      "crop": {
+        "label": "food",
+        "logits": {
+          "A": 47.25,
+          "B": 37.75,
+          "C": 34.25
+        },
+        "ms": 105.956
+      },
+      "support": {
+        "label": "held",
+        "logits": {
+          "A": 48.75,
+          "B": 33.25,
+          "C": 35.0,
+          "D": 35.75
+        },
+        "ms": 159.351
+      }
+    },
+    {
+      "candidate_id": "BV1Vc411b7ov-F27732-P037",
+      "video": "BV1Vc411b7ov",
+      "frame": 27732,
+      "box": [
+        358.63287353515625,
+        46.948917388916016,
+        477.05584716796875,
+        162.43380737304688
+      ],
+      "full": {
+        "label": "food",
+        "logits": {
+          "A": 51.0,
+          "B": 36.0,
+          "C": 35.5
+        },
+        "ms": 127.688
+      },
+      "crop": {
+        "label": "food",
+        "logits": {
+          "A": 42.0,
+          "B": 36.75,
+          "C": 40.0
+        },
+        "ms": 102.656
+      },
+      "support": {
+        "label": "held",
+        "logits": {
+          "A": 39.75,
+          "B": 29.875,
+          "C": 33.0,
+          "D": 35.75
+        },
+        "ms": 155.653
+      }
+    },
+    {
+      "candidate_id": "BV1Vc411b7ov-F27732-P038",
+      "video": "BV1Vc411b7ov",
+      "frame": 27732,
+      "box": [
+        284.2850341796875,
+        143.27053833007812,
+        772.2027587890625,
+        452.828369140625
+      ],
+      "full": {
+        "label": "non_food",
+        "logits": {
+          "A": 42.0,
+          "B": 43.25,
+          "C": 33.75
+        },
+        "ms": 123.023
+      },
+      "crop": {
+        "label": "food",
+        "logits": {
+          "A": 44.75,
+          "B": 40.75,
+          "C": 33.75
+        },
+        "ms": 116.178
+      },
+      "support": {
+        "label": "held",
+        "logits": {
+          "A": 48.5,
+          "B": 33.5,
+          "C": 36.25,
+          "D": 35.75
+        },
+        "ms": 157.42
+      }
+    },
+    {
+      "candidate_id": "BV1Vc411b7ov-F27732-P039",
+      "video": "BV1Vc411b7ov",
+      "frame": 27732,
+      "box": [
+        341.0448913574219,
+        158.69241333007812,
+        799.1713256835938,
+        385.5902099609375
+      ],
+      "full": {
+        "label": "food",
+        "logits": {
+          "A": 44.25,
+          "B": 40.75,
+          "C": 33.25
+        },
+        "ms": 126.312
+      },
+      "crop": {
+        "label": "food",
+        "logits": {
+          "A": 47.75,
+          "B": 38.25,
+          "C": 33.75
+        },
+        "ms": 106.091
+      },
+      "support": {
+        "label": "held",
+        "logits": {
+          "A": 52.25,
+          "B": 34.75,
+          "C": 35.75,
+          "D": 35.5
+        },
+        "ms": 159.796
+      }
+    },
+    {
+      "candidate_id": "BV1Vc411b7ov-F27732-P040",
+      "video": "BV1Vc411b7ov",
+      "frame": 27732,
+      "box": [
+        0.23861989378929138,
+        276.05657958984375,
+        240.09701538085938,
+        435.2814636230469
+      ],
+      "full": {
+        "label": "non_food",
+        "logits": {
+          "A": 38.75,
+          "B": 46.25,
+          "C": 37.25
+        },
+        "ms": 124.096
+      },
+      "crop": {
+        "label": "non_food",
+        "logits": {
+          "A": 38.0,
+          "B": 43.5,
+          "C": 39.25
+        },
+        "ms": 106.125
+      },
+      "support": {
+        "label": "unknown",
+        "logits": {
+          "A": 36.5,
+          "B": 29.875,
+          "C": 36.75,
+          "D": 37.25
+        },
+        "ms": 161.04
+      }
+    },
+    {
+      "candidate_id": "BV1Vc411b7ov-F27732-P041",
+      "video": "BV1Vc411b7ov",
+      "frame": 27732,
+      "box": [
+        338.66668701171875,
+        156.01377868652344,
+        798.8764038085938,
+        343.849853515625
+      ],
+      "full": {
+        "label": "food",
+        "logits": {
+          "A": 45.25,
+          "B": 41.75,
+          "C": 34.0
+        },
+        "ms": 124.718
+      },
+      "crop": {
+        "label": "food",
+        "logits": {
+          "A": 49.25,
+          "B": 38.0,
+          "C": 34.25
+        },
+        "ms": 104.837
+      },
+      "support": {
+        "label": "held",
+        "logits": {
+          "A": 50.5,
+          "B": 34.0,
+          "C": 35.0,
+          "D": 35.5
+        },
+        "ms": 162.382
+      }
+    },
+    {
+      "candidate_id": "BV1Zq4y1j7mm-F755-P042",
+      "video": "BV1Zq4y1j7mm",
+      "frame": 755,
+      "box": [
+        976.846435546875,
+        240.44451904296875,
+        1280.0,
+        699.1195068359375
+      ],
+      "full": {
+        "label": "food",
+        "logits": {
+          "A": 53.75,
+          "B": 38.25,
+          "C": 36.0
+        },
+        "ms": 122.568
+      },
+      "crop": {
+        "label": "food",
+        "logits": {
+          "A": 45.25,
+          "B": 34.0,
+          "C": 33.5
+        },
+        "ms": 115.867
+      },
+      "support": {
+        "label": "board",
+        "logits": {
+          "A": 38.75,
+          "B": 47.75,
+          "C": 32.25,
+          "D": 30.75
+        },
+        "ms": 161.091
+      }
+    },
+    {
+      "candidate_id": "BV1Zq4y1j7mm-F755-P043",
+      "video": "BV1Zq4y1j7mm",
+      "frame": 755,
+      "box": [
+        1087.220458984375,
+        380.7251892089844,
+        1280.0,
+        676.0113525390625
+      ],
+      "full": {
+        "label": "food",
+        "logits": {
+          "A": 58.5,
+          "B": 37.25,
+          "C": 37.5
+        },
+        "ms": 128.281
+      },
+      "crop": {
+        "label": "food",
+        "logits": {
+          "A": 57.25,
+          "B": 37.0,
+          "C": 36.75
+        },
+        "ms": 103.756
+      },
+      "support": {
+        "label": "board",
+        "logits": {
+          "A": 38.25,
+          "B": 46.75,
+          "C": 32.25,
+          "D": 30.625
+        },
+        "ms": 158.86
+      }
+    },
+    {
+      "candidate_id": "BV1Zq4y1j7mm-F755-P044",
+      "video": "BV1Zq4y1j7mm",
+      "frame": 755,
+      "box": [
+        976.702392578125,
+        236.65509033203125,
+        1278.696533203125,
+        558.4147338867188
+      ],
+      "full": {
+        "label": "food",
+        "logits": {
+          "A": 49.75,
+          "B": 38.75,
+          "C": 34.0
+        },
+        "ms": 126.516
+      },
+      "crop": {
+        "label": "food",
+        "logits": {
+          "A": 43.5,
+          "B": 33.5,
+          "C": 33.25
+        },
+        "ms": 123.01
+      },
+      "support": {
+        "label": "board",
+        "logits": {
+          "A": 38.0,
+          "B": 44.5,
+          "C": 31.125,
+          "D": 29.875
+        },
+        "ms": 158.229
+      }
+    },
+    {
+      "candidate_id": "BV1Zq4y1j7mm-F755-P045",
+      "video": "BV1Zq4y1j7mm",
+      "frame": 755,
+      "box": [
+        974.703857421875,
+        232.93600463867188,
+        1121.9146728515625,
+        412.73480224609375
+      ],
+      "full": {
+        "label": "non_food",
+        "logits": {
+          "A": 42.0,
+          "B": 43.5,
+          "C": 32.25
+        },
+        "ms": 124.976
+      },
+      "crop": {
+        "label": "food",
+        "logits": {
+          "A": 42.25,
+          "B": 38.0,
+          "C": 39.75
+        },
+        "ms": 105.686
+      },
+      "support": {
+        "label": "board",
+        "logits": {
+          "A": 39.0,
+          "B": 42.0,
+          "C": 29.625,
+          "D": 29.75
+        },
+        "ms": 157.157
+      }
+    },
+    {
+      "candidate_id": "BV1Zq4y1j7mm-F755-P046",
+      "video": "BV1Zq4y1j7mm",
+      "frame": 755,
+      "box": [
+        372.03070068359375,
+        221.13485717773438,
+        690.6573486328125,
+        382.29638671875
+      ],
+      "full": {
+        "label": "food",
+        "logits": {
+          "A": 50.25,
+          "B": 37.5,
+          "C": 35.25
+        },
+        "ms": 122.228
+      },
+      "crop": {
+        "label": "food",
+        "logits": {
+          "A": 46.75,
+          "B": 36.5,
+          "C": 40.5
+        },
+        "ms": 105.153
+      },
+      "support": {
+        "label": "held",
+        "logits": {
+          "A": 43.25,
+          "B": 34.5,
+          "C": 31.75,
+          "D": 34.0
+        },
+        "ms": 155.168
+      }
+    },
+    {
+      "candidate_id": "BV1Zq4y1j7mm-F755-P047",
+      "video": "BV1Zq4y1j7mm",
+      "frame": 755,
+      "box": [
+        1178.2464599609375,
+        295.51275634765625,
+        1279.6015625,
+        400.4234619140625
+      ],
+      "full": {
+        "label": "food",
+        "logits": {
+          "A": 47.75,
+          "B": 38.75,
+          "C": 34.25
+        },
+        "ms": 125.824
+      },
+      "crop": {
+        "label": "food",
+        "logits": {
+          "A": 44.25,
+          "B": 34.5,
+          "C": 38.5
+        },
+        "ms": 104.248
+      },
+      "support": {
+        "label": "board",
+        "logits": {
+          "A": 38.0,
+          "B": 43.75,
+          "C": 30.5,
+          "D": 29.625
+        },
+        "ms": 161.238
+      }
+    },
+    {
+      "candidate_id": "BV1Zq4y1j7mm-F755-P048",
+      "video": "BV1Zq4y1j7mm",
+      "frame": 755,
+      "box": [
+        482.8623962402344,
+        1.7425994873046875,
+        921.9788818359375,
+        230.5258331298828
+      ],
+      "full": {
+        "label": "non_food",
+        "logits": {
+          "A": 37.0,
+          "B": 51.5,
+          "C": 36.5
+        },
+        "ms": 124.997
+      },
+      "crop": {
+        "label": "non_food",
+        "logits": {
+          "A": 40.75,
+          "B": 53.0,
+          "C": 37.25
+        },
+        "ms": 105.374
+      },
+      "support": {
+        "label": "held",
+        "logits": {
+          "A": 40.75,
+          "B": 38.25,
+          "C": 29.625,
+          "D": 31.0
+        },
+        "ms": 158.345
+      }
+    },
+    {
+      "candidate_id": "BV1Zq4y1j7mm-F755-P049",
+      "video": "BV1Zq4y1j7mm",
+      "frame": 755,
+      "box": [
+        381.06396484375,
+        216.11294555664062,
+        688.4310302734375,
+        349.7781066894531
+      ],
+      "full": {
+        "label": "food",
+        "logits": {
+          "A": 53.5,
+          "B": 37.25,
+          "C": 36.5
+        },
+        "ms": 124.86
+      },
+      "crop": {
+        "label": "food",
+        "logits": {
+          "A": 49.75,
+          "B": 37.0,
+          "C": 39.5
+        },
+        "ms": 105.296
+      },
+      "support": {
+        "label": "held",
+        "logits": {
+          "A": 42.25,
+          "B": 34.75,
+          "C": 31.125,
+          "D": 33.75
+        },
+        "ms": 159.714
+      }
+    },
+    {
+      "candidate_id": "BV1Zq4y1j7mm-F755-P050",
+      "video": "BV1Zq4y1j7mm",
+      "frame": 755,
+      "box": [
+        380.50689697265625,
+        214.2094268798828,
+        689.0936889648438,
+        351.84161376953125
+      ],
+      "full": {
+        "label": "food",
+        "logits": {
+          "A": 54.0,
+          "B": 37.25,
+          "C": 36.5
+        },
+        "ms": 125.718
+      },
+      "crop": {
+        "label": "food",
+        "logits": {
+          "A": 49.5,
+          "B": 36.5,
+          "C": 39.5
+        },
+        "ms": 131.22
+      },
+      "support": {
+        "label": "held",
+        "logits": {
+          "A": 43.0,
+          "B": 34.75,
+          "C": 31.5,
+          "D": 34.25
+        },
+        "ms": 169.599
+      }
+    },
+    {
+      "candidate_id": "BV1Zq4y1j7mm-F777-P051",
+      "video": "BV1Zq4y1j7mm",
+      "frame": 777,
+      "box": [
+        381.788818359375,
+        228.794189453125,
+        839.4404296875,
+        519.6502685546875
+      ],
+      "full": {
+        "label": "food",
+        "logits": {
+          "A": 60.25,
+          "B": 36.25,
+          "C": 36.75
+        },
+        "ms": 129.298
+      },
+      "crop": {
+        "label": "food",
+        "logits": {
+          "A": 57.75,
+          "B": 35.25,
+          "C": 35.25
+        },
+        "ms": 113.567
+      },
+      "support": {
+        "label": "container",
+        "logits": {
+          "A": 36.5,
+          "B": 33.25,
+          "C": 51.25,
+          "D": 31.75
+        },
+        "ms": 158.699
+      }
+    },
+    {
+      "candidate_id": "BV1Zq4y1j7mm-F777-P052",
+      "video": "BV1Zq4y1j7mm",
+      "frame": 777,
+      "box": [
+        399.661865234375,
+        361.00244140625,
+        858.268798828125,
+        513.1455078125
+      ],
+      "full": {
+        "label": "food",
+        "logits": {
+          "A": 60.0,
+          "B": 36.25,
+          "C": 36.75
+        },
+        "ms": 123.404
+      },
+      "crop": {
+        "label": "food",
+        "logits": {
+          "A": 58.75,
+          "B": 36.0,
+          "C": 35.5
+        },
+        "ms": 101.283
+      },
+      "support": {
+        "label": "container",
+        "logits": {
+          "A": 36.25,
+          "B": 33.0,
+          "C": 50.5,
+          "D": 31.25
+        },
+        "ms": 157.977
+      }
+    },
+    {
+      "candidate_id": "BV1Zq4y1j7mm-F777-P053",
+      "video": "BV1Zq4y1j7mm",
+      "frame": 777,
+      "box": [
+        495.46636962890625,
+        320.7347412109375,
+        622.0997924804688,
+        407.449462890625
+      ],
+      "full": {
+        "label": "food",
+        "logits": {
+          "A": 57.0,
+          "B": 37.0,
+          "C": 37.25
+        },
+        "ms": 123.406
+      },
+      "crop": {
+        "label": "food",
+        "logits": {
+          "A": 53.25,
+          "B": 35.25,
+          "C": 35.75
+        },
+        "ms": 100.787
+      },
+      "support": {
+        "label": "container",
+        "logits": {
+          "A": 36.25,
+          "B": 33.25,
+          "C": 50.0,
+          "D": 31.25
+        },
+        "ms": 154.573
+      }
+    },
+    {
+      "candidate_id": "BV1Zq4y1j7mm-F777-P054",
+      "video": "BV1Zq4y1j7mm",
+      "frame": 777,
+      "box": [
+        463.4622497558594,
+        581.7313232421875,
+        1176.656005859375,
+        713.3994140625
+      ],
+      "full": {
+        "label": "non_food",
+        "logits": {
+          "A": 36.75,
+          "B": 48.5,
+          "C": 34.5
+        },
+        "ms": 123.223
+      },
+      "crop": {
+        "label": "non_food",
+        "logits": {
+          "A": 37.75,
+          "B": 43.5,
+          "C": 35.25
+        },
+        "ms": 104.552
+      },
+      "support": {
+        "label": "container",
+        "logits": {
+          "A": 36.5,
+          "B": 29.375,
+          "C": 39.75,
+          "D": 28.5
+        },
+        "ms": 157.257
+      }
+    },
+    {
+      "candidate_id": "BV1Zq4y1j7mm-F777-P055",
+      "video": "BV1Zq4y1j7mm",
+      "frame": 777,
+      "box": [
+        566.3665161132812,
+        600.9840698242188,
+        1138.9691162109375,
+        720.0
+      ],
+      "full": {
+        "label": "non_food",
+        "logits": {
+          "A": 36.75,
+          "B": 47.0,
+          "C": 34.75
+        },
+        "ms": 127.171
+      },
+      "crop": {
+        "label": "non_food",
+        "logits": {
+          "A": 38.5,
+          "B": 45.5,
+          "C": 41.5
+        },
+        "ms": 103.531
+      },
+      "support": {
+        "label": "container",
+        "logits": {
+          "A": 37.5,
+          "B": 30.25,
+          "C": 42.25,
+          "D": 29.75
+        },
+        "ms": 159.257
+      }
+    },
+    {
+      "candidate_id": "BV1Zq4y1j7mm-F777-P056",
+      "video": "BV1Zq4y1j7mm",
+      "frame": 777,
+      "box": [
+        441.70379638671875,
+        560.326171875,
+        1038.178955078125,
+        700.6341552734375
+      ],
+      "full": {
+        "label": "non_food",
+        "logits": {
+          "A": 36.5,
+          "B": 49.0,
+          "C": 35.0
+        },
+        "ms": 125.182
+      },
+      "crop": {
+        "label": "non_food",
+        "logits": {
+          "A": 37.5,
+          "B": 42.75,
+          "C": 35.5
+        },
+        "ms": 106.966
+      },
+      "support": {
+        "label": "container",
+        "logits": {
+          "A": 36.5,
+          "B": 30.375,
+          "C": 41.5,
+          "D": 29.625
+        },
+        "ms": 159.606
+      }
+    },
+    {
+      "candidate_id": "BV1Zq4y1j7mm-F777-P057",
+      "video": "BV1Zq4y1j7mm",
+      "frame": 777,
+      "box": [
+        405.4246826171875,
+        209.4287109375,
+        832.873291015625,
+        553.370849609375
+      ],
+      "full": {
+        "label": "food",
+        "logits": {
+          "A": 60.75,
+          "B": 36.5,
+          "C": 36.75
+        },
+        "ms": 128.655
+      },
+      "crop": {
+        "label": "food",
+        "logits": {
+          "A": 60.0,
+          "B": 35.75,
+          "C": 35.5
+        },
+        "ms": 117.662
+      },
+      "support": {
+        "label": "container",
+        "logits": {
+          "A": 36.25,
+          "B": 33.25,
+          "C": 49.25,
+          "D": 30.5
+        },
+        "ms": 156.202
+      }
+    },
+    {
+      "candidate_id": "BV1Zq4y1j7mm-F777-P058",
+      "video": "BV1Zq4y1j7mm",
+      "frame": 777,
+      "box": [
+        379.9907531738281,
+        97.36526489257812,
+        700.332275390625,
+        329.1470947265625
+      ],
+      "full": {
+        "label": "food",
+        "logits": {
+          "A": 51.0,
+          "B": 36.25,
+          "C": 35.0
+        },
+        "ms": 122.913
+      },
+      "crop": {
+        "label": "food",
+        "logits": {
+          "A": 42.25,
+          "B": 37.0,
+          "C": 36.5
+        },
+        "ms": 117.121
+      },
+      "support": {
+        "label": "container",
+        "logits": {
+          "A": 36.5,
+          "B": 32.75,
+          "C": 47.5,
+          "D": 31.25
+        },
+        "ms": 156.505
+      }
+    },
+    {
+      "candidate_id": "BV1Zq4y1j7mm-F777-P059",
+      "video": "BV1Zq4y1j7mm",
+      "frame": 777,
+      "box": [
+        396.4132995605469,
+        210.9696044921875,
+        1036.89599609375,
+        558.8291015625
+      ],
+      "full": {
+        "label": "food",
+        "logits": {
+          "A": 60.0,
+          "B": 36.5,
+          "C": 37.25
+        },
+        "ms": 123.948
+      },
+      "crop": {
+        "label": "food",
+        "logits": {
+          "A": 53.5,
+          "B": 36.0,
+          "C": 34.75
+        },
+        "ms": 113.958
+      },
+      "support": {
+        "label": "container",
+        "logits": {
+          "A": 35.75,
+          "B": 32.75,
+          "C": 51.25,
+          "D": 31.0
+        },
+        "ms": 156.439
+      }
+    }
+  ]
+}

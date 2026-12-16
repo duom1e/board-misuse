@@ -1,0 +1,481 @@
+{
+  "scope": "Previously reviewed real sequence; the old position is vacated and a board is visible at left. Forced history availability and a recorded frozen YOLO board proposal isolate the check. No contact inference.",
+  "source_id": "BV1T5411K76L",
+  "previous_f760_yolo_board_xyxy": [
+    507.588,
+    88.979,
+    851.772,
+    420.033
+  ],
+  "input_sha256": {
+    "source_anchors.json": "4901930af48cceab2068d13f230e08909052b3554691bd3adf7a18cf4e78dfb3",
+    "replay_labels.json": "b0152fc86976fddbeabbb3442221e73b96bc8df65751f8a59ae2a4f11e5fb8ca",
+    "frozen_yolo_replay.json": "4b79648d4fa0d027125b729e07c03e0204e8e3e491b7da55e9991c34aac1f344",
+    "protocol.json": "1c45f1817249d42be6264caf6f71acdd665f6e72026a02c39a3c05a6e01e8446"
+  },
+  "frames_sha256": {
+    "745": "5f61dfad2ead98ca1076e05d066a13266f5c57b4b4599adc17223ba4b5b40b55",
+    "750": "0a085893cd239894c45e7463b3e0650be88a25c5ca810d84359c272675580a81",
+    "755": "6392a04edf88e64b04539188b5e4226bdb9f866ecf2363b9838bd07a715377d1",
+    "760": "03883cd9460350b492e4b2253f2b31ec535cd6b916b5e7ad19b9520fc6792870",
+    "775": "b9f8a638a96bbd69d87ddb14945530c3cd5fef018d8b65210322c11d62191509",
+    "780": "8a2826e356c86669f4b22722c61a440c0a986f8a2cc91deec3b7ee1588f64faf",
+    "785": "1b7cb263b34257022e90f1e6f2cfed1634c7d4de48b00a7cab1395302f192fa2",
+    "790": "81c15c5ccd8fe7e168f96df5dee545117bf79b012c5eb244dce45918a5e83740",
+    "795": "ba148f8a0cbdffc01e01a421455dcb9639d60ef24541606d7d757e51d0e43e54"
+  },
+  "rows": [
+    {
+      "truth": "board_remains",
+      "past_frame": 745,
+      "current_frame": 750,
+      "age_s": 0.2,
+      "raw_board": [
+        544.736,
+        103.337,
+        852.0,
+        421.629
+      ],
+      "aligned_board": [
+        544.7907104492188,
+        103.51992797851562,
+        852.0,
+        422.0686340332031
+      ],
+      "gated_board": null,
+      "motion": {
+        "accepted": true,
+        "reason": "background_registered",
+        "warped_board_xyxy": [
+          544.7907428741455,
+          103.51992958470395,
+          852.0,
+          422.06867587863576
+        ],
+        "matrix": [
+          [
+            1.0001935152809267,
+            -0.0006366548623645237,
+            0.2177419087985323
+          ],
+          [
+            0.000635115760068646,
+            1.0001935152809267,
+            -0.18303541899431824
+          ]
+        ],
+        "diagnostics": {
+          "previous_background_fraction": 0.5928367382271468,
+          "previous_keypoints": 886,
+          "current_keypoints": 1387,
+          "mutual_matches": 37,
+          "inliers": 33,
+          "inlier_fraction": 0.8918918918918919,
+          "source_inlier_hull_fraction": 0.1261594471563651,
+          "destination_inlier_hull_fraction": 0.12638722614005363,
+          "source_inlier_grid_cells": 5,
+          "destination_inlier_grid_cells": 5,
+          "inlier_error_p90_work_px": 0.12259996264529271,
+          "scale": 1.0001937174165583,
+          "rotation_degrees": 0.03642646392075621,
+          "board_center_shift_diagonal_fraction": 0.00037093504636214413,
+          "projected_board_visible_fraction": 0.9992988367987823,
+          "shared_background_fraction": 0.5928367382271468,
+          "gray_median_offset": 0.0,
+          "gray_median_absolute_error": 1.0,
+          "gray_fraction_within_25": 0.9186458249676934
+        }
+      },
+      "appearance": {
+        "accepted": false,
+        "reason": "insufficient_region_agreement",
+        "rotation_deg": 0.03638240711150907,
+        "agreeing_patches": 0,
+        "measured_patches": 9,
+        "patches": [
+          {
+            "row": 0,
+            "column": 0,
+            "correlation": 0.09265659076576786,
+            "color_distance_lab8": 10.099504938362077,
+            "agreement": false
+          },
+          {
+            "row": 0,
+            "column": 1,
+            "correlation": -0.09770642183835171,
+            "color_distance_lab8": 6.164414002968976,
+            "agreement": false
+          },
+          {
+            "row": 0,
+            "column": 2,
+            "correlation": 0.6667132911290196,
+            "color_distance_lab8": 11.445523142259598,
+            "agreement": false
+          },
+          {
+            "row": 1,
+            "column": 0,
+            "correlation": -0.07392167563004172,
+            "color_distance_lab8": 10.44030650891055,
+            "agreement": false
+          },
+          {
+            "row": 1,
+            "column": 1,
+            "correlation": 0.003912367995395158,
+            "color_distance_lab8": 4.47213595499958,
+            "agreement": false
+          },
+          {
+            "row": 1,
+            "column": 2,
+            "correlation": 0.18902044139026972,
+            "color_distance_lab8": 8.12403840463596,
+            "agreement": false
+          },
+          {
+            "row": 2,
+            "column": 0,
+            "correlation": 0.12020365292785085,
+            "color_distance_lab8": 6.164414002968976,
+            "agreement": false
+          },
+          {
+            "row": 2,
+            "column": 1,
+            "correlation": 0.3667251039759797,
+            "color_distance_lab8": 1.4142135623730951,
+            "agreement": false
+          },
+          {
+            "row": 2,
+            "column": 2,
+            "correlation": 0.4071126175806629,
+            "color_distance_lab8": 1.7320508075688772,
+            "agreement": false
+          }
+        ]
+      },
+      "decision": "insufficient_region_agreement",
+      "warped_visible_fraction": 0.9992989734179802
+    },
+    {
+      "truth": "board_remains",
+      "past_frame": 745,
+      "current_frame": 755,
+      "age_s": 0.4,
+      "raw_board": [
+        544.736,
+        103.337,
+        852.0,
+        421.629
+      ],
+      "aligned_board": [
+        544.7360229492188,
+        103.33699798583984,
+        852.0,
+        421.6289978027344
+      ],
+      "gated_board": null,
+      "motion": {
+        "accepted": true,
+        "reason": "background_registered",
+        "warped_board_xyxy": [
+          544.7360189437867,
+          103.33699656985803,
+          852.0,
+          421.62901986668976
+        ],
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "diagnostics": {
+          "previous_background_fraction": 0.5928367382271468,
+          "previous_keypoints": 886,
+          "current_keypoints": 1378,
+          "mutual_matches": 38,
+          "inliers": 36,
+          "inlier_fraction": 0.9473684210526315,
+          "source_inlier_hull_fraction": 0.11432786673513784,
+          "destination_inlier_hull_fraction": 0.11432786673513784,
+          "source_inlier_grid_cells": 5,
+          "destination_inlier_grid_cells": 5,
+          "inlier_error_p90_work_px": 0.0,
+          "scale": 1.0,
+          "rotation_degrees": 0.0,
+          "board_center_shift_diagonal_fraction": 0.0,
+          "projected_board_visible_fraction": 1.000000032483783,
+          "shared_background_fraction": 0.5928367382271468,
+          "gray_median_offset": 0.0,
+          "gray_median_absolute_error": 1.0,
+          "gray_fraction_within_25": 0.9046645591338186
+        }
+      },
+      "appearance": {
+        "accepted": false,
+        "reason": "insufficient_region_agreement",
+        "rotation_deg": 0.0,
+        "agreeing_patches": 0,
+        "measured_patches": 9,
+        "patches": [
+          {
+            "row": 0,
+            "column": 0,
+            "correlation": 0.10585759009423432,
+            "color_distance_lab8": 14.071247279470288,
+            "agreement": false
+          },
+          {
+            "row": 0,
+            "column": 1,
+            "correlation": -0.09189495682358567,
+            "color_distance_lab8": 8.306623862918075,
+            "agreement": false
+          },
+          {
+            "row": 0,
+            "column": 2,
+            "correlation": 0.5670372235250666,
+            "color_distance_lab8": 12.806248474865697,
+            "agreement": false
+          },
+          {
+            "row": 1,
+            "column": 0,
+            "correlation": -0.05850860394339424,
+            "color_distance_lab8": 9.433981132056603,
+            "agreement": false
+          },
+          {
+            "row": 1,
+            "column": 1,
+            "correlation": 0.005555682691707202,
+            "color_distance_lab8": 4.47213595499958,
+            "agreement": false
+          },
+          {
+            "row": 1,
+            "column": 2,
+            "correlation": 0.17392580555143025,
+            "color_distance_lab8": 9.0,
+            "agreement": false
+          },
+          {
+            "row": 2,
+            "column": 0,
+            "correlation": 0.5250288979773872,
+            "color_distance_lab8": 8.602325267042627,
+            "agreement": false
+          },
+          {
+            "row": 2,
+            "column": 1,
+            "correlation": 0.4449235627915584,
+            "color_distance_lab8": 1.4142135623730951,
+            "agreement": false
+          },
+          {
+            "row": 2,
+            "column": 2,
+            "correlation": 0.5077457897408455,
+            "color_distance_lab8": 1.7320508075688772,
+            "agreement": false
+          }
+        ]
+      },
+      "decision": "insufficient_region_agreement",
+      "warped_visible_fraction": 0.9999999829786171
+    },
+    {
+      "truth": "board_remains",
+      "past_frame": 745,
+      "current_frame": 760,
+      "age_s": 0.6,
+      "raw_board": [
+        544.736,
+        103.337,
+        852.0,
+        421.629
+      ],
+      "aligned_board": null,
+      "gated_board": null,
+      "motion": {
+        "accepted": false,
+        "reason": "spatially_concentrated_background",
+        "warped_board_xyxy": null,
+        "matrix": null,
+        "diagnostics": {
+          "previous_background_fraction": 0.5928367382271468,
+          "previous_keypoints": 886,
+          "current_keypoints": 1386,
+          "mutual_matches": 42,
+          "inliers": 41,
+          "inlier_fraction": 0.9761904761904762,
+          "source_inlier_hull_fraction": 0.06941140600497142,
+          "destination_inlier_hull_fraction": 0.06941140600497142,
+          "source_inlier_grid_cells": 3,
+          "destination_inlier_grid_cells": 3
+        }
+      },
+      "appearance": null,
+      "decision": "background_registration_rejected"
+    },
+    {
+      "truth": "old_board_position_empty",
+      "past_frame": 760,
+      "current_frame": 775,
+      "age_s": 0.6,
+      "raw_board": [
+        507.588,
+        88.979,
+        851.772,
+        420.033
+      ],
+      "aligned_board": null,
+      "gated_board": null,
+      "motion": {
+        "accepted": false,
+        "reason": "spatially_concentrated_background",
+        "warped_board_xyxy": null,
+        "matrix": null,
+        "diagnostics": {
+          "previous_background_fraction": 0.5496623961218836,
+          "previous_keypoints": 1064,
+          "current_keypoints": 1400,
+          "mutual_matches": 33,
+          "inliers": 31,
+          "inlier_fraction": 0.9393939393939394,
+          "source_inlier_hull_fraction": 0.005937959305929502,
+          "destination_inlier_hull_fraction": 0.005993966934225063,
+          "source_inlier_grid_cells": 1,
+          "destination_inlier_grid_cells": 1
+        }
+      },
+      "appearance": null,
+      "decision": "background_registration_rejected"
+    },
+    {
+      "truth": "old_board_position_empty",
+      "past_frame": 760,
+      "current_frame": 780,
+      "age_s": 0.8,
+      "raw_board": [
+        507.588,
+        88.979,
+        851.772,
+        420.033
+      ],
+      "aligned_board": null,
+      "gated_board": null,
+      "motion": {
+        "accepted": false,
+        "reason": "insufficient_mutual_matches",
+        "warped_board_xyxy": null,
+        "matrix": null,
+        "diagnostics": {
+          "previous_background_fraction": 0.5496623961218836,
+          "previous_keypoints": 1064,
+          "current_keypoints": 1400,
+          "mutual_matches": 14
+        }
+      },
+      "appearance": null,
+      "decision": "background_registration_rejected"
+    },
+    {
+      "truth": "old_board_position_empty",
+      "past_frame": 760,
+      "current_frame": 785,
+      "age_s": 1.0,
+      "raw_board": [
+        507.588,
+        88.979,
+        851.772,
+        420.033
+      ],
+      "aligned_board": null,
+      "gated_board": null,
+      "motion": {
+        "accepted": false,
+        "reason": "insufficient_mutual_matches",
+        "warped_board_xyxy": null,
+        "matrix": null,
+        "diagnostics": {
+          "previous_background_fraction": 0.5496623961218836,
+          "previous_keypoints": 1064,
+          "current_keypoints": 1400,
+          "mutual_matches": 13
+        }
+      },
+      "appearance": null,
+      "decision": "background_registration_rejected"
+    },
+    {
+      "truth": "old_board_position_empty",
+      "past_frame": 760,
+      "current_frame": 790,
+      "age_s": 1.2,
+      "raw_board": [
+        507.588,
+        88.979,
+        851.772,
+        420.033
+      ],
+      "aligned_board": null,
+      "gated_board": null,
+      "motion": {
+        "accepted": false,
+        "reason": "insufficient_mutual_matches",
+        "warped_board_xyxy": null,
+        "matrix": null,
+        "diagnostics": {
+          "previous_background_fraction": 0.5496623961218836,
+          "previous_keypoints": 1064,
+          "current_keypoints": 1400,
+          "mutual_matches": 2
+        }
+      },
+      "appearance": null,
+      "decision": "background_registration_rejected"
+    },
+    {
+      "truth": "old_board_position_empty",
+      "past_frame": 760,
+      "current_frame": 795,
+      "age_s": 1.4,
+      "raw_board": [
+        507.588,
+        88.979,
+        851.772,
+        420.033
+      ],
+      "aligned_board": null,
+      "gated_board": null,
+      "motion": {
+        "accepted": false,
+        "reason": "insufficient_mutual_matches",
+        "warped_board_xyxy": null,
+        "matrix": null,
+        "diagnostics": {
+          "previous_background_fraction": 0.5496623961218836,
+          "previous_keypoints": 1064,
+          "current_keypoints": 1400,
+          "mutual_matches": 3
+        }
+      },
+      "appearance": null,
+      "decision": "background_registration_rejected"
+    }
+  ]
+}

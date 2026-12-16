@@ -1,0 +1,16 @@
+{
+  "detectors": ["foodseg", "food_type", "vegetable"],
+  "image_sizes": [640, 960],
+  "cache_minimum_confidence": 0.01,
+  "analysis_confidences": [0.25, 0.10, 0.05],
+  "main_matching": {
+    "definition": "one-to-one max cardinality then max summed IoU for each frame, ignoring food class because task is localization and ROIs are grouped",
+    "iou": 0.5
+  },
+  "grouped_roi_diagnostic": {
+    "definition": "one-to-one max cardinality with either main IoU or a contained subregion whose center is in reference, prediction coverage >=0.70 and reference coverage >=0.20. Score separately",
+    "prediction_coverage": 0.70,
+    "reference_coverage": 0.20
+  },
+  "scope": "Known development clips. 2 no-target rows are not guaranteed food-free; never estimate food FP from unannotated candidates. Region categories are candidate hints, not actual physical contact or misuse."
+}

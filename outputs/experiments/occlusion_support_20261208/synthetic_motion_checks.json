@@ -1,0 +1,183 @@
+{
+  "scope": "Synthetic backgrounds only. A registered background never certifies a board is present.",
+  "opencv_version": "5.0.0",
+  "seed": 45,
+  "cases": {
+    "fixed_partial_occlusion": {
+      "accepted": true,
+      "reason": "background_registered",
+      "warped_board_xyxy": [
+        310.0010162353515,
+        169.99838189019096,
+        600.0014156341553,
+        424.99895471643515
+      ],
+      "matrix": [
+        [
+          0.999998384836039,
+          -3.4286450342356397e-06,
+          0.0029719054644332817
+        ],
+        [
+          3.4309754640981853e-06,
+          0.9999983848360391,
+          -0.0024082210468857604
+        ]
+      ],
+      "diagnostics": {
+        "previous_background_fraction": 0.6661419753086419,
+        "previous_keypoints": 1400,
+        "current_keypoints": 1400,
+        "mutual_matches": 1240,
+        "inliers": 1240,
+        "inlier_fraction": 1.0,
+        "source_inlier_hull_fraction": 0.8358136814759102,
+        "destination_inlier_hull_fraction": 0.8358136814759102,
+        "source_inlier_grid_cells": 8,
+        "destination_inlier_grid_cells": 8,
+        "inlier_error_p90_work_px": 0.002367747627306898,
+        "scale": 0.9999983848419209,
+        "rotation_degrees": 0.0001965139578689058,
+        "board_center_shift_diagonal_fraction": 1.7449696810120034e-06,
+        "projected_board_visible_fraction": 0.9999999719236357,
+        "shared_background_fraction": 0.6661419753086419,
+        "gray_median_offset": 0.0,
+        "gray_median_absolute_error": 0.0,
+        "gray_fraction_within_25": 1.0
+      }
+    },
+    "moving_partial_occlusion": {
+      "accepted": true,
+      "reason": "background_registered",
+      "warped_board_xyxy": [
+        327.97515964508057,
+        143.23792182074652,
+        644.2121040344238,
+        426.03644205729165
+      ],
+      "matrix": [
+        [
+          1.0274542446790105,
+          0.07166745953432009,
+          -2.7191260374505393
+        ],
+        [
+          -0.07171617148501896,
+          1.0274542446790105,
+          11.60040111744713
+        ]
+      ],
+      "diagnostics": {
+        "previous_background_fraction": 0.6661419753086419,
+        "previous_keypoints": 1400,
+        "current_keypoints": 1400,
+        "mutual_matches": 529,
+        "inliers": 508,
+        "inlier_fraction": 0.9603024574669187,
+        "source_inlier_hull_fraction": 0.7485445580788364,
+        "destination_inlier_hull_fraction": 0.7935615743814635,
+        "source_inlier_grid_cells": 8,
+        "destination_inlier_grid_cells": 9,
+        "inlier_error_p90_work_px": 1.5581834958589507,
+        "scale": 1.029952397311048,
+        "rotation_degrees": -3.9914101691010306,
+        "board_center_shift_diagonal_fraction": 0.03260634029423123,
+        "projected_board_visible_fraction": 0.9999999572111444,
+        "shared_background_fraction": 0.6204513888888888,
+        "gray_median_offset": 0.0,
+        "gray_median_absolute_error": 0.0,
+        "gray_fraction_within_25": 0.9999875638131837
+      }
+    },
+    "cut_to_unrelated_background": {
+      "accepted": false,
+      "reason": "insufficient_mutual_matches",
+      "warped_board_xyxy": null,
+      "matrix": null,
+      "diagnostics": {
+        "previous_background_fraction": 0.6661419753086419,
+        "previous_keypoints": 1400,
+        "current_keypoints": 1400,
+        "mutual_matches": 5
+      }
+    },
+    "textureless_background": {
+      "accepted": false,
+      "reason": "insufficient_background_features",
+      "warped_board_xyxy": null,
+      "matrix": null,
+      "diagnostics": {
+        "previous_background_fraction": 0.6661419753086419,
+        "previous_keypoints": 0,
+        "current_keypoints": 0
+      }
+    },
+    "board_leaves_frame_during_camera_pan": {
+      "accepted": false,
+      "reason": "projected_board_leaves_frame",
+      "warped_board_xyxy": null,
+      "matrix": null,
+      "diagnostics": {
+        "previous_background_fraction": 0.7484722222222222,
+        "previous_keypoints": 1400,
+        "current_keypoints": 1400,
+        "mutual_matches": 806,
+        "inliers": 788,
+        "inlier_fraction": 0.9776674937965261,
+        "source_inlier_hull_fraction": 0.7120987654320987,
+        "destination_inlier_hull_fraction": 0.7136631944444445,
+        "source_inlier_grid_cells": 9,
+        "destination_inlier_grid_cells": 9,
+        "inlier_error_p90_work_px": 1.2856142104918762,
+        "scale": 0.9999093271277536,
+        "rotation_degrees": 0.005105291157652356,
+        "board_center_shift_diagonal_fraction": 0.11520348503202676,
+        "projected_board_visible_fraction": 0.5194890755006368
+      }
+    },
+    "board_removed_while_background_unchanged": {
+      "accepted": true,
+      "reason": "background_registered",
+      "warped_board_xyxy": [
+        309.99999752044675,
+        170.0000040690104,
+        600.0000019073486,
+        424.99999457465276
+      ],
+      "matrix": [
+        [
+          0.9999999999999999,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "diagnostics": {
+        "previous_background_fraction": 0.6661419753086419,
+        "previous_keypoints": 1400,
+        "current_keypoints": 1400,
+        "mutual_matches": 937,
+        "inliers": 937,
+        "inlier_fraction": 1.0,
+        "source_inlier_hull_fraction": 0.8347212421948688,
+        "destination_inlier_hull_fraction": 0.8347212421948688,
+        "source_inlier_grid_cells": 8,
+        "destination_inlier_grid_cells": 8,
+        "inlier_error_p90_work_px": 0.0,
+        "scale": 1.0,
+        "rotation_degrees": 0.0,
+        "board_center_shift_diagonal_fraction": 0.0,
+        "projected_board_visible_fraction": 1.0000000271139176,
+        "shared_background_fraction": 0.6661419753086419,
+        "gray_median_offset": 0.0,
+        "gray_median_absolute_error": 0.0,
+        "gray_fraction_within_25": 1.0
+      }
+    }
+  },
+  "known_moving_warp_max_board_corner_error_pixels": 0.1170821692236048
+}

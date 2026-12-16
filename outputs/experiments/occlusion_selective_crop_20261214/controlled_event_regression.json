@@ -1,0 +1,362 @@
+{
+  "scope": "Logic regression with injected hypothetical board use and annotated contact. These are neither independent site labels nor model accuracy. Geometry-only engine results are diagnostic.",
+  "verified": 17,
+  "categories": {
+    "misuse": 3,
+    "no_misuse_in_interval": 9,
+    "needs_review": 5
+  },
+  "cases": [
+    {
+      "id": "BV1UALG6XEPE-f3720-t1",
+      "source": "BV1UALG6XEPE",
+      "frame": 3720,
+      "allowed": [
+        "vegetable"
+      ],
+      "food": "meat",
+      "contact": "direct",
+      "expected": "misuse",
+      "food_box": [
+        128,
+        187,
+        360,
+        294
+      ],
+      "board_box": [
+        73,
+        96,
+        585,
+        477
+      ],
+      "observed": "misuse",
+      "rectangle_only_status": "suspected_misuse"
+    },
+    {
+      "id": "BV1UALG6XEPE-f3720-t2",
+      "source": "BV1UALG6XEPE",
+      "frame": 3720,
+      "allowed": [
+        "vegetable"
+      ],
+      "food": "meat",
+      "contact": "container",
+      "expected": "no_misuse_in_interval",
+      "food_box": [
+        0,
+        128,
+        103,
+        342
+      ],
+      "board_box": [
+        73,
+        96,
+        585,
+        477
+      ],
+      "observed": "no_misuse_in_interval",
+      "rectangle_only_status": "needs_review"
+    },
+    {
+      "id": "BV1UALG6XEPE-f3840-t1",
+      "source": "BV1UALG6XEPE",
+      "frame": 3840,
+      "allowed": [
+        "vegetable"
+      ],
+      "food": "meat",
+      "contact": "unknown",
+      "expected": "needs_review",
+      "food_box": [
+        303,
+        173,
+        527,
+        308
+      ],
+      "board_box": [
+        230,
+        95,
+        651,
+        451
+      ],
+      "observed": "needs_review",
+      "rectangle_only_status": "suspected_misuse"
+    },
+    {
+      "id": "BV1UALG6XEPE-f3960-t1",
+      "source": "BV1UALG6XEPE",
+      "frame": 3960,
+      "allowed": [
+        "vegetable"
+      ],
+      "food": "meat",
+      "contact": "direct",
+      "expected": "misuse",
+      "food_box": [
+        257,
+        87,
+        373,
+        183
+      ],
+      "board_box": [
+        229,
+        43,
+        636,
+        399
+      ],
+      "observed": "misuse",
+      "rectangle_only_status": "suspected_misuse"
+    },
+    {
+      "id": "BV1UALG6XEPE-f3960-t2",
+      "source": "BV1UALG6XEPE",
+      "frame": 3960,
+      "allowed": [
+        "vegetable"
+      ],
+      "food": "meat",
+      "contact": "container",
+      "expected": "no_misuse_in_interval",
+      "food_box": [
+        599,
+        75,
+        846,
+        308
+      ],
+      "board_box": [
+        229,
+        43,
+        636,
+        399
+      ],
+      "observed": "no_misuse_in_interval",
+      "rectangle_only_status": "needs_review"
+    },
+    {
+      "id": "BV1UALG6XEPE-f4080-t1",
+      "source": "BV1UALG6XEPE",
+      "frame": 4080,
+      "allowed": [
+        "vegetable"
+      ],
+      "food": "meat",
+      "contact": "unknown",
+      "expected": "needs_review",
+      "food_box": [
+        345,
+        127,
+        434,
+        241
+      ],
+      "board_box": [
+        219,
+        70,
+        649,
+        449
+      ],
+      "observed": "needs_review",
+      "rectangle_only_status": "suspected_misuse"
+    },
+    {
+      "id": "chili_3290",
+      "source": "BV1j441157px",
+      "frame": 3290,
+      "allowed": [
+        "meat"
+      ],
+      "food": "vegetable",
+      "contact": "direct",
+      "expected": "misuse",
+      "food_box": [
+        309,
+        143,
+        601,
+        303
+      ],
+      "board_box": null,
+      "observed": "misuse"
+    },
+    {
+      "id": "chili_3372",
+      "source": "BV1j441157px",
+      "frame": 3372,
+      "allowed": [
+        "meat"
+      ],
+      "food": "vegetable",
+      "contact": "held",
+      "expected": "no_misuse_in_interval",
+      "food_box": [
+        311,
+        54,
+        563,
+        212
+      ],
+      "board_box": null,
+      "observed": "no_misuse_in_interval"
+    },
+    {
+      "id": "chili_3375",
+      "source": "BV1j441157px",
+      "frame": 3375,
+      "allowed": [
+        "meat"
+      ],
+      "food": "vegetable",
+      "contact": "held",
+      "expected": "no_misuse_in_interval",
+      "food_box": [
+        183,
+        3,
+        451,
+        173
+      ],
+      "board_box": null,
+      "observed": "no_misuse_in_interval"
+    },
+    {
+      "id": "chili_3383",
+      "source": "BV1j441157px",
+      "frame": 3383,
+      "allowed": [
+        "meat"
+      ],
+      "food": "vegetable",
+      "contact": "unknown",
+      "expected": "needs_review",
+      "food_box": [
+        0,
+        0,
+        83,
+        111
+      ],
+      "board_box": null,
+      "observed": "needs_review"
+    },
+    {
+      "id": "chili_3415",
+      "source": "BV1j441157px",
+      "frame": 3415,
+      "allowed": [
+        "meat"
+      ],
+      "food": "vegetable",
+      "contact": "container",
+      "expected": "no_misuse_in_interval",
+      "food_box": [
+        0,
+        12,
+        83,
+        105
+      ],
+      "board_box": null,
+      "observed": "no_misuse_in_interval"
+    },
+    {
+      "id": "BV1hK411u73L-f10176-t1",
+      "source": "BV1hK411u73L",
+      "frame": 10176,
+      "allowed": [
+        "vegetable"
+      ],
+      "food": "meat",
+      "contact": "container",
+      "expected": "no_misuse_in_interval",
+      "food_box": [
+        306,
+        10,
+        964,
+        536
+      ],
+      "board_box": [
+        0,
+        0,
+        1278,
+        718
+      ],
+      "observed": "no_misuse_in_interval",
+      "rectangle_only_status": "suspected_misuse"
+    },
+    {
+      "id": "BV1hK411u73L-f10380-t1",
+      "source": "BV1hK411u73L",
+      "frame": 10380,
+      "allowed": [
+        "vegetable"
+      ],
+      "food": "meat",
+      "contact": "container",
+      "expected": "no_misuse_in_interval",
+      "food_box": [
+        283,
+        21,
+        951,
+        601
+      ],
+      "board_box": [
+        0,
+        0,
+        1278,
+        718
+      ],
+      "observed": "no_misuse_in_interval",
+      "rectangle_only_status": "suspected_misuse"
+    },
+    {
+      "id": "BV1hK411u73L-f10464-t1",
+      "source": "BV1hK411u73L",
+      "frame": 10464,
+      "allowed": [
+        "vegetable"
+      ],
+      "food": "meat",
+      "contact": "container",
+      "expected": "no_misuse_in_interval",
+      "food_box": [
+        260,
+        0,
+        1066,
+        649
+      ],
+      "board_box": [
+        0,
+        0,
+        1278,
+        718
+      ],
+      "observed": "no_misuse_in_interval",
+      "rectangle_only_status": "suspected_misuse"
+    },
+    {
+      "id": "missing_board_usage",
+      "source": "synthetic_logic_only",
+      "allowed": [],
+      "food": "meat",
+      "contact": "direct",
+      "expected": "needs_review",
+      "observed": "needs_review"
+    },
+    {
+      "id": "missing_food_category",
+      "source": "synthetic_logic_only",
+      "allowed": [
+        "vegetable"
+      ],
+      "food": null,
+      "contact": "direct",
+      "expected": "needs_review",
+      "observed": "needs_review"
+    },
+    {
+      "id": "permitted_contact",
+      "source": "synthetic_logic_only",
+      "allowed": [
+        "vegetable"
+      ],
+      "food": "vegetable",
+      "contact": "direct",
+      "expected": "no_misuse_in_interval",
+      "observed": "no_misuse_in_interval"
+    }
+  ]
+}

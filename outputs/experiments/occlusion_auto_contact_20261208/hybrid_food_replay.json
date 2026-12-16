@@ -1,0 +1,5146 @@
+{
+  "provenance_sha256": {
+    "automatic_food_predictions.json": "a767a7c41a63a4388d8756e74f588f896b1c7256ee76929cc1c3665cb016121f",
+    "source_contact_truth.json": "2a5274b0ac308e9f70250f51025f475a5f78dce7e2abf59350857f8259060a7f",
+    "contact_qwen_predictions.json": "1fde800f2f355ed66f1bcb16118401bfda17cd316c7fc2552bf67907c7f230dc",
+    "food_region_gate.py": "34e4cd8e9f8aaeef2b5b35e1d793265504bc4c5a42159a78aaca529f29a00dd4"
+  },
+  "note": "Post-hoc exploratory comparison; a workload count, not a false-positive estimate. Automatic boxes are selected with model information only, shared human target boxes enter during scoring. No deployment threshold change.",
+  "dedup_iou": 0.5,
+  "rules": "Qwen boxes retained. FoodSeg at 960 and .05 is admitted unless overlapping an already retained box at IoU >= .50. The optional additional gate keeps YOLO boxes if locate gives board or container.",
+  "results": {
+    "strict_iou": {
+      "qwen_only": {
+        "workload": {
+          "frames": 17,
+          "raw_box_count": 47,
+          "board_candidate_count": 8,
+          "container_candidate_count": 34,
+          "uncertain_count": 5,
+          "unmatched_box_count_without_exhaustive_truth": 33
+        },
+        "scores": {
+          "direct": {
+            "n": 6,
+            "matched": 4,
+            "outcomes": {
+              "missing_food": 2,
+              "correct_candidate": 4
+            }
+          },
+          "all_known_relations": {
+            "n": 16,
+            "matched": 13,
+            "outcomes": {
+              "missing_food": 3,
+              "correct_candidate": 12,
+              "abstained": 1
+            }
+          },
+          "board_in_view": {
+            "n": 14,
+            "matched": 11,
+            "outcomes": {
+              "missing_food": 3,
+              "correct_candidate": 10,
+              "abstained": 1
+            }
+          },
+          "container_over_board": {
+            "n": 5,
+            "matched": 5,
+            "outcomes": {
+              "correct_candidate": 4,
+              "abstained": 1
+            }
+          },
+          "container_beside_board": {
+            "n": 3,
+            "matched": 2,
+            "outcomes": {
+              "missing_food": 1,
+              "correct_candidate": 2
+            }
+          },
+          "unknown": {
+            "n": 3,
+            "matched": 1,
+            "outcomes": {
+              "missing_food": 2,
+              "unknown_container_candidate": 1
+            }
+          },
+          "container_board_out_of_view": {
+            "n": 2,
+            "matched": 2,
+            "outcomes": {
+              "correct_candidate": 2
+            }
+          }
+        },
+        "rows": [
+          {
+            "ids": [
+              "BV14W4y1T7LC",
+              1200,
+              "BV14W4y1T7LC-f1200-t1"
+            ],
+            "relation": "direct",
+            "prediction": null,
+            "roi_iou": null,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "missing",
+                "outcome": "missing_food"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV14W4y1T7LC",
+              1440,
+              "BV14W4y1T7LC-f1440-t1"
+            ],
+            "relation": "direct",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                576.0,
+                324.0,
+                691.2,
+                417.6
+              ]
+            },
+            "roi_iou": 0.6598089007489022,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "board_candidate",
+                "container_fraction": 0.0,
+                "board_fraction": 1.0,
+                "location_reason": "mostly_inside_board_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV14W4y1T7LC",
+              1680,
+              "BV14W4y1T7LC-f1680-t1"
+            ],
+            "relation": "container_over_board",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                537.6,
+                288.0,
+                870.4,
+                446.4
+              ]
+            },
+            "roi_iou": 0.5628146073544376,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV14W4y1T7LC",
+              1740,
+              "BV14W4y1T7LC-f1740-t1"
+            ],
+            "relation": "container_over_board",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                563.2,
+                273.6,
+                832.0,
+                417.6
+              ]
+            },
+            "roi_iou": 0.7411180485262724,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "uncertain",
+                "container_fraction": 0.0,
+                "board_fraction": 0.522857142857143,
+                "location_reason": "insufficient_board_box_coverage",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "abstained"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1UALG6XEPE",
+              3720,
+              "BV1UALG6XEPE-f3720-t1"
+            ],
+            "relation": "direct",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                127.8,
+                181.44,
+                383.4,
+                288.0
+              ]
+            },
+            "roi_iou": 0.8184783289070116,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "board_candidate",
+                "container_fraction": 0.1666666666666667,
+                "board_fraction": 1.0,
+                "location_reason": "mostly_inside_board_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1UALG6XEPE",
+              3720,
+              "BV1UALG6XEPE-f3720-t2"
+            ],
+            "relation": "container_beside_board",
+            "prediction": null,
+            "roi_iou": null,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "missing",
+                "outcome": "missing_food"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1UALG6XEPE",
+              3840,
+              "BV1UALG6XEPE-f3840-t1"
+            ],
+            "relation": "unknown",
+            "prediction": null,
+            "roi_iou": null,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "missing",
+                "outcome": "missing_food"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1UALG6XEPE",
+              3960,
+              "BV1UALG6XEPE-f3960-t1"
+            ],
+            "relation": "direct",
+            "prediction": null,
+            "roi_iou": null,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "missing",
+                "outcome": "missing_food"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1UALG6XEPE",
+              3960,
+              "BV1UALG6XEPE-f3960-t2"
+            ],
+            "relation": "container_beside_board",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                536.76,
+                57.6,
+                850.296,
+                321.6
+              ]
+            },
+            "roi_iou": 0.6952828769940679,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0.19021739130434773,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1UALG6XEPE",
+              4080,
+              "BV1UALG6XEPE-f4080-t1"
+            ],
+            "relation": "unknown",
+            "prediction": null,
+            "roi_iou": null,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "missing",
+                "outcome": "missing_food"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1hK411u73L",
+              10176,
+              "BV1hK411u73L-f10176-t1"
+            ],
+            "relation": "container_over_board",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                323.334,
+                0.0,
+                1018.566,
+                540.0
+              ]
+            },
+            "roi_iou": 0.8763398307815612,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1hK411u73L",
+              10380,
+              "BV1hK411u73L-f10380-t1"
+            ],
+            "relation": "container_over_board",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                306.72,
+                0.0,
+                958.5,
+                576.0
+              ]
+            },
+            "roi_iou": 0.8822707342211454,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1hK411u73L",
+              10464,
+              "BV1hK411u73L-f10464-t1"
+            ],
+            "relation": "container_over_board",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                293.94,
+                0.0,
+                1022.4,
+                691.2
+              ]
+            },
+            "roi_iou": 0.8536306476774349,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1wS4y1T78o",
+              2280,
+              "BV1wS4y1T78o-f2280-t1"
+            ],
+            "relation": "container_beside_board",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                256.0,
+                128.52,
+                510.08,
+                290.52
+              ]
+            },
+            "roi_iou": 0.8454613303479804,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0.0,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1wS4y1T78o",
+              2325,
+              "BV1wS4y1T78o-f2325-t1"
+            ],
+            "relation": "container_board_out_of_view",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                72.32,
+                10.08,
+                572.8,
+                337.32
+              ]
+            },
+            "roi_iou": 0.8872548238057681,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1nm4y1Z7qs",
+              2550,
+              "BV1nm4y1Z7qs-f2550-t1"
+            ],
+            "relation": "direct",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                240.0,
+                111.6,
+                528.0,
+                289.8
+              ]
+            },
+            "roi_iou": 0.7084040548747255,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "board_candidate",
+                "container_fraction": 0.0,
+                "board_fraction": 1.0,
+                "location_reason": "mostly_inside_board_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1nm4y1Z7qs",
+              2586,
+              "BV1nm4y1Z7qs-f2586-t1"
+            ],
+            "relation": "direct",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                310.4,
+                140.4,
+                516.48,
+                288.0
+              ]
+            },
+            "roi_iou": 0.6784353691417214,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "board_candidate",
+                "container_fraction": 0.0,
+                "board_fraction": 1.0,
+                "location_reason": "mostly_inside_board_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1nm4y1Z7qs",
+              2622,
+              "BV1nm4y1Z7qs-f2622-t1"
+            ],
+            "relation": "unknown",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                145.92,
+                10.8,
+                465.92,
+                358.92
+              ]
+            },
+            "roi_iou": 0.5975310237849017,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "unknown_container_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1nm4y1Z7qs",
+              2670,
+              "BV1nm4y1Z7qs-f2670-t1"
+            ],
+            "relation": "container_board_out_of_view",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                96.0,
+                0.0,
+                640.0,
+                360.0
+              ]
+            },
+            "roi_iou": 0.7932853349673202,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          }
+        ]
+      },
+      "foodseg_low_only": {
+        "workload": {
+          "frames": 17,
+          "raw_box_count": 72,
+          "board_candidate_count": 8,
+          "container_candidate_count": 32,
+          "uncertain_count": 32,
+          "unmatched_box_count_without_exhaustive_truth": 60
+        },
+        "scores": {
+          "direct": {
+            "n": 6,
+            "matched": 3,
+            "outcomes": {
+              "missing_food": 3,
+              "correct_candidate": 2,
+              "abstained": 1
+            }
+          },
+          "all_known_relations": {
+            "n": 16,
+            "matched": 11,
+            "outcomes": {
+              "missing_food": 5,
+              "correct_candidate": 8,
+              "abstained": 3
+            }
+          },
+          "board_in_view": {
+            "n": 14,
+            "matched": 10,
+            "outcomes": {
+              "missing_food": 4,
+              "correct_candidate": 7,
+              "abstained": 3
+            }
+          },
+          "container_over_board": {
+            "n": 5,
+            "matched": 5,
+            "outcomes": {
+              "correct_candidate": 4,
+              "abstained": 1
+            }
+          },
+          "container_beside_board": {
+            "n": 3,
+            "matched": 2,
+            "outcomes": {
+              "abstained": 1,
+              "correct_candidate": 1,
+              "missing_food": 1
+            }
+          },
+          "unknown": {
+            "n": 3,
+            "matched": 1,
+            "outcomes": {
+              "unknown_board_candidate": 1,
+              "missing_food": 2
+            }
+          },
+          "container_board_out_of_view": {
+            "n": 2,
+            "matched": 1,
+            "outcomes": {
+              "missing_food": 1,
+              "correct_candidate": 1
+            }
+          }
+        },
+        "rows": [
+          {
+            "ids": [
+              "BV14W4y1T7LC",
+              1200,
+              "BV14W4y1T7LC-f1200-t1"
+            ],
+            "relation": "direct",
+            "prediction": null,
+            "roi_iou": null,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "missing",
+                "outcome": "missing_food"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV14W4y1T7LC",
+              1440,
+              "BV14W4y1T7LC-f1440-t1"
+            ],
+            "relation": "direct",
+            "prediction": {
+              "box": [
+                577.6939697265625,
+                330.67523193359375,
+                645.7572631835938,
+                406.6380310058594
+              ],
+              "score": 0.0988311842083931,
+              "category": "meat",
+              "engine": "foodseg"
+            },
+            "roi_iou": 0.5572014115927925,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "board_candidate",
+                "container_fraction": 0.0,
+                "board_fraction": 1.0,
+                "location_reason": "mostly_inside_board_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV14W4y1T7LC",
+              1680,
+              "BV14W4y1T7LC-f1680-t1"
+            ],
+            "relation": "container_over_board",
+            "prediction": {
+              "box": [
+                556.0283203125,
+                276.7748718261719,
+                811.0182495117188,
+                407.72149658203125
+              ],
+              "score": 0.08959527313709259,
+              "category": "vegetable",
+              "engine": "foodseg"
+            },
+            "roi_iou": 0.8361317956471774,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 0.9252739183459535,
+                "board_fraction": 0,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV14W4y1T7LC",
+              1740,
+              "BV14W4y1T7LC-f1740-t1"
+            ],
+            "relation": "container_over_board",
+            "prediction": {
+              "box": [
+                557.0187377929688,
+                274.85345458984375,
+                814.9957885742188,
+                407.69921875
+              ],
+              "score": 0.1331920474767685,
+              "category": "vegetable",
+              "engine": "foodseg"
+            },
+            "roi_iou": 0.7778676725881993,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "uncertain",
+                "container_fraction": 0.0,
+                "board_fraction": 0.538031382158213,
+                "location_reason": "insufficient_board_box_coverage",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "abstained"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1UALG6XEPE",
+              3720,
+              "BV1UALG6XEPE-f3720-t1"
+            ],
+            "relation": "direct",
+            "prediction": {
+              "box": [
+                133.89895629882812,
+                185.6792755126953,
+                293.49530029296875,
+                286.6595764160156
+              ],
+              "score": 0.07206737250089645,
+              "category": "meat",
+              "engine": "foodseg"
+            },
+            "roi_iou": 0.6353282218312907,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "uncertain",
+                "container_fraction": 0.22870852043147033,
+                "board_fraction": 1.0,
+                "location_reason": "partial_container_overlap",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "abstained"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1UALG6XEPE",
+              3720,
+              "BV1UALG6XEPE-f3720-t2"
+            ],
+            "relation": "container_beside_board",
+            "prediction": {
+              "box": [
+                0.0,
+                118.79377746582031,
+                114.71166229248047,
+                398.6126403808594
+              ],
+              "score": 0.2684056758880615,
+              "category": "meat",
+              "engine": "foodseg"
+            },
+            "roi_iou": 0.6866990355247471,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "uncertain",
+                "container_fraction": 0.776238671944463,
+                "board_fraction": 0.056486057406297446,
+                "location_reason": "partial_container_overlap",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "abstained"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1UALG6XEPE",
+              3840,
+              "BV1UALG6XEPE-f3840-t1"
+            ],
+            "relation": "unknown",
+            "prediction": {
+              "box": [
+                324.46612548828125,
+                174.7775115966797,
+                523.19189453125,
+                300.10382080078125
+              ],
+              "score": 0.10312388092279434,
+              "category": "meat",
+              "engine": "foodseg"
+            },
+            "roi_iou": 0.8235967982110441,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "board_candidate",
+                "container_fraction": 0.0,
+                "board_fraction": 1.0,
+                "location_reason": "mostly_inside_board_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "unknown_board_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1UALG6XEPE",
+              3960,
+              "BV1UALG6XEPE-f3960-t1"
+            ],
+            "relation": "direct",
+            "prediction": {
+              "box": [
+                260.789306640625,
+                87.07538604736328,
+                370.8912353515625,
+                184.02476501464844
+              ],
+              "score": 0.0867488756775856,
+              "category": "vegetable",
+              "engine": "foodseg"
+            },
+            "roi_iou": 0.9388964289783457,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "board_candidate",
+                "container_fraction": 0.005731262423851456,
+                "board_fraction": 1.0,
+                "location_reason": "mostly_inside_board_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1UALG6XEPE",
+              3960,
+              "BV1UALG6XEPE-f3960-t2"
+            ],
+            "relation": "container_beside_board",
+            "prediction": {
+              "box": [
+                584.2548217773438,
+                67.9884033203125,
+                813.0284423828125,
+                308.1279602050781
+              ],
+              "score": 0.14685705304145813,
+              "category": "vegetable",
+              "engine": "foodseg"
+            },
+            "roi_iou": 0.7963694014499287,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0.0530881934311875,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1UALG6XEPE",
+              4080,
+              "BV1UALG6XEPE-f4080-t1"
+            ],
+            "relation": "unknown",
+            "prediction": null,
+            "roi_iou": null,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "missing",
+                "outcome": "missing_food"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1hK411u73L",
+              10176,
+              "BV1hK411u73L-f10176-t1"
+            ],
+            "relation": "container_over_board",
+            "prediction": {
+              "box": [
+                337.915771484375,
+                0.0,
+                1012.9586181640625,
+                539.780029296875
+              ],
+              "score": 0.4713113009929657,
+              "category": "meat",
+              "engine": "foodseg"
+            },
+            "roi_iou": 0.8639896095133073,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1hK411u73L",
+              10380,
+              "BV1hK411u73L-f10380-t1"
+            ],
+            "relation": "container_over_board",
+            "prediction": {
+              "box": [
+                292.15142822265625,
+                0.0,
+                1067.517578125,
+                603.5056762695312
+              ],
+              "score": 0.27123284339904785,
+              "category": "meat",
+              "engine": "foodseg"
+            },
+            "roi_iou": 0.8074709834769862,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 0.9962036282788839,
+                "board_fraction": 0,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1hK411u73L",
+              10464,
+              "BV1hK411u73L-f10464-t1"
+            ],
+            "relation": "container_over_board",
+            "prediction": {
+              "box": [
+                297.76812744140625,
+                0.0,
+                974.997802734375,
+                682.9541625976562
+              ],
+              "score": 0.2129931002855301,
+              "category": "vegetable",
+              "engine": "foodseg"
+            },
+            "roi_iou": 0.8048546064651555,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1wS4y1T78o",
+              2280,
+              "BV1wS4y1T78o-f2280-t1"
+            ],
+            "relation": "container_beside_board",
+            "prediction": null,
+            "roi_iou": null,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "missing",
+                "outcome": "missing_food"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1wS4y1T78o",
+              2325,
+              "BV1wS4y1T78o-f2325-t1"
+            ],
+            "relation": "container_board_out_of_view",
+            "prediction": null,
+            "roi_iou": null,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "missing",
+                "outcome": "missing_food"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1nm4y1Z7qs",
+              2550,
+              "BV1nm4y1Z7qs-f2550-t1"
+            ],
+            "relation": "direct",
+            "prediction": null,
+            "roi_iou": null,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "missing",
+                "outcome": "missing_food"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1nm4y1Z7qs",
+              2586,
+              "BV1nm4y1Z7qs-f2586-t1"
+            ],
+            "relation": "direct",
+            "prediction": null,
+            "roi_iou": null,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "missing",
+                "outcome": "missing_food"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1nm4y1Z7qs",
+              2622,
+              "BV1nm4y1Z7qs-f2622-t1"
+            ],
+            "relation": "unknown",
+            "prediction": null,
+            "roi_iou": null,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "missing",
+                "outcome": "missing_food"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1nm4y1Z7qs",
+              2670,
+              "BV1nm4y1Z7qs-f2670-t1"
+            ],
+            "relation": "container_board_out_of_view",
+            "prediction": {
+              "box": [
+                110.35235595703125,
+                0.0,
+                606.6242065429688,
+                360.0
+              ],
+              "score": 0.08350028842687607,
+              "category": "vegetable",
+              "engine": "foodseg"
+            },
+            "roi_iou": 0.7588476956926987,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          }
+        ]
+      },
+      "merged_qwen_low_yolo": {
+        "workload": {
+          "frames": 17,
+          "raw_box_count": 89,
+          "board_candidate_count": 14,
+          "container_candidate_count": 49,
+          "uncertain_count": 26,
+          "unmatched_box_count_without_exhaustive_truth": 72
+        },
+        "scores": {
+          "direct": {
+            "n": 6,
+            "matched": 5,
+            "outcomes": {
+              "missing_food": 1,
+              "correct_candidate": 5
+            }
+          },
+          "all_known_relations": {
+            "n": 16,
+            "matched": 15,
+            "outcomes": {
+              "missing_food": 1,
+              "correct_candidate": 13,
+              "abstained": 2
+            }
+          },
+          "board_in_view": {
+            "n": 14,
+            "matched": 13,
+            "outcomes": {
+              "missing_food": 1,
+              "correct_candidate": 11,
+              "abstained": 2
+            }
+          },
+          "container_over_board": {
+            "n": 5,
+            "matched": 5,
+            "outcomes": {
+              "correct_candidate": 4,
+              "abstained": 1
+            }
+          },
+          "container_beside_board": {
+            "n": 3,
+            "matched": 3,
+            "outcomes": {
+              "abstained": 1,
+              "correct_candidate": 2
+            }
+          },
+          "unknown": {
+            "n": 3,
+            "matched": 2,
+            "outcomes": {
+              "unknown_board_candidate": 1,
+              "missing_food": 1,
+              "unknown_container_candidate": 1
+            }
+          },
+          "container_board_out_of_view": {
+            "n": 2,
+            "matched": 2,
+            "outcomes": {
+              "correct_candidate": 2
+            }
+          }
+        },
+        "rows": [
+          {
+            "ids": [
+              "BV14W4y1T7LC",
+              1200,
+              "BV14W4y1T7LC-f1200-t1"
+            ],
+            "relation": "direct",
+            "prediction": null,
+            "roi_iou": null,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "missing",
+                "outcome": "missing_food"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV14W4y1T7LC",
+              1440,
+              "BV14W4y1T7LC-f1440-t1"
+            ],
+            "relation": "direct",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                576.0,
+                324.0,
+                691.2,
+                417.6
+              ]
+            },
+            "roi_iou": 0.6598089007489022,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "board_candidate",
+                "container_fraction": 0.0,
+                "board_fraction": 1.0,
+                "location_reason": "mostly_inside_board_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV14W4y1T7LC",
+              1680,
+              "BV14W4y1T7LC-f1680-t1"
+            ],
+            "relation": "container_over_board",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                537.6,
+                288.0,
+                870.4,
+                446.4
+              ]
+            },
+            "roi_iou": 0.5628146073544376,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV14W4y1T7LC",
+              1740,
+              "BV14W4y1T7LC-f1740-t1"
+            ],
+            "relation": "container_over_board",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                563.2,
+                273.6,
+                832.0,
+                417.6
+              ]
+            },
+            "roi_iou": 0.7411180485262724,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "uncertain",
+                "container_fraction": 0.0,
+                "board_fraction": 0.522857142857143,
+                "location_reason": "insufficient_board_box_coverage",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "abstained"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1UALG6XEPE",
+              3720,
+              "BV1UALG6XEPE-f3720-t1"
+            ],
+            "relation": "direct",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                127.8,
+                181.44,
+                383.4,
+                288.0
+              ]
+            },
+            "roi_iou": 0.8184783289070116,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "board_candidate",
+                "container_fraction": 0.1666666666666667,
+                "board_fraction": 1.0,
+                "location_reason": "mostly_inside_board_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1UALG6XEPE",
+              3720,
+              "BV1UALG6XEPE-f3720-t2"
+            ],
+            "relation": "container_beside_board",
+            "prediction": {
+              "box": [
+                0.0,
+                118.79377746582031,
+                114.71166229248047,
+                398.6126403808594
+              ],
+              "score": 0.2684056758880615,
+              "category": "meat",
+              "engine": "foodseg"
+            },
+            "roi_iou": 0.6866990355247471,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "uncertain",
+                "container_fraction": 0.776238671944463,
+                "board_fraction": 0.056486057406297446,
+                "location_reason": "partial_container_overlap",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "abstained"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1UALG6XEPE",
+              3840,
+              "BV1UALG6XEPE-f3840-t1"
+            ],
+            "relation": "unknown",
+            "prediction": {
+              "box": [
+                324.46612548828125,
+                174.7775115966797,
+                523.19189453125,
+                300.10382080078125
+              ],
+              "score": 0.10312388092279434,
+              "category": "meat",
+              "engine": "foodseg"
+            },
+            "roi_iou": 0.8235967982110441,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "board_candidate",
+                "container_fraction": 0.0,
+                "board_fraction": 1.0,
+                "location_reason": "mostly_inside_board_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "unknown_board_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1UALG6XEPE",
+              3960,
+              "BV1UALG6XEPE-f3960-t1"
+            ],
+            "relation": "direct",
+            "prediction": {
+              "box": [
+                260.789306640625,
+                87.07538604736328,
+                370.8912353515625,
+                184.02476501464844
+              ],
+              "score": 0.0867488756775856,
+              "category": "vegetable",
+              "engine": "foodseg"
+            },
+            "roi_iou": 0.9388964289783457,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "board_candidate",
+                "container_fraction": 0.005731262423851456,
+                "board_fraction": 1.0,
+                "location_reason": "mostly_inside_board_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1UALG6XEPE",
+              3960,
+              "BV1UALG6XEPE-f3960-t2"
+            ],
+            "relation": "container_beside_board",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                536.76,
+                57.6,
+                850.296,
+                321.6
+              ]
+            },
+            "roi_iou": 0.6952828769940679,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0.19021739130434773,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1UALG6XEPE",
+              4080,
+              "BV1UALG6XEPE-f4080-t1"
+            ],
+            "relation": "unknown",
+            "prediction": null,
+            "roi_iou": null,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "missing",
+                "outcome": "missing_food"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1hK411u73L",
+              10176,
+              "BV1hK411u73L-f10176-t1"
+            ],
+            "relation": "container_over_board",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                323.334,
+                0.0,
+                1018.566,
+                540.0
+              ]
+            },
+            "roi_iou": 0.8763398307815612,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1hK411u73L",
+              10380,
+              "BV1hK411u73L-f10380-t1"
+            ],
+            "relation": "container_over_board",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                306.72,
+                0.0,
+                958.5,
+                576.0
+              ]
+            },
+            "roi_iou": 0.8822707342211454,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1hK411u73L",
+              10464,
+              "BV1hK411u73L-f10464-t1"
+            ],
+            "relation": "container_over_board",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                293.94,
+                0.0,
+                1022.4,
+                691.2
+              ]
+            },
+            "roi_iou": 0.8536306476774349,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1wS4y1T78o",
+              2280,
+              "BV1wS4y1T78o-f2280-t1"
+            ],
+            "relation": "container_beside_board",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                256.0,
+                128.52,
+                510.08,
+                290.52
+              ]
+            },
+            "roi_iou": 0.8454613303479804,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0.0,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1wS4y1T78o",
+              2325,
+              "BV1wS4y1T78o-f2325-t1"
+            ],
+            "relation": "container_board_out_of_view",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                72.32,
+                10.08,
+                572.8,
+                337.32
+              ]
+            },
+            "roi_iou": 0.8872548238057681,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1nm4y1Z7qs",
+              2550,
+              "BV1nm4y1Z7qs-f2550-t1"
+            ],
+            "relation": "direct",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                240.0,
+                111.6,
+                528.0,
+                289.8
+              ]
+            },
+            "roi_iou": 0.7084040548747255,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "board_candidate",
+                "container_fraction": 0.0,
+                "board_fraction": 1.0,
+                "location_reason": "mostly_inside_board_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1nm4y1Z7qs",
+              2586,
+              "BV1nm4y1Z7qs-f2586-t1"
+            ],
+            "relation": "direct",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                310.4,
+                140.4,
+                516.48,
+                288.0
+              ]
+            },
+            "roi_iou": 0.6784353691417214,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "board_candidate",
+                "container_fraction": 0.0,
+                "board_fraction": 1.0,
+                "location_reason": "mostly_inside_board_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1nm4y1Z7qs",
+              2622,
+              "BV1nm4y1Z7qs-f2622-t1"
+            ],
+            "relation": "unknown",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                145.92,
+                10.8,
+                465.92,
+                358.92
+              ]
+            },
+            "roi_iou": 0.5975310237849017,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "unknown_container_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1nm4y1Z7qs",
+              2670,
+              "BV1nm4y1Z7qs-f2670-t1"
+            ],
+            "relation": "container_board_out_of_view",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                96.0,
+                0.0,
+                640.0,
+                360.0
+              ]
+            },
+            "roi_iou": 0.7932853349673202,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          }
+        ]
+      },
+      "merged_keep_yolo_with_region": {
+        "workload": {
+          "frames": 17,
+          "raw_box_count": 68,
+          "board_candidate_count": 14,
+          "container_candidate_count": 49,
+          "uncertain_count": 5,
+          "unmatched_box_count_without_exhaustive_truth": 51
+        },
+        "scores": {
+          "direct": {
+            "n": 6,
+            "matched": 5,
+            "outcomes": {
+              "missing_food": 1,
+              "correct_candidate": 5
+            }
+          },
+          "all_known_relations": {
+            "n": 16,
+            "matched": 15,
+            "outcomes": {
+              "missing_food": 1,
+              "correct_candidate": 14,
+              "abstained": 1
+            }
+          },
+          "board_in_view": {
+            "n": 14,
+            "matched": 13,
+            "outcomes": {
+              "missing_food": 1,
+              "correct_candidate": 12,
+              "abstained": 1
+            }
+          },
+          "container_over_board": {
+            "n": 5,
+            "matched": 5,
+            "outcomes": {
+              "correct_candidate": 4,
+              "abstained": 1
+            }
+          },
+          "container_beside_board": {
+            "n": 3,
+            "matched": 3,
+            "outcomes": {
+              "correct_candidate": 3
+            }
+          },
+          "unknown": {
+            "n": 3,
+            "matched": 2,
+            "outcomes": {
+              "unknown_board_candidate": 1,
+              "missing_food": 1,
+              "unknown_container_candidate": 1
+            }
+          },
+          "container_board_out_of_view": {
+            "n": 2,
+            "matched": 2,
+            "outcomes": {
+              "correct_candidate": 2
+            }
+          }
+        },
+        "rows": [
+          {
+            "ids": [
+              "BV14W4y1T7LC",
+              1200,
+              "BV14W4y1T7LC-f1200-t1"
+            ],
+            "relation": "direct",
+            "prediction": null,
+            "roi_iou": null,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "missing",
+                "outcome": "missing_food"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV14W4y1T7LC",
+              1440,
+              "BV14W4y1T7LC-f1440-t1"
+            ],
+            "relation": "direct",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                576.0,
+                324.0,
+                691.2,
+                417.6
+              ]
+            },
+            "roi_iou": 0.6598089007489022,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "board_candidate",
+                "container_fraction": 0.0,
+                "board_fraction": 1.0,
+                "location_reason": "mostly_inside_board_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV14W4y1T7LC",
+              1680,
+              "BV14W4y1T7LC-f1680-t1"
+            ],
+            "relation": "container_over_board",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                537.6,
+                288.0,
+                870.4,
+                446.4
+              ]
+            },
+            "roi_iou": 0.5628146073544376,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV14W4y1T7LC",
+              1740,
+              "BV14W4y1T7LC-f1740-t1"
+            ],
+            "relation": "container_over_board",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                563.2,
+                273.6,
+                832.0,
+                417.6
+              ]
+            },
+            "roi_iou": 0.7411180485262724,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "uncertain",
+                "container_fraction": 0.0,
+                "board_fraction": 0.522857142857143,
+                "location_reason": "insufficient_board_box_coverage",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "abstained"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1UALG6XEPE",
+              3720,
+              "BV1UALG6XEPE-f3720-t1"
+            ],
+            "relation": "direct",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                127.8,
+                181.44,
+                383.4,
+                288.0
+              ]
+            },
+            "roi_iou": 0.8184783289070116,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "board_candidate",
+                "container_fraction": 0.1666666666666667,
+                "board_fraction": 1.0,
+                "location_reason": "mostly_inside_board_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1UALG6XEPE",
+              3720,
+              "BV1UALG6XEPE-f3720-t2"
+            ],
+            "relation": "container_beside_board",
+            "prediction": {
+              "box": [
+                0.5691708326339722,
+                118.57254791259766,
+                112.78724670410156,
+                257.383544921875
+              ],
+              "score": 0.08880099654197693,
+              "category": "meat",
+              "engine": "foodseg"
+            },
+            "roi_iou": 0.5439027202455455,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0.040422322411053264,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1UALG6XEPE",
+              3840,
+              "BV1UALG6XEPE-f3840-t1"
+            ],
+            "relation": "unknown",
+            "prediction": {
+              "box": [
+                324.46612548828125,
+                174.7775115966797,
+                523.19189453125,
+                300.10382080078125
+              ],
+              "score": 0.10312388092279434,
+              "category": "meat",
+              "engine": "foodseg"
+            },
+            "roi_iou": 0.8235967982110441,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "board_candidate",
+                "container_fraction": 0.0,
+                "board_fraction": 1.0,
+                "location_reason": "mostly_inside_board_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "unknown_board_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1UALG6XEPE",
+              3960,
+              "BV1UALG6XEPE-f3960-t1"
+            ],
+            "relation": "direct",
+            "prediction": {
+              "box": [
+                260.789306640625,
+                87.07538604736328,
+                370.8912353515625,
+                184.02476501464844
+              ],
+              "score": 0.0867488756775856,
+              "category": "vegetable",
+              "engine": "foodseg"
+            },
+            "roi_iou": 0.9388964289783457,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "board_candidate",
+                "container_fraction": 0.005731262423851456,
+                "board_fraction": 1.0,
+                "location_reason": "mostly_inside_board_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1UALG6XEPE",
+              3960,
+              "BV1UALG6XEPE-f3960-t2"
+            ],
+            "relation": "container_beside_board",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                536.76,
+                57.6,
+                850.296,
+                321.6
+              ]
+            },
+            "roi_iou": 0.6952828769940679,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0.19021739130434773,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1UALG6XEPE",
+              4080,
+              "BV1UALG6XEPE-f4080-t1"
+            ],
+            "relation": "unknown",
+            "prediction": null,
+            "roi_iou": null,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "missing",
+                "outcome": "missing_food"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1hK411u73L",
+              10176,
+              "BV1hK411u73L-f10176-t1"
+            ],
+            "relation": "container_over_board",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                323.334,
+                0.0,
+                1018.566,
+                540.0
+              ]
+            },
+            "roi_iou": 0.8763398307815612,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1hK411u73L",
+              10380,
+              "BV1hK411u73L-f10380-t1"
+            ],
+            "relation": "container_over_board",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                306.72,
+                0.0,
+                958.5,
+                576.0
+              ]
+            },
+            "roi_iou": 0.8822707342211454,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1hK411u73L",
+              10464,
+              "BV1hK411u73L-f10464-t1"
+            ],
+            "relation": "container_over_board",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                293.94,
+                0.0,
+                1022.4,
+                691.2
+              ]
+            },
+            "roi_iou": 0.8536306476774349,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1wS4y1T78o",
+              2280,
+              "BV1wS4y1T78o-f2280-t1"
+            ],
+            "relation": "container_beside_board",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                256.0,
+                128.52,
+                510.08,
+                290.52
+              ]
+            },
+            "roi_iou": 0.8454613303479804,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0.0,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1wS4y1T78o",
+              2325,
+              "BV1wS4y1T78o-f2325-t1"
+            ],
+            "relation": "container_board_out_of_view",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                72.32,
+                10.08,
+                572.8,
+                337.32
+              ]
+            },
+            "roi_iou": 0.8872548238057681,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1nm4y1Z7qs",
+              2550,
+              "BV1nm4y1Z7qs-f2550-t1"
+            ],
+            "relation": "direct",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                240.0,
+                111.6,
+                528.0,
+                289.8
+              ]
+            },
+            "roi_iou": 0.7084040548747255,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "board_candidate",
+                "container_fraction": 0.0,
+                "board_fraction": 1.0,
+                "location_reason": "mostly_inside_board_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1nm4y1Z7qs",
+              2586,
+              "BV1nm4y1Z7qs-f2586-t1"
+            ],
+            "relation": "direct",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                310.4,
+                140.4,
+                516.48,
+                288.0
+              ]
+            },
+            "roi_iou": 0.6784353691417214,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "board_candidate",
+                "container_fraction": 0.0,
+                "board_fraction": 1.0,
+                "location_reason": "mostly_inside_board_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1nm4y1Z7qs",
+              2622,
+              "BV1nm4y1Z7qs-f2622-t1"
+            ],
+            "relation": "unknown",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                145.92,
+                10.8,
+                465.92,
+                358.92
+              ]
+            },
+            "roi_iou": 0.5975310237849017,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "unknown_container_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1nm4y1Z7qs",
+              2670,
+              "BV1nm4y1Z7qs-f2670-t1"
+            ],
+            "relation": "container_board_out_of_view",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                96.0,
+                0.0,
+                640.0,
+                360.0
+              ]
+            },
+            "roi_iou": 0.7932853349673202,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "grouped_roi": {
+      "qwen_only": {
+        "workload": {
+          "frames": 17,
+          "raw_box_count": 47,
+          "board_candidate_count": 8,
+          "container_candidate_count": 34,
+          "uncertain_count": 5,
+          "unmatched_box_count_without_exhaustive_truth": 32
+        },
+        "scores": {
+          "direct": {
+            "n": 6,
+            "matched": 5,
+            "outcomes": {
+              "correct_candidate": 5,
+              "missing_food": 1
+            }
+          },
+          "all_known_relations": {
+            "n": 16,
+            "matched": 14,
+            "outcomes": {
+              "correct_candidate": 13,
+              "abstained": 1,
+              "missing_food": 2
+            }
+          },
+          "board_in_view": {
+            "n": 14,
+            "matched": 12,
+            "outcomes": {
+              "correct_candidate": 11,
+              "abstained": 1,
+              "missing_food": 2
+            }
+          },
+          "container_over_board": {
+            "n": 5,
+            "matched": 5,
+            "outcomes": {
+              "correct_candidate": 4,
+              "abstained": 1
+            }
+          },
+          "container_beside_board": {
+            "n": 3,
+            "matched": 2,
+            "outcomes": {
+              "missing_food": 1,
+              "correct_candidate": 2
+            }
+          },
+          "unknown": {
+            "n": 3,
+            "matched": 1,
+            "outcomes": {
+              "missing_food": 2,
+              "unknown_container_candidate": 1
+            }
+          },
+          "container_board_out_of_view": {
+            "n": 2,
+            "matched": 2,
+            "outcomes": {
+              "correct_candidate": 2
+            }
+          }
+        },
+        "rows": [
+          {
+            "ids": [
+              "BV14W4y1T7LC",
+              1200,
+              "BV14W4y1T7LC-f1200-t1"
+            ],
+            "relation": "direct",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                572.16,
+                416.16,
+                768.0,
+                504.0
+              ]
+            },
+            "roi_iou": 0.42657157353284536,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "board_candidate",
+                "container_fraction": 0.0,
+                "board_fraction": 0.8496732026143788,
+                "location_reason": "mostly_inside_board_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV14W4y1T7LC",
+              1440,
+              "BV14W4y1T7LC-f1440-t1"
+            ],
+            "relation": "direct",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                576.0,
+                324.0,
+                691.2,
+                417.6
+              ]
+            },
+            "roi_iou": 0.6598089007489022,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "board_candidate",
+                "container_fraction": 0.0,
+                "board_fraction": 1.0,
+                "location_reason": "mostly_inside_board_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV14W4y1T7LC",
+              1680,
+              "BV14W4y1T7LC-f1680-t1"
+            ],
+            "relation": "container_over_board",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                537.6,
+                288.0,
+                870.4,
+                446.4
+              ]
+            },
+            "roi_iou": 0.5628146073544376,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV14W4y1T7LC",
+              1740,
+              "BV14W4y1T7LC-f1740-t1"
+            ],
+            "relation": "container_over_board",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                563.2,
+                273.6,
+                832.0,
+                417.6
+              ]
+            },
+            "roi_iou": 0.7411180485262724,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "uncertain",
+                "container_fraction": 0.0,
+                "board_fraction": 0.522857142857143,
+                "location_reason": "insufficient_board_box_coverage",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "abstained"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1UALG6XEPE",
+              3720,
+              "BV1UALG6XEPE-f3720-t1"
+            ],
+            "relation": "direct",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                127.8,
+                181.44,
+                383.4,
+                288.0
+              ]
+            },
+            "roi_iou": 0.8184783289070116,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "board_candidate",
+                "container_fraction": 0.1666666666666667,
+                "board_fraction": 1.0,
+                "location_reason": "mostly_inside_board_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1UALG6XEPE",
+              3720,
+              "BV1UALG6XEPE-f3720-t2"
+            ],
+            "relation": "container_beside_board",
+            "prediction": null,
+            "roi_iou": null,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "missing",
+                "outcome": "missing_food"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1UALG6XEPE",
+              3840,
+              "BV1UALG6XEPE-f3840-t1"
+            ],
+            "relation": "unknown",
+            "prediction": null,
+            "roi_iou": null,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "missing",
+                "outcome": "missing_food"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1UALG6XEPE",
+              3960,
+              "BV1UALG6XEPE-f3960-t1"
+            ],
+            "relation": "direct",
+            "prediction": null,
+            "roi_iou": null,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "missing",
+                "outcome": "missing_food"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1UALG6XEPE",
+              3960,
+              "BV1UALG6XEPE-f3960-t2"
+            ],
+            "relation": "container_beside_board",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                536.76,
+                57.6,
+                850.296,
+                321.6
+              ]
+            },
+            "roi_iou": 0.6952828769940679,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0.19021739130434773,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1UALG6XEPE",
+              4080,
+              "BV1UALG6XEPE-f4080-t1"
+            ],
+            "relation": "unknown",
+            "prediction": null,
+            "roi_iou": null,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "missing",
+                "outcome": "missing_food"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1hK411u73L",
+              10176,
+              "BV1hK411u73L-f10176-t1"
+            ],
+            "relation": "container_over_board",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                323.334,
+                0.0,
+                1018.566,
+                540.0
+              ]
+            },
+            "roi_iou": 0.8763398307815612,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1hK411u73L",
+              10380,
+              "BV1hK411u73L-f10380-t1"
+            ],
+            "relation": "container_over_board",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                306.72,
+                0.0,
+                958.5,
+                576.0
+              ]
+            },
+            "roi_iou": 0.8822707342211454,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1hK411u73L",
+              10464,
+              "BV1hK411u73L-f10464-t1"
+            ],
+            "relation": "container_over_board",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                293.94,
+                0.0,
+                1022.4,
+                691.2
+              ]
+            },
+            "roi_iou": 0.8536306476774349,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1wS4y1T78o",
+              2280,
+              "BV1wS4y1T78o-f2280-t1"
+            ],
+            "relation": "container_beside_board",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                256.0,
+                128.52,
+                510.08,
+                290.52
+              ]
+            },
+            "roi_iou": 0.8454613303479804,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0.0,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1wS4y1T78o",
+              2325,
+              "BV1wS4y1T78o-f2325-t1"
+            ],
+            "relation": "container_board_out_of_view",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                72.32,
+                10.08,
+                572.8,
+                337.32
+              ]
+            },
+            "roi_iou": 0.8872548238057681,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1nm4y1Z7qs",
+              2550,
+              "BV1nm4y1Z7qs-f2550-t1"
+            ],
+            "relation": "direct",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                240.0,
+                111.6,
+                528.0,
+                289.8
+              ]
+            },
+            "roi_iou": 0.7084040548747255,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "board_candidate",
+                "container_fraction": 0.0,
+                "board_fraction": 1.0,
+                "location_reason": "mostly_inside_board_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1nm4y1Z7qs",
+              2586,
+              "BV1nm4y1Z7qs-f2586-t1"
+            ],
+            "relation": "direct",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                310.4,
+                140.4,
+                516.48,
+                288.0
+              ]
+            },
+            "roi_iou": 0.6784353691417214,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "board_candidate",
+                "container_fraction": 0.0,
+                "board_fraction": 1.0,
+                "location_reason": "mostly_inside_board_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1nm4y1Z7qs",
+              2622,
+              "BV1nm4y1Z7qs-f2622-t1"
+            ],
+            "relation": "unknown",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                145.92,
+                10.8,
+                465.92,
+                358.92
+              ]
+            },
+            "roi_iou": 0.5975310237849017,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "unknown_container_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1nm4y1Z7qs",
+              2670,
+              "BV1nm4y1Z7qs-f2670-t1"
+            ],
+            "relation": "container_board_out_of_view",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                96.0,
+                0.0,
+                640.0,
+                360.0
+              ]
+            },
+            "roi_iou": 0.7932853349673202,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          }
+        ]
+      },
+      "foodseg_low_only": {
+        "workload": {
+          "frames": 17,
+          "raw_box_count": 72,
+          "board_candidate_count": 8,
+          "container_candidate_count": 32,
+          "uncertain_count": 32,
+          "unmatched_box_count_without_exhaustive_truth": 60
+        },
+        "scores": {
+          "direct": {
+            "n": 6,
+            "matched": 3,
+            "outcomes": {
+              "missing_food": 3,
+              "correct_candidate": 2,
+              "abstained": 1
+            }
+          },
+          "all_known_relations": {
+            "n": 16,
+            "matched": 11,
+            "outcomes": {
+              "missing_food": 5,
+              "correct_candidate": 8,
+              "abstained": 3
+            }
+          },
+          "board_in_view": {
+            "n": 14,
+            "matched": 10,
+            "outcomes": {
+              "missing_food": 4,
+              "correct_candidate": 7,
+              "abstained": 3
+            }
+          },
+          "container_over_board": {
+            "n": 5,
+            "matched": 5,
+            "outcomes": {
+              "correct_candidate": 4,
+              "abstained": 1
+            }
+          },
+          "container_beside_board": {
+            "n": 3,
+            "matched": 2,
+            "outcomes": {
+              "abstained": 1,
+              "correct_candidate": 1,
+              "missing_food": 1
+            }
+          },
+          "unknown": {
+            "n": 3,
+            "matched": 1,
+            "outcomes": {
+              "unknown_board_candidate": 1,
+              "missing_food": 2
+            }
+          },
+          "container_board_out_of_view": {
+            "n": 2,
+            "matched": 1,
+            "outcomes": {
+              "missing_food": 1,
+              "correct_candidate": 1
+            }
+          }
+        },
+        "rows": [
+          {
+            "ids": [
+              "BV14W4y1T7LC",
+              1200,
+              "BV14W4y1T7LC-f1200-t1"
+            ],
+            "relation": "direct",
+            "prediction": null,
+            "roi_iou": null,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "missing",
+                "outcome": "missing_food"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV14W4y1T7LC",
+              1440,
+              "BV14W4y1T7LC-f1440-t1"
+            ],
+            "relation": "direct",
+            "prediction": {
+              "box": [
+                577.6939697265625,
+                330.67523193359375,
+                645.7572631835938,
+                406.6380310058594
+              ],
+              "score": 0.0988311842083931,
+              "category": "meat",
+              "engine": "foodseg"
+            },
+            "roi_iou": 0.5572014115927925,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "board_candidate",
+                "container_fraction": 0.0,
+                "board_fraction": 1.0,
+                "location_reason": "mostly_inside_board_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV14W4y1T7LC",
+              1680,
+              "BV14W4y1T7LC-f1680-t1"
+            ],
+            "relation": "container_over_board",
+            "prediction": {
+              "box": [
+                556.0283203125,
+                276.7748718261719,
+                811.0182495117188,
+                407.72149658203125
+              ],
+              "score": 0.08959527313709259,
+              "category": "vegetable",
+              "engine": "foodseg"
+            },
+            "roi_iou": 0.8361317956471774,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 0.9252739183459535,
+                "board_fraction": 0,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV14W4y1T7LC",
+              1740,
+              "BV14W4y1T7LC-f1740-t1"
+            ],
+            "relation": "container_over_board",
+            "prediction": {
+              "box": [
+                557.0187377929688,
+                274.85345458984375,
+                814.9957885742188,
+                407.69921875
+              ],
+              "score": 0.1331920474767685,
+              "category": "vegetable",
+              "engine": "foodseg"
+            },
+            "roi_iou": 0.7778676725881993,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "uncertain",
+                "container_fraction": 0.0,
+                "board_fraction": 0.538031382158213,
+                "location_reason": "insufficient_board_box_coverage",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "abstained"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1UALG6XEPE",
+              3720,
+              "BV1UALG6XEPE-f3720-t1"
+            ],
+            "relation": "direct",
+            "prediction": {
+              "box": [
+                133.89895629882812,
+                185.6792755126953,
+                293.49530029296875,
+                286.6595764160156
+              ],
+              "score": 0.07206737250089645,
+              "category": "meat",
+              "engine": "foodseg"
+            },
+            "roi_iou": 0.6353282218312907,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "uncertain",
+                "container_fraction": 0.22870852043147033,
+                "board_fraction": 1.0,
+                "location_reason": "partial_container_overlap",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "abstained"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1UALG6XEPE",
+              3720,
+              "BV1UALG6XEPE-f3720-t2"
+            ],
+            "relation": "container_beside_board",
+            "prediction": {
+              "box": [
+                0.0,
+                118.79377746582031,
+                114.71166229248047,
+                398.6126403808594
+              ],
+              "score": 0.2684056758880615,
+              "category": "meat",
+              "engine": "foodseg"
+            },
+            "roi_iou": 0.6866990355247471,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "uncertain",
+                "container_fraction": 0.776238671944463,
+                "board_fraction": 0.056486057406297446,
+                "location_reason": "partial_container_overlap",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "abstained"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1UALG6XEPE",
+              3840,
+              "BV1UALG6XEPE-f3840-t1"
+            ],
+            "relation": "unknown",
+            "prediction": {
+              "box": [
+                324.46612548828125,
+                174.7775115966797,
+                523.19189453125,
+                300.10382080078125
+              ],
+              "score": 0.10312388092279434,
+              "category": "meat",
+              "engine": "foodseg"
+            },
+            "roi_iou": 0.8235967982110441,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "board_candidate",
+                "container_fraction": 0.0,
+                "board_fraction": 1.0,
+                "location_reason": "mostly_inside_board_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "unknown_board_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1UALG6XEPE",
+              3960,
+              "BV1UALG6XEPE-f3960-t1"
+            ],
+            "relation": "direct",
+            "prediction": {
+              "box": [
+                260.789306640625,
+                87.07538604736328,
+                370.8912353515625,
+                184.02476501464844
+              ],
+              "score": 0.0867488756775856,
+              "category": "vegetable",
+              "engine": "foodseg"
+            },
+            "roi_iou": 0.9388964289783457,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "board_candidate",
+                "container_fraction": 0.005731262423851456,
+                "board_fraction": 1.0,
+                "location_reason": "mostly_inside_board_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1UALG6XEPE",
+              3960,
+              "BV1UALG6XEPE-f3960-t2"
+            ],
+            "relation": "container_beside_board",
+            "prediction": {
+              "box": [
+                584.2548217773438,
+                67.9884033203125,
+                813.0284423828125,
+                308.1279602050781
+              ],
+              "score": 0.14685705304145813,
+              "category": "vegetable",
+              "engine": "foodseg"
+            },
+            "roi_iou": 0.7963694014499287,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0.0530881934311875,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1UALG6XEPE",
+              4080,
+              "BV1UALG6XEPE-f4080-t1"
+            ],
+            "relation": "unknown",
+            "prediction": null,
+            "roi_iou": null,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "missing",
+                "outcome": "missing_food"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1hK411u73L",
+              10176,
+              "BV1hK411u73L-f10176-t1"
+            ],
+            "relation": "container_over_board",
+            "prediction": {
+              "box": [
+                337.915771484375,
+                0.0,
+                1012.9586181640625,
+                539.780029296875
+              ],
+              "score": 0.4713113009929657,
+              "category": "meat",
+              "engine": "foodseg"
+            },
+            "roi_iou": 0.8639896095133073,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1hK411u73L",
+              10380,
+              "BV1hK411u73L-f10380-t1"
+            ],
+            "relation": "container_over_board",
+            "prediction": {
+              "box": [
+                292.15142822265625,
+                0.0,
+                1067.517578125,
+                603.5056762695312
+              ],
+              "score": 0.27123284339904785,
+              "category": "meat",
+              "engine": "foodseg"
+            },
+            "roi_iou": 0.8074709834769862,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 0.9962036282788839,
+                "board_fraction": 0,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1hK411u73L",
+              10464,
+              "BV1hK411u73L-f10464-t1"
+            ],
+            "relation": "container_over_board",
+            "prediction": {
+              "box": [
+                297.76812744140625,
+                0.0,
+                974.997802734375,
+                682.9541625976562
+              ],
+              "score": 0.2129931002855301,
+              "category": "vegetable",
+              "engine": "foodseg"
+            },
+            "roi_iou": 0.8048546064651555,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1wS4y1T78o",
+              2280,
+              "BV1wS4y1T78o-f2280-t1"
+            ],
+            "relation": "container_beside_board",
+            "prediction": null,
+            "roi_iou": null,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "missing",
+                "outcome": "missing_food"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1wS4y1T78o",
+              2325,
+              "BV1wS4y1T78o-f2325-t1"
+            ],
+            "relation": "container_board_out_of_view",
+            "prediction": null,
+            "roi_iou": null,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "missing",
+                "outcome": "missing_food"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1nm4y1Z7qs",
+              2550,
+              "BV1nm4y1Z7qs-f2550-t1"
+            ],
+            "relation": "direct",
+            "prediction": null,
+            "roi_iou": null,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "missing",
+                "outcome": "missing_food"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1nm4y1Z7qs",
+              2586,
+              "BV1nm4y1Z7qs-f2586-t1"
+            ],
+            "relation": "direct",
+            "prediction": null,
+            "roi_iou": null,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "missing",
+                "outcome": "missing_food"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1nm4y1Z7qs",
+              2622,
+              "BV1nm4y1Z7qs-f2622-t1"
+            ],
+            "relation": "unknown",
+            "prediction": null,
+            "roi_iou": null,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "missing",
+                "outcome": "missing_food"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1nm4y1Z7qs",
+              2670,
+              "BV1nm4y1Z7qs-f2670-t1"
+            ],
+            "relation": "container_board_out_of_view",
+            "prediction": {
+              "box": [
+                110.35235595703125,
+                0.0,
+                606.6242065429688,
+                360.0
+              ],
+              "score": 0.08350028842687607,
+              "category": "vegetable",
+              "engine": "foodseg"
+            },
+            "roi_iou": 0.7588476956926987,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          }
+        ]
+      },
+      "merged_qwen_low_yolo": {
+        "workload": {
+          "frames": 17,
+          "raw_box_count": 89,
+          "board_candidate_count": 14,
+          "container_candidate_count": 49,
+          "uncertain_count": 26,
+          "unmatched_box_count_without_exhaustive_truth": 71
+        },
+        "scores": {
+          "direct": {
+            "n": 6,
+            "matched": 6,
+            "outcomes": {
+              "correct_candidate": 6
+            }
+          },
+          "all_known_relations": {
+            "n": 16,
+            "matched": 16,
+            "outcomes": {
+              "correct_candidate": 14,
+              "abstained": 2
+            }
+          },
+          "board_in_view": {
+            "n": 14,
+            "matched": 14,
+            "outcomes": {
+              "correct_candidate": 12,
+              "abstained": 2
+            }
+          },
+          "container_over_board": {
+            "n": 5,
+            "matched": 5,
+            "outcomes": {
+              "correct_candidate": 4,
+              "abstained": 1
+            }
+          },
+          "container_beside_board": {
+            "n": 3,
+            "matched": 3,
+            "outcomes": {
+              "abstained": 1,
+              "correct_candidate": 2
+            }
+          },
+          "unknown": {
+            "n": 3,
+            "matched": 2,
+            "outcomes": {
+              "unknown_board_candidate": 1,
+              "missing_food": 1,
+              "unknown_container_candidate": 1
+            }
+          },
+          "container_board_out_of_view": {
+            "n": 2,
+            "matched": 2,
+            "outcomes": {
+              "correct_candidate": 2
+            }
+          }
+        },
+        "rows": [
+          {
+            "ids": [
+              "BV14W4y1T7LC",
+              1200,
+              "BV14W4y1T7LC-f1200-t1"
+            ],
+            "relation": "direct",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                572.16,
+                416.16,
+                768.0,
+                504.0
+              ]
+            },
+            "roi_iou": 0.42657157353284536,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "board_candidate",
+                "container_fraction": 0.0,
+                "board_fraction": 0.8496732026143788,
+                "location_reason": "mostly_inside_board_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV14W4y1T7LC",
+              1440,
+              "BV14W4y1T7LC-f1440-t1"
+            ],
+            "relation": "direct",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                576.0,
+                324.0,
+                691.2,
+                417.6
+              ]
+            },
+            "roi_iou": 0.6598089007489022,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "board_candidate",
+                "container_fraction": 0.0,
+                "board_fraction": 1.0,
+                "location_reason": "mostly_inside_board_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV14W4y1T7LC",
+              1680,
+              "BV14W4y1T7LC-f1680-t1"
+            ],
+            "relation": "container_over_board",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                537.6,
+                288.0,
+                870.4,
+                446.4
+              ]
+            },
+            "roi_iou": 0.5628146073544376,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV14W4y1T7LC",
+              1740,
+              "BV14W4y1T7LC-f1740-t1"
+            ],
+            "relation": "container_over_board",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                563.2,
+                273.6,
+                832.0,
+                417.6
+              ]
+            },
+            "roi_iou": 0.7411180485262724,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "uncertain",
+                "container_fraction": 0.0,
+                "board_fraction": 0.522857142857143,
+                "location_reason": "insufficient_board_box_coverage",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "abstained"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1UALG6XEPE",
+              3720,
+              "BV1UALG6XEPE-f3720-t1"
+            ],
+            "relation": "direct",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                127.8,
+                181.44,
+                383.4,
+                288.0
+              ]
+            },
+            "roi_iou": 0.8184783289070116,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "board_candidate",
+                "container_fraction": 0.1666666666666667,
+                "board_fraction": 1.0,
+                "location_reason": "mostly_inside_board_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1UALG6XEPE",
+              3720,
+              "BV1UALG6XEPE-f3720-t2"
+            ],
+            "relation": "container_beside_board",
+            "prediction": {
+              "box": [
+                0.0,
+                118.79377746582031,
+                114.71166229248047,
+                398.6126403808594
+              ],
+              "score": 0.2684056758880615,
+              "category": "meat",
+              "engine": "foodseg"
+            },
+            "roi_iou": 0.6866990355247471,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "uncertain",
+                "container_fraction": 0.776238671944463,
+                "board_fraction": 0.056486057406297446,
+                "location_reason": "partial_container_overlap",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "abstained"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1UALG6XEPE",
+              3840,
+              "BV1UALG6XEPE-f3840-t1"
+            ],
+            "relation": "unknown",
+            "prediction": {
+              "box": [
+                324.46612548828125,
+                174.7775115966797,
+                523.19189453125,
+                300.10382080078125
+              ],
+              "score": 0.10312388092279434,
+              "category": "meat",
+              "engine": "foodseg"
+            },
+            "roi_iou": 0.8235967982110441,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "board_candidate",
+                "container_fraction": 0.0,
+                "board_fraction": 1.0,
+                "location_reason": "mostly_inside_board_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "unknown_board_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1UALG6XEPE",
+              3960,
+              "BV1UALG6XEPE-f3960-t1"
+            ],
+            "relation": "direct",
+            "prediction": {
+              "box": [
+                260.789306640625,
+                87.07538604736328,
+                370.8912353515625,
+                184.02476501464844
+              ],
+              "score": 0.0867488756775856,
+              "category": "vegetable",
+              "engine": "foodseg"
+            },
+            "roi_iou": 0.9388964289783457,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "board_candidate",
+                "container_fraction": 0.005731262423851456,
+                "board_fraction": 1.0,
+                "location_reason": "mostly_inside_board_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1UALG6XEPE",
+              3960,
+              "BV1UALG6XEPE-f3960-t2"
+            ],
+            "relation": "container_beside_board",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                536.76,
+                57.6,
+                850.296,
+                321.6
+              ]
+            },
+            "roi_iou": 0.6952828769940679,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0.19021739130434773,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1UALG6XEPE",
+              4080,
+              "BV1UALG6XEPE-f4080-t1"
+            ],
+            "relation": "unknown",
+            "prediction": null,
+            "roi_iou": null,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "missing",
+                "outcome": "missing_food"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1hK411u73L",
+              10176,
+              "BV1hK411u73L-f10176-t1"
+            ],
+            "relation": "container_over_board",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                323.334,
+                0.0,
+                1018.566,
+                540.0
+              ]
+            },
+            "roi_iou": 0.8763398307815612,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1hK411u73L",
+              10380,
+              "BV1hK411u73L-f10380-t1"
+            ],
+            "relation": "container_over_board",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                306.72,
+                0.0,
+                958.5,
+                576.0
+              ]
+            },
+            "roi_iou": 0.8822707342211454,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1hK411u73L",
+              10464,
+              "BV1hK411u73L-f10464-t1"
+            ],
+            "relation": "container_over_board",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                293.94,
+                0.0,
+                1022.4,
+                691.2
+              ]
+            },
+            "roi_iou": 0.8536306476774349,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1wS4y1T78o",
+              2280,
+              "BV1wS4y1T78o-f2280-t1"
+            ],
+            "relation": "container_beside_board",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                256.0,
+                128.52,
+                510.08,
+                290.52
+              ]
+            },
+            "roi_iou": 0.8454613303479804,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0.0,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1wS4y1T78o",
+              2325,
+              "BV1wS4y1T78o-f2325-t1"
+            ],
+            "relation": "container_board_out_of_view",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                72.32,
+                10.08,
+                572.8,
+                337.32
+              ]
+            },
+            "roi_iou": 0.8872548238057681,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1nm4y1Z7qs",
+              2550,
+              "BV1nm4y1Z7qs-f2550-t1"
+            ],
+            "relation": "direct",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                240.0,
+                111.6,
+                528.0,
+                289.8
+              ]
+            },
+            "roi_iou": 0.7084040548747255,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "board_candidate",
+                "container_fraction": 0.0,
+                "board_fraction": 1.0,
+                "location_reason": "mostly_inside_board_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1nm4y1Z7qs",
+              2586,
+              "BV1nm4y1Z7qs-f2586-t1"
+            ],
+            "relation": "direct",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                310.4,
+                140.4,
+                516.48,
+                288.0
+              ]
+            },
+            "roi_iou": 0.6784353691417214,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "board_candidate",
+                "container_fraction": 0.0,
+                "board_fraction": 1.0,
+                "location_reason": "mostly_inside_board_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1nm4y1Z7qs",
+              2622,
+              "BV1nm4y1Z7qs-f2622-t1"
+            ],
+            "relation": "unknown",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                145.92,
+                10.8,
+                465.92,
+                358.92
+              ]
+            },
+            "roi_iou": 0.5975310237849017,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "unknown_container_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1nm4y1Z7qs",
+              2670,
+              "BV1nm4y1Z7qs-f2670-t1"
+            ],
+            "relation": "container_board_out_of_view",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                96.0,
+                0.0,
+                640.0,
+                360.0
+              ]
+            },
+            "roi_iou": 0.7932853349673202,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          }
+        ]
+      },
+      "merged_keep_yolo_with_region": {
+        "workload": {
+          "frames": 17,
+          "raw_box_count": 68,
+          "board_candidate_count": 14,
+          "container_candidate_count": 49,
+          "uncertain_count": 5,
+          "unmatched_box_count_without_exhaustive_truth": 50
+        },
+        "scores": {
+          "direct": {
+            "n": 6,
+            "matched": 6,
+            "outcomes": {
+              "correct_candidate": 6
+            }
+          },
+          "all_known_relations": {
+            "n": 16,
+            "matched": 16,
+            "outcomes": {
+              "correct_candidate": 15,
+              "abstained": 1
+            }
+          },
+          "board_in_view": {
+            "n": 14,
+            "matched": 14,
+            "outcomes": {
+              "correct_candidate": 13,
+              "abstained": 1
+            }
+          },
+          "container_over_board": {
+            "n": 5,
+            "matched": 5,
+            "outcomes": {
+              "correct_candidate": 4,
+              "abstained": 1
+            }
+          },
+          "container_beside_board": {
+            "n": 3,
+            "matched": 3,
+            "outcomes": {
+              "correct_candidate": 3
+            }
+          },
+          "unknown": {
+            "n": 3,
+            "matched": 2,
+            "outcomes": {
+              "unknown_board_candidate": 1,
+              "missing_food": 1,
+              "unknown_container_candidate": 1
+            }
+          },
+          "container_board_out_of_view": {
+            "n": 2,
+            "matched": 2,
+            "outcomes": {
+              "correct_candidate": 2
+            }
+          }
+        },
+        "rows": [
+          {
+            "ids": [
+              "BV14W4y1T7LC",
+              1200,
+              "BV14W4y1T7LC-f1200-t1"
+            ],
+            "relation": "direct",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                572.16,
+                416.16,
+                768.0,
+                504.0
+              ]
+            },
+            "roi_iou": 0.42657157353284536,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "board_candidate",
+                "container_fraction": 0.0,
+                "board_fraction": 0.8496732026143788,
+                "location_reason": "mostly_inside_board_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV14W4y1T7LC",
+              1440,
+              "BV14W4y1T7LC-f1440-t1"
+            ],
+            "relation": "direct",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                576.0,
+                324.0,
+                691.2,
+                417.6
+              ]
+            },
+            "roi_iou": 0.6598089007489022,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "board_candidate",
+                "container_fraction": 0.0,
+                "board_fraction": 1.0,
+                "location_reason": "mostly_inside_board_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV14W4y1T7LC",
+              1680,
+              "BV14W4y1T7LC-f1680-t1"
+            ],
+            "relation": "container_over_board",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                537.6,
+                288.0,
+                870.4,
+                446.4
+              ]
+            },
+            "roi_iou": 0.5628146073544376,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV14W4y1T7LC",
+              1740,
+              "BV14W4y1T7LC-f1740-t1"
+            ],
+            "relation": "container_over_board",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                563.2,
+                273.6,
+                832.0,
+                417.6
+              ]
+            },
+            "roi_iou": 0.7411180485262724,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "uncertain",
+                "container_fraction": 0.0,
+                "board_fraction": 0.522857142857143,
+                "location_reason": "insufficient_board_box_coverage",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "abstained"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1UALG6XEPE",
+              3720,
+              "BV1UALG6XEPE-f3720-t1"
+            ],
+            "relation": "direct",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                127.8,
+                181.44,
+                383.4,
+                288.0
+              ]
+            },
+            "roi_iou": 0.8184783289070116,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "board_candidate",
+                "container_fraction": 0.1666666666666667,
+                "board_fraction": 1.0,
+                "location_reason": "mostly_inside_board_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1UALG6XEPE",
+              3720,
+              "BV1UALG6XEPE-f3720-t2"
+            ],
+            "relation": "container_beside_board",
+            "prediction": {
+              "box": [
+                0.5691708326339722,
+                118.57254791259766,
+                112.78724670410156,
+                257.383544921875
+              ],
+              "score": 0.08880099654197693,
+              "category": "meat",
+              "engine": "foodseg"
+            },
+            "roi_iou": 0.5439027202455455,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0.040422322411053264,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1UALG6XEPE",
+              3840,
+              "BV1UALG6XEPE-f3840-t1"
+            ],
+            "relation": "unknown",
+            "prediction": {
+              "box": [
+                324.46612548828125,
+                174.7775115966797,
+                523.19189453125,
+                300.10382080078125
+              ],
+              "score": 0.10312388092279434,
+              "category": "meat",
+              "engine": "foodseg"
+            },
+            "roi_iou": 0.8235967982110441,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "board_candidate",
+                "container_fraction": 0.0,
+                "board_fraction": 1.0,
+                "location_reason": "mostly_inside_board_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "unknown_board_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1UALG6XEPE",
+              3960,
+              "BV1UALG6XEPE-f3960-t1"
+            ],
+            "relation": "direct",
+            "prediction": {
+              "box": [
+                260.789306640625,
+                87.07538604736328,
+                370.8912353515625,
+                184.02476501464844
+              ],
+              "score": 0.0867488756775856,
+              "category": "vegetable",
+              "engine": "foodseg"
+            },
+            "roi_iou": 0.9388964289783457,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "board_candidate",
+                "container_fraction": 0.005731262423851456,
+                "board_fraction": 1.0,
+                "location_reason": "mostly_inside_board_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1UALG6XEPE",
+              3960,
+              "BV1UALG6XEPE-f3960-t2"
+            ],
+            "relation": "container_beside_board",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                536.76,
+                57.6,
+                850.296,
+                321.6
+              ]
+            },
+            "roi_iou": 0.6952828769940679,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0.19021739130434773,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1UALG6XEPE",
+              4080,
+              "BV1UALG6XEPE-f4080-t1"
+            ],
+            "relation": "unknown",
+            "prediction": null,
+            "roi_iou": null,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "missing",
+                "outcome": "missing_food"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1hK411u73L",
+              10176,
+              "BV1hK411u73L-f10176-t1"
+            ],
+            "relation": "container_over_board",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                323.334,
+                0.0,
+                1018.566,
+                540.0
+              ]
+            },
+            "roi_iou": 0.8763398307815612,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1hK411u73L",
+              10380,
+              "BV1hK411u73L-f10380-t1"
+            ],
+            "relation": "container_over_board",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                306.72,
+                0.0,
+                958.5,
+                576.0
+              ]
+            },
+            "roi_iou": 0.8822707342211454,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1hK411u73L",
+              10464,
+              "BV1hK411u73L-f10464-t1"
+            ],
+            "relation": "container_over_board",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                293.94,
+                0.0,
+                1022.4,
+                691.2
+              ]
+            },
+            "roi_iou": 0.8536306476774349,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1wS4y1T78o",
+              2280,
+              "BV1wS4y1T78o-f2280-t1"
+            ],
+            "relation": "container_beside_board",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                256.0,
+                128.52,
+                510.08,
+                290.52
+              ]
+            },
+            "roi_iou": 0.8454613303479804,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0.0,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1wS4y1T78o",
+              2325,
+              "BV1wS4y1T78o-f2325-t1"
+            ],
+            "relation": "container_board_out_of_view",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                72.32,
+                10.08,
+                572.8,
+                337.32
+              ]
+            },
+            "roi_iou": 0.8872548238057681,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1nm4y1Z7qs",
+              2550,
+              "BV1nm4y1Z7qs-f2550-t1"
+            ],
+            "relation": "direct",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                240.0,
+                111.6,
+                528.0,
+                289.8
+              ]
+            },
+            "roi_iou": 0.7084040548747255,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "board_candidate",
+                "container_fraction": 0.0,
+                "board_fraction": 1.0,
+                "location_reason": "mostly_inside_board_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1nm4y1Z7qs",
+              2586,
+              "BV1nm4y1Z7qs-f2586-t1"
+            ],
+            "relation": "direct",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                310.4,
+                140.4,
+                516.48,
+                288.0
+              ]
+            },
+            "roi_iou": 0.6784353691417214,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "board_candidate",
+                "container_fraction": 0.0,
+                "board_fraction": 1.0,
+                "location_reason": "mostly_inside_board_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1nm4y1Z7qs",
+              2622,
+              "BV1nm4y1Z7qs-f2622-t1"
+            ],
+            "relation": "unknown",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                145.92,
+                10.8,
+                465.92,
+                358.92
+              ]
+            },
+            "roi_iou": 0.5975310237849017,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "unknown_container_candidate"
+              }
+            }
+          },
+          {
+            "ids": [
+              "BV1nm4y1Z7qs",
+              2670,
+              "BV1nm4y1Z7qs-f2670-t1"
+            ],
+            "relation": "container_board_out_of_view",
+            "prediction": {
+              "engine": "qwen",
+              "score": 1.0,
+              "box": [
+                96.0,
+                0.0,
+                640.0,
+                360.0
+              ]
+            },
+            "roi_iou": 0.7932853349673202,
+            "arms": {
+              "with_board_and_containers": {
+                "location": "container_candidate",
+                "container_fraction": 1.0,
+                "board_fraction": 0,
+                "location_reason": "mostly_inside_container_box",
+                "board_position_usable": true,
+                "geometry_only": true,
+                "status": "needs_review",
+                "physical_contact_verified": false,
+                "compliance_determined": false,
+                "outcome": "correct_candidate"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

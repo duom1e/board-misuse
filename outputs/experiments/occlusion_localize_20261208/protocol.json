@@ -1,0 +1,18 @@
+{
+  "experiments": {
+    "global_640": {"size":640,"views":"whole"},
+    "global_960": {"size":960,"views":"whole"},
+    "global_1280":{"size":1280,"views":"whole"},
+    "tiles_only_640":{"size":640,"views":"overlap90"},
+    "fallback_640":{"size":640,"views":"whole_then_overlap90"},
+    "fallback_agreement_640":{"size":640,"views":"whole_then_two_overlapping_views"}
+  },
+  "crop":"Four corner crops each with 74% source width and height, plus centered 90% crop. Coordinates mapped to the source frame. Discard a tile box that touches an interior crop boundary within 2 pixels.",
+  "decision_conf":[0.25,0.50],
+  "inference_floor":0.025,
+  "area_limit_exclusive":0.60,
+  "short_limit_exclusive":0.85,
+  "agreement_iou":0.50,
+  "localization_iou":0.50,
+  "scope":"Development data previously used by project. Reports compare exact same source images and frozen weights. Prefer follow-up human labels for the older kitchen subset. Exclude unresolved or unavailable geometry for positives and deduplicate identical source frame or identical JPG path across sources."
+}

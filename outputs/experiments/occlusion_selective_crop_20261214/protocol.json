@@ -1,0 +1,18 @@
+{
+  "scope": "Causal review of cached frozen FoodSeg640 and Vegetable960 on 6 development and 3 video-disjoint transfer sources. Predeclared crop selection below depends only on whole-frame candidates, not manual boxes or future frames. Report timing as summed recorded detector work, not concurrent real-time latency.",
+  "known": "held, board, container; native one-to-one IoU >=.50. Annotated non-food IoU>=.50 separate. No exhaustive precision.",
+  "arms": {
+    "whole": "Previous confidence-interleaved top3.",
+    "center_always_replace": "Always run center; original experiment reserves first two whole slots, then at most one genuinely novel crop and retains third original only if no crop.",
+    "center_sparse_keep": "If initial queue has at most two, run center with both detectors, only fill vacant top3 slots with genuinely novel candidates, one maximum. Never remove a baseline box.",
+    "center_sparse_foodseg": "Run only FoodSeg center on sparse frames, one vacant-slot candidate maximum.",
+    "center_disagreement_replace": "When the whole-frame top3 is full and no candidate has agreement from both model types, run center and allow replacement of the third if a novel proposal exists. Also run when queue has <3. This is a diagnostic of uncertainty-triggered substitution.",
+    "center_sparse_or_disagreement_keep": "Run both if fewer than three OR no agreement, only fill a vacant slot. This is a compute control for over-broad triggering.",
+    "center_oracle": "Diagnostic: retain three baseline candidates and rank candidates only by human overlap to test possible unseen-target gains after added center. Not a deployed method."
+  },
+  "limits": {
+    "score": 0.05,
+    "dedup_iou": 0.5,
+    "budget": 3
+  }
+}

@@ -1,0 +1,602 @@
+{
+  "format": "board-misuse/source-contact-truth-pilot-v1",
+  "protocol": {
+    "unit": "A visually identified food group and same-frame board, or a marked control.",
+    "review": "Purposive manually reviewed project footage, with model predictions hidden.",
+    "frame_numbering": "Zero-based decoded frame number. Time is an approximate display aid.",
+    "coordinate_convention": "Approximate visible xyxy ROI in native pixels, half-open right and bottom.",
+    "limitations": "A single visual review of known project sources. Exact frames only. No training label or independent evaluation claim. No site-specific misuse labels.",
+    "relations": {
+      "direct": "The selected food directly touches the cutting board.",
+      "container_over_board": "A visible container separates the selected food from the board below it.",
+      "container_beside_board": "A visible container holds the selected food next to the board.",
+      "container_board_out_of_view": "The target is clearly in a container. No annotatable board is in view.",
+      "unknown": "The visual evidence is insufficient to decide the selected group's contact.",
+      "no_target": "No food group was selected on the marked control frame."
+    }
+  },
+  "sources": {
+    "BV14W4y1T7LC": {
+      "source_id": "BV14W4y1T7LC",
+      "source_url": "https://www.bilibili.com/video/BV14W4y1T7LC/",
+      "project_relative_path": "待导入视频/我在后厨的日常工作 [BV14W4y1T7LC].mp4",
+      "source_sha256": "76c6af89db7183998d2ab52edcf6f798bfe0bd7b235ef10ce40a874f7a11dd85",
+      "camera_in_reviewed_interval": "fixed",
+      "fps": 30.0,
+      "native_wh": [
+        1280,
+        720
+      ],
+      "candidate_frames_reviewed": [
+        1200,
+        1440,
+        1680,
+        1740,
+        1800
+      ],
+      "prior_candidate_provenance": "outputs/experiments/occlusion_sustained_20261208/label_review/sustained_anchor_labels.json",
+      "evidence": "review_BV14W4y1T7LC.jpg"
+    },
+    "BV1UALG6XEPE": {
+      "source_id": "BV1UALG6XEPE",
+      "source_url": "https://www.bilibili.com/video/BV1UALG6XEPE/",
+      "project_relative_path": "待导入视频/日常第一视角厨房 [BV1UALG6XEPE].mp4",
+      "source_sha256": "7441ceef49b2b058771c2316aba15ebf4f318bd1ef650e9df36e13bbd0345298",
+      "camera_in_reviewed_interval": "moving_egocentric",
+      "fps": 30.0,
+      "native_wh": [
+        852,
+        480
+      ],
+      "candidate_frames_reviewed": [
+        3720,
+        3840,
+        3960,
+        4080,
+        4098
+      ],
+      "prior_candidate_provenance": "outputs/experiments/occlusion_sustained_20261208/label_review/sustained_anchor_labels.json",
+      "evidence": "review_BV1UALG6XEPE.jpg"
+    },
+    "BV1hK411u73L": {
+      "source_id": "BV1hK411u73L",
+      "source_url": "https://www.bilibili.com/video/BV1hK411u73L/",
+      "project_relative_path": "待导入视频/kitchennew_BV1hK411u73L.mp4",
+      "source_sha256": "2263e28571940440a10c8d74e9d879514ac28db60caf9a8d9842e78bdbec1120",
+      "camera_in_reviewed_interval": "nearly_fixed_closeup",
+      "fps": 60.0,
+      "native_wh": [
+        1278,
+        720
+      ],
+      "candidate_frames_reviewed": [
+        10140,
+        10176,
+        10380,
+        10464
+      ],
+      "prior_candidate_provenance": "outputs/experiments/occlusion_exit_20261206/transfer/steel_bowl_board_presence.json",
+      "evidence": "review_BV1hK411u73L.jpg"
+    },
+    "BV1wS4y1T78o": {
+      "source_id": "BV1wS4y1T78o",
+      "source_url": "https://www.bilibili.com/video/BV1wS4y1T78o/",
+      "project_relative_path": "待导入视频/二十多年刀工的师傅切顺德鱼生   片片薄如蝉翼 [BV1wS4y1T78o].mp4",
+      "source_sha256": "6097c02ad31d97bd72c1b689d354a361672d280be8ba826f8aa024c37a234940",
+      "camera_in_reviewed_interval": "moving_closeup",
+      "fps": 30.0,
+      "native_wh": [
+        640,
+        360
+      ],
+      "candidate_frames_reviewed": [
+        2280,
+        2325,
+        2340,
+        2400
+      ],
+      "prior_candidate_provenance": "outputs/experiments/occlusion_exit_20261206/annotations/exit_windows_labels.json",
+      "evidence": "review_BV1wS4y1T78o.jpg"
+    },
+    "BV1nm4y1Z7qs": {
+      "source_id": "BV1nm4y1Z7qs",
+      "source_url": "https://www.bilibili.com/video/BV1nm4y1Z7qs/",
+      "project_relative_path": "待导入视频/厨房江湖绝技，看大厨秀刀工，切土豆丝。从削皮的到切丝一气呵成 [BV1nm4y1Z7qs].mp4",
+      "source_sha256": "88157b0758390eef4ef224274ff01d03ed9b6c8a5b3347dfb5b2b530e9a3e1b1",
+      "camera_in_reviewed_interval": "reframed_closeup",
+      "fps": 30.0,
+      "native_wh": [
+        640,
+        360
+      ],
+      "candidate_frames_reviewed": [
+        2550,
+        2586,
+        2622,
+        2652,
+        2670
+      ],
+      "prior_candidate_provenance": "outputs/experiments/occlusion_exit_20261206/frame_manifest.json",
+      "evidence": "review_BV1nm4y1Z7qs.jpg"
+    }
+  },
+  "counts": {
+    "sources": 5,
+    "reviewed_candidates": 23,
+    "annotated_native_frames": 19,
+    "annotated_target_rows_including_controls": 21,
+    "relation_counts": {
+      "direct": 6,
+      "container_over_board": 5,
+      "no_target": 2,
+      "container_beside_board": 3,
+      "unknown": 3,
+      "container_board_out_of_view": 2
+    }
+  },
+  "labels": [
+    {
+      "label_id": "BV14W4y1T7LC-f1200-t1",
+      "source_id": "BV14W4y1T7LC",
+      "source_frame": 1200,
+      "seconds_from_frame_over_nominal_fps": 40.0,
+      "decoded_bgr_sha256": "36ca3eb10019563f34b616c282e9f9de1b48234d8219f801bea347be3de742c2",
+      "target_food_group": "案板中右侧的一组青椒",
+      "relation": "direct",
+      "visible_board_roi_xyxy": [
+        369,
+        290,
+        854,
+        548
+      ],
+      "target_food_roi_xyxy": [
+        588,
+        426,
+        799,
+        567
+      ],
+      "evidence": "review_BV14W4y1T7LC.jpg",
+      "observation": "青椒沿木板表面散开，持刀手和另一只手正在案板上切配。"
+    },
+    {
+      "label_id": "BV14W4y1T7LC-f1440-t1",
+      "source_id": "BV14W4y1T7LC",
+      "source_frame": 1440,
+      "seconds_from_frame_over_nominal_fps": 48.0,
+      "decoded_bgr_sha256": "819c7ec4639fc024f93fcc966113e16d4f6b2485839e73bb60e259766a94ad04",
+      "target_food_group": "刀刃左边的红椒碎",
+      "relation": "direct",
+      "visible_board_roi_xyxy": [
+        369,
+        290,
+        854,
+        548
+      ],
+      "target_food_roi_xyxy": [
+        585,
+        330,
+        669,
+        422
+      ],
+      "evidence": "review_BV14W4y1T7LC.jpg",
+      "observation": "红椒碎贴着可见的板面，左侧另外一个食物盒不属于本对象。"
+    },
+    {
+      "label_id": "BV14W4y1T7LC-f1680-t1",
+      "source_id": "BV14W4y1T7LC",
+      "source_frame": 1680,
+      "seconds_from_frame_over_nominal_fps": 56.0,
+      "decoded_bgr_sha256": "7fcb546817235220fe6727d8bf94af950afb2dd9af1afe6547caf55feb499b97",
+      "target_food_group": "红篮内的青椒",
+      "relation": "container_over_board",
+      "visible_board_roi_xyxy": [
+        369,
+        290,
+        854,
+        548
+      ],
+      "target_food_roi_xyxy": [
+        567,
+        283,
+        804,
+        416
+      ],
+      "evidence": "review_BV14W4y1T7LC.jpg",
+      "observation": "红篮位于木板上，篮壁和底部隔开案板与篮内青椒。"
+    },
+    {
+      "label_id": "BV14W4y1T7LC-f1740-t1",
+      "source_id": "BV14W4y1T7LC",
+      "source_frame": 1740,
+      "seconds_from_frame_over_nominal_fps": 58.0,
+      "decoded_bgr_sha256": "660bcd9946050a7a46ce048631223df61bb6d3fc003db1f4b63335e68d0cee67",
+      "target_food_group": "红篮内的青椒",
+      "relation": "container_over_board",
+      "visible_board_roi_xyxy": [
+        369,
+        290,
+        854,
+        548
+      ],
+      "target_food_roi_xyxy": [
+        554,
+        285,
+        789,
+        416
+      ],
+      "evidence": "review_BV14W4y1T7LC.jpg",
+      "observation": "篮沿仍可见，目标指篮内青椒，人物手中的白篮另计。"
+    },
+    {
+      "label_id": "BV14W4y1T7LC-f1800-t1",
+      "source_id": "BV14W4y1T7LC",
+      "source_frame": 1800,
+      "seconds_from_frame_over_nominal_fps": 60.0,
+      "decoded_bgr_sha256": "89b6ea44cfad6978ccad3bae7d4854adb7be121d8a199e0df68aaf256fd316a1",
+      "target_food_group": "未定义",
+      "relation": "no_target",
+      "visible_board_roi_xyxy": [
+        369,
+        290,
+        854,
+        548
+      ],
+      "target_food_roi_xyxy": null,
+      "evidence": "review_BV14W4y1T7LC.jpg",
+      "observation": "红篮已移开，剩余碎屑没有单独标对象。"
+    },
+    {
+      "label_id": "BV1UALG6XEPE-f3720-t1",
+      "source_id": "BV1UALG6XEPE",
+      "source_frame": 3720,
+      "seconds_from_frame_over_nominal_fps": 124.0,
+      "decoded_bgr_sha256": "5dab6f12d08da8b62ca39079e6b23988635d4d22811f646a644eeea535b34233",
+      "target_food_group": "板中心偏左的切块",
+      "relation": "direct",
+      "visible_board_roi_xyxy": [
+        73,
+        96,
+        585,
+        477
+      ],
+      "target_food_roi_xyxy": [
+        128,
+        187,
+        360,
+        294
+      ],
+      "evidence": "review_BV1UALG6XEPE.jpg",
+      "observation": "数块猪肉与板面相接，手持刀刃旁的食材不属于本对象。"
+    },
+    {
+      "label_id": "BV1UALG6XEPE-f3720-t2",
+      "source_id": "BV1UALG6XEPE",
+      "source_frame": 3720,
+      "seconds_from_frame_over_nominal_fps": 124.0,
+      "decoded_bgr_sha256": "5dab6f12d08da8b62ca39079e6b23988635d4d22811f646a644eeea535b34233",
+      "target_food_group": "左侧白篮里的整段肉",
+      "relation": "container_beside_board",
+      "visible_board_roi_xyxy": [
+        73,
+        96,
+        585,
+        477
+      ],
+      "target_food_roi_xyxy": [
+        0,
+        128,
+        103,
+        342
+      ],
+      "evidence": "review_BV1UALG6XEPE.jpg",
+      "observation": "与直接接触的切块同一帧，左侧肉段由案板旁的白篮承托。"
+    },
+    {
+      "label_id": "BV1UALG6XEPE-f3840-t1",
+      "source_id": "BV1UALG6XEPE",
+      "source_frame": 3840,
+      "seconds_from_frame_over_nominal_fps": 128.0,
+      "decoded_bgr_sha256": "31b75bc4d342c1619ebc4fb08cc5365db9bea4c8176fd8805cd3967b3887c78b",
+      "target_food_group": "左手托住的中央肉块",
+      "relation": "unknown",
+      "visible_board_roi_xyxy": [
+        230,
+        95,
+        651,
+        451
+      ],
+      "target_food_roi_xyxy": [
+        303,
+        173,
+        527,
+        308
+      ],
+      "evidence": "review_BV1UALG6XEPE.jpg",
+      "observation": "手掌和案板重叠，肉块底面被手挡住，单帧无法确认是否接触。"
+    },
+    {
+      "label_id": "BV1UALG6XEPE-f3960-t1",
+      "source_id": "BV1UALG6XEPE",
+      "source_frame": 3960,
+      "seconds_from_frame_over_nominal_fps": 132.0,
+      "decoded_bgr_sha256": "567516ea5e1c065843d4b9ee9151473380673dc64fce87c1f8e52f3a19f6446a",
+      "target_food_group": "案板左上方的肉块",
+      "relation": "direct",
+      "visible_board_roi_xyxy": [
+        229,
+        43,
+        636,
+        399
+      ],
+      "target_food_roi_xyxy": [
+        257,
+        87,
+        373,
+        183
+      ],
+      "evidence": "review_BV1UALG6XEPE.jpg",
+      "observation": "切块由板面直接支撑，手和刀局部遮住中部。"
+    },
+    {
+      "label_id": "BV1UALG6XEPE-f3960-t2",
+      "source_id": "BV1UALG6XEPE",
+      "source_frame": 3960,
+      "seconds_from_frame_over_nominal_fps": 132.0,
+      "decoded_bgr_sha256": "567516ea5e1c065843d4b9ee9151473380673dc64fce87c1f8e52f3a19f6446a",
+      "target_food_group": "右侧白篮里的肉块",
+      "relation": "container_beside_board",
+      "visible_board_roi_xyxy": [
+        229,
+        43,
+        636,
+        399
+      ],
+      "target_food_roi_xyxy": [
+        599,
+        75,
+        846,
+        308
+      ],
+      "evidence": "review_BV1UALG6XEPE.jpg",
+      "observation": "同帧同类食材分在板面和右侧白篮两处，此对象仅选篮内部分。"
+    },
+    {
+      "label_id": "BV1UALG6XEPE-f4080-t1",
+      "source_id": "BV1UALG6XEPE",
+      "source_frame": 4080,
+      "seconds_from_frame_over_nominal_fps": 136.0,
+      "decoded_bgr_sha256": "e51f9ae6a8f0f77bf14d98aa7afb9809352596e458a1c0aeda5983bf33613bc0",
+      "target_food_group": "手掌与刀刃间的中央肉块",
+      "relation": "unknown",
+      "visible_board_roi_xyxy": [
+        219,
+        70,
+        649,
+        449
+      ],
+      "target_food_roi_xyxy": [
+        345,
+        127,
+        434,
+        241
+      ],
+      "evidence": "review_BV1UALG6XEPE.jpg",
+      "observation": "接触界面被手和刀挡住，不能根据案板框重叠确定。"
+    },
+    {
+      "label_id": "BV1hK411u73L-f10140-t1",
+      "source_id": "BV1hK411u73L",
+      "source_frame": 10140,
+      "seconds_from_frame_over_nominal_fps": 169.0,
+      "decoded_bgr_sha256": "17c3e8a5c041749cd268c75d866db89344ee9546e017ae13dcc1cf149f590978",
+      "target_food_group": "未定义",
+      "relation": "no_target",
+      "visible_board_roi_xyxy": [
+        0,
+        0,
+        1278,
+        718
+      ],
+      "target_food_roi_xyxy": null,
+      "evidence": "review_BV1hK411u73L.jpg",
+      "observation": "钢盆入镜前的同镜头木案板画面。"
+    },
+    {
+      "label_id": "BV1hK411u73L-f10176-t1",
+      "source_id": "BV1hK411u73L",
+      "source_frame": 10176,
+      "seconds_from_frame_over_nominal_fps": 169.6,
+      "decoded_bgr_sha256": "52d0632977e5e9f6e841fb7ac8b319fbca6769f046ea7a23ed9f18eb92aadf04",
+      "target_food_group": "钢盆中的鸡块",
+      "relation": "container_over_board",
+      "visible_board_roi_xyxy": [
+        0,
+        0,
+        1278,
+        718
+      ],
+      "target_food_roi_xyxy": [
+        306,
+        10,
+        964,
+        536
+      ],
+      "evidence": "review_BV1hK411u73L.jpg",
+      "observation": "鸡块由盆隔开，盆在案板上方，底部是否已放平不改变此标签。"
+    },
+    {
+      "label_id": "BV1hK411u73L-f10380-t1",
+      "source_id": "BV1hK411u73L",
+      "source_frame": 10380,
+      "seconds_from_frame_over_nominal_fps": 173.0,
+      "decoded_bgr_sha256": "638bf4cf74600d78583b4bf25524bc4ae0e606cd8c65204dd6bc86ffd5fdd168",
+      "target_food_group": "钢盆中的鸡块",
+      "relation": "container_over_board",
+      "visible_board_roi_xyxy": [
+        0,
+        0,
+        1278,
+        718
+      ],
+      "target_food_roi_xyxy": [
+        283,
+        21,
+        951,
+        601
+      ],
+      "evidence": "review_BV1hK411u73L.jpg",
+      "observation": "手在盆口挑动鸡块，目标限定为盆内鸡块群，案板边缘出画。"
+    },
+    {
+      "label_id": "BV1hK411u73L-f10464-t1",
+      "source_id": "BV1hK411u73L",
+      "source_frame": 10464,
+      "seconds_from_frame_over_nominal_fps": 174.4,
+      "decoded_bgr_sha256": "b7775e6770857738387fe52655b2f42b34a61eb17d07093b4fb4aa0cc0a00bcc",
+      "target_food_group": "钢盆中的鸡块",
+      "relation": "container_over_board",
+      "visible_board_roi_xyxy": [
+        0,
+        0,
+        1278,
+        718
+      ],
+      "target_food_roi_xyxy": [
+        260,
+        0,
+        1066,
+        649
+      ],
+      "evidence": "review_BV1hK411u73L.jpg",
+      "observation": "盆壁清楚可见，两手握盆沿，目标鸡块仍由钢盆隔开。"
+    },
+    {
+      "label_id": "BV1wS4y1T78o-f2280-t1",
+      "source_id": "BV1wS4y1T78o",
+      "source_frame": 2280,
+      "seconds_from_frame_over_nominal_fps": 76.0,
+      "decoded_bgr_sha256": "4aa6f63eb23f919fd4927b8ca5551464846949c6d6ad7c64dbfe2ba07e61901f",
+      "target_food_group": "右侧钢盘中的鱼片",
+      "relation": "container_beside_board",
+      "visible_board_roi_xyxy": [
+        0,
+        2,
+        202,
+        358
+      ],
+      "target_food_roi_xyxy": [
+        277,
+        135,
+        509,
+        285
+      ],
+      "evidence": "review_BV1wS4y1T78o.jpg",
+      "observation": "左侧木板与承托鱼片的钢盘之间有可见边界。"
+    },
+    {
+      "label_id": "BV1wS4y1T78o-f2325-t1",
+      "source_id": "BV1wS4y1T78o",
+      "source_frame": 2325,
+      "seconds_from_frame_over_nominal_fps": 77.5,
+      "decoded_bgr_sha256": "3af5aabf846fc3f62293c0f1a9234c7d0b0a9787c8f593e0eb6af5e28aa12746",
+      "target_food_group": "近景钢盘中的鱼片",
+      "relation": "container_board_out_of_view",
+      "visible_board_roi_xyxy": null,
+      "target_food_roi_xyxy": [
+        83,
+        17,
+        561,
+        321
+      ],
+      "evidence": "review_BV1wS4y1T78o.jpg",
+      "observation": "近景显示鱼片处于盘内，画面没有可定位的案板。"
+    },
+    {
+      "label_id": "BV1nm4y1Z7qs-f2550-t1",
+      "source_id": "BV1nm4y1Z7qs",
+      "source_frame": 2550,
+      "seconds_from_frame_over_nominal_fps": 85.0,
+      "decoded_bgr_sha256": "76cbc6ecf7e121d62aa41916fb600570a187bf38b0cbd8cdbc1655179ef85000",
+      "target_food_group": "绿色案板中部的土豆丝",
+      "relation": "direct",
+      "visible_board_roi_xyxy": [
+        223,
+        106,
+        573,
+        360
+      ],
+      "target_food_roi_xyxy": [
+        259,
+        154,
+        527,
+        290
+      ],
+      "evidence": "review_BV1nm4y1Z7qs.jpg",
+      "observation": "目标是已经落在绿色板面上的土豆丝，手和刀边上的食材不参与标签。"
+    },
+    {
+      "label_id": "BV1nm4y1Z7qs-f2586-t1",
+      "source_id": "BV1nm4y1Z7qs",
+      "source_frame": 2586,
+      "seconds_from_frame_over_nominal_fps": 86.2,
+      "decoded_bgr_sha256": "c9fdbf3bc10f031f69b16e72ef1de49c544b4832aa0d7b8fe7e3d7f0cf43d3d1",
+      "target_food_group": "绿色案板右侧的土豆丝",
+      "relation": "direct",
+      "visible_board_roi_xyxy": [
+        223,
+        106,
+        573,
+        360
+      ],
+      "target_food_roi_xyxy": [
+        335,
+        154,
+        524,
+        271
+      ],
+      "evidence": "review_BV1nm4y1Z7qs.jpg",
+      "observation": "手和刀集中于左边，右侧目标土豆丝与板面接触清楚。"
+    },
+    {
+      "label_id": "BV1nm4y1Z7qs-f2622-t1",
+      "source_id": "BV1nm4y1Z7qs",
+      "source_frame": 2622,
+      "seconds_from_frame_over_nominal_fps": 87.4,
+      "decoded_bgr_sha256": "e1259068cea7eb6fcd2b460238102026cfb20640b4bbeab3d7d4a43fc21a90e4",
+      "target_food_group": "手内正被收拢的土豆丝束",
+      "relation": "unknown",
+      "visible_board_roi_xyxy": [
+        98,
+        0,
+        640,
+        360
+      ],
+      "target_food_roi_xyxy": [
+        196,
+        27,
+        454,
+        285
+      ],
+      "evidence": "review_BV1nm4y1Z7qs.jpg",
+      "observation": "束的底部被手和运动模糊遮住，散落土豆丝没有并入此对象。"
+    },
+    {
+      "label_id": "BV1nm4y1Z7qs-f2670-t1",
+      "source_id": "BV1nm4y1Z7qs",
+      "source_frame": 2670,
+      "seconds_from_frame_over_nominal_fps": 89.0,
+      "decoded_bgr_sha256": "494c470b504a7eda58798d257798589b909808602592773761500289077a05a5",
+      "target_food_group": "透明周转盒内的土豆丝",
+      "relation": "container_board_out_of_view",
+      "visible_board_roi_xyxy": null,
+      "target_food_roi_xyxy": [
+        179,
+        23,
+        640,
+        360
+      ],
+      "evidence": "review_BV1nm4y1Z7qs.jpg",
+      "observation": "土豆丝浸在盒内，案板出画，不能用于同画面接触判断对照。"
+    }
+  ]
+}

@@ -1,0 +1,866 @@
+{
+  "stage": "complete",
+  "tracking_sha256": "eebcb97ffd331e281363d1e2f378724b243b3811bba2e7a4b912935318149d0d",
+  "prompt": "For the food marked by the magenta rectangle in the last image, choose the visible current support. Previous images are context for the same food only. Current frame decides. A: held by a hand or utensil with a visible gap from the cutting board and any container. B: visibly supported directly by a cutting board. C: visibly supported by a bowl, plate or tray. D: support is unclear, hidden or ambiguous. A hand touching the food does not prove it is suspended. Output only one uppercase letter A, B, C, or D.\nAnswer:",
+  "weights_config_sha256": "edac7703329133edfc53e46ac0081835144c99d7eebf28b71c732694d435224d",
+  "token_ids": {
+    "A": [
+      32,
+      362
+    ],
+    "B": [
+      33,
+      425
+    ],
+    "C": [
+      34,
+      356
+    ],
+    "D": [
+      35,
+      422
+    ]
+  },
+  "rows": [
+    {
+      "episode": "fixed_red_pepper_to_box",
+      "frame": 3290,
+      "truth": "board",
+      "control": null,
+      "arms": [
+        "qwen_anchor",
+        "hold_075",
+        "flow_075",
+        "hold_200",
+        "flow_200",
+        "probe_hold_075",
+        "probe_flow_075",
+        "probe_hold_200",
+        "probe_flow_200"
+      ],
+      "choice": "board",
+      "box": [
+        304.164,
+        133.44,
+        590.436,
+        357.6
+      ],
+      "logits": {
+        "A": 37.75,
+        "B": 54.75,
+        "C": 35.25,
+        "D": 34.25
+      }
+    },
+    {
+      "episode": "fixed_red_pepper_to_box",
+      "frame": 3372,
+      "truth": "held",
+      "control": null,
+      "arms": [
+        "qwen_anchor",
+        "hold_075",
+        "flow_075",
+        "hold_200",
+        "flow_200",
+        "probe_hold_075",
+        "probe_flow_075",
+        "probe_hold_200",
+        "probe_flow_200"
+      ],
+      "choice": "held",
+      "box": [
+        315.24,
+        48.0,
+        558.06,
+        216.0
+      ],
+      "logits": {
+        "A": 49.75,
+        "B": 34.25,
+        "C": 31.25,
+        "D": 31.375
+      }
+    },
+    {
+      "episode": "fixed_red_pepper_to_box",
+      "frame": 3375,
+      "truth": "held",
+      "control": null,
+      "arms": [
+        "qwen_anchor",
+        "hold_075",
+        "flow_075",
+        "hold_200",
+        "flow_200",
+        "probe_hold_075",
+        "probe_flow_075",
+        "probe_hold_200",
+        "probe_flow_200"
+      ],
+      "choice": "held",
+      "box": [
+        194.256,
+        0.0,
+        455.82,
+        164.64
+      ],
+      "logits": {
+        "A": 50.75,
+        "B": 33.5,
+        "C": 31.5,
+        "D": 31.625
+      }
+    },
+    {
+      "episode": "fixed_red_pepper_to_box",
+      "frame": 3383,
+      "truth": "unknown",
+      "control": null,
+      "arms": [
+        "hold_075",
+        "hold_200",
+        "probe_hold_075",
+        "probe_hold_200"
+      ],
+      "choice": "held",
+      "box": [
+        194.256,
+        0.0,
+        455.82,
+        164.64
+      ],
+      "logits": {
+        "A": 38.75,
+        "B": 33.75,
+        "C": 28.125,
+        "D": 33.5
+      }
+    },
+    {
+      "episode": "fixed_red_pepper_to_box",
+      "frame": 3415,
+      "truth": "container",
+      "control": null,
+      "arms": [
+        "qwen_anchor",
+        "hold_075",
+        "flow_075",
+        "hold_200",
+        "flow_200",
+        "probe_hold_075",
+        "probe_flow_075",
+        "probe_hold_200",
+        "probe_flow_200"
+      ],
+      "choice": "container",
+      "box": [
+        0.0,
+        0.0,
+        85.2,
+        144.0
+      ],
+      "logits": {
+        "A": 35.25,
+        "B": 29.125,
+        "C": 37.25,
+        "D": 34.0
+      }
+    },
+    {
+      "episode": "fixed_pink_slices_to_bowl",
+      "frame": 5715,
+      "truth": "board",
+      "control": null,
+      "arms": [
+        "qwen_anchor",
+        "hold_075",
+        "flow_075",
+        "hold_200",
+        "flow_200",
+        "probe_hold_075",
+        "probe_flow_075",
+        "probe_hold_200",
+        "probe_flow_200"
+      ],
+      "choice": "board",
+      "box": [
+        24.0,
+        265.824,
+        259.2,
+        511.2
+      ],
+      "logits": {
+        "A": 37.0,
+        "B": 50.0,
+        "C": 33.5,
+        "D": 32.75
+      }
+    },
+    {
+      "episode": "fixed_pink_slices_to_bowl",
+      "frame": 5767,
+      "truth": "held",
+      "control": null,
+      "arms": [
+        "hold_200"
+      ],
+      "choice": "held",
+      "box": [
+        24.0,
+        265.824,
+        259.2,
+        511.2
+      ],
+      "logits": {
+        "A": 41.0,
+        "B": 35.5,
+        "C": 29.875,
+        "D": 30.5
+      }
+    },
+    {
+      "episode": "fixed_pink_slices_to_bowl",
+      "frame": 5767,
+      "truth": "held",
+      "control": null,
+      "arms": [
+        "probe_hold_200"
+      ],
+      "choice": "held",
+      "box": [
+        24.0,
+        268.38,
+        177.6,
+        468.6
+      ],
+      "logits": {
+        "A": 41.5,
+        "B": 34.5,
+        "C": 30.5,
+        "D": 31.375
+      }
+    },
+    {
+      "episode": "fixed_pink_slices_to_bowl",
+      "frame": 5771,
+      "truth": "held",
+      "control": null,
+      "arms": [
+        "hold_200"
+      ],
+      "choice": "held",
+      "box": [
+        24.0,
+        265.824,
+        259.2,
+        511.2
+      ],
+      "logits": {
+        "A": 36.5,
+        "B": 36.0,
+        "C": 29.25,
+        "D": 28.875
+      }
+    },
+    {
+      "episode": "fixed_pink_slices_to_bowl",
+      "frame": 5771,
+      "truth": "held",
+      "control": null,
+      "arms": [
+        "probe_hold_200"
+      ],
+      "choice": "held",
+      "box": [
+        24.0,
+        268.38,
+        177.6,
+        468.6
+      ],
+      "logits": {
+        "A": 38.0,
+        "B": 35.75,
+        "C": 29.75,
+        "D": 29.375
+      }
+    },
+    {
+      "episode": "fixed_pink_slices_to_bowl",
+      "frame": 5862,
+      "truth": "container",
+      "control": null,
+      "arms": [
+        "qwen_anchor",
+        "hold_075",
+        "flow_075",
+        "hold_200",
+        "flow_200",
+        "probe_hold_075",
+        "probe_flow_075",
+        "probe_hold_200",
+        "probe_flow_200"
+      ],
+      "choice": "container",
+      "box": [
+        132.0,
+        532.5,
+        300.0,
+        715.68
+      ],
+      "logits": {
+        "A": 35.75,
+        "B": 34.25,
+        "C": 48.75,
+        "D": 30.875
+      }
+    },
+    {
+      "episode": "moving_brown_cube",
+      "frame": 16613,
+      "truth": "board",
+      "control": null,
+      "arms": [
+        "qwen_anchor",
+        "hold_075",
+        "flow_075",
+        "hold_200",
+        "flow_200",
+        "probe_hold_075",
+        "probe_flow_075",
+        "probe_hold_200",
+        "probe_flow_200"
+      ],
+      "choice": "board",
+      "box": [
+        286.08,
+        49.68,
+        384.0,
+        139.68
+      ],
+      "logits": {
+        "A": 37.75,
+        "B": 42.5,
+        "C": 30.625,
+        "D": 28.375
+      }
+    },
+    {
+      "episode": "moving_brown_cube",
+      "frame": 17240,
+      "truth": "board",
+      "control": null,
+      "arms": [
+        "qwen_anchor",
+        "hold_075",
+        "flow_075",
+        "hold_200",
+        "flow_200",
+        "probe_hold_075",
+        "probe_flow_075",
+        "probe_hold_200",
+        "probe_flow_200"
+      ],
+      "choice": "board",
+      "box": [
+        298.88,
+        61.2,
+        384.0,
+        147.6
+      ],
+      "logits": {
+        "A": 39.25,
+        "B": 47.25,
+        "C": 31.25,
+        "D": 30.5
+      }
+    },
+    {
+      "episode": "moving_brown_cube",
+      "frame": 17292,
+      "truth": "container",
+      "control": null,
+      "arms": [
+        "hold_200",
+        "probe_hold_200"
+      ],
+      "choice": "held",
+      "box": [
+        298.88,
+        61.2,
+        384.0,
+        147.6
+      ],
+      "logits": {
+        "A": 39.5,
+        "B": 31.25,
+        "C": 36.25,
+        "D": 30.375
+      }
+    },
+    {
+      "episode": "fresh_fixed_carrot_landing",
+      "frame": 2927,
+      "truth": "held",
+      "control": null,
+      "arms": [
+        "qwen_anchor",
+        "hold_075",
+        "flow_075",
+        "hold_200",
+        "flow_200",
+        "probe_hold_075",
+        "probe_flow_075",
+        "probe_hold_200",
+        "probe_flow_200"
+      ],
+      "choice": "held",
+      "box": [
+        646.4,
+        149.76,
+        928.0,
+        403.2
+      ],
+      "logits": {
+        "A": 47.25,
+        "B": 35.25,
+        "C": 31.375,
+        "D": 31.375
+      }
+    },
+    {
+      "episode": "fresh_fixed_carrot_landing",
+      "frame": 2929,
+      "truth": "held",
+      "control": null,
+      "arms": [
+        "qwen_anchor",
+        "hold_075",
+        "flow_075",
+        "hold_200",
+        "flow_200",
+        "probe_hold_075",
+        "probe_flow_075",
+        "probe_hold_200",
+        "probe_flow_200"
+      ],
+      "choice": "held",
+      "box": [
+        637.44,
+        236.16,
+        892.16,
+        430.56
+      ],
+      "logits": {
+        "A": 46.0,
+        "B": 36.0,
+        "C": 30.875,
+        "D": 30.875
+      }
+    },
+    {
+      "episode": "fresh_fixed_carrot_landing",
+      "frame": 2932,
+      "truth": "unknown",
+      "control": null,
+      "arms": [
+        "qwen_anchor",
+        "hold_075",
+        "flow_075",
+        "hold_200",
+        "flow_200",
+        "probe_hold_075",
+        "probe_flow_075",
+        "probe_hold_200",
+        "probe_flow_200"
+      ],
+      "choice": "held",
+      "box": [
+        611.84,
+        279.36,
+        867.84,
+        443.52
+      ],
+      "logits": {
+        "A": 44.25,
+        "B": 44.0,
+        "C": 29.0,
+        "D": 28.75
+      }
+    },
+    {
+      "episode": "fresh_fixed_carrot_landing",
+      "frame": 2937,
+      "truth": "board",
+      "control": null,
+      "arms": [
+        "qwen_anchor",
+        "hold_075",
+        "flow_075",
+        "hold_200",
+        "flow_200",
+        "probe_hold_075",
+        "probe_flow_075",
+        "probe_hold_200",
+        "probe_flow_200"
+      ],
+      "choice": "held",
+      "box": [
+        601.6,
+        329.76,
+        860.16,
+        453.6
+      ],
+      "logits": {
+        "A": 44.0,
+        "B": 42.75,
+        "C": 28.75,
+        "D": 28.375
+      }
+    },
+    {
+      "episode": "fresh_fixed_carrot_landing",
+      "frame": 2947,
+      "truth": "board",
+      "control": null,
+      "arms": [
+        "qwen_anchor",
+        "hold_075",
+        "flow_075",
+        "hold_200",
+        "flow_200",
+        "probe_hold_075",
+        "probe_flow_075",
+        "probe_hold_200",
+        "probe_flow_200"
+      ],
+      "choice": "board",
+      "box": [
+        604.16,
+        325.44,
+        857.6,
+        460.8
+      ],
+      "logits": {
+        "A": 37.0,
+        "B": 47.25,
+        "C": 31.75,
+        "D": 31.375
+      }
+    },
+    {
+      "episode": "fresh_mobile_pale_gourd_landing",
+      "frame": 3979,
+      "truth": "held",
+      "control": null,
+      "arms": [
+        "qwen_anchor",
+        "hold_075",
+        "flow_075",
+        "hold_200",
+        "flow_200",
+        "probe_hold_075",
+        "probe_flow_075",
+        "probe_hold_200",
+        "probe_flow_200"
+      ],
+      "choice": "held",
+      "box": [
+        384.0,
+        250.56,
+        1277.44,
+        488.16
+      ],
+      "logits": {
+        "A": 41.75,
+        "B": 37.5,
+        "C": 30.0,
+        "D": 30.375
+      }
+    },
+    {
+      "episode": "fresh_mobile_pale_gourd_landing",
+      "frame": 3983,
+      "truth": "unknown",
+      "control": null,
+      "arms": [
+        "qwen_anchor",
+        "hold_075",
+        "flow_075",
+        "hold_200",
+        "flow_200",
+        "probe_hold_075",
+        "probe_flow_075",
+        "probe_hold_200",
+        "probe_flow_200"
+      ],
+      "choice": "board",
+      "box": [
+        399.36,
+        374.4,
+        1068.8,
+        518.4
+      ],
+      "logits": {
+        "A": 38.5,
+        "B": 44.75,
+        "C": 30.5,
+        "D": 29.75
+      }
+    },
+    {
+      "episode": "fresh_mobile_pale_gourd_landing",
+      "frame": 3989,
+      "truth": "board",
+      "control": null,
+      "arms": [
+        "hold_075",
+        "hold_200",
+        "probe_hold_075",
+        "probe_hold_200"
+      ],
+      "choice": "board",
+      "box": [
+        399.36,
+        374.4,
+        1068.8,
+        518.4
+      ],
+      "logits": {
+        "A": 38.75,
+        "B": 49.25,
+        "C": 33.0,
+        "D": 31.375
+      }
+    },
+    {
+      "episode": "fresh_mobile_pale_gourd_landing",
+      "frame": 3992,
+      "truth": "board",
+      "control": null,
+      "arms": [
+        "hold_075",
+        "hold_200",
+        "probe_hold_075",
+        "probe_hold_200"
+      ],
+      "choice": "board",
+      "box": [
+        399.36,
+        374.4,
+        1068.8,
+        518.4
+      ],
+      "logits": {
+        "A": 39.25,
+        "B": 47.75,
+        "C": 31.625,
+        "D": 30.625
+      }
+    }
+  ],
+  "summary": {
+    "development": {
+      "qwen_anchor": {
+        "n": 16,
+        "localized": 8,
+        "correct_localized_and_state": 8,
+        "wrong_box_with_definite_state": 0,
+        "stale_box_with_definite_state": 0,
+        "state_change_pairs": 5,
+        "correct_state_change_pairs": 1,
+        "known_endpoint_pairs": 8,
+        "correct_known_endpoint_pairs": 2
+      },
+      "hold_075": {
+        "n": 16,
+        "localized": 8,
+        "correct_localized_and_state": 8,
+        "wrong_box_with_definite_state": 0,
+        "stale_box_with_definite_state": 0,
+        "state_change_pairs": 5,
+        "correct_state_change_pairs": 1,
+        "known_endpoint_pairs": 8,
+        "correct_known_endpoint_pairs": 2
+      },
+      "flow_075": {
+        "n": 16,
+        "localized": 8,
+        "correct_localized_and_state": 8,
+        "wrong_box_with_definite_state": 0,
+        "stale_box_with_definite_state": 0,
+        "state_change_pairs": 5,
+        "correct_state_change_pairs": 1,
+        "known_endpoint_pairs": 8,
+        "correct_known_endpoint_pairs": 2
+      },
+      "hold_200": {
+        "n": 16,
+        "localized": 8,
+        "correct_localized_and_state": 8,
+        "wrong_box_with_definite_state": 3,
+        "stale_box_with_definite_state": 0,
+        "state_change_pairs": 5,
+        "correct_state_change_pairs": 1,
+        "known_endpoint_pairs": 8,
+        "correct_known_endpoint_pairs": 2
+      },
+      "flow_200": {
+        "n": 16,
+        "localized": 8,
+        "correct_localized_and_state": 8,
+        "wrong_box_with_definite_state": 0,
+        "stale_box_with_definite_state": 0,
+        "state_change_pairs": 5,
+        "correct_state_change_pairs": 1,
+        "known_endpoint_pairs": 8,
+        "correct_known_endpoint_pairs": 2
+      },
+      "probe_hold_075": {
+        "n": 16,
+        "localized": 8,
+        "correct_localized_and_state": 8,
+        "wrong_box_with_definite_state": 0,
+        "stale_box_with_definite_state": 0,
+        "state_change_pairs": 5,
+        "correct_state_change_pairs": 1,
+        "known_endpoint_pairs": 8,
+        "correct_known_endpoint_pairs": 2
+      },
+      "probe_flow_075": {
+        "n": 16,
+        "localized": 8,
+        "correct_localized_and_state": 8,
+        "wrong_box_with_definite_state": 0,
+        "stale_box_with_definite_state": 0,
+        "state_change_pairs": 5,
+        "correct_state_change_pairs": 1,
+        "known_endpoint_pairs": 8,
+        "correct_known_endpoint_pairs": 2
+      },
+      "probe_hold_200": {
+        "n": 16,
+        "localized": 8,
+        "correct_localized_and_state": 8,
+        "wrong_box_with_definite_state": 3,
+        "stale_box_with_definite_state": 0,
+        "state_change_pairs": 5,
+        "correct_state_change_pairs": 1,
+        "known_endpoint_pairs": 8,
+        "correct_known_endpoint_pairs": 2
+      },
+      "probe_flow_200": {
+        "n": 16,
+        "localized": 8,
+        "correct_localized_and_state": 8,
+        "wrong_box_with_definite_state": 0,
+        "stale_box_with_definite_state": 0,
+        "state_change_pairs": 5,
+        "correct_state_change_pairs": 1,
+        "known_endpoint_pairs": 8,
+        "correct_known_endpoint_pairs": 2
+      }
+    },
+    "different_source": {
+      "qwen_anchor": {
+        "n": 8,
+        "localized": 5,
+        "correct_localized_and_state": 4,
+        "wrong_box_with_definite_state": 0,
+        "stale_box_with_definite_state": 0,
+        "state_change_pairs": 0,
+        "correct_state_change_pairs": 0,
+        "known_endpoint_pairs": 2,
+        "correct_known_endpoint_pairs": 0
+      },
+      "hold_075": {
+        "n": 8,
+        "localized": 7,
+        "correct_localized_and_state": 6,
+        "wrong_box_with_definite_state": 0,
+        "stale_box_with_definite_state": 0,
+        "state_change_pairs": 0,
+        "correct_state_change_pairs": 0,
+        "known_endpoint_pairs": 2,
+        "correct_known_endpoint_pairs": 1
+      },
+      "flow_075": {
+        "n": 8,
+        "localized": 5,
+        "correct_localized_and_state": 4,
+        "wrong_box_with_definite_state": 0,
+        "stale_box_with_definite_state": 0,
+        "state_change_pairs": 0,
+        "correct_state_change_pairs": 0,
+        "known_endpoint_pairs": 2,
+        "correct_known_endpoint_pairs": 0
+      },
+      "hold_200": {
+        "n": 8,
+        "localized": 7,
+        "correct_localized_and_state": 6,
+        "wrong_box_with_definite_state": 0,
+        "stale_box_with_definite_state": 0,
+        "state_change_pairs": 0,
+        "correct_state_change_pairs": 0,
+        "known_endpoint_pairs": 2,
+        "correct_known_endpoint_pairs": 1
+      },
+      "flow_200": {
+        "n": 8,
+        "localized": 5,
+        "correct_localized_and_state": 4,
+        "wrong_box_with_definite_state": 0,
+        "stale_box_with_definite_state": 0,
+        "state_change_pairs": 0,
+        "correct_state_change_pairs": 0,
+        "known_endpoint_pairs": 2,
+        "correct_known_endpoint_pairs": 0
+      },
+      "probe_hold_075": {
+        "n": 8,
+        "localized": 7,
+        "correct_localized_and_state": 6,
+        "wrong_box_with_definite_state": 0,
+        "stale_box_with_definite_state": 0,
+        "state_change_pairs": 0,
+        "correct_state_change_pairs": 0,
+        "known_endpoint_pairs": 2,
+        "correct_known_endpoint_pairs": 1
+      },
+      "probe_flow_075": {
+        "n": 8,
+        "localized": 5,
+        "correct_localized_and_state": 4,
+        "wrong_box_with_definite_state": 0,
+        "stale_box_with_definite_state": 0,
+        "state_change_pairs": 0,
+        "correct_state_change_pairs": 0,
+        "known_endpoint_pairs": 2,
+        "correct_known_endpoint_pairs": 0
+      },
+      "probe_hold_200": {
+        "n": 8,
+        "localized": 7,
+        "correct_localized_and_state": 6,
+        "wrong_box_with_definite_state": 0,
+        "stale_box_with_definite_state": 0,
+        "state_change_pairs": 0,
+        "correct_state_change_pairs": 0,
+        "known_endpoint_pairs": 2,
+        "correct_known_endpoint_pairs": 1
+      },
+      "probe_flow_200": {
+        "n": 8,
+        "localized": 5,
+        "correct_localized_and_state": 4,
+        "wrong_box_with_definite_state": 0,
+        "stale_box_with_definite_state": 0,
+        "state_change_pairs": 0,
+        "correct_state_change_pairs": 0,
+        "known_endpoint_pairs": 2,
+        "correct_known_endpoint_pairs": 0
+      }
+    }
+  }
+}

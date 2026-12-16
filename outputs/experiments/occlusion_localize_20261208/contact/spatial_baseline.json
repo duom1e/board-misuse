@@ -1,0 +1,218 @@
+{
+  "format": "board-misuse/contact-geometric-baseline-v1",
+  "protocol": "Spatial proxy test using manually estimated rectangles, not detector output. The 50% rule refers to fraction of the food box and is not IoU. No-target, unknown, and no-board-in-view cases are excluded. No tuning.",
+  "metrics": {
+    "all_sources": {
+      "food_center_in_board_roi": {
+        "tp": 6,
+        "fp": 5,
+        "tn": 3,
+        "fn": 0
+      },
+      "at_least_half_food_box_in_board_roi": {
+        "tp": 6,
+        "fp": 5,
+        "tn": 3,
+        "fn": 0
+      }
+    },
+    "BV14W4y1T7LC": {
+      "food_center_in_board_roi": {
+        "tp": 2,
+        "fp": 2,
+        "tn": 0,
+        "fn": 0
+      },
+      "at_least_half_food_box_in_board_roi": {
+        "tp": 2,
+        "fp": 2,
+        "tn": 0,
+        "fn": 0
+      }
+    },
+    "BV1UALG6XEPE": {
+      "food_center_in_board_roi": {
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0
+      },
+      "at_least_half_food_box_in_board_roi": {
+        "tp": 2,
+        "fp": 0,
+        "tn": 2,
+        "fn": 0
+      }
+    },
+    "BV1hK411u73L": {
+      "food_center_in_board_roi": {
+        "tp": 0,
+        "fp": 3,
+        "tn": 0,
+        "fn": 0
+      },
+      "at_least_half_food_box_in_board_roi": {
+        "tp": 0,
+        "fp": 3,
+        "tn": 0,
+        "fn": 0
+      }
+    },
+    "BV1wS4y1T78o": {
+      "food_center_in_board_roi": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 1,
+        "fn": 0
+      },
+      "at_least_half_food_box_in_board_roi": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 1,
+        "fn": 0
+      }
+    },
+    "BV1nm4y1Z7qs": {
+      "food_center_in_board_roi": {
+        "tp": 2,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0
+      },
+      "at_least_half_food_box_in_board_roi": {
+        "tp": 2,
+        "fp": 0,
+        "tn": 0,
+        "fn": 0
+      }
+    }
+  },
+  "cases": [
+    {
+      "label_id": "BV14W4y1T7LC-f1200-t1",
+      "source_id": "BV14W4y1T7LC",
+      "relation": "direct",
+      "ground_truth_contact": true,
+      "food_center_in_board_roi": true,
+      "food_box_fraction_in_board_roi": 0.865248,
+      "at_least_half_food_box_in_board_roi": true
+    },
+    {
+      "label_id": "BV14W4y1T7LC-f1440-t1",
+      "source_id": "BV14W4y1T7LC",
+      "relation": "direct",
+      "ground_truth_contact": true,
+      "food_center_in_board_roi": true,
+      "food_box_fraction_in_board_roi": 1.0,
+      "at_least_half_food_box_in_board_roi": true
+    },
+    {
+      "label_id": "BV14W4y1T7LC-f1680-t1",
+      "source_id": "BV14W4y1T7LC",
+      "relation": "container_over_board",
+      "ground_truth_contact": false,
+      "food_center_in_board_roi": true,
+      "food_box_fraction_in_board_roi": 0.947368,
+      "at_least_half_food_box_in_board_roi": true
+    },
+    {
+      "label_id": "BV14W4y1T7LC-f1740-t1",
+      "source_id": "BV14W4y1T7LC",
+      "relation": "container_over_board",
+      "ground_truth_contact": false,
+      "food_center_in_board_roi": true,
+      "food_box_fraction_in_board_roi": 0.961832,
+      "at_least_half_food_box_in_board_roi": true
+    },
+    {
+      "label_id": "BV1UALG6XEPE-f3720-t1",
+      "source_id": "BV1UALG6XEPE",
+      "relation": "direct",
+      "ground_truth_contact": true,
+      "food_center_in_board_roi": true,
+      "food_box_fraction_in_board_roi": 1.0,
+      "at_least_half_food_box_in_board_roi": true
+    },
+    {
+      "label_id": "BV1UALG6XEPE-f3720-t2",
+      "source_id": "BV1UALG6XEPE",
+      "relation": "container_beside_board",
+      "ground_truth_contact": false,
+      "food_center_in_board_roi": false,
+      "food_box_fraction_in_board_roi": 0.291262,
+      "at_least_half_food_box_in_board_roi": false
+    },
+    {
+      "label_id": "BV1UALG6XEPE-f3960-t1",
+      "source_id": "BV1UALG6XEPE",
+      "relation": "direct",
+      "ground_truth_contact": true,
+      "food_center_in_board_roi": true,
+      "food_box_fraction_in_board_roi": 1.0,
+      "at_least_half_food_box_in_board_roi": true
+    },
+    {
+      "label_id": "BV1UALG6XEPE-f3960-t2",
+      "source_id": "BV1UALG6XEPE",
+      "relation": "container_beside_board",
+      "ground_truth_contact": false,
+      "food_center_in_board_roi": false,
+      "food_box_fraction_in_board_roi": 0.149798,
+      "at_least_half_food_box_in_board_roi": false
+    },
+    {
+      "label_id": "BV1hK411u73L-f10176-t1",
+      "source_id": "BV1hK411u73L",
+      "relation": "container_over_board",
+      "ground_truth_contact": false,
+      "food_center_in_board_roi": true,
+      "food_box_fraction_in_board_roi": 1.0,
+      "at_least_half_food_box_in_board_roi": true
+    },
+    {
+      "label_id": "BV1hK411u73L-f10380-t1",
+      "source_id": "BV1hK411u73L",
+      "relation": "container_over_board",
+      "ground_truth_contact": false,
+      "food_center_in_board_roi": true,
+      "food_box_fraction_in_board_roi": 1.0,
+      "at_least_half_food_box_in_board_roi": true
+    },
+    {
+      "label_id": "BV1hK411u73L-f10464-t1",
+      "source_id": "BV1hK411u73L",
+      "relation": "container_over_board",
+      "ground_truth_contact": false,
+      "food_center_in_board_roi": true,
+      "food_box_fraction_in_board_roi": 1.0,
+      "at_least_half_food_box_in_board_roi": true
+    },
+    {
+      "label_id": "BV1wS4y1T78o-f2280-t1",
+      "source_id": "BV1wS4y1T78o",
+      "relation": "container_beside_board",
+      "ground_truth_contact": false,
+      "food_center_in_board_roi": false,
+      "food_box_fraction_in_board_roi": 0.0,
+      "at_least_half_food_box_in_board_roi": false
+    },
+    {
+      "label_id": "BV1nm4y1Z7qs-f2550-t1",
+      "source_id": "BV1nm4y1Z7qs",
+      "relation": "direct",
+      "ground_truth_contact": true,
+      "food_center_in_board_roi": true,
+      "food_box_fraction_in_board_roi": 1.0,
+      "at_least_half_food_box_in_board_roi": true
+    },
+    {
+      "label_id": "BV1nm4y1Z7qs-f2586-t1",
+      "source_id": "BV1nm4y1Z7qs",
+      "relation": "direct",
+      "ground_truth_contact": true,
+      "food_center_in_board_roi": true,
+      "food_box_fraction_in_board_roi": 1.0,
+      "at_least_half_food_box_in_board_roi": true
+    }
+  ]
+}

@@ -1,0 +1,711 @@
+{
+  "stage": "complete",
+  "manifest_sha256": "196359e6343facd1208d28e900289727709d468e1e8a98ee926f2e8521d90d00",
+  "box_prompt": "Ignore subtitles. Locate visible cutting boards, food containers (bowls, plates, jars, processor bowls), and visible food groups. Return JSON only with keys boards, containers, food; each value is a list of bounding boxes [x1,y1,x2,y2]. Coordinates must be normalized integers 0 to 1000 relative to the whole image. Do not include hands or knives as food. Empty lists if absent. Use separate boxes for separate groups; food in containers still needs a food box. Maximum 6 boxes per category.",
+  "semantic_prompt": "Determine the current support of the food indicated by the thin magenta rectangle in the LAST image. Ignore other ingredients and ignore subtitles. Earlier images, if provided, are in chronological order and only help identify the same food, a board or a container. The state must be visible in the LAST image. If the selected food visibly rests on a cutting-board surface, use board and board_contact. If it visibly rests in or on a bowl, plate or tray, use container and container_support, even if the vessel is sitting on the board. If the hand or a utensil visibly carries this food with clear separation from its possible supporting surfaces, use held and visible_air_gap. A hand touching food by itself, overlap in the image, and the previous state are insufficient. If the support is hidden, ambiguous, or none of these, use unknown and unclear. Return JSON only, with exactly two keys: state and cue. No other words.",
+  "retained_answer_categories": {
+    "held": "visible_air_gap",
+    "board": "board_contact",
+    "container": "container_support",
+    "unknown": "unclear"
+  },
+  "semantic_runner_sha256": "bb1fb282e59ba45f07b6e65c7a6bdc59ca218ce1f7d8e1b55879cba69fc452d9",
+  "box_runner_sha256": "9a92b765d15cdfa4b70307483282dc0b346383e4af573e36a6e0d5f5a7812546",
+  "configuration_sha256": "edac7703329133edfc53e46ac0081835144c99d7eebf28b71c732694d435224d",
+  "torch": "2.11.0+cu128",
+  "transformers": "4.57.6",
+  "device": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "greedy_decoding": true,
+  "boxes": [
+    {
+      "video": "BV1684y1r7HX",
+      "frame": 5715,
+      "raw": "{\n  \"boards\": [\n    [\n      0, 183,\n      1000, 637\n    ]\n  ],\n  \"containers\": [\n    [\n      238, 631,\n      620, 847\n    ],\n    [\n      450, 867,\n      700, 1000\n    ],\n    [\n      670, 820,\n      1000, 1000\n    ],\n    [\n      250, 920,\n      470, 1000\n    ]\n  ],\n  \"food\": [\n    [\n      50, 312,\n      540, 600\n    ],\n    [\n      0, 800,\n      180, 870\n    ],\n    [\n      0, 900,\n      180, 1000\n    ]\n  ]\n}",
+      "seconds": 13.548,
+      "boxes": {
+        "boards": [
+          [
+            0.0,
+            155.916,
+            480.0,
+            542.724
+          ]
+        ],
+        "containers": [
+          [
+            114.24,
+            537.612,
+            297.6,
+            721.644
+          ],
+          [
+            216.0,
+            738.684,
+            336.0,
+            852.0
+          ],
+          [
+            321.6,
+            698.64,
+            480.0,
+            852.0
+          ],
+          [
+            120.0,
+            783.84,
+            225.6,
+            852.0
+          ]
+        ],
+        "food": [
+          [
+            24.0,
+            265.824,
+            259.2,
+            511.2
+          ],
+          [
+            0.0,
+            681.6,
+            86.4,
+            741.24
+          ],
+          [
+            0.0,
+            766.8,
+            86.4,
+            852.0
+          ]
+        ]
+      }
+    },
+    {
+      "video": "BV1684y1r7HX",
+      "frame": 5767,
+      "raw": "{\n  \"boards\": [\n    [100, 167, 1000, 657]\n  ],\n  \"containers\": [\n    [248, 627, 625, 850],\n    [448, 867, 675, 1000],\n    [675, 817, 1000, 1000],\n    [250, 917, 475, 1000]\n  ],\n  \"food\": [\n    [0, 800, 200, 875],\n    [0, 895, 200, 1000],\n    [325, 300, 500, 430],\n    [325, 300, 500, 430]\n  ]\n}",
+      "seconds": 10.188,
+      "boxes": {
+        "boards": [
+          [
+            48.0,
+            142.284,
+            480.0,
+            559.764
+          ]
+        ],
+        "containers": [
+          [
+            119.04,
+            534.204,
+            300.0,
+            724.2
+          ],
+          [
+            215.04,
+            738.684,
+            324.0,
+            852.0
+          ],
+          [
+            324.0,
+            696.084,
+            480.0,
+            852.0
+          ],
+          [
+            120.0,
+            781.284,
+            228.0,
+            852.0
+          ]
+        ],
+        "food": [
+          [
+            0.0,
+            681.6,
+            96.0,
+            745.5
+          ],
+          [
+            0.0,
+            762.54,
+            96.0,
+            852.0
+          ],
+          [
+            156.0,
+            255.6,
+            240.0,
+            366.36
+          ],
+          [
+            156.0,
+            255.6,
+            240.0,
+            366.36
+          ]
+        ]
+      }
+    },
+    {
+      "video": "BV1684y1r7HX",
+      "frame": 5771,
+      "raw": "{\n  \"boards\": [\n    [100, 168, 1000, 660]\n  ],\n  \"containers\": [\n    [270, 647, 630, 845],\n    [440, 865, 680, 1000],\n    [670, 807, 990, 1000],\n    [250, 910, 470, 1000]\n  ],\n  \"food\": [\n    [270, 300, 550, 480],\n    [0, 800, 180, 870],\n    [0, 890, 180, 1000]\n  ]\n}",
+      "seconds": 9.004,
+      "boxes": {
+        "boards": [
+          [
+            48.0,
+            143.136,
+            480.0,
+            562.32
+          ]
+        ],
+        "containers": [
+          [
+            129.6,
+            551.244,
+            302.4,
+            719.94
+          ],
+          [
+            211.2,
+            736.98,
+            326.4,
+            852.0
+          ],
+          [
+            321.6,
+            687.564,
+            475.2,
+            852.0
+          ],
+          [
+            120.0,
+            775.32,
+            225.6,
+            852.0
+          ]
+        ],
+        "food": [
+          [
+            129.6,
+            255.6,
+            264.0,
+            408.96
+          ],
+          [
+            0.0,
+            681.6,
+            86.4,
+            741.24
+          ],
+          [
+            0.0,
+            758.28,
+            86.4,
+            852.0
+          ]
+        ]
+      }
+    },
+    {
+      "video": "BV1684y1r7HX",
+      "frame": 5790,
+      "raw": "{\n  \"boards\": [\n    [\n      0, 178,\n      1000, 638\n    ]\n  ],\n  \"containers\": [\n    [\n      500, 688,\n      650, 848\n    ],\n    [\n      670, 800,\n      999, 1000\n    ],\n    [\n      450, 850,\n      700, 1000\n    ],\n    [\n      250, 898,\n      450, 1000\n    ]\n  ],\n  \"food\": [\n    [\n      250, 528,\n      400, 638\n    ],\n    [\n      250, 578,\n      400, 688\n    ],\n    [\n      250, 628,\n      400, 738\n    ],\n    [\n      250, 678,\n      400, 788\n    ],\n    [\n      250, 728,\n      400, 838\n    ],\n    [\n      250, 778,\n      400",
+      "seconds": 14.418,
+      "parse_error": "Expecting ',' delimiter: line 49 column 10 (char 527)"
+    },
+    {
+      "video": "BV1684y1r7HX",
+      "frame": 5862,
+      "raw": "{\n  \"boards\": [\n    [\n      0,\n      197,\n      1000,\n      650\n    ]\n  ],\n  \"containers\": [\n    [\n      250,\n      617,\n      650,\n      850\n    ]\n  ],\n  \"food\": [\n    [\n      275, 625, 625, 840\n    ],\n    [\n      0, 775, 180, 860\n    ],\n    [\n      0, 890, 180, 1000\n    ]\n  ]\n}",
+      "seconds": 7.148,
+      "boxes": {
+        "boards": [
+          [
+            0.0,
+            167.844,
+            480.0,
+            553.8
+          ]
+        ],
+        "containers": [
+          [
+            120.0,
+            525.684,
+            312.0,
+            724.2
+          ]
+        ],
+        "food": [
+          [
+            132.0,
+            532.5,
+            300.0,
+            715.68
+          ],
+          [
+            0.0,
+            660.3,
+            86.4,
+            732.72
+          ],
+          [
+            0.0,
+            758.28,
+            86.4,
+            852.0
+          ]
+        ]
+      }
+    },
+    {
+      "video": "BV1j441157px",
+      "frame": 3290,
+      "raw": "{\n  \"boards\": [\n    [\n      100,\n      183,\n      915,\n      888\n    ]\n  ],\n  \"containers\": [\n    [\n      0,\n      100,\n      158,\n      510\n    ]\n  ],\n  \"food\": [\n    [\n      357,\n      278,\n      693,\n      745\n    ],\n    [\n      0,\n      183,\n      78,\n      488\n    ]\n  ]\n}",
+      "seconds": 6.284,
+      "boxes": {
+        "boards": [
+          [
+            85.2,
+            87.84,
+            779.58,
+            426.24
+          ]
+        ],
+        "containers": [
+          [
+            0.0,
+            48.0,
+            134.616,
+            244.8
+          ]
+        ],
+        "food": [
+          [
+            304.164,
+            133.44,
+            590.436,
+            357.6
+          ],
+          [
+            0.0,
+            87.84,
+            66.456,
+            234.24
+          ]
+        ]
+      }
+    },
+    {
+      "video": "BV1j441157px",
+      "frame": 3372,
+      "raw": "{\n  \"boards\": [\n    [\n      100, 190,\n      913, 888\n    ]\n  ],\n  \"containers\": [\n    [\n      0, 0,\n      155, 515\n    ]\n  ],\n  \"food\": [\n    [\n      370, 100,\n      655, 450\n    ],\n    [\n      407, 638,\n      483, 738\n    ],\n    [\n      640, 315,\n      720, 415\n    ]\n  ]\n}",
+      "seconds": 8.033,
+      "boxes": {
+        "boards": [
+          [
+            85.2,
+            91.2,
+            777.876,
+            426.24
+          ]
+        ],
+        "containers": [
+          [
+            0.0,
+            0.0,
+            132.06,
+            247.2
+          ]
+        ],
+        "food": [
+          [
+            315.24,
+            48.0,
+            558.06,
+            216.0
+          ],
+          [
+            346.764,
+            306.24,
+            411.516,
+            354.24
+          ],
+          [
+            545.28,
+            151.2,
+            613.44,
+            199.2
+          ]
+        ]
+      }
+    },
+    {
+      "video": "BV1j441157px",
+      "frame": 3375,
+      "raw": "{\n  \"boards\": [\n    [\n      100, 178, 917, 888\n    ]\n  ],\n  \"containers\": [\n    [\n      0, 0, 150, 518\n    ]\n  ],\n  \"food\": [\n    [\n      228, 0, 535, 343\n    ],\n    [\n      407, 638, 484, 740\n    ],\n    [\n      643, 318, 728, 410\n    ]\n  ]\n}",
+      "seconds": 8.165,
+      "boxes": {
+        "boards": [
+          [
+            85.2,
+            85.44,
+            781.284,
+            426.24
+          ]
+        ],
+        "containers": [
+          [
+            0.0,
+            0.0,
+            127.8,
+            248.64
+          ]
+        ],
+        "food": [
+          [
+            194.256,
+            0.0,
+            455.82,
+            164.64
+          ],
+          [
+            346.764,
+            306.24,
+            412.368,
+            355.2
+          ],
+          [
+            547.836,
+            152.64,
+            620.256,
+            196.8
+          ]
+        ]
+      }
+    },
+    {
+      "video": "BV1j441157px",
+      "frame": 3383,
+      "raw": "{\n  \"boards\": [\n    [\n      99,\n      173,\n      915,\n      877\n    ]\n  ],\n  \"containers\": [\n    [\n      0,\n      0,\n      157,\n      520\n    ]\n  ],\n  \"food\": [\n    [\n      405, 630, 483, 730\n    ],\n    [\n      643, 320, 735, 420\n    ]\n  ]\n}",
+      "seconds": 7.396,
+      "boxes": {
+        "boards": [
+          [
+            84.348,
+            83.04,
+            779.58,
+            420.96
+          ]
+        ],
+        "containers": [
+          [
+            0.0,
+            0.0,
+            133.764,
+            249.6
+          ]
+        ],
+        "food": [
+          [
+            345.06,
+            302.4,
+            411.516,
+            350.4
+          ],
+          [
+            547.836,
+            153.6,
+            626.22,
+            201.6
+          ]
+        ]
+      }
+    },
+    {
+      "video": "BV1j441157px",
+      "frame": 3415,
+      "raw": "{\n  \"boards\": [\n    [\n      97,\n      173,\n      915,\n      887\n    ]\n  ],\n  \"containers\": [\n    [\n      0,\n      0,\n      157,\n      517\n    ]\n  ],\n  \"food\": [\n    [\n      405, 632, 483, 740\n    ],\n    [\n      627, 324, 740, 423\n    ],\n    [\n      0,\n      0,\n      100,\n      300\n    ]\n  ]\n}",
+      "seconds": 8.308,
+      "boxes": {
+        "boards": [
+          [
+            82.644,
+            83.04,
+            779.58,
+            425.76
+          ]
+        ],
+        "containers": [
+          [
+            0.0,
+            0.0,
+            133.764,
+            248.16
+          ]
+        ],
+        "food": [
+          [
+            345.06,
+            303.36,
+            411.516,
+            355.2
+          ],
+          [
+            534.204,
+            155.52,
+            630.48,
+            203.04
+          ],
+          [
+            0.0,
+            0.0,
+            85.2,
+            144.0
+          ]
+        ]
+      }
+    }
+  ],
+  "semantics": [
+    {
+      "episode": "fixed_red_pepper_to_box",
+      "video": "BV1j441157px",
+      "frame": 3290,
+      "arm": "semantic_current",
+      "auto_food_box": [
+        304.164,
+        133.44,
+        590.436,
+        357.6
+      ],
+      "history_frames": [],
+      "seconds": 2.404,
+      "raw": "{\n  \"state\": \"board_contact\",\n  \"cue\": \"The food (sliced red pepper) is visibly resting on the wooden cutting board surface, which is labeled 'snow peak'.\"\n}",
+      "parse_error": "Invalid support-state output",
+      "prediction": "unknown",
+      "cue_rejected": false
+    },
+    {
+      "episode": "fixed_red_pepper_to_box",
+      "video": "BV1j441157px",
+      "frame": 3290,
+      "arm": "semantic_history",
+      "auto_food_box": [
+        304.164,
+        133.44,
+        590.436,
+        357.6
+      ],
+      "history_frames": [
+        3278,
+        3284
+      ],
+      "seconds": 1.299,
+      "raw": "{\n  \"state\": \"board\",\n  \"cue\": \"board_contact\"\n}",
+      "raw_state": "board",
+      "cue": "board_contact",
+      "prediction": "board",
+      "cue_rejected": false
+    },
+    {
+      "episode": "fixed_red_pepper_to_box",
+      "video": "BV1j441157px",
+      "frame": 3372,
+      "arm": "semantic_current",
+      "auto_food_box": [
+        315.24,
+        48.0,
+        558.06,
+        216.0
+      ],
+      "history_frames": [],
+      "seconds": 1.2,
+      "raw": "{\n  \"state\": \"held\",\n  \"cue\": \"visible_air_gap\"\n}",
+      "raw_state": "held",
+      "cue": "visible_air_gap",
+      "prediction": "held",
+      "cue_rejected": false
+    },
+    {
+      "episode": "fixed_red_pepper_to_box",
+      "video": "BV1j441157px",
+      "frame": 3372,
+      "arm": "semantic_history",
+      "auto_food_box": [
+        315.24,
+        48.0,
+        558.06,
+        216.0
+      ],
+      "history_frames": [
+        3360,
+        3366
+      ],
+      "seconds": 2.885,
+      "raw": "{\n  \"state\": \"board_contact\",\n  \"cue\": \"The food (sliced red pepper) is visibly resting on the wooden cutting board surface in the last image, with no other vessel or hand holding it.\"\n}",
+      "parse_error": "Invalid support-state output",
+      "prediction": "unknown",
+      "cue_rejected": false
+    },
+    {
+      "episode": "fixed_red_pepper_to_box",
+      "video": "BV1j441157px",
+      "frame": 3375,
+      "arm": "semantic_current",
+      "auto_food_box": [
+        194.256,
+        0.0,
+        455.82,
+        164.64
+      ],
+      "history_frames": [],
+      "seconds": 1.109,
+      "raw": "{\n  \"state\": \"held\",\n  \"cue\": \"hand\"\n}",
+      "parse_error": "Invalid support-state output",
+      "prediction": "unknown",
+      "cue_rejected": false
+    },
+    {
+      "episode": "fixed_red_pepper_to_box",
+      "video": "BV1j441157px",
+      "frame": 3375,
+      "arm": "semantic_history",
+      "auto_food_box": [
+        194.256,
+        0.0,
+        455.82,
+        164.64
+      ],
+      "history_frames": [
+        3363,
+        3369
+      ],
+      "seconds": 2.092,
+      "raw": "{\n  \"state\": \"held\",\n  \"cue\": \"The food is being held by hands with no visible contact with the cutting board surface.\"\n}",
+      "parse_error": "Invalid support-state output",
+      "prediction": "unknown",
+      "cue_rejected": false
+    },
+    {
+      "episode": "fixed_red_pepper_to_box",
+      "video": "BV1j441157px",
+      "frame": 3415,
+      "arm": "semantic_current",
+      "auto_food_box": [
+        0.0,
+        0.0,
+        85.2,
+        144.0
+      ],
+      "history_frames": [],
+      "seconds": 1.106,
+      "raw": "{\n  \"state\": \"container_support\",\n  \"cue\": \"container\"\n}",
+      "parse_error": "Invalid support-state output",
+      "prediction": "unknown",
+      "cue_rejected": false
+    },
+    {
+      "episode": "fixed_red_pepper_to_box",
+      "video": "BV1j441157px",
+      "frame": 3415,
+      "arm": "semantic_history",
+      "auto_food_box": [
+        0.0,
+        0.0,
+        85.2,
+        144.0
+      ],
+      "history_frames": [
+        3403,
+        3409
+      ],
+      "seconds": 1.332,
+      "raw": "{\n  \"state\": \"container\",\n  \"cue\": \"container_support\"\n}",
+      "raw_state": "container",
+      "cue": "container_support",
+      "prediction": "container",
+      "cue_rejected": false
+    },
+    {
+      "episode": "fixed_pink_slices_to_bowl",
+      "video": "BV1684y1r7HX",
+      "frame": 5715,
+      "arm": "semantic_current",
+      "auto_food_box": [
+        24.0,
+        265.824,
+        259.2,
+        511.2
+      ],
+      "history_frames": [],
+      "seconds": 1.1,
+      "raw": "{\n  \"state\": \"board_contact\",\n  \"cue\": \"board\"\n}",
+      "parse_error": "Invalid support-state output",
+      "prediction": "unknown",
+      "cue_rejected": false
+    },
+    {
+      "episode": "fixed_pink_slices_to_bowl",
+      "video": "BV1684y1r7HX",
+      "frame": 5715,
+      "arm": "semantic_history",
+      "auto_food_box": [
+        24.0,
+        265.824,
+        259.2,
+        511.2
+      ],
+      "history_frames": [
+        5700,
+        5707
+      ],
+      "seconds": 1.286,
+      "raw": "{\n  \"state\": \"board_contact\",\n  \"cue\": \"board\"\n}",
+      "parse_error": "Invalid support-state output",
+      "prediction": "unknown",
+      "cue_rejected": false
+    },
+    {
+      "episode": "fixed_pink_slices_to_bowl",
+      "video": "BV1684y1r7HX",
+      "frame": 5862,
+      "arm": "semantic_current",
+      "auto_food_box": [
+        132.0,
+        532.5,
+        300.0,
+        715.68
+      ],
+      "history_frames": [],
+      "seconds": 1.148,
+      "raw": "{\n  \"state\": \"container_support\",\n  \"cue\": \"bowl\"\n}",
+      "parse_error": "Invalid support-state output",
+      "prediction": "unknown",
+      "cue_rejected": false
+    },
+    {
+      "episode": "fixed_pink_slices_to_bowl",
+      "video": "BV1684y1r7HX",
+      "frame": 5862,
+      "arm": "semantic_history",
+      "auto_food_box": [
+        132.0,
+        532.5,
+        300.0,
+        715.68
+      ],
+      "history_frames": [
+        5847,
+        5854
+      ],
+      "seconds": 1.372,
+      "raw": "{\n  \"state\": \"container_support\",\n  \"cue\": \"bowl\"\n}",
+      "parse_error": "Invalid support-state output",
+      "prediction": "unknown",
+      "cue_rejected": false
+    }
+  ]
+}

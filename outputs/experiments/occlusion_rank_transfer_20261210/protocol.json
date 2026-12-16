@@ -1,0 +1,39 @@
+{
+  "title": "Video-source transfer for candidate ranking and non-food suppression",
+  "excluded_previous_rank_sources": [
+    "BV1j441157px",
+    "BV1684y1r7HX",
+    "BV1dHckzwEBA",
+    "BV1UALG6XEPE",
+    "BV1pq4y147jk",
+    "BV12a41187Ja"
+  ],
+  "scope": "Manual prelabel before any new inference. Sources disjoint from the previous six-source candidate ranking set, known project media may recur from other studies. Purposefully sampled scenes and targeted distractor ROIs, not global precision.",
+  "pool": {
+    "foodseg": 640,
+    "vegetable": 960,
+    "food_type": 640,
+    "conf": 0.05,
+    "rect": true,
+    "cache_floor": 0.01
+  },
+  "equal_budget": {
+    "review_per_frame": 3,
+    "primary": [
+      "foodseg_confidence",
+      "vegetable_confidence",
+      "interleave",
+      "agreement",
+      "agreement_context"
+    ],
+    "policy": "Always cap review tasks at K=3 without refilling rejected candidates. No ground truth enters ranking. Rank-only arms share the FoodSeg+Vegetable candidate pool unless specified. Food_type confidence and optional context veto are separate diagnostics for earlier severe empty-container errors."
+  },
+  "groups": {
+    "attribution": "Native one-to-one IoU≥.50 against the annotated targets. Negative regions scored by unambiguous distractor overlap, unmatched proposals not automatically false. Unknown outside main denominator."
+  },
+  "qwen": {
+    "joint": "Unchanged Qwen3-VL-4B detector prompt, greedy, side 512. Store parse errors. Context arm not equivalent to ready-in-200ms and is reported separately.",
+    "filters": "Run the existing marked-full-frame food presence question. Additional fixed crop-only (12% max-side margin, outline, current frame) explicitly asks whether the main boxed object is visibly food and gives unknown choice. Compare no filter, full-frame veto and crop veto, no refill. Score uncertain as abstention for chosen accept-only-food policy."
+  },
+  "deliverable": "Report phase-specific use of camera data and net paired gains/regressions. Also quantify lightweight context cost."
+}
