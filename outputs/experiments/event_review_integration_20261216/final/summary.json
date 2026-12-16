@@ -1,0 +1,113 @@
+{
+  "fixed": {
+    "controlled_mismatch": {
+      "source_verified": true,
+      "samples": 29,
+      "observations": 29,
+      "events": 1,
+      "events_by_kind": {
+        "controlled_conflict": 1
+      },
+      "outcomes": {
+        "pending": 1,
+        "controlled_conflict": 13,
+        "needs_review": 9,
+        "no_direct_contact": 6
+      },
+      "model_records_archived": 0
+    },
+    "controlled_allowed": {
+      "source_verified": true,
+      "samples": 29,
+      "observations": 29,
+      "events": 0,
+      "events_by_kind": {},
+      "outcomes": {
+        "allowed_contact": 14,
+        "needs_review": 9,
+        "no_direct_contact": 6
+      },
+      "model_records_archived": 0
+    },
+    "no_policy": {
+      "source_verified": true,
+      "samples": 29,
+      "observations": 29,
+      "events": 0,
+      "events_by_kind": {},
+      "outcomes": {
+        "needs_review": 23,
+        "no_direct_contact": 6
+      },
+      "model_records_archived": 0
+    },
+    "unapproved_only": {
+      "source_verified": true,
+      "samples": 29,
+      "observations": 29,
+      "events": 0,
+      "events_by_kind": {},
+      "outcomes": {
+        "needs_review": 29
+      },
+      "model_records_archived": 0
+    }
+  },
+  "moving": {
+    "controlled_mismatch": {
+      "source_verified": true,
+      "samples": 24,
+      "observations": 24,
+      "events": 1,
+      "events_by_kind": {
+        "controlled_conflict": 1
+      },
+      "outcomes": {
+        "needs_review": 14,
+        "pending": 1,
+        "controlled_conflict": 2,
+        "no_direct_contact": 4,
+        "track_lost": 3
+      },
+      "model_records_archived": 0
+    },
+    "controlled_allowed": {
+      "source_verified": true,
+      "samples": 24,
+      "observations": 24,
+      "events": 0,
+      "events_by_kind": {},
+      "outcomes": {
+        "needs_review": 14,
+        "allowed_contact": 3,
+        "no_direct_contact": 4,
+        "track_lost": 3
+      },
+      "model_records_archived": 0
+    },
+    "no_policy": {
+      "source_verified": true,
+      "samples": 24,
+      "observations": 24,
+      "events": 0,
+      "events_by_kind": {},
+      "outcomes": {
+        "needs_review": 17,
+        "no_direct_contact": 4,
+        "track_lost": 3
+      },
+      "model_records_archived": 0
+    },
+    "unapproved_only": {
+      "source_verified": true,
+      "samples": 24,
+      "observations": 24,
+      "events": 0,
+      "events_by_kind": {},
+      "outcomes": {
+        "needs_review": 24
+      },
+      "model_records_archived": 0
+    }
+  }
+}
