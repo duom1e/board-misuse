@@ -174,6 +174,40 @@ class EventPackageTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'generation/shot'):
             self.load()
 
+    def test_old_board_rule_does_not_transfer_after_same_shot_board_replacement(self):
+        # A board left in the old frame can overlap a newly revealed physical board.
+        # Board generations and policy evidence are intentionally distinct.
+        self.review['board_bindings'][0]['end_frame'] = 12
+        self.review['board_bindings'].append({
+            'id': 'b2-generation', 'shot_id': 's1', 'start_frame': 13, 'end_frame': 99,
+            'reviewed_by': 'test fixture', 'note': 'Synthetic second board generation.'})
+        self.review['policies'][0].update(end_frame=12, allowed_foods=['meat'], prohibited_foods=['vegetable'])
+        for row in self.review['observations'][:2]:
+            row.update(board_id='b1', target_id='old-target')
+        for row in self.review['observations'][2:]:
+            row.update(board_id='b2-generation', target_id='new-target', contact='direct')
+
+        # No policy for the newly revealed board: old policy is not inherited.
+        self.review['policies'][0]['evidence'] = {
+            'path': 'policy.txt', 'sha256': file_sha256(self.root / 'policy.txt')}
+        result = replay_package(*self.load())
+        self.assertEqual(result['events'], [])
+        self.assertEqual([r['reason'] for r in result['observations'] if r['board'] == 'b2-generation'],
+                         ['missing_or_invalid_policy', 'missing_or_invalid_policy'])
+
+        # A separately reviewed, explicitly prohibited rule applies to b2 only.
+        (self.root / 'policy_b2.txt').write_text('Synthetic rule for second board only.', encoding='utf-8')
+        policy_b2 = self.review['policies'][0] | {
+            'id': 'p2', 'board_id': 'b2-generation', 'start_frame': 13, 'end_frame': 99,
+            'allowed_foods': ['vegetable'], 'prohibited_foods': ['meat'],
+            'evidence': {'path': 'policy_b2.txt', 'sha256': file_sha256(self.root / 'policy_b2.txt')}}
+        self.review['policies'].append(policy_b2)
+        result = replay_package(*self.load())
+        event, = result['events']
+        self.assertEqual(event['board'], 'b2-generation')
+        self.assertEqual(event['policy_id'], 'p2')
+        self.assertEqual(event['frames'], [14, 16])
+
     def test_integer_frames_required(self):
         for bad in (True, -1, 1.5):
             self.samples[0]['frame'] = bad

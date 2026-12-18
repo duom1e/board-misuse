@@ -1,0 +1,196 @@
+{
+  "scope": "known_label_negative_result_not_accuracy",
+  "protocol": {
+    "source_protocol": "protocol.json",
+    "reference_seconds": 1.0,
+    "exit_color_distance_thresholds": [
+      20,
+      30
+    ],
+    "history_count_semantics": "per color-distance threshold, not an additive sample count",
+    "identity_population": "four retained-control groups, six clear/removal frames, five transition frames"
+  },
+  "identity_rows": [
+    {
+      "source": "basket",
+      "condition": "retained",
+      "n": 5,
+      "history_emitted": 5,
+      "history_localized": 5,
+      "history_overlaps_other_board": 0,
+      "appearance_emitted": 5,
+      "appearance_localized": 5,
+      "appearance_overlaps_other_board": 0,
+      "alignment_emitted": 5,
+      "alignment_localized": 5,
+      "alignment_overlaps_other_board": 0,
+      "aligned_appearance_emitted": 5,
+      "aligned_appearance_localized": 5,
+      "aligned_appearance_overlaps_other_board": 0
+    },
+    {
+      "source": "wood",
+      "condition": "retained",
+      "n": 25,
+      "history_emitted": 25,
+      "history_localized": 18,
+      "history_overlaps_other_board": 0,
+      "appearance_emitted": 25,
+      "appearance_localized": 18,
+      "appearance_overlaps_other_board": 0,
+      "alignment_emitted": 17,
+      "alignment_localized": 14,
+      "alignment_overlaps_other_board": 0,
+      "aligned_appearance_emitted": 17,
+      "aligned_appearance_localized": 14,
+      "aligned_appearance_overlaps_other_board": 0
+    },
+    {
+      "source": "white",
+      "condition": "retained",
+      "n": 19,
+      "history_emitted": 19,
+      "history_localized": 18,
+      "history_overlaps_other_board": 0,
+      "appearance_emitted": 19,
+      "appearance_localized": 18,
+      "appearance_overlaps_other_board": 0,
+      "alignment_emitted": 10,
+      "alignment_localized": 10,
+      "alignment_overlaps_other_board": 0,
+      "aligned_appearance_emitted": 10,
+      "aligned_appearance_localized": 10,
+      "aligned_appearance_overlaps_other_board": 0
+    },
+    {
+      "source": "stack",
+      "condition": "cleared",
+      "n": 6,
+      "history_emitted": 6,
+      "history_localized": 0,
+      "history_overlaps_other_board": 6,
+      "appearance_emitted": 6,
+      "appearance_localized": 0,
+      "appearance_overlaps_other_board": 6,
+      "alignment_emitted": 6,
+      "alignment_localized": 0,
+      "alignment_overlaps_other_board": 6,
+      "aligned_appearance_emitted": 6,
+      "aligned_appearance_localized": 0,
+      "aligned_appearance_overlaps_other_board": 6
+    },
+    {
+      "source": "stack",
+      "condition": "transition",
+      "n": 5,
+      "history_emitted": 5,
+      "history_localized": 3,
+      "history_overlaps_other_board": 1,
+      "appearance_emitted": 5,
+      "appearance_localized": 3,
+      "appearance_overlaps_other_board": 1,
+      "alignment_emitted": 5,
+      "alignment_localized": 3,
+      "alignment_overlaps_other_board": 1,
+      "aligned_appearance_emitted": 5,
+      "aligned_appearance_localized": 3,
+      "aligned_appearance_overlaps_other_board": 1
+    }
+  ],
+  "exit_rows": [
+    {
+      "id": "mobile_pan",
+      "group": "same_shot",
+      "observations": 5,
+      "false_carries_by_color_distance_threshold": {
+        "20": {
+          "history": 5,
+          "appearance": 0,
+          "alignment": 0,
+          "aligned_appearance": 0
+        },
+        "30": {
+          "history": 5,
+          "appearance": 0,
+          "alignment": 0,
+          "aligned_appearance": 0
+        }
+      }
+    },
+    {
+      "id": "mobile_hard_cut",
+      "group": "cut",
+      "observations": 5,
+      "false_carries_by_color_distance_threshold": {
+        "20": {
+          "history": 0,
+          "appearance": 0,
+          "alignment": 0,
+          "aligned_appearance": 0
+        },
+        "30": {
+          "history": 0,
+          "appearance": 0,
+          "alignment": 0,
+          "aligned_appearance": 0
+        }
+      }
+    },
+    {
+      "id": "mobile_pan_return",
+      "group": "same_shot",
+      "observations": 4,
+      "false_carries_by_color_distance_threshold": {
+        "20": {
+          "history": 4,
+          "appearance": 4,
+          "alignment": 0,
+          "aligned_appearance": 0
+        },
+        "30": {
+          "history": 4,
+          "appearance": 4,
+          "alignment": 0,
+          "aligned_appearance": 0
+        }
+      }
+    },
+    {
+      "id": "dissolve_bowl",
+      "excluded": "no recent reference bounding box"
+    },
+    {
+      "id": "mobile_white_return",
+      "group": "same_shot",
+      "observations": 4,
+      "false_carries_by_color_distance_threshold": {
+        "20": {
+          "history": 4,
+          "appearance": 0,
+          "alignment": 0,
+          "aligned_appearance": 0
+        },
+        "30": {
+          "history": 4,
+          "appearance": 1,
+          "alignment": 0,
+          "aligned_appearance": 0
+        }
+      }
+    }
+  ],
+  "assertions": {
+    "stack_cleared_all_history_arms_emit": true,
+    "stack_cleared_history_overlaps_bottom_every_time": true,
+    "mobile_pan_has_history_carries": true,
+    "mobile_return_color_can_still_carry": true,
+    "hard_cut_resets_all_arms": true,
+    "old_rule_does_not_transfer_to_new_board": true,
+    "no_automatic_identity_promotion": true
+  },
+  "conclusion": "视觉历史臂不能确认物理板身份；换板、叠板和出画必须由人工代次/镜头边界或独立现场身份证据切断。不要把 history/appearance/alignment 输出直接送入错用事件回放。",
+  "inputs": {
+    "identity_sha256": "9c7d56c192713dd23d767a4ac449ee57b6dfc8c1ac566264d7c415de029a01bd",
+    "exit_sha256": "41cd0e22b5eda6fc1e27067a5e487d713e01f12e2f197946ae32009c8f3d02f1"
+  }
+}
